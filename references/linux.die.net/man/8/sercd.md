@@ -1,0 +1,38 @@
+---
+title: "sercd(8): RFC 2217 Serial Communications Daemon - Linux man page"
+source: "https://linux.die.net/man/8/sercd"
+---
+
+# sercd(8) - Linux man page
+
+## Name
+
+sercd - RFC 2217 Serial Communications Daemon
+
+## Synopsis
+
+**sercd** *[-i]* log-level serial-device lock-file [poll-interval]
+
+## Description
+
+This manual page documents briefly the **sercd** , program.
+
+This program when run through *inetd* will use the RFC 2217 extensions to TELNET to implement serial commands over the TCP connection and interface to a specified serial port.
+
+## Options
+
+An optional first parameter is '-i' to enable compatability with Cisco IOS.
+
+The first mandatory parameter is the log level for use in syslog. The next mandatory parameter is the device node for the serial device, it must be a fully qualified path. The final mandatory parameter is the file name for the lock file to be used to prevent multiple instances of *sercd* from talking to the serial port at the same time, or to allow sharing a port between modem and *sercd.*
+
+## Example
+
+Here is a configuration line for running it from inetd: sredir stream tcp nowait root /usr/sbin/tcpd /usr/sbin/sercd
+
+5 /dev/modem /var/lock/LCK..modem
+
+## Author
+
+This man page was written by Russell Coker <[russell@coker.com.au](mailto:russell@coker.com.au)>. May be freely used and distributed without restriction under the terms of the GPL.
+
+The *sercd* program is based on sredird, which was written by Denis Sbragion <[d.sbragion@infotecna.it](mailto:d.sbragion@infotecna.it)> and Jeffrey Altman <[jaltman@columbia.edu](mailto:jaltman@columbia.edu)>.

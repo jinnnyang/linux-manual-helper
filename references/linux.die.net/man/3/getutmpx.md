@@ -1,0 +1,42 @@
+---
+title: getutmpx(3) - Linux man page
+source: "https://linux.die.net/man/3/getutmpx"
+---
+
+# getutmpx(3) - Linux man page
+
+## Name
+
+getutmp, getutmpx - copy utmp structure to utmpx, and vice versa
+
+## Synopsis
+
+```
+#define _GNU_SOURCE             /* See  feature_test_macros (7) */#include
+<utmpx.h> void getutmp(const struct utmpx *ux, struct utmp *u); void getutmpx(const
+struct utmp *u, struct utmpx *ux);
+```
+
+## Description
+
+The **getutmp** () function copies the fields of the *utmpx* structure pointed to by *ux* to the corresponding fields of the *utmp* structure pointed to by *u* . The **getutmpx** () function performs the converse operation.
+
+## Return Value
+
+These functions do not return a value.
+
+## Versions
+
+These functions first appeared in glibc in version 2.1.1.
+
+## Conforming to
+
+These functions are nonstandard, but appear on a few other systems, such as Solaris and NetBSD.
+
+## Notes
+
+These functions exist primarily for compatibility with other systems where the *utmp* and *utmpx* structures contain different fields, or the size of corresponding fields differs. On Linux, the two structures contain the same fields, and the fields have the same sizes.
+
+## See Also
+
+***[getutent](https://linux.die.net/man/3/getutent)** (3)* , ***[utmp](https://linux.die.net/man/5/utmp)** (5)* '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[Draper Average Guard Costs for a 1500 SqFt Home](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=6100e1e2a5189110818c9d58bbd2efea&acid=21238&data=C5L4hqH5D01H3lPfQC8Pn9R9jlSBjR0w_hFhmYr89HWFl7KwtgUNyypXlHiR5cIAy6y_682faBM4tov0kBq9HUzHxd4QvtClzWTnYzBw7pXVRiv3y7NNPhUikKZXyUwwv1qFCZQOs94deDNuB_xIWvQYOYCcU4JvR6eVkfO9Kd69ic13_t6DS1IB_vcE1kFubt-gpmAyohZH7rClhmB1pUmUTuhk1K_6dJhdxzMQBbt28wUWpuLVTQrY-LRpspq_aE-ceU7hcbfiwR4Yt1BhywaUU22wr5IEcqzN6uaF2zWxy5uPnQdCIx1oTefVUMe1JL6HR3EiiCppB1806IHahX7EJP5o9Pvms7P26KbJk4dIkNaLiJNeI6O_k5g-npno-xx_urC8G46MyLqEP8gu-egz9cT3gxTMz3oGjRJo4CCv4P3nRAY0o8rwFQizW4CsHvNL0cOC147Wy1zGNQuxWotYzN1a2ubaBbPT4S_2OURYXqArEzrQfzyhI1xB9ittE3LEPsJ1s0JiSaurgvB4WldMBpxMpI3ACyWxj_RLmUHbuqwyKCUPGuQIFI-W0tKD8DAX0T13S_4Xe8brvM_xSurH8sx4apXK6f9vqaT4XYKYij9ujbxAjGHujHrmdE9EZDD_GaQeGI5Jei0arUp6FTytinCMCEf1fvyvwk79EBYqFGxG5P_45iJcCAtQgC7ASzl7jAE9Eg9ZjUoepVs4Qu5_sD6Y6jWosUvp6uvtFMc-8xHS5l1fXJyRbLTrZE3JcVk4a5DxLAGti8r4mLC35ipqSJLbFauEEf1neri8z05kqga8MZQQ-mDziW90T1DHOnDcsgDOT6rGPhTm_OXIIFO101tA60dmlTl22jAtWR_SN1QAB9kaiIXX_SCkQX0E0gcB0CFR_ivKFaIMXtCpVbjVtVvQGKSY23fDvYdzzHdkinxdvrhE2xyPsKuHMG3u6Q86dQcG__1GvkBSWRwpaAcF3F8Q5VMPWRnblKqSkHKHRnwNYsLo7lwH_Vh-RgVMR_gbhzh_qFrzdJS6DMsE113T8oHuUNNaxWDVgWHZJ70kyz2TxCkdbv-mFo-iy4VCB2RiNyvXNAjNxK6mXl78MSb9i4krR-QpyIY2djaukZoQJkCY7TKs7OnccYDLkcwRDM7atbjLaXcFlEaoMDFd24jHPVIAT3vkOXmyMxWd87S9fseucBIID9iJYPiZdAIjwRzTjfkK7d2BE63pF9TETO6uauexojafSVLWpzqtR1VLLoRVHaCgOZwBkAh7Smz4dcnyl7HRyCQqLVjWorh-8vGgHTAjaxjz2SE5Xpvs7UcofJRen3uKPtP9Ldv-CSWgYQXEJH-Dky5yNm0o94owihX1hcNCyJX8amloZ8jx4sMXrx8HzrbeI57i5ikstDzAfMU2DRchZnmNeIiXKSWmXamOrgKTnf9FQOP8hkpqiPjw-1k3qu3Pfu-MLzG2-Tgy6Bq2iPfdNmHEl1_rPj8u50_Ofkx8Oc_9PpINTxOhaW9S9Ul1v3yzxEdgxMiF2mkmU1JtOuLI33wCBC3E-Hwer060GG8OVd-4WwTq78SRrqot-e-oRA3NLxqjJnVYkXcWgwA8AjsxiXx4EM_OQ-mZtBTxATo-OWYUVXSF28jYbtQWcGLoW50WKyKi5WXlQQ9O3gWJdLhUeTWk8v-wOUJ5p-ijTGDEdJzuxbm2m0-wRWnnOf3yPnpBq0BBGncggxL8YFYkQTykUeKR6hpw26TMtctpAJUZYtCmZZkD29s__kK86cHb4gFMA-Bcm6yLAmq0gKghkbzvPdEAfXNPaxwRwpW9MPxifMUqyCgtRFvbEA2GS5NukXAi3t0Gtf0BrxXgBehpCeWA1LSkoLOD7y_6OcPLVvlzjngqzqaVverqwjzolULLiFcs39_BqbDY5Vd1ZEMtNjRdakzdyhR4vsVAR_VA4DWNXdNqrejjCLTdUJwk67tHv2pT410u_53PfJDozCm472pSgWEYIhArXcXqFAMNZsFkID-NH55QVPsqoSqhl1SCLt38nZSyQhggEBj-a_Hqr7IObyKVmJlVlMZCX6faRGeKMaE7vGZqr3y8r3U34uUzUuzHHzMvDMLalqT-&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.058464&tid=102&gprice=3Uhh1qdz_opuMIIi-k-y-aTGBW1pBm7cIusAkVctBXs&campaignid=5079861&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCwWFzxX4CaqTaEqfZ6tkPxLqi6QSltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgT-AU_Q_PmaQlbE9JSN1NJPRPw8zNLWQdBZsN740F_oOAwZKnykKp8ATWEgnR8yTDKg_YUPPvcqDTFbbjA0zouB8FBqC8A9iQPT_Af9S_RyaAH-jDaJeyqkXTb0wAH-oRH6TxWc25G5HMX2SkBniKmcNBKEm04v-WXB62aUwiZIJ8qwi2xdrmlvrJ-2hQGAqn-s4UaP_l8_c-Zd3lOCvtA6abtSJJyu0yQV8lz55hEITRZlZXZ0pyXnS2DtigEd3vMaPHEMH0aT2tS7i5PWOI4vDyZpJ5GG5sZUWw8JWhqUHXpGsHvYWpurT9rXfP6nqi4nDg_0Ygws9gGN1OI_lYbYgAaMqqLo8-eF0rwBoAYhqAeT2LECqAeU2LECqAeV2LECqAemvhuoB5bYG6gHqpuxAqgH_56xAqgH35-xAqgHrb6xAqgHv9OxAtgHANIILgiAYRABMgiKgoCAgICACDoPgECAwICAgICogAKog5AQSL39wTpY2oT4lsmylAP6CwIIAYAMAaoNAlVT6g0TCKXW-JbJspQDFaesOgUdRJ0oTYgOCdAVAYAXAbIXEBgMKgo5MjQ2NDQ1NjQ0UAGqGBcJsXJokQWo5kASCjkyNDY0NDU2NDQYAQ%26num%3D1%26sig%3DAOD64_3oYcfpFw1MFdLnxjJRKArVbuHzWA%26client%3Dca-pub-5823754184406795%26adurl%3D "Draper Average Guard Costs for a 1500 SqFt Home")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=6100e1e2a5189110818c9d58bbd2efea&acid=21238&data=aj0mTcB17zC2Y0ZimOFbejEbdJtN4MMVmynXiGZ4zYy1pw3c0LNfVM67W9U5m5ovGcit4H57VhWCNwr0d1_osJ-8n5-_r_AB3kEovQTBdLSDmhOAV67djbiVhXu13v3vHt2aWB-gozpz7aM3t_UT8-PU5ChYCIQRqOE7TaVF8MfHf-6r6Ojs7kHwgGVLwoaZ5aTn2PDPjDw-X-RDh5nMOkN1gNzmUTN6t_hX186oW9O45wLS_VWsEtOyWWGKvRK-cmNQ0oGenoz1E-an055fouskc7-3-WOBfiB8E1-Zg7m-EY-Tv6WLCMt2mfg_KUUAW9JEpHoUdQkc6Xuu_6qLMKGRs_YPUTBpG6W1mP48CfeTDyyDDq75HMfNL1Ui5ankW4t3CqTzxiqqXKzVT2a1kDsrh0iebGnYsX5aH-25Ifko36XxSa_oHGQS0VZTOPGyRSFtRJLJIAncFZ8KhJo_PpBnRhGpcvnCMtbSWBatKCXlvFaV7uUIfMOsrX6QCdnN2LsIo02j5ifGPPAIWQGo6-jdxooWnwyrtV2QOSZxEjarQfd1e20bKkCu97ibOvKDrlieB5cM0M6zvjbLAnViuSgf4PLSkG4yCAMWXjI9kWCBxggh7gU4lSj2SSLT2mKkM0dOwGXPRcTfByPY_mGcV_IgO6o_rkEjSNRTULNVZUHcAAi0mBYduldfAnmie1K0-Wuz3w9OJWss3lpgoO-kSz4thTcnv1V6-aDNTcjGHyHZDLgDteTXrWq0EYJDQxb0qOty2ltkIPrv-xaFD9Sni8Sy1UuCiPlxOnslPGvxRLZuN9BcnT-GJmmiy5oISiT3m8LGHcCWHi9eWHDs7f80wK7ITnAK1XzFxKnIuAdHGdVWaARslxhKoR6U1sY7qPMeTLrkYcz5zYnI0_8Pqp4EUYejmPZmXPp_eXwMO_WLhI_EuunHxTJiDK59PmoQDb4yuigTNNqJgiP95sH3ZjENRKAzKjFsfNQsQCS_-VttQyQqdp3k5XCeK52I892UcBMu2GywAVYn6HCC6T_A_qm83DIpuGLTPbMCeX7v7LVsWEbRDCsgXjIa8V7KPJ0IEFE0dB62gG_MWjhE2ww47SygBcmYcAzpubASIFa1-CnUsFER7APOcicSAq09IavGtqVJ1xkPEzcycTCw678fn0YBFpgXMTpq08Zgem250qe28dQwXkzUePnW4aUiYgBodaOR39_JIsRtGp4x-r9zDunLCP5CYJYPCftBKQOHWsrHQykn9Qu0z4AuQAY4wVD43iZKmy2u1NZgbVV4Kf_YB_h646p-eXO2Fl2egrr1SOjaVc4cbHtjAzNY0AX6AWlpcX-3_tTPKXmV7Zi1WYtQ0Yb4JlaiHKGDxl91xDkcpXfWKCMGIaD-e5VfiiOKINMrym0oE2Pkqos0JYtgWP7FRjIWw2PcbFxYbyH-5yNjdF-KYPLCW_g4_KN4GfC4qwgzPqRatERKYFyLoEMkOCff0PrLwrqVaAo4g1sTztM0xG4-JcWHTT0HtGUJS9tKKwl_CbRqVAWojuU0Ly0R29Hx2sWEn84qfYc2vz2jEJguFCRiVYqsiUyvpZ5jTHjvEvy9ajkJvEBJENlst4YtvEqTcUcKCDJbtSeEk4Ay6RFbBpceAcS6b64RnSiD9IYDDcdfiKaB9M_zPatN2qghBK8cseg4Hfbj0dmXRAVtrMg_ohKaJ6gImp971U9bQYsnHPJPqXSYj5aGJ2zuqsK0qxbhPoLc0g&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.058464&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaS0EBK0Nv1Ly2di3ruC-acYqduoGzLpyMfzN0lgRkx--AFEZnwncO8LVELtKT6IiZQEw-WO_CUfJif7PQYsf3n1UZpkug)

@@ -1,0 +1,68 @@
+---
+title: "testdisk(1): Scan/repair disk partitions - Linux man page"
+source: "https://linux.die.net/man/1/testdisk"
+---
+
+# testdisk(1) - Linux man page
+
+## Name
+
+testdisk - Scan and repair disk partitions
+
+## Synopsis
+
+**testdisk [/log] [/debug] [/dump] [device|image.dd|image.e01]**
+
+**testdisk /version**
+
+**testdisk /list [/log]**
+
+## Description
+
+**TestDisk** checks and recovers lost partitions  
+It works with :  
+- BeFS (BeOS)  
+- BSD disklabel (FreeBSD/OpenBSD/NetBSD)  
+- CramFS, Compressed File System  
+- DOS/Windows FAT12, FAT16 and FAT32  
+- HFS and HFS+, Hierarchical File System  
+- JFS, IBM's Journaled File System  
+- Linux Ext2 and Ext3  
+- Linux Raid  
+RAID 1: mirroring  
+RAID 4: striped array with parity device  
+RAID 5: striped array with distributed parity information  
+RAID 6: striped array with distributed dual redundancy information  
+- Linux Swap (versions 1 and 2)  
+- LVM and LVM2, Linux Logical Volume Manager  
+- Mac partition map  
+- Novell Storage Services NSS  
+- NTFS (Windows NT/2K/XP/2003/Vista)  
+- ReiserFS 3.5, 3.6 and 4  
+- Sun Solaris i386 disklabel  
+- Unix File System UFS and UFS2 (Sun/BSD/...)  
+- XFS, SGI's Journaled File System
+
+## Options
+
+**/log**
+: create a testdisk.log file
+
+**/debug**
+: add debug information
+
+**/dump**
+: dump raw sectors
+
+**/list**
+: display current partitions
+
+## See Also
+
+***fdisk** (1)* , *****[photorec](https://linux.die.net/man/1/photorec)** (1)*** **.**
+
+## Author
+
+TestDisk 6.11.3, Data Recovery Utility, May 2009  
+Christophe GRENIER <[grenier@cgsecurity.org](mailto:grenier@cgsecurity.org)>  
+[http://www.cgsecurity.org](http://www.cgsecurity.org/)

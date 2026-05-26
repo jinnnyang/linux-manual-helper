@@ -1,0 +1,53 @@
+---
+title: "getsigname(3): choose signal name in alias list - Linux man page"
+source: "https://linux.die.net/man/3/getsigname"
+---
+
+# getsigname(3) - Linux man page
+
+## Name
+
+getsigname - choose a signal name in alias list
+
+## Synopsys
+
+```
+#include "mlo.h"
+char ∗getsigname(ptsig)
+losig_list ∗ptsig;
+```
+
+## Parameter
+
+*ptsig*
+
+Pointer to **losig_list**
+
+## Description
+
+The **getsigname** function choose the higher hierachical level name of the alias list of a signal. The alias list is pointer to by the *NAMECHAIN* pointer of the **losig** structure, and contains zero or more names corresponding to the signal. Since the signal may result from a flatten, instance names may be concatenated to the actual signal name.
+
+## Return Value
+
+**getsigname** returns the higher hierachy level name, if *ptsig->NAMECHAIN* is not **NULL** , else a name constructed with the signal **INDEX** is returned.
+
+## Example
+
+```
+#include "mlo.h"
+void  print_signame (p)
+losig_list ∗p;
+{
+```
+
+**fprintf(stdout, "signal name : %s\n", **getsigname** (p));**
+
+**}**
+
+## See Also
+
+**mbk** (1), **[losig](https://linux.die.net/man/3/losig)** (3), **[chain](https://linux.die.net/man/3/chain)** (3).
+
+## Referenced By
+
+**[sortlosig](https://linux.die.net/man/3/sortlosig)** (3), **[unflattenlofig](https://linux.die.net/man/3/unflattenlofig)** (3) '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[This Is The Wοrst Enemy Of Arthritis](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=9333646e7a3210550c8a2e607849f981&acid=28511&data=G9gCxPNzH1qLRAQdg5bwcqbKF8x39fsWd3cbegAYtrJRwbRytm4bibZkAYtMWdkJ8iYJJKlM3vNQGEMPndnC8tyDcS8_TcLlQ6fOW_8ImjRCbkrJ7t_iQEnlP56tA7h0Qq9UH17kxzYRjCMeI584nJi_IfcWC9dYVpa_-5-5vCle4SthnaTbaAUYSu3Asa3ugnUY09M2wgDZklpLnBLX7UOZxE_tFy3QCoSmgOpTjESHyrQyn5QbnaOWt-N2Jt6QOgZReTIuLyLZLBfVJMBtS27-nigTiqktU8s4wR6J6DpuwQJ41cU7r_8LDUsRmOALlHEMK9wa4FIFZXnacnMzyGLW5jpEOAY2IeHbzJrdbMFmuSeyWvafa1w24SQddRXRllJ33O4OFqSTDt8TQnmQf-2RzLn5bMxtmxYKluxi28x-RGGtASDEpIQcL7E7WvleobgWLBUs4ytIcnEFRSFPkkOC5LC3-ZrqoiaXtV4pD155TRXdSmZdt9LtBiHpUkIx4w0OkOjqg7DPAQ60KhMevbcvnggCGlKajhi_jIrJbUrVCTY54eoMYRwETYwspPOI5IKtVQ6Me4diCwjoejpvZIsxOkNXdmpDo5942NM9KBw2xT1TqrtIA27Y6fP0MJD9JWvNtczoYFvFPe0SZ_s3rOzfGIo19Olu5uyqFZdeY1WrnY_PALU2gTftmzBiaFjLMrSwFiiFR0pRZcg9Y6EgtaXUm3XxXwf-c3tIzs1DhEucPs4XIlkcsU-dfuVyARoMtYJq8rSWF_Kja9BnAcndIwJqdcz7udOS2P_zPKhUs_qTXv8jTbd7mdQCc-K7AY_2Il5KdhJe_csHHrMszhD7de9J7-cmDtnuhAK0bjOP3OdOBk6EkTzWAZLTF6a3TyNvfSsSqwAtGLqorsu8Glwi_xxvx4n5OxsySR0xikYYjRliHb8AH7APfBYDVS-eLy_k9o0IC4Edf95rDnhYaZLTAhhAO0Ny-AYN4nwHbBOI2eXwWBpfPe5L_YOWk8PeSJE_MO9adfcA19E3ETXTEwQJV60KQnaiX24fcHPakqrTySaB44lxLsLXWeWSYad0vYWICCiqjH0jnIRijm1sAsHwvz0U1oXemFd9rD5lvfkINQrK1QjmRLJbGZd5yJNa3Qpayx4-m4mwSn-h6pFlfvI0aSsRxxvsvHWbsFTCkE5l8zDMHtk1Pvm2DffxOgR6oJXE7199PH5agZlHkJ5gkJUIhL3O1nLQYr0zRirX5HapRa5Vi5gzFrIZXjC0DF5w-4UTkbDDs18hXF0jot-ZJ3WvzPi5gFLcGbZCKMfxfuFg6vIvLF0b99xPH-bdhRMuoPHieTPbtlsRDqGVIpPVxhqapEjryk_043kxSmLwC1PDCfPYe2mBidSrcNjlX6dpmgG709ziLcIujfWQWUDOKcJefFyxxnoEkzWEPUjO63dG-h9kOh1N4DtprG71QauVu8r8E1UrOr8ZlyeH3BtsKwt5oYaEM8ku1APv0CbKFZQbIBH5lgabqSI6G0fhYvfEPBe8DxSddCqYFS-X33ypb2bX7xAvnl_c2e0eGHp3kCBS3Qp6m_nkF2CmnqC-1u8Rlh0xOWaI77FKgwoqONhH9lHRdTwr8QCp1-UZMO8LlWllf4tfo0KSFdV6h3AfBs0Rh3DltIQIEqKbVrh9OCEs6_xD8QzcadI10v2VRipSO2R7yCnqOjXGFXOpq-_XQVUDYQnpb-IgiuG5rsu9g3XnvsldM0oNrI4pUbaKP8dLW8Zi40YucXA0txe-WlfrmMZMIr1u_LKgQZMqXxN4AOt6dlJvmPvTh8ny8O-7XUgr2OPvf_YEXlVnq6N5Pp3WfJD8DmzsylzJQs_MMyNTzmeAbv7PC6YEV-Ft5D22xjIBtNXrPyxYxk35dZuKizRO-hYt3zrtRS6dmIfR20cno7t_DLmZFq15dEjOIegVW_ON1Lbm3NSa1MjqUFvbp0yib5o6ErrIpFAzvAvS7wuVspnJGWl6t2hKUHGigtWKVnso_eYD8VldB5zCaAD8ZNalfV5YhssLo4EJNTeF5d6Y3GGG7kZjvgezbVEL3UD8mYlsCuFz_vytqUQumvWrTT6xzEsbxTwPDRMi5a81jJbsj_K9ZeR76w&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.043824&tid=102&gprice=gkt7NeAsqOtnN6PsSw4moWNd7ICo9LktiwPHrsWW0Ys&campaignid=5054698&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCv9k2UH4CavySLL6xodAP9fHgoQOltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgSGAk_QbxKZT0xnxKTCqMd22G7KEWbpz1aaLPBRlcPDD5zZoBWSSg4L0Txbdd1dNhTORlYyGfcLY3vBVU7UUz5v4s8mPzA--MZhNAbWVXbaNeD3aITJU80XPFC_blDuBovzxkgEnaEgeVhXVns2cOzERxirkWoQIs_7JkWKUK_nzVs6A8Y0jCy5XAqtNIG1js2J_irJy23jQ6A_UF_8a7KPbx9K9Un6nlYQi7uCXjPx1UmxrouN2eduQ6zX3Pb37X8hdlhz9UVgUAdnOzCxyTM9bEOK4Ax6fGXUaWbxdExQX2LROKx6LE930txVpB8yKkx23DMLrtoPTdl3VVCZFTwJSKiKNlXrKXyABv_9gJmZvJ7-ZKAGIagHk9ixAqgHlNixAqgHldixAqgHpr4bqAeW2BuoB6qbsQKoB_-esQKoB9-fsQKoB62-sQKoB7_TsQLYBwDSCC4IgGEQATIIioKAgICAgAg6D4BAgMCAgICAqIACqIOQEEi9_cE6WOvWrN_IspQD-gsCCAGADAGqDQJVU-oNEwjHgK3fyLKUAxW-WAgEHfU4ODSIDgnQFQGAFwGyFxAYDCoKOTI0NjQ0NTY0NFABqhgXCaabxCAEzOBAEgo5MjQ2NDQ1NjQ0GAE%26num%3D1%26sig%3DAOD64_2I_Q1vBxB30ivoZsKzu0Pn8XrOkw%26client%3Dca-pub-5823754184406795%26adurl%3D "This Is The Wοrst Enemy Of Arthritis")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=9333646e7a3210550c8a2e607849f981&acid=28511&data=g3BfIXkZsuwXU7Nt8hZNJhv__3IzcX2eLXh9vMp9oDkj-kBk3XgddQW1bli_dOc-8638CGewqPdUAXxlgJDXyKLhguqElSl8MxWcJVbcK6H30Nifm-8IFzAsjz95POhMnoFAVgWoOcCTQ1E3Uep4xnakq6UOJhDqHF2rdj0SgQPHH9MLJeFvdTCuq3CglOA6QN-22x4CwRm1O1r9FAg888VzsRxRUCKgmLGV26e6papbMGqHOEJ3OdrTXTSBMmYUkw7FI8tnejwFejn1RxELsgg26NAo80L1CY45k6mOiGvcja0NXBueoxDGsMWyqpg_GVnRYclrxwaJD4gPcpUKT09Vw9bhFpCgIQNZGkmPbgvngvcWPTFSbcir25Rj6-5zWTQuMXC6mGdhPxQpSAF5tXsEqAV6iPMDL9-EPMcPYK6ZzeVW8aMeBH8NfFIqwhGhHPZbvqQbocf1BQe4BwYNK_fk5Xs8y2KhbYxu-o3X-9G6ak3CCSSf79wSN6GVCPWsOqDN5vZYg8iyBVo0kHD1y6_VDF2JwNyu4c5-TmyjJgKQ-nEhH3ZtEDsqyMD2ohlpSfxMJNGhkCDjc2bNKm1InMzoBQogL_1dr0RIDIcbBUih9-ED2J_-vO65bdGiVIJdJGXSmkC0Q7e889jdhgJbrIqijo_dUZ710VZ_spvNgO0kEI7dqtOTWqtlEC0K-gFT4UOX8JM6EYKwIbYaV7ETxtFM-bT_0H1U-ic3Ub2vO3otfDvAbs6Z00hfEIoV813rUFQvbwSC2gVqEGfaFKA86ezHxqx-fsvNQtxHf_zkYC_zk7e4HfQG63wkpcg9nQZKpr5TTUWSw16lheCwjkmVsUOVsG9lLz6s9rHrgRqv2ghDfdstrNwAzQ0FXii4GokCbdNb9Aurgqle1qw6d0PD7JC13RCWNJz_b_jKY-pfQXwoUDbztPjQb1muhhafYEERpXoqwOAjFAgaZPzLeali0uAA4uAPf1B7NAX8P0YruxXxh4KQrhM7Mvgw9ghwBaeUKLXqxMjlloasLGYKaLJMUV-GOg3DOLZb1A12_wy3iodvOigHM2_Bh9GoWlV9dUbYLqcsrSPbq_IBysTNOFF9cG3WEn6DkXfiGvReGtCQKEZchfOIqMsBc61G1D_ih-U5LQwa4QYNg1nWDmA98GdtiQtI4MZT71C4XcQ--ZOxbiCUVm_sqaRcKIHxOH8DplB_6RUrY3kjBFN3d3CRP1W4dlQygjl6Q67lACBcMQ4hAj-wH1EcECQyvNywlgFg40H5qhiHIkzY_XgyZW24PaX7Zspo3FaVRjk0j7HPS8jWc7CnsV6LhI8H6gTH68ov2voAV2dyfixqQFgr3JM0oXawKXGpX_HR3v3I3KjJvCfz8K3f24-iJGoBADmJs33It1HRzFHuvM6mHbB1qndOG3GWDJ89Gx339dc85FRSP9C4kCODuWs05hn7VQPziei0m3E6FCnnUNoMK4ajlntIqvl9C2UFZEjuV2eGYveea4ZPsKQJd7e-uuiJxjCfkfX_QB_OOkslCiGNOIegUmO6wuqrwBO7x3UJbQJfCtY50eMoU8Vvik5L5VzkUf-obwG2OLI1COD4z3ekkkaIAYksItVoVGTmSdOpIZzLIhGIuKyEWRum2xLkubkXTzBJwmH0MTSDBE2-mhGqshg7akS43KgGKAT1omUDUyPj9QukQ-POZL-yNFOEBxxKMSTp4gx3m3mB&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.043824&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSDTv9bB0xAAyvfrWS6d-MKVOdk-y8vpgbboUIuLrwnMxWaKcJ7CKHyd6US0bpzZwwmuhPPUvxjQvjY7OGO2LDJqofDxg)

@@ -1,0 +1,45 @@
+---
+title: lcdtest(1) - Linux man page
+source: "https://linux.die.net/man/1/lcdtest"
+---
+
+# lcdtest(1) - Linux man page
+
+## Name
+
+lcdtest - a utility to display LCD monitor test patterns
+
+## Synopsis
+
+**lcdtest** [ *options* ]
+
+## Description
+
+This manual page documents briefly the **lcdtest** command.
+
+**lcdtest** is a program that may be useful for adjusting the pixel clock frequency and phase on LCD monitors when using analog inputs, and for finding pixels that are stuck on or off. lctest uses the SDL library
+
+## Options
+
+These programs follow the usual GNU command line syntax, with long options starting with two dashes ('-'). A summary of options is included below.
+
+**-h, --help**
+: get list of command keys.
+
+**--list-modes**
+: list available video resolutions
+
+**--window**
+: display in a window rather than full screen.
+
+**-x <count>**
+: use a video mode with the specified horizontal resolution
+
+**-y <count>**
+: use a video mode with the specified vertical resolution
+
+## Author
+
+lcdtest was written by Eric Smith <[eric@brouhaha.com](mailto:eric@brouhaha.com)>.
+
+This manual page was written by Valerio Felici <[valerio@bgweb.it](mailto:valerio@bgweb.it)>, for the Debian project (but may be used by others).

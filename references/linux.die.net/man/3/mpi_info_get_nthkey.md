@@ -1,0 +1,45 @@
+---
+title: mpi_info_get_nthkey(3) - Linux man page
+source: "https://linux.die.net/man/3/mpi_info_get_nthkey"
+---
+
+# mpi_info_get_nthkey(3) - Linux man page
+
+## Name
+
+MPI_Info_get_nthkey - Returns the nth defined key in info
+
+## Synopsis
+
+```
+#include "mpi.h"
+int MPI_Info_get_nthkey(MPI_Info info, int n, char *key)
+```
+
+## Input Parameters
+
+**info**
+
+- info object (handle)
+
+**n**
+
+- key number (integer)
+
+## Output Parameters
+
+**keys**
+
+- key (string). The maximum number of characters is *MPI_MAX_INFO_KEY* .
+
+## Notes For Fortran
+
+All MPI routines in Fortran (except for *MPI_WTIME* and *MPI_WTICK* ) have an additional argument *ierr* at the end of the argument list. *ierr* is an integer and has the same meaning as the return value of the routine in C. In Fortran, MPI routines are subroutines, and are invoked with the *call* statement.
+
+All MPI objects (e.g., *MPI_Datatype* , *MPI_Comm* ) are of type *INTEGER* in Fortran.
+
+## Location
+
+info_getnth.c
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXRr1T15Q7l8gLgnviIT-Ma9mBaKketSaPzpNsQCnyOdPmzZcp5jgNIMt-6GMHxGIzuKW1Jn81vk76BfPCbSbxLGFtV4XqIDvUnKPa-U0gL0oetqAJYDygoI_wUQaEvB3bbpy-7qHaWjGvq6X3xBgt8hpv0X-qh34K-AG74rCmA17X1Ur-lwEslRFb560-wyF-bJGsk1bz12vTqDgFs63rOs6qY9A62Io9HjWI4uud4QEqa3MDcpoF1tTSvr6NeW2uNstDil_cC6ZHsZPXxj9RdKOfVITByT0I84RekOJQIN1M6oiahHdU3YyolKWUNFpFenTDc4odhN-nX0fk7-BjzZTClxOYG0M_3M4OY2StbhCD-xdOVy-ZgZvhqxDV5YUGGjF6hM-_o2KXUoVyN-U4AakJlT5ZSXLeFdvop_uVk_iFJy9QdSb3hItPJv0yCo-yyt7AqZ_7htJQZSm9pgqfbxsR4qiNTao0gpTOc-riI5QHBvu2AUxRCAoyRDBsF_2HfI-9wnUFFCJxJXk59Cy-Ll2SJckzTwwSQeiUqJls8orm17FsFbMGX5w8MtVsO72Ch243r8WIZf56e_d2dNpgWCpPaIWXcXnvxrJic2u0qfui2hzD-VyzmqfWWgk_tLSAx6xtUvrwaMn76ll3VENHm7tzFnCxCNjncroPxN1L9Ft9xGLRW02UWG6HL9BOBiFbwhK5wv9MEEGaqG38tZWOn4eIjhBJa-ojequD4ZbRPTodq2JCjk2PJtnOSXCOUUo-MmYchBgGOo7eslOaQKR1k3eZnpCmCCONGQk4ZLXPtTSRyLHMHTlEbCP5K9stTgZMraheg81M2g6nue7j9-ycwmPOMdJNC_lwjgpwxlTPKizFLnjCYciNCkjbrzblrpRmUZz05uUUj6zZdbRxcaJAKumeVavR26cFOu8SLWSYm54gPsB3n0FTVUqoiqD9JWClCq9fcBnxy27AF7ALBqDVwsuQuhQA7dpeJYdLBoQthm-nJNXFZx55J81QXJRCAjd55jPZjHMmSldrsuqmu9cWXRcYKMalShQBzE2kZnQhbERLUba5JGttzJr98Q1ZI0sIU5hGbjxyGATTpNEjLsHPTs6NHO4pmkXjaybiPOJCrSuXvn4kC4ipyxWVglm40s0UbMpDw71niwJYexRxxuaVxzb7Yw0EFifGc-26hxRML184iuf4O9qDmJl93sO-XkeaECTySHB00qJ5gN_r6KN3PBes1C82QPsHTLGj0C45v0oSqKhO1_0slUusm-tuEXyPFLbZ7SZDra9CW7ThNMzAwchbUAU47uiImCv_q2E4ZpaGZdnTDb4gq4Drib6o8Gjj1J2oBIzDei9ptLfpRJg_Wx6FfR4ylAZI_vNBJIR6MVkFfthvj-tlMFwH4voDO-z_od_Pi8rktvH-FaSqLfExeZtDPVvgn6Rav0tvynpyD7V9GprpCwyHbn1mVG6AmQYQoFEbHDld3NeP-vPvtOBiGj0OwLdNghxb-4-aVNNwhXWEXc1hBBo-MyZQMEQRiTVyqb3qqryXGz4cjTnWlMoeRycQwt_nTaV4taU1Xi7xa2mP8Tvt6zce7uA31jG4PQVYQbb8-R9EgQ0fR1ljR-zEUnEP4upvve6gBQEdlaB_rm2s5t9uLkUMBQ5T_qFT4WsgPJOIpVWiyJvZQ1GkIMsbGTITRpuVrbrI_DyHEDPuRJW7bYIxOiZQOmsih-7NbF7R9yzQPlsdo9UBsosLzikoJJyOIE7_wKfjhHY3kuPSGMAw7L119zF1cgEX96N0GF2gmR8oLuCcm5lI2ytEclCCtdS34kE06Zc2dOpemdiQ1Wzu9F95h5-c1YwyZ81NZBou36KbchJu-OF0SwHCY8H52NLdiFU7D_KRkXKcEDN_y-65QnBK3AdakEitH2FFEnQMJuysnNJ3u-wQ7KgeEKgoc49t4A5St6OX6a10WbQ6Rp6e3tivVBORtA6xlvQqelcaweZd-8xZl3pcvafgmwWc2gIr2RyMpdWdFaFbvTOKVn5lL9D1Smpw1UaBH0TCMUg_RgNJzusmpZoosXcAK0KqJpM7Ff5pUozCRU6BmXo6OV7aIOH3zaOlzC9kq03V8kSAxqlTpcfJF-XFT_1LsQ7C2eNpftEMo37pVlq-zIoLXPqim2CgfJsk34pjXOzIqaGrDe4CeYO-geK90Vy7WFGEaKiIuBBXLe4W4rggEjQ050pZJJ5sBlTrVWyjurQjfZvTCgzNFJM-EIZC67LScSH0qPPQaPkjc8gJFeTsu_RG8ksA7dO6Xiv-ltlU2ASo1hGFRJtLSMEixAqrCTxviB9OcK5-xaOa27mLxgG-6bjac0wsyUurMyKrZ5m-qxC71ZQTSnHYYeO938QJr0hx3UeODmv26k3eQ14GkpAv2OwfmIOfuL-6_L6I8zXNCBuG46_ax1aSXPgukWR6MTB9W_sH5A0hbG-chQ_vznJWnclYTu_EFZwMWYMUTiRv24AE_HG8qBwUvxSdKlqYqUJChoJMTWkM9sSIzjRqozvOITwbnWEe258Wg2YeHjiADHLSapkCQZBnfuDVXet6_OHAsEU4&opi=122715837)Learn moreReplayLearn more

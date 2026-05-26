@@ -1,0 +1,45 @@
+---
+title: "glutidlefunc(3): Sets global idle callback - Linux man page"
+source: "https://linux.die.net/man/3/glutidlefunc"
+---
+
+# glutidlefunc(3) - Linux man page
+
+## Name
+
+**glutIdleFunc** - Sets the global idle callback.
+
+## Library
+
+OpenGLUT - idletimer
+
+## Synopsis
+
+**#include <openglut.h>**
+
+*void*
+
+**glutIdleFunc** ( *void( *callback )( void )* );
+
+: 
+  ## Parameters
+
+*callback* Client function for idle event.
+
+## Description
+
+When OpenGLUT's glutMainLoop() is doing nothing else, it checks to see if an ''idle'' callback set. If so, OpenGLUT invokes that callback.
+
+This callback is *not* bound to any window.
+
+## Caveats
+
+There is at most *one* idle callback for your entire application.
+
+## See Also
+
+**[gluttimerfunc](https://linux.die.net/man/3/gluttimerfunc)** (3) **[glutmainloop](https://linux.die.net/man/3/glutmainloop)** (3) **[glutmainloopevent](https://linux.die.net/man/3/glutmainloopevent)** (3)
+
+BSD Epoch BSD
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWyj-pG2LvHsIoG_yDODwOe86zAg3yytF-lULfPz8uESz9XJg-wN8mFI0sOIQEtWN2LvPI2egWA5QCXmRvJlpZNlhcq0QnNxGLmBhBG0cU-TRFS6gZCj8QA0AXAqYfwJwJHAz1lf0koH-Xj8fD-3KcqKvvm51Bi-q8-CvtDvdPE0QszPFRZx2cZEbGGGG6LeuSkzPawEDCSoxQr3Bq4pr1rkRLbeFeGYf6vPZmxLA3EmfzKGjnVSUcCQ8bLpv6WCK1K9BR6BCzbkpyI38ShtOqlMQYAllIEgVnMtuznP1364zaXcrUlQuiyUp6HHdRkIFICU-FEtXYs-_JJQGXWaoOPxZyKm8v7hYi6lb0qRKflOtMnv4kMAfvUJyMr73MgIAPkinYvdoPb7d1ts8mI1F7qG60KO15SSJz5jy9XcCZsWE4rJdjBGnNHA3ANjjF6JQ291ijG-t976ZDdT8RXM-Uns8Mh1lAzDaiT3gZic6DQoqDo4FIZbtJayxSMphfHTyatGJShbuE4zHi4UADfqh9R2rHLLf3X-_FOJ7VivIJIbXOtsQRtFTE4mEJ7K8hOVBZy9DV0MsHIaBBlME1n-GQaoOTX918IwnVPdEC1GwLuQqwLRzIJxwNqWky_yByBngVuembvW7750ebdkXVixKDiogNJUZ4-sXV1OARBeX1rGPpKkd-4Yt3jOEQUI19chmdXsS6OxAY3e4jkzASoofYVatMbMQlJDHYIz6cp2KadA3mEsUP2vzSZCdTzHlq65o6LG4n7cQCFEl66Tot4AJWSNlctSxWhBkvb-swIzpdnGspuqQ_y_JyXcKM_JUGmQWGZ80JA4KPfkUQlFdk8hRAGoWRNVk2AuhFc4Z1uJWTdYQoW8eD_hKImhYDFTqwT95Y3gAVcAbQl-1pwX0iyyBhO7MSERkIYfcEZNt2302PLFe_kGc3hBJ1dyboB6gRXxjyhjs7tRvNqluHZWc9qfP-wnQcli8YYUz2BljXjYGFDs2sXCX5W-JHeNHv6tY5c6SB0GnWlruYkRSifz-XmEe0HhEa-OSSQeDFTwqAVgqwHfbZtvDWSklSDMjfZOafyR0zq10AgnajMB-91RQx3BXAj9NUyJHuM5AEtpatf_k8clfhOy0lhM5In0oDbfv-0GrQMff8-Y33uH22xRJeSbDBLJGa4zcEHxuv-vT69a5bUUGg4QkaSpC8qSexNVKtDeqTCga_YX43W1eRgLeIfPy8lusykJe60Jzs9gwwD_h71F8fyu6JFjlmcvbRiZwT5r5Qm0gwWqWn9ucUoeWvkn7Q-IF6pCYQ0yYhssYzPxt6bpHwUgE3SPpa_1XMR1FkYe1ch4d-SnMDqm4TGQ9rUyVCq1G4ukc3-T1skLdQrYWTnHGUvxJ1YrR-KONfaR_4EeNqXsPi7v77BZo_81F3CPEyf9OPPbaiDuVWI-aF0f2Tw90q0xlwlgG5v958yEHLdNHlpx0b9aCON-H0p-xpziZqJKKcMDhXcHPSgPWXmPD9SMjdf6YC95CJACcRS9Y5SMLzPeYFcHlItplKW4ahpVHHS_taO9079OYkLSndv9yk16A3Gu5DB0CqyfQa8-z3T_I-9YCv_iEiXaetuLYDDAGfpZfxIqzz6Qa-euUcMMLaRApSwg-xuQh6ElHOMZN48JHTAPwbYqWIa8bO-lgZAfbVxaVe8dKk3vOtAOMD7XFxYoMgh2tdJVueMjiM_mB_hvyb6-gv1TB7v-MSI9hoclQ1sS-lqZYUAu9f8m9rWoveRkh3nQqKMhVXg4iTzmcAPXgesc47dUgC4Hcm7J97znXNbt24UYRvSIAzPrVCwLA9Z9fJ_YHcGemL_TzsX-LFNvDspeXajLwEts_lmhYoA-kzCzWjUrZf1nIL-HH0AMq6AB6QLcnFDr9hnWMpii3pV0k0hAscKmRb5Als2u3UKc08F6DI55SJJR2WHEFJNzmneOQRlqjPo0nShNqMkxcEXeOTV-XbRygQHn6SdznZepgW7NWTll2RZy41uSvcqBE47t-bJi0T2QcbYgOzZfFspMpTWUJiA2FsMOsPydRNBnOHIor9tnrNSh1EleLKEZz-BzYJlK2vf7hYOISaQvCdpRxCLABV6tvWOY8L63E2nCISVJ7zVsGqlEeOzK6UvndNTKnlR42HTKqRioIe0Z9iKZcWFxyR2oN5vgBCOAEVX4-YsJik1-T2vu55PkbnH6WoaRo8zZkdlvT4vvRFxkCs2PTISkIuxCQl_e7PQquFmFOhwWZkuyfxuqruaH4q8Q7LJ8Q3ZR8Y2VqjD8De8UDnyDy6dNdIHxCUyhKQEmQEkStle-CAZXxvaIRpIIOod1uqaw2YybEbDwLekHoSDAv2zJgRcpRBuozd4dm34YRcH-1EncnlpYfbWda5f-qNHMok5sX_I1yHKsT9NNAsitEyoymo-w7vl-rv7Jvq8aOdwkYFnJA0mGWx1UBQ5aLT5M3aWMyI7ossqqsPbaehSGo6j_o2lUuAuKPtdcK8&opi=122715837)Learn moreReplayLearn more

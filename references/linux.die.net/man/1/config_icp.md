@@ -1,0 +1,93 @@
+---
+title: "config_icp(1): Configures ICP caching - Linux man page"
+source: "https://linux.die.net/man/1/config_icp"
+---
+
+# config_icp(1) - Linux man page
+
+## Name
+
+config:icp - Configures ICP caching.
+
+## Synopsis
+
+config:icp [options]
+
+## Description
+
+The config:icp command enables you to configure ICP caching through a variety of options. Use the config:icp command with options to configure mode, port numbers, timeouts, and to enable ICP multicast. You must use one of the options described below.
+
+## Options
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWBCC0Mcvq2sJ-sXvhgASQdHcVHpzhk-tqTUwPsSuHPP6R2aN52Awbkz_8MzQ8KSLQUp9tNfqlLKwtlc-yUiZxSnWw4nALx4JQJOXwFCMM2mGPEpIQen7JbSXQV3KHI--IvtVU65rzWEl0xgN615vKDvJlvA_aXd1vUYQHmpvSRYyCUQp9u00ySQ1lMoYo_zRsNrDvFVD-Wj6GSuzy47lGVFJGDEvCOp1asJu0-mZsT7B0ebwZlAy8LtptbH71LI1x6zvCzXjOQ0osMfo5EpAsTFOLLa9Skrkj9KcKzfp9Mxbbxu19zCKEV84iNQ2YDPYRfjOK2XG40GLlDD1wXdIk3c8zeReoaBqEP84U2LHr2xUgZxGEppwk8G2ICdA_O5yz--eHuovR_9MVL6KIjBXFJNFg0yNtB4B5kbShN6gJBaz4ppNMvVk7FwgfihFO0GAk_ObiObggTT-eH_Rrxu0L3Yemg0XvB7lbUWhFm7DsukaRDJtOPhwMZEARbv-D_Zpu6CqeRSrbrEMHrwkKFDloWacxVFMmQVCoFntMHGz-LdZT7rxFTy4z9-20zupEMDV5eAXEqaP2eYfbxJRQEVlDhZHCUgQxTz-XuG8gylm8CYaCpm8UlyiVAqSdhmUGbzmLFrzQZXV_LcGS9wiE4eixmXMp2fJNNMIihJvqLcmY2mX7CB5Nh4nLlL2KV55iLAm0KdHV4d8Phj-GIWy6cH3zNxT7w-xg0DTZ5X5oTp_aPUoMSJWBkqncYyblc5MBgjabaNz3kXPyflbTdvQlfOhHT7lC3ptU1A-AMcTmQjvgJa0WIZYM7yuUlxtx7Jh5niKbtXYP4uxhKt5Mqxcih3pXeT_4whn0dvWdiOAgU0JGuI4SBlv6VzPyUM-bMpMfv5_mXBkWO70mHJy9in36M41Q7zgCBgqv_Iu5UTyoyJhQDy2Hrs8XSGJv51tvtxV3zJPygOsh90ZBE7uEdM2d0U7mVspyviT7c8fFxaTS6Z_-ZaOT3sQgxyRirg4UBEQ3MVHwxeNgzqZadbHwkpeDlWdxA1gC1265v6OzrzCmWtUzNda9MyVPBbfunQWfDJTLkq8zaREq5trveMfIaE-kO_L2nXZC4fKPov8thF-pjZZufOLC-jnm6FayygUXPN2X39KeZkGyspafSOXZ81BCfk7iW2WefYB4zB76TLDrvBgekMMJdg7W-9WQaf1bUMiFAGfQJ1jUaY9TXn8WAQtfoZ0Wb47KiNFnK7HKcDVNebB5PiWDJOVIABQc3rMhIhdp3-Do7RHEEmOH0T4VUxHbG2zJaE6Y7HLb4c6ReHFCYA6doYKyPblvZAsLLDX_03EYKXr2BoZfY-9thOlmIIy7IFuuYqktZxdxK61dufk6-aA6c8ouxtlyjK-P59DQVvXwymudm2AMLd80z901OQpcV8cmTNQGzXC4J5ZbrjEEXskV96czL2U8K813oUU0jJyfUNA5bgAcUxrgQvEgkRylkldsqLxW9FQIuoaGmFK7LL_o1u9qxQtXFIBOqyarX9cATjtkPZyF-_DUFfODMyIRkW_C9ALIKHlEg2YaZhtsKRwcKLudJDRSWZIq6raEDWyXbVQg5fhnmP_3oot_J-i0QaI9gMSCjZukpk1zM9jWwyxACdhGhkV6l_LQsVPa1x9SgU68RPA2wczHoQagnWZAHhoavPAFCfUM9KH0Oi9838zB4j-kcUWF3IgtQ8IVmfkEVMvNrLz3NFEdzPjziocKSUEk-9xkNdolx9g-loUIR691DYBl8mDxKJsvY4fzCe8AB3mQ65B2mmWYqmp2c4qrku2VXKSuojd3EbgBtY8TOFvmgmuyCpv2W6M-19wIYP-qoOkoYkcvI-4xgx6DfL4CS-hRiGZ2cTrI_MCyplu_0zdNAjy2ZK26YTTHUuiZ-e9jdAniJkMbtTjE45fS7toOEOYtLGoRNXGe61nS5n_jqEeejad14dXvq8mMjK8G9GYKT9Mxrr1DhK3KS3LzRoArjxD-HcGtH6fgQjs1yudnSpi1tRVt2tvcOBpjw7p9NKLRDnjIrOjuM2Aa5lnHdJccCDA-wyE-vGvD1FKsnu7d_eO0ZSpwmrXsqMgao5HzafuSYzra_fq_4U0du3tpQbKl4vsCrASgwlArdrixgQwhRRo-LWddaSlHEx_VVah6AY-J5--bTf7ZLVc_h7AdbO2QDzABNEdvPtAqWWUhDaw-P_odwVWx4ErYldxQSiMKMSJ2GbBuJihnhiYP2ALH7vEVSPAoAG_-rk7Sy0znu580E5o_K650BLp0y2_7_ji-Y1LmWKM0YXoKNSV2DbS76lyLh2VNCQldXN3sT6dJQaUxGn3G5p7JkTQFodySR4OhHg0G55KYaIEUxHmgHlmcetzfqb7Q4MfjM1rzKmF15mmW8lq_hMTIZWt9vQJh6GVGZqr64kKgIlSg_GAvc1E-ismg6aFxVBMDHq7pbpfjmkrOC8DA&opi=122715837)Learn moreReplayLearn more
+
+The following options are supported for the config:icp command:
+
+**mode <receive | send-receive | disabled>**
+
+Sets the ICP mode for hierarchical caching. Type receive if you want to allow the proxy to only receive ICP queries. Type send-receive if you want the proxy to both send and receive ICP queries. Type disabled if you want to disable the proxy from sending and receiving ICP queries. (The default value is disabled.)
+
+**port <portnum>**
+
+Specifies the UDP port that you want to use for ICP messages. (The default is 3130.)
+
+**multicast <on | off>**
+
+Enables (on) or disables (off) ICP multicast. (The default value is off.)
+
+**query-timeout <seconds>**
+
+Specifies the timeout duration in seconds used for ICP queries. (The default value is 2.)
+
+**query-timeout <seconds>**
+
+Retrieves (and updates) your icp.config file from a URL that you specify.
+
+## Examples
+
+**Example 1. Enabling the proxy to receive ICP queries**
+
+```
+traffic_shell> config:icp mode receive
+traffic_shell>
+```
+
+**Example 2. Specifying UDP port number 3130 for ICP messages**
+
+```
+traffic_shell> config:icp port 3130
+traffic_shell>
+```
+
+**Example 3. Enabling ICP multicast**
+
+```
+traffic_shell> config:icp multicast on
+traffic_shell>
+```
+
+**Example 4. Specifying an ICP query timeout duration of two**
+
+**seconds**
+
+```
+traffic_shell> config:icp query-timeout 2
+traffic_shell>
+```
+
+**Example 5. Specifying a URL from which the proxy should**
+
+**retrieve and install or update your icp.config**
+
+**file**
+
+```
+traffic_shell> config:icp peers http://somedomain.com/path/icp.config
+traffic_shell>
+```
+
+## See Also
+
+show:icp, show:icp-stats
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVBZG2WZ9PVYqMM_yFiMtvkK05LF6ED_qFhqU6JPrmqO91FoL71UAvXY3rYFIJlBac3cktMDxpzk0Q1qjaeq2_6m1cze1ZOfMqGNBRlx4KeZ0-XlWIlubWYs-7N43DYKMEU8qSuCYmrZAakYv5kdiq6qq9B3MOKRsI7FE1fusHMOX96Qp6MAyoXKmPFqyhToD2Cab5_qL-AUxLETz4SGmOSQp2ilZJep5l1GZUfHmWL6OsaTP2SVVJFLVnPedY6XzGev7OxQFhVrHUZ1SZjoVJKdLISTpe3v2tEiiE2D5ankO3qxn0YAosh_4_cxBD9_tPWDDh_AbOO8WV5qbYyzS90STs8JdDHevWVnOfBvKrbK-8nkgxeZeDwGuRnUZ-dXHqLCvAsKkD94phMkdsjuSH_vC7XHoUynmC3r7X-Sa2ePRuGOS8UbimCAssoFGu-XAWIelqCtmYg2bTf_wKGQY8LkXWQAOG5xZr8H2GflgZaTTLh-yigGVa6-3-Uz_kDYZO4NYsorHo06jUI9gPMmwmsRFosmcGoGGyMbpXV37EWht2ZxIXJiFrLaZBwW1E-hih81B-w4iSnv_NE06L8shPDF2L8pocPmF-IlV_aiJ4cvt7l5RCukW8CMSdVfFa1zUgAt_KV6jo_67k-yMm16WnDTltyS_LynaNjSdtqr_eOrZBVUsbRhelETg5bGwlVfHPFq8ToGtEUW7xuWY9BxJX5Pl8tFKDyyn5HYNNavrL7ZRjaKiNCr2neUX6sONT-VhQOZxx0I_R8OCFollGuUDwwY6MHD2SUQeQFgnZx2z19e-low3zgK3JjntTtwXqmemCnjNhu24rnJEJLd7bwZwg2ngBvyzKk_7mLe-J-oGdmb22VTK0-tF724J1KG9n9qCVtsOAtLh6y9FBIhsl2h4Kmrz5OtrX-uJZxtRKMrHEWXyaNTNANAP7vlDeWl5YLpR1Mqvyiw0TSjTjLgmBIQ319qmpHxO2LDM6HRUyuaonHlnp9i1ki9dDRhuPszQWhEJ0CViVwD4zwbGOz0kpQUVUdetqx9H1LUitzEYb0gxMT1WQ0kh8EnNsY0iPp1lTuqnZGXwNpc8xLfgibXZJrKBkCfl-8I-aoBXH2Yct8tEPkNiNxPovdENadk3EpzGEPPxhqCz0fM-Nt3-M-ScxC7rqq0zm5-GFbII_-9X5V3Qcztg3EKkBxKo-z1r2Ly_9-lW8itmS1pMv9tUQ7Ft6ynegNbmuRvX4wj1CPhhq3p7Pe92LAV4e4e5OowGA0-F5Sz2DyZgac8yOektbRD-qwRtJwsRu_ctsNWNsBvk8mDpt6jgM0wwKZNtlsGF8mqx2sR7qC6lYHzlX6PlsSAmEDIPL0xlxKs07psFD1Zk_ehxJa62WX2NilLl5qq9SsrS9O6ORpvwaTqRbIbwQ-4U5_2EMTSaE0JRvylvyN70EClWttFV_QUmx1CGGute1wByIYQPyxsGCDYcBXc2oFC7KFwpKfWUFdDwKzMUHy7ehgmNygZlOtZ217PtaBTujSho6Uwcdw_Df4fn2xgiSzbQjT_xR78Qs3KWAOAkgfQL4RACXZjdK5ieZzdB9XwyDloL9JQyAOMLQwpzZ9l21_ndQh74wozrFGwpCSc6PLISLMpfsvy2JERYiNzZr1l_IgGfiAB6Bpq5zKbxPMrK9egZEzpB8CeKhYhvMAj_c6Pd_twKhEnGhvhCnIUloKasDik1eAzKHBScHnc8QUAb5WikH3mEH_8awrUuPgoGD1QTml903ot4QnFs5NtuJLZQ5dK7kXp04_6yVQB4gNbusjELitgtO6wlkubgrJ3PMcz9x45IvliPHmVPwXpOdAj_TtRjm1dVdP9MQXQmajw4Jj-10I4WyK8iPSrPp-gc_CzHlFVtVUpaDWNLuEzBFPptIL9OTZu0D-3lHS3cy1W4W0kQTel8q4POgpRm0TQV5LPYKes5msqeB6Y-Fo3hXgpRGCMpgd4LLCqsQMskFjujIExPt7pOdbRs2cop3VKcRG9f7fTE3UxDmHJ_N96EEszP14OxMTAVh47RXEOD7EfoUurVMsKOpuVU5Ago5Xj5y2wYf-ryIpIKFAm2AdENVli_2WDp1LxajOuiwNLCMC2xRL2oYfwYtmeErGh3xDfIc4zvz268VQqwstw3uw3GbCZS9M5vA9rvAxlPFmCaco5au8jfzryNVUwPzetqkJRdojOx9M2YlcF9aYmcrf6YIutbDJ8g_XiKdLBH_PhCYVRkw1-HaKlDxfJkDn5zXiSf_e69PaXWZPVatQxLpp_GIMco-p6sKqOL_5bQRBO4WNo2TchWXVrct7x1EqrcMj8ep9M5PyiNImvyrb4LP_V2ZHqn6Fl46l8FYegmx7v73MIhoXrQN2yx3JgWgvSztxRySY3skRg7bj_qObN1RjCtGhsLC8vNeEujk7f2xcT5iHtIqyBcazkdOdmac0iWCYXG17hwejE6qd&opi=122715837)Learn moreReplayLearn more

@@ -1,0 +1,44 @@
+---
+title: remctl_set_source_ip(3) - Linux man page
+source: "https://linux.die.net/man/3/remctl_set_source_ip"
+---
+
+# remctl_set_source_ip(3) - Linux man page
+
+## Name
+
+remctl_set_source_ip - Set source IP for remctl client connections
+
+## Synopsis
+
+#include <remctl.h>
+
+int **remctl_set_source_ip** (struct remctl * *r* , const char * *source* );
+
+## Description
+
+*remctl_set_source_ip()* sets the source IP address for subsequent calls to *remctl_open()* on the same struct remctl object. Call this function before *remctl_open()* if remctl client connections need to come from a specific source IP .
+
+The *source* parameter may be an IPv4 or IPv6 address (assuming the host supports IPv6).
+
+Be aware that if you set an IPv4 source address and then attempt to connect to an IPv6 address or IPv6-only host, or if you set an IPv6 address and then attempt to connect to an IPv4 address or IPv4-only host, you will get a connection failure error from *remctl_open()* .
+
+## Return Value
+
+*remctl_set_source_ip()* returns true on success and false on failure. On failure, the caller should call *remctl_error()* to retrieve the error message.
+
+## See Also
+
+**[remctl_new](https://linux.die.net/man/3/remctl_new)** (3), **[remctl_open](https://linux.die.net/man/3/remctl_open)** (3), **[remctl_error](https://linux.die.net/man/3/remctl_error)** (3)
+
+The current version of the remctl library and complete details of the remctl protocol are available from its web page at <[http://www.eyrie.org/~eagle/software/remctl/](http://www.eyrie.org/~eagle/software/remctl/)>.
+
+## Author
+
+Russ Allbery <[rra@stanford.edu](mailto:rra@stanford.edu)>
+
+## Copyright And License
+
+Copyright 2011 The Board of Trustees of the Leland Stanford Junior University
+
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved. This file is offered as-is, without any warranty.

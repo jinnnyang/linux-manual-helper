@@ -1,0 +1,33 @@
+---
+title: "mvdic(1): Tool for renaming user dictionary - Linux man page"
+source: "https://linux.die.net/man/1/mvdic"
+---
+
+# mvdic(1) - Linux man page
+
+## Name
+
+mvdic - Tool for renaming a user dictionary
+
+## Synopsis
+
+**mvdic [{-cs|-cannaserver} *canna-server* ] *from-dic to-dic***
+
+## Description
+
+mvdic changes the name of the specified user dictionary from *from-dic* to *to-dic* . Dictionary directory file -- dics.dir -- is rewritten correspondingly to this.
+
+After the changing, the old dictionary name of the customize file must be deleted.
+
+The dictionary in use (i.e., the currently mounted dictionary) cannot be deleted.
+
+## Option
+
+-cs *canna-server* (or -cannaserver *canna-server* )
+: Specifies the name of the server machine that contains the dictionary to be renamed.
+
+## See Also
+
+***[cpdic](https://linux.die.net/man/1/cpdic)** (1)* , ***[lsdic](https://linux.die.net/man/1/lsdic)** (1)* , ***[mkdic](https://linux.die.net/man/1/mkdic)** (1)* , ***[rmdic](https://linux.die.net/man/1/rmdic)** (1)*
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVnizrVOxIZy2TVv25t20evAvK9RcrWzYC4TWE5iBIR1u7kEB9cmTjZX9-pb0qBDjowpdjDxeMqLCULnIvC6p1ZqHTVsg64V8aPLN73TssX2RgGFr4kn8MizE_xgl3FXN3OttPYbPMaaJNyb7EZXP-r8iyosb-b4WGXrZo_JgDGkvxnTiQ8ri2iV1CY94KGOSo0PeJySsPqOiq6DChDuiIng6jXDNnOpAqOZv1SmJs6TuFQlAMQmYOp0x0Qw8I1qCaFsgX2Rtq5Fz_aiNcrLPfyrr2N1YqGtTriMdDXmf6kskNirVcUj01NAu_9xOA2OLd-i3ka8_pQAd9BkfhIZYVjZbyBnxMSTq9I5WN1OYuTgkuzUvsXzaJUVk1EIhGsK0CpueuvOQ9NVX_tA6ltU4xvSEq7yFm_8T73BqSxU5STTbRjje8SeCFo2GkmOVmnBdte2nk8Ll4Fcl7_Qjk5LvTN2mITe1jj6ISjhsd9s96mMdvirK0-r9dMvvIpkAi3g-vYAiJ8Ozx81eKzEGzw4goyQmWX_fFSHrGcjiPu1pvt5ZacjIpE3dVJKFezc1hd97XsG3HEgkS4EQC4f1wGvq2u8FEZFzDoq1OVu5e_H-0YKlcGkBhI-VemYGjsNXXOHh-lZlZ8mC-XvK5z_ofOVXEadIZwwkS4FjyAQG7p53F_YhYDM6w2uo3BJedVQ7jOJi5J38lNkl_EeRWaXtjo6D_MJcihzZSqxUXbWsikZMNmtG0dswVEr-WBXHy08cYUEyJwFGt0eVDmopJWfN0VEyHDTjPfK2c7ApOaQxOy67GMF4TXkbciIaCqBbLAMypqLN9PCS081K83jJ1afsabkP5CCKOqpMEGAt0aogLI80raaohiHEppQUcxx1883rQj1uG8BTN3Ruf0B_Nx0bmq_OjrO5H8AHAKfzdfBHeoMJFUJTROQoROWzGYZ9VVsuVS1aTmq0oi0gLs2ytCI7k79OtDXlf4lwBKc_1flKvfLfG6OzLbdetBwy4mtPBRNc3cRWN8kRhjZfnfc52M3DL1E2SeQX7giCzaFNHDelYT3UcrM43eVPp4VL5SRZY5iDtsGs2WooArM-e_9514dShT1kG8EeSupMSqW36Y99gK5V9eAxTH9iQbYAjrZwdVjHHcSCRPi6GFkZJZ-TS_qskQ4qemFuqcvS8fs7A6z-zQm8QhinpjXnAwKt5fBquBLZ-EXc2Vb9J5LNdxh1GDwM_A1JRTfcSJVELfbmozS154wGk7gtwo_M1QoJ-3AvvpDLC7CN23C4ZQcj5N_0fguIFRhRXBuwNDJRrpfU82thkgoKEIKLNy-DkzS4QOYdIQFvVwrU78USg_qGWf35JSM12JhD_MHV1PDAwsiCQ6xCD08fs4JR4O-Xi_sJdS99mPNbFTXZdHkvhYX8sstwCtfKjUNsJag91yb-JxLVDUp1BsG6fEFyn2wJhXb-Rs-vaVNLyJOV5h5L0pHRtNvQSHifjTneezIbxr2wk8raMsjeY4gMbpwz9e9Go4oVfW1peDjiNlpEjAnqe7EurOZvN4ECG_BdHt8sUdWtZBLvACdi_MpheCPy0GHJUSAhkftcM3cu1kHh8vAQqoV4IdKcHdPg0gbyITU_LTERUHGwQlUqOTfvYrFij3HJIcq6utzn9T2G3AZfeCFUynSyAzuUPXssxybCTTPYX1y65T1jlxGx_urQERc9ahCH9kYQ8mO1r6WWylX4tf4qQz9QV_1-Bdoll6C4uhCPe9-3cw_Wm0AiDe2yy4j7jLyd0cmaNwHCbGZ4k2vuKE_yw55TDn3Ft8N94uz6lUyRhbybtDZRt5X6TbRz-o7BMHkOWYr3MbD0YQnaxbBntGuXtULahf7e4uttXtwHyInUAxj30y_v5bbkORWknP3SDZuF4V_9k0xiOx_fIPc23e9rNEMN7l6LVvVZvx4bSPY5DJ1PL8uJYezGzSMrMo84i-ak7iJ3DRbSv15VWOVMEqi-XvtJGwxT5vm3HxnQGgTDOnlWFbus1R6fjid1c7pMBeSdN_8mIPoquF4BRLM_6BDp5LClsDgBpAHlIIUALFLjBPTRJs8XgMsmR5SkeF7y1xxxJ6_inODpfM4LW4fESNllbCWHc_Mo8ILak8wSh9-c1ZuGzUmIpTVbLc9_nGZXH1nEdfN3SyxEzp7T0yFpc8HNrjPADmk6f8azTEA2T81C7eX7XTp4HYQL8sqDRU8CDo-9D8XJkeGxaHGF8MPauSw-hc98oTvCA1V0Q-h3c87z3Q4GVf5OeKkQlToCio20KBDWhf4BCMWatXaXjsUDetNuhyHKAnbKnZNxksNquCX4u0I4WVVpLIqOsYfg4e-yMCf-KGd9-6wu84E9kpbpKaiYk6V5vnE7ClVIX0mNmLzi-LlWbj1dtgUi-FLgpytjfIeHewHBE2vhAoa4jk8HeZ22onw18s_19l9GCT4UFjElIYd4b4WOdUtvpEqQQ9IG0zrsXWoNZsM8K6_Q5MiZtQJzGssCoZZr39C_66a1i6E4bIL7becfPhHLOFhmdnQAME08s37MBqEVcik_iSYF23Tbin4UOgqc3pSVFPPUyufGA&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSDTY83wsct4N4opmnS-zkzMNayT_FyCgzqrf86k1Lvv-THnx69NJEDfB1QN7oPXFP_F_m5OHn412s9uL6wdd_HqoVx6w)

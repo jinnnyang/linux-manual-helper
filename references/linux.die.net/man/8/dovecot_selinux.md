@@ -1,0 +1,225 @@
+---
+title: dovecot_selinux(8) - Linux man page
+source: "https://linux.die.net/man/8/dovecot_selinux"
+---
+
+# dovecot_selinux(8) - Linux man page
+
+## Name
+
+dovecot_selinux - Security Enhanced Linux Policy for the dovecot processes
+
+## Description
+
+Security-Enhanced Linux secures the dovecot processes via flexible mandatory access control.
+
+The dovecot processes execute with the dovecot_t SELinux type. You can check if you have these processes running by executing the **ps** command with the **-Z** qualifier.
+
+For example:
+
+**ps -eZ | grep dovecot_t**
+
+## Entrypoints
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNLU1JudGpQdFpRREZlUS1SQWdkQXBNUWxBGAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAESwBEKsRFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN0UnlBWDUzcjFlcjlYeEZOcVBnTWZtUXNhbnk0TzU1VmVIRXhnQ1FMU1AxaTRubHFpUW1vR28xVTJfSkNDRloyYjVtLUdJOVJKOHpCT2lldVBQNU40MDFaZnd4eWsyWXBGdXhyNWJzZC1teW03QVZFVFR5aERfVjBhczdhdzRicU5rQ1A4dWRDNmFjaUFTd19LbVI0dzdhRjdmTXVoemExWXBTRUg1b1p3RkJoVUJsZnBUaGR6NVlnckdKQTNoZkRGcE5sQnpmcEd1V0RWTDR6X2kxRnVLR1Rmd1VhUHN0bFFNZTNtckZzcFBaWWp3MHlIYWFaVTJtbWxVWlM1XzVlWGp2RmFjeFhwM1VFZUpucFRWblA3dVFSand1YkVxYkc3emhjLXhIZEJFSWhpcjg4WE5DLTlPZTg2S2xRdGtNbVoyXzlTNmpYdzVBcW1yUlppa3dxRHVXNzNTU2xKcUVBZ05DMV8wMEd1Y3drTkd1ck81S1QzdlJTMmNCUlpfUnpLSWNIcExxTktzMUJvMWgtZ2xRaDVKeGkzODFreFFKei1LUUNjbU9KN1R2ZlBhR1EtUEJmUEk2bV9UWDk3S0cxOWFmMms2T0x0S2JWT0JxdkNMaFFVbzZ5RXk5N3VXSlJXY2ZqSkNUaFZTLVRkWWIxZENSOFQ0Q3EzUjlabzE3ZmFuMUN6Ykd3akV6Q2huUXpQQTNaMGtOOWR2TXIycjRQVTVRZEpPUjNKa1RVd0U5ODRUWWVIU1JhLXB6d0N3c2lyVmNYdW9tX2ZpYWc1T2NSOHMyXzllalRlcmd0WFZvNDRZdGZaNXRRUklFNGRoUGhUNkRBS3RPT2twWFRwOVo5UW51aHBJMnZONWN0a3FHNnF6STRoYXk5OWh2N181enpJdzN5OFJMZzYyczNCSXdWbExwU25FajNSQnd1TnBfQzMwMnRaOTBMRUhqWGs3akN3WU4xVVY1Y0Y4QjY1NDVQTnZaWER1RXdvMnVtLVdPaExOc0RfQlNUYkdCUlRVa3JkUU16MDdGbWVzNDUtMFd5YlVnUkRGeDJfaFFjbFVVNkVka0dkSC1MRHJJaUVWZmhXWjNaQ0FHZDA2NzI2eFcxb3lxTENRcmNLak1QZ2hNWFd6aVRuZHRlYXRZM0FkYWlXWWFlYm8ydThlZHFjOXJQbTBSSk9vYnBzT3pVbmdiMkxjeVRVVkNyMnl1SnhuRU9mVERlb3RLTjBWQ1dGNGVaNkRrbmc2RThobHNsWm4zdXd4cDlrMzZDZ1BBbWlqLXJCbUZhWks4SEREeGIyTWVmc2NxZlhvR29NMFZGVWR5SEhHLTRCTGtOS2NJRG85dWJMUS1OVjRySzRFeWxEalJPU1IwWlNWX0FsLUQtMWFIZnpCckRKRVh0cV8tUHd5aFZYNjdxTTlST1hKNWw1R3pFaFNPdnB4YVQ3WHo3UnZhaU5GejNEOXVOZVhFanFhempodkJiSDJHQlliYmtSeXAtN1I5RTJwa0FyMHhNanJzU2ZkNDJOcUhyeGVvSEZiQk5PMEtreUh1SEh1VE9BOFBHNEMxMGZwVy00dVdOVzVKZGdUNERadXNObFhUTVNldVByNTNXRTlRaVpyZ1ZCMFROWFdUOEoxUGFIQnJsTlFBLWlXSGwxc0VuNFB4TjE1cXZaZHItOC0xaENIVExfVkx3dDRxOUxEOWppeFlEOXk1TldQSGNCSUZtYUcyaWJuUUZYWWxWbDRpNDBLX2d6d18wdm1XVUQ1N0hYZ1UzVWNoUVBVV1ozc0xyelBlZUZDNGNWY29MNmt0dWcza2lRQlc2aUQzdWZwcW43MnRWY0hWUGhaLUxOYXlSQ2VKN3JYT1YwJnNhaT1BTWZsLVlRMHgyQ2dPYUw5WHBEMzBPbkJIbkZJNjFKSkNzUUFKdzg0bjB0WUNHNlNzQkNVaVVtZF82c2ZyMGRSbFpCQzNYQXI0V2FocTFfZjVFM3JtMGk0V084SzA5Zi1xR1JsSUlleG1HTzhDX0N1U3N1aWNJOTk3bm1US1h6ODNCVFlxbENlRGFBRjM3WlRyalJoekV0NEkyZWdyRmVOTFpPNFc0ZmVfNm5iQ2RQLWhqbmwtUE9vSmZhSEN2NG11aG04ZVBXS19JODFYN19PSTZyWU5EQjVpR2tGd0FUb2txRkJuOEVTZDVWaDQxdlR2c1A3QWpCQW5fM1dXOV9qQlVzVmZ4WVNzZXBZbk90VUQ1X3N1bThHSkk0M0dGcVJ4SFBnT1YzQ3luN2ZpWjVuaEVJaUNzVmFJWU0yTl9kdVQwX3IzSHBBVVdjdkIyS29jUWFpMEsyVFRGcE51NjlFUWNvdmd5V0tCYmxtMjNxUzExTGtNZTc5VDltdkwxSXE1VzBfNjdlX00tUnomc2lnPUNnMEFyS0pTektUSUNoNVV1SnVaRUFFJmNpZD1DQVFTOUFFQUJhdWdmWV9zT3JaRFIxNms1YzlETUFaUFV6Y2RSN0hBbHlHc21hTS1NOW5PUFFXTl91QzR6bHc5Z1dkd3cyV0xkY1BYR09uLTRlZjk3Nks0NjZNVWo5QXIyWlBGaVNXdm5oX29Md3BhYkx2QkJyOXcwQ3FEc2Y2STFWU2dJV2kxT18zZ2VlcmdCdWp6RWp2RmxTUTJFdVc2bVJyQlZ3RnpKc0NFLWxoeFRKM1J5TlBaRVkyeFE5dUhhRHRjSGNGZ19JUzFzZDVMOXo2dVd6Y2drSlg4Y0pVYUpzTms0c2tnWWs2MDFvSmdoMk53UjgxbVVrOWZaY0d4SExIdTVqc19vYldaNDZPSVBmb1pzdzNzVUlXanBKVzBTRVdLSWZ3TC14bUhCUnpTb0xRWWt2b3h2SHRDdno4Q2RBSjVEMjJiYUhoaEdBRRIAGgAgASgAMAQ4ABoeChpDS1NSbnRqUHRaUURGZVEtUkFnZEFwTVFsQRAF" data-ifc="[[["5,5,5,5",null,null,2]]]" id="square-editorial" lang="zh-cn" data-creative-load-listener="">天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[OpenClaw一键  
+部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住数据安全  
+底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CrvFIQBgEaqTxA-T9kPIPgqbCoAme4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAp2Ykf0IwoM-qAMByAPLBKoE4QFP0J7QNkmXzZDTpJwN7YlFY99BJR-W8rFNp92VovBLpSWTrlu4HY4ceNgi9UJdl5H4mNuJ8rmTsCeuemj1uL2wyXNUQtQeZ52LDLevtWmr_eEF479hOAbW3tZ7h9nOpicYw6hsYqPf7wgMnMq3eYOEgMMzBDm-1vsDoDZMwDfDvOxc89dkcUJNhFjcfd9hA25IhGlsGvOtDM0HnmWcVvBS-qNL7vWFX0fNBviZNNvNKYqbDsw2KeK2NEuHBovc9WIVu1OvoXLn0EfpYYaYqIClu82VMQwVi2WPhJHU7lw78PHABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju9Z3Yz7WUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwj-mJ7Yz7WUAxXkPkQIHQKTEJTwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE&num=1&cid=CAQS9AEABaugfY_sOrZDR16k5c9DMAZPUzcdR7HAlyGsmaM-M9nOPQWN_uC4zlw9gWdww2WLdcPXGOn-4ef976K466MUj9Ar2ZPFiSWvnh_oLwpabLvBBr9w0CqDsf6I1VSgIWi1O_3geergBujzEjvFlSQ2EuW6mRrBVwFzJsCE-lhxTJ3RyNPZEY2xQ9uHaDtcHcFg_IS1sd5L9z6uWzcgkJX8cJUaJsNk4skgYk601oJgh2NwR81mUk9fZcGxHLHu5js_obWZ46OIPfoZsw3sUIWjpJW0SEWKIfwL-xmHBRzSoLQYkvoxvHtCvz8CdAJ5D22baHhhGAE&sig=AOD64_3nF5K-X6gq4cWMDa7A-UFVnp8J2Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIpJGe2M-1lAMV5D5ECB0CkxCUEAEYASAAEgLLLPD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXIBgu66aCUAKcPwu2qq4Vejtw12Xj1QcLFbDe5Ij-ZWFMmAQQ8yufpltJjM90DOM5eHPUxiOAlwlLmY1R7qsK4kuvlupMRnUCynmByKEHUmGa9xt2hpjSy4dPTzWoUMgz96bbUaaA55-QNwPPzazKEX09obZ55gSp6yBYaPIOKzmcggaihu-6zWqLIzDzCag_rk2d1ScOYywzqI4enISIsBECgg080BgrJ_XhjF3hMmj1RBBUtXEu_T9kLQx1OzZs57oqImRosanhQhiBrmUue7hPUvRePhmiInY31wezVpjABDGJ1fVVZJ_GMXip3dgxRObsRz1rIFkk6pXhSO43i3jicwe6dkKirkQtox9IhoakYj5kARNx2t9JFVXjtYtvOohGI4BrGZvLchGrTDifyPJQD4Qw0XFw5FJShwC-dX2JR_Y0qpHe1yWFyKRxyGUG9ruLQ22HaYO9omKQWsNcDHW8c7G5BKYA55t3TH2yjY7O5vHmrVVsnE7Y7p6R9nOsWzTJHz24I74QbaUcyJIfh2ILIoHj1XGAxXvs5xIyLrlU0omHHwaP5PgzNwqscojLbOM93gVdYeiJokXTXr8BJkNHP6lX1sNwn29IENjzWoxX-j_EGmU_uJV4aOR74fYAxb89HK-fhjZfIp-FjEMmtgR0B9HObrFEe5-GfY3_yNL-pYTLbexnjr4axGzUjx2EXgQTak8Bz_aU8oajESyPlLbIUxYk_4yja0svY9QcaXFnEznYjCc64IOkvjWEIAfEuk3j9UKyYcBU9Ww6DY1W1G4to-m8M4FuEKS7ObcTHOrw0jKLF_Ool2bl16nKoRwwTCw8vDlX3BXfBjcKhwARJMLQCOjg1cKePBnEqfR9FmByQulQR6OjI683StbGfFhreysAHY6o9BmRM_QMiYr1Guj--pW8t-y2j8QTB-TXe4ggqBmOKZChpeId_H1OEpB-QyauhU08yjxG7bCyNlorQndwRDcVmTjLunw5kYZvVLLzl-hIjldw9xmV-bnwyc-WTfuSs2Dpqg0ggzKyxmRxTMjORg2RxvT0mfsLKw3LF8O-wiPUMZbjfdfyjaHZWUzEb3zaKhcDsdfcrkaCL_98YcxLmLoJacu0NFcuCl7Eb2hFIsNiuobKPVCRgHmdQ4P2YbLJYRo4cSL3OTmAjFVqNkZkqzTaTBfZxvYmuqRMxIMasDRmZ1vu_BAQfnzuxI5iRaaKjGp_ZWB0N8NmgdZcBKyu7rWrAqFz4w1iJfslyrAmAVQF9bW1E9dQbGH3BkX8XGAjl7VeucoymHRmSuBr75iOTHOViQwNKRAriT5172pxdpsV6GcfrRAlKt4nxD9SOjALCV7elxTNSoJRSIENXaFUeBr7kJc8y_xHYFh3ThyUssbaKSDb3peQcS2im6C5AOyZxriEL_dNzvJFaJV4BnC6k98stvMIDJ1GrXMg0w-gwcge4_uR1R__shaSPLo71Yut6GBnjE0vUU93CJVZJGICg1Sygrl7oAmVTps67THslOatkFiTyDZD94LCmmv-fY6LoO3In1lroU31LGz8p52ozZ7r287ZNY37_od9q-4fX5DsrOzjjQ69rwzPMTKDVoAnmeu7SlbAH40SLlPdJWi5rxNRRS-iRHg60EICAdMjuKmVxi4fcgiaaC8W2cXDmfbdPfPTxANW-cRgbS-VbSjbfxREslMqZuqlgfQfIulezlihWUcV0HpjcEmxsPqJrYqVRUsDZr7ZRLbmTZR57fRL3sodET9vkTmGfvkHjQaAUtFFzR6WTaYwG5pKo43xiwjHk0LqjlT--pObtyZrOZ03kcKPQ5N2dtUXc_vwQt9RppSHLFtLVVxAl7CnXteNBRkZUri1iO8b9W2LcJ8FzhlpM62jpCdcIJrh5-KI8Axwcy7bM4F3lPY4_6eCG164qyLR7Gq35owwdHWrIfcPfV_L1Q5MlwkpPYHQsXgHXXwWO839yH2wVrJ0QHdBVrS3POBJqMS-w0NH5DDe5GRlYQMyXcjkLdfbJFcXjk3BxTh7uCm1h_GNrKdO_C-uDbg3UfEWfZS-1mQjrIxcQiW2s599TTfhzmH8IDqTGNpln-RpU-Umlu1d7WqcbDOI46JuwBD--wD2QLYITg_MlNklJ8EW_PWFhGekmrgZ44Xwa54OhDOSGyp7YwXfD8367cog8tvWJJh79blStfxcxcwO8uvJUCWty2u_6IBiWC70cumlftwEA-OYPIixi3AUCWaivNBPU1l535IOJQL9TI3PRVp0C0_2s24l4OThbNhA_3APqKR_hlbxZBocFjeLJO9emg_YTIj9-rVFRiBe2m0QtT0rH-bgg_px8tanYika1f4iWywaEiI9eETl5Lz4gUW1KsAChcvca6_1DuY2lLQBWzZOTL2QwwxJ_cY_cV4YNr-k-5SQKbvpwXeHd9cM3wyZmeU0cegvpxM0mL84rN8Q5dWH8PM_cUTm8dyblL06vKtk&opi=122715837)
+
+The dovecot_t SELinux type can be entered via the "dovecot_exec_t" file type. The default entrypoint paths for the dovecot_t domain are the following:"
+
+/usr/sbin/dovecot
+
+## Process Types
+
+SELinux defines process types (domains) for each process running on the system
+
+You can see the context of a process using the **-Z** option to **ps**
+
+Policy governs the access confined processes have to files. SELinux dovecot policy is very flexible allowing users to setup their dovecot processes in as secure a method as possible.
+
+The following process types are defined for dovecot:
+
+**dovecot_deliver_t, dovecot_auth_t, dovecot_t**
+
+Note: **semanage permissive -a dovecot_t**
+
+can be used to make the process type dovecot_t permissive. Permissive process types are not denied access by SELinux. AVC messages will still be generated.
+
+## File Contexts
+
+SELinux requires files to have an extended attribute to define the file type.
+
+You can see the context of a file using the **-Z** option to **ls**
+
+Policy governs the access confined processes have to these files. SELinux dovecot policy is very flexible allowing users to setup their dovecot processes in as secure a method as possible.
+
+The following file types are defined for dovecot:
+
+**dovecot_auth_exec_t**
+
+- Set files with the dovecot_auth_exec_t type, if you want to transition an executable to the dovecot_auth_t domain.
+
+**dovecot_auth_tmp_t**
+
+- Set files with the dovecot_auth_tmp_t type, if you want to store dovecot auth temporary files in the /tmp directories.
+
+**dovecot_cert_t**
+
+- Set files with the dovecot_cert_t type, if you want to treat the files as dovecot certificate data.
+
+**dovecot_deliver_exec_t**
+
+- Set files with the dovecot_deliver_exec_t type, if you want to transition an executable to the dovecot_deliver_t domain.
+
+**dovecot_deliver_tmp_t**
+
+- Set files with the dovecot_deliver_tmp_t type, if you want to store dovecot deliver temporary files in the /tmp directories.
+
+**dovecot_etc_t**
+
+- Set files with the dovecot_etc_t type, if you want to store dovecot files in the /etc directories.
+
+**dovecot_exec_t**
+
+- Set files with the dovecot_exec_t type, if you want to transition an executable to the dovecot_t domain.
+
+**dovecot_initrc_exec_t**
+
+- Set files with the dovecot_initrc_exec_t type, if you want to transition an executable to the dovecot_initrc_t domain.
+
+**dovecot_keytab_t**
+
+- Set files with the dovecot_keytab_t type, if you want to treat the files as kerberos keytab files.
+
+**dovecot_passwd_t**
+
+- Set files with the dovecot_passwd_t type, if you want to treat the files as dovecot passwd data.
+
+**dovecot_spool_t**
+
+- Set files with the dovecot_spool_t type, if you want to store the dovecot files under the /var/spool directory.
+
+**dovecot_tmp_t**
+
+- Set files with the dovecot_tmp_t type, if you want to store dovecot temporary files in the /tmp directories.
+
+**dovecot_var_lib_t**
+
+- Set files with the dovecot_var_lib_t type, if you want to store the dovecot files under the /var/lib directory.
+
+**dovecot_var_log_t**
+
+- Set files with the dovecot_var_log_t type, if you want to treat the data as dovecot var log data, usually stored under the /var/log directory.
+
+**dovecot_var_run_t**
+
+- Set files with the dovecot_var_run_t type, if you want to store the dovecot files under the /run directory.
+
+Note: File context can be temporarily modified with the chcon command. If you want to permanently change the file context you need to use the **semanage fcontext** command. This will modify the SELinux labeling database. You will need to use **restorecon** to apply the labels.
+
+## Managed Files
+
+The SELinux process type dovecot_t can manage files labeled with the following file types. The paths listed are the default paths for these file types. Note the processes UID still need to have DAC permissions.
+
+**dovecot_spool_t**
+
+/var/spool/dovecot(/.*)?
+
+**dovecot_tmp_t**
+
+**dovecot_var_lib_t**
+
+/var/lib/dovecot(/.*)?
+
+/var/run/dovecot/login/ssl-parameters.dat
+
+**dovecot_var_log_t**
+
+/var/log/dovecot(/.*)?
+
+/var/log/dovecot.log.*
+
+**dovecot_var_run_t**
+
+/var/run/dovecot(-login)?(/.*)?
+
+**initrc_tmp_t**
+
+**mail_home_rw_t**
+
+/root/Maildir(/.*)?
+
+/home/[^/]*/Maildir(/.*)?
+
+**mail_spool_t**
+
+/var/mail(/.*)?
+
+/var/spool/imap(/.*)?
+
+/var/spool/mail(/.*)?
+
+**mnt_t**
+
+/mnt(/[^/]*)
+
+/mnt(/[^/]*)?
+
+/rhev(/[^/]*)?
+
+/media(/[^/]*)
+
+/media(/[^/]*)?
+
+/etc/rhgb(/.*)?
+
+/media/.hal-.*
+
+/net
+
+/afs
+
+/misc
+
+/rhev
+
+**nfs_t**
+
+**root_t**
+
+/
+
+/initrd
+
+**tmp_t**
+
+/tmp
+
+/usr/tmp
+
+/var/tmp
+
+/var/tmp/vi.recover
+
+**user_home_t**
+
+/home/[^/]*/.+
+
+## Commands
+
+**semanage fcontext** can also be used to manipulate default file context mappings.
+
+**semanage permissive** can also be used to manipulate whether or not a process type is permissive.
+
+**semanage module** can also be used to enable/disable/install/remove policy modules.
+
+**system-config-selinux** is a GUI tool available to customize SELinux policy settings.
+
+## Author
+
+This manual page was auto-generated using **sepolicy manpage** by mgrepl.
+
+## See Also
+
+**[selinux](https://linux.die.net/man/8/selinux)** (8), **dovecot** (8), **[semanage](https://linux.die.net/man/8/semanage)** (8), **[restorecon](https://linux.die.net/man/8/restorecon)** (8), **[chcon](https://linux.die.net/man/1/chcon)** (1), **sepolicy** (8) , **[dovecot_auth_selinux](https://linux.die.net/man/8/dovecot_auth_selinux)** (8), **[dovecot_deliver_selinux](https://linux.die.net/man/8/dovecot_deliver_selinux)** (8)

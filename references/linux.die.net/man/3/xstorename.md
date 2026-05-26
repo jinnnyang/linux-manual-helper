@@ -1,0 +1,78 @@
+---
+title: xstorename(3) - Linux man page
+source: "https://linux.die.net/man/3/xstorename"
+---
+
+# xstorename(3) - Linux man page
+
+## Name
+
+XSetWMName, XGetWMName, XStoreName, XFetchName - set or read a window's WM_NAME property
+
+## Syntax
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXdM5dbMCatrlJ5CikPIPr_uJqAqf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE4gFP0HkE02t8Xd2SdtLiRF9Dy70s16ZPqi7QBnzWQcECoXFSx0cgA5YpmGnJXvDBPOiO3jCDIsG_uVqU5NyYf1-DQpKfSH4GN0T1WHH84x19CXw_APA3N_7LbIhH4nP8I8wzd10QuEltJ4fEds9duFKkM-0IOzPBndzPt1mc1T62b5rit6JMgOzJ1_JsBTcbdH2SjUvi3KEgTh4T4flYhRmDCk-Spox9dM2yOvuMR9JB1QClheiNFuM8TYlD4oPGAu5s4Wlf_uIKeSbjOLcvM9ecqn-TkO2j3rUI5ASQ-q1svSijwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYg9vXtvuylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIovnXtvuylAMVEBFECB2vfQKl8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE&num=1&cid=CAQS9AEABaugfWDU4OuySIXt87RtjT3VkJWZEKMSuKP603fHZOoZDBv2acOpidPLsGBSOfkQJPwghWanltL3esWLVQ-h678ce4mrk_-bc-xTZCM6eeX-MBe1w2LPOJydQgSILBS-1x--7jHqHf4RfmifszK9kK5Y1u_QzsSEPOnOhLWUGoNguq8uQ3eSvOWVYRfvKil8HvRaBL70Tscycvtgl6IawgysSXJsdE8pWLSDQMZ7bUuHuCL1Q1V0pt2iDaMJgPXlbuf4660Ee_8ZsLHVm14-_EeFcT-yPGN-AdTs0Dn9zqNzovh6pIGBKNj4d0mgqxRyq8nGGAE&sig=AOD64_2zDMVp61ya8RtG9ZIuTtHj3JhIqQ&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE)[9.9元囤算力，  
+Token一站式  
+调用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXdM5dbMCatrlJ5CikPIPr_uJqAqf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE4gFP0HkE02t8Xd2SdtLiRF9Dy70s16ZPqi7QBnzWQcECoXFSx0cgA5YpmGnJXvDBPOiO3jCDIsG_uVqU5NyYf1-DQpKfSH4GN0T1WHH84x19CXw_APA3N_7LbIhH4nP8I8wzd10QuEltJ4fEds9duFKkM-0IOzPBndzPt1mc1T62b5rit6JMgOzJ1_JsBTcbdH2SjUvi3KEgTh4T4flYhRmDCk-Spox9dM2yOvuMR9JB1QClheiNFuM8TYlD4oPGAu5s4Wlf_uIKeSbjOLcvM9ecqn-TkO2j3rUI5ASQ-q1svSijwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYg9vXtvuylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIovnXtvuylAMVEBFECB2vfQKl8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE&num=1&cid=CAQS9AEABaugfWDU4OuySIXt87RtjT3VkJWZEKMSuKP603fHZOoZDBv2acOpidPLsGBSOfkQJPwghWanltL3esWLVQ-h678ce4mrk_-bc-xTZCM6eeX-MBe1w2LPOJydQgSILBS-1x--7jHqHf4RfmifszK9kK5Y1u_QzsSEPOnOhLWUGoNguq8uQ3eSvOWVYRfvKil8HvRaBL70Tscycvtgl6IawgysSXJsdE8pWLSDQMZ7bUuHuCL1Q1V0pt2iDaMJgPXlbuf4660Ee_8ZsLHVm14-_EeFcT-yPGN-AdTs0Dn9zqNzovh6pIGBKNj4d0mgqxRyq8nGGAE&sig=AOD64_2zDMVp61ya8RtG9ZIuTtHj3JhIqQ&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE)[打开](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXdM5dbMCatrlJ5CikPIPr_uJqAqf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE4gFP0HkE02t8Xd2SdtLiRF9Dy70s16ZPqi7QBnzWQcECoXFSx0cgA5YpmGnJXvDBPOiO3jCDIsG_uVqU5NyYf1-DQpKfSH4GN0T1WHH84x19CXw_APA3N_7LbIhH4nP8I8wzd10QuEltJ4fEds9duFKkM-0IOzPBndzPt1mc1T62b5rit6JMgOzJ1_JsBTcbdH2SjUvi3KEgTh4T4flYhRmDCk-Spox9dM2yOvuMR9JB1QClheiNFuM8TYlD4oPGAu5s4Wlf_uIKeSbjOLcvM9ecqn-TkO2j3rUI5ASQ-q1svSijwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYg9vXtvuylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIovnXtvuylAMVEBFECB2vfQKl8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE&num=1&cid=CAQS9AEABaugfWDU4OuySIXt87RtjT3VkJWZEKMSuKP603fHZOoZDBv2acOpidPLsGBSOfkQJPwghWanltL3esWLVQ-h678ce4mrk_-bc-xTZCM6eeX-MBe1w2LPOJydQgSILBS-1x--7jHqHf4RfmifszK9kK5Y1u_QzsSEPOnOhLWUGoNguq8uQ3eSvOWVYRfvKil8HvRaBL70Tscycvtgl6IawgysSXJsdE8pWLSDQMZ7bUuHuCL1Q1V0pt2iDaMJgPXlbuf4660Ee_8ZsLHVm14-_EeFcT-yPGN-AdTs0Dn9zqNzovh6pIGBKNj4d0mgqxRyq8nGGAE&sig=AOD64_2zDMVp61ya8RtG9ZIuTtHj3JhIqQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXdM5dbMCatrlJ5CikPIPr_uJqAqf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE4gFP0HkE02t8Xd2SdtLiRF9Dy70s16ZPqi7QBnzWQcECoXFSx0cgA5YpmGnJXvDBPOiO3jCDIsG_uVqU5NyYf1-DQpKfSH4GN0T1WHH84x19CXw_APA3N_7LbIhH4nP8I8wzd10QuEltJ4fEds9duFKkM-0IOzPBndzPt1mc1T62b5rit6JMgOzJ1_JsBTcbdH2SjUvi3KEgTh4T4flYhRmDCk-Spox9dM2yOvuMR9JB1QClheiNFuM8TYlD4oPGAu5s4Wlf_uIKeSbjOLcvM9ecqn-TkO2j3rUI5ASQ-q1svSijwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYg9vXtvuylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIovnXtvuylAMVEBFECB2vfQKl8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE&num=1&cid=CAQS9AEABaugfWDU4OuySIXt87RtjT3VkJWZEKMSuKP603fHZOoZDBv2acOpidPLsGBSOfkQJPwghWanltL3esWLVQ-h678ce4mrk_-bc-xTZCM6eeX-MBe1w2LPOJydQgSILBS-1x--7jHqHf4RfmifszK9kK5Y1u_QzsSEPOnOhLWUGoNguq8uQ3eSvOWVYRfvKil8HvRaBL70Tscycvtgl6IawgysSXJsdE8pWLSDQMZ7bUuHuCL1Q1V0pt2iDaMJgPXlbuf4660Ee_8ZsLHVm14-_EeFcT-yPGN-AdTs0Dn9zqNzovh6pIGBKNj4d0mgqxRyq8nGGAE&sig=AOD64_2zDMVp61ya8RtG9ZIuTtHj3JhIqQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CXdM5dbMCatrlJ5CikPIPr_uJqAqf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE4gFP0HkE02t8Xd2SdtLiRF9Dy70s16ZPqi7QBnzWQcECoXFSx0cgA5YpmGnJXvDBPOiO3jCDIsG_uVqU5NyYf1-DQpKfSH4GN0T1WHH84x19CXw_APA3N_7LbIhH4nP8I8wzd10QuEltJ4fEds9duFKkM-0IOzPBndzPt1mc1T62b5rit6JMgOzJ1_JsBTcbdH2SjUvi3KEgTh4T4flYhRmDCk-Spox9dM2yOvuMR9JB1QClheiNFuM8TYlD4oPGAu5s4Wlf_uIKeSbjOLcvM9ecqn-TkO2j3rUI5ASQ-q1svSijwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYg9vXtvuylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIovnXtvuylAMVEBFECB2vfQKl8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE&num=1&cid=CAQS9AEABaugfWDU4OuySIXt87RtjT3VkJWZEKMSuKP603fHZOoZDBv2acOpidPLsGBSOfkQJPwghWanltL3esWLVQ-h678ce4mrk_-bc-xTZCM6eeX-MBe1w2LPOJydQgSILBS-1x--7jHqHf4RfmifszK9kK5Y1u_QzsSEPOnOhLWUGoNguq8uQ3eSvOWVYRfvKil8HvRaBL70Tscycvtgl6IawgysSXJsdE8pWLSDQMZ7bUuHuCL1Q1V0pt2iDaMJgPXlbuf4660Ee_8ZsLHVm14-_EeFcT-yPGN-AdTs0Dn9zqNzovh6pIGBKNj4d0mgqxRyq8nGGAE&sig=AOD64_2zDMVp61ya8RtG9ZIuTtHj3JhIqQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMImvTXtvuylAMVEBFECB2vfQKlEAEYASAAEgKQzvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskV0KdT0MPIbcN7gNto-tUHUJ2yX0SeJP0de1nxtA2zAYj29ZJgc0qIK3IE9WYBQv62QI6bf4iTRxi62erM2mESfefoFsWc4t0sdV7U26cpg2fybOOTF_jVAKCYHu_aVYlUPpOT4A1v6ePlQFScsPCYvOj8C5ZfyJfW-L9oGWytP_ItW5V1vLIQjYDyETg51qgaEOsxcdvhu7IGqg01JjRegex3T6mcWyBJ4CKKubt8ZWW2XMPxbNFOqgV-dKe5aVJgW5k-_MN_mO-YxxEd5-RfKCCxiLmxmhmRuC7sEEtqoJyNSenzbXWew2gHAItk4lgEfzRX-bJYFjnkXkTyxJnrTGRGdMP3aciPcl5-uo-b_tvJ7pPjNsjKJacVvOmeQStub5Gk4FFumNzPBedhOMtEAiqNUlGluBKLe9IaQuiLLQ3NBa3jhwTUhTd3bkAhZHpjPdWBh8WejQYzmEldCjN7P14WmVNkVjJG3Yp8B6qDWhyUXW5Rlc5n5yYBY09IqJneE9rEtSSc0rX8QicE-A00nPNYqeVz10VaSdIzMZDZThaijYT07MKnG_oM07J3nNiMTYzVBIdZAh1KIA4K9FcMh7AUwJKvzRAcv8FgGOsGtlqPKFmryt5PktpLB8nriiKrok3nipGRWpJNy2tNL7liSjiSFxeJVvlCmZl9K575I0KMWA-XaivZMo3gp9QQsCXdoMs8tdMDangAIV_0Sz7ahncBQZGLgvYCmBDugIjRk53jCPisUu4vqumKaHQRs4uNllBNt-BdnvWQQg5kbR2gjSRC56181-3n9cgqFOm53NZb_ZGiaIh4R2syQDoqkiPzROeDol0B1IEwPt1qeUMc9Ce8KgkxU-Gs1mnuqmLLWMs4bRWFPVkct4iql7Nlg3kWJhNFqabIOTjsWJ_j-d30_UDliwcQbDHgzHSiw06fVNPp88UF88do5yZjj9fn-8ZsQCCMGAxfDiy7MKv9CjpEDOWJFuwB0Ed1V5RAN43G9KieyWgdxLDuMNCETbJrKgtIQBp_CavIdEQipBu9at6Qo3DXEAqlbBf6_isB-5aeROZBHYzg16frVWxOzaC4DY4fpxomAV95mkKgVSRUT-EDrP88BOk2F8aXKxD4Pgb5CftXZwvj-91L5x6j-DL7Mu6Zdt_Bc1QuvSMUVZ-MDfKvE9DTubs7YgnJxJ1STyJducI5tRNJvwt0sBiMQggSGlbq4GbhurZkDJjnKtxBjo-13jC_nMNJATexoT3VmtQ6qQ_gl2JU4tzeNSm11XovaryUAbGqEdT1BbBsrCgp3r7eh5JYkZjHO8xYsr9r9mgxR2Zenzx1djl2UPIF7r9L-4xhai03aQUv4FCffU23VKm4ioRBzu1JlEE045nD2hZKjNc_duZI3PencXyL010XNcEJynwonMag9hHTSzCkzsMjrzsC_mJCifzNrMjc2tF0RHM74PzfAFwxSGxLh9d3Nvs4TZhVU31dnnIUOs9o-Aiko5qE64f79zeugb8bLpHRKB5PTj-irYBVKOyTfxOcHVhp-txgv5jPeDHiViGMsOorJ1Ck3uMBGtrlWzc8eVpW9goURt-RNNaZum40XbwUzR0m8doPFEPKUMN-IAyxBZNnMK4w2wGHFhaIeMZ7RfgxfZwi1wpRSLcMagWo3X3Vl214CqMNClFTuebQzQsPDnSo1w8RgHhXpDsvpwik0KydAb8oHlSZGafQjHe0OmpW1UpOlIkjZQUePbNHWULUspmvSScZ4ihwQBeAPg0F8uCbGjkNSxMogSNTnQtH5SAk0ev9QGW_E1-HnfDxoHoNs6paPx7YdIZ-Mt3blAN2Ic47ZEqyzh1fsH4g3y_pxmVJ4ZV73f7Vg2WNcJ_htmsIvh6SRTVTE8E4R1RU-0iU6b7PdKNWKd6ylZx85c2llHykZ7tg6_pfZvl4FMTvcNpdgnLS8cI30aWX5oyPcaav2yS29OSYBVCCPrS_WVXyIqstoO8fTzq37AMOPznK1-OJh38jLoYLzOwZdhyhX8luDMwCOhci4ZCteyFhH1MVxhRSpNZKmbtVkq8VX9cWm3elDN987D1TKMrCJkaBoAiU7JTZfVwJ5IS7fYss2VIcUNBSSDEKWPleyAWtGbGuC1tKUlYtAGDfugXVIWnAJqM4dNQlaNbT26dKxnr1YWUp0RhvI73w3t-AzwSdmEqH2VqPdvbHUhrVVphLRWPLLJQLIpzSdIG4bYBj0wYsc192ChLq_33Gn7fHOPsF41QTPg3kR6mBpxmW54unK1J9aKV7kjKhsMNqxXzfRgE3h_t-fy46BaiFvLSv2GBaOnWgjYUp6ajn1-_G1BwRIxSbj82XjfFSPivno6sR1sJ0VAxgCeKfqXKIScOyLk4iUTiJt7CoVBvMYbJjFAAWJUzs5RLBUzdsFw5ZoZ-P5_y7VqCGEW81LZGVVwFWEHOTp-AU5XH0F-cIHX4aP2ccmK-5d1G5IGUE&opi=122715837)
+
+void XSetWMName(Display * *display* , Window *w* , XTextProperty * *text_prop* );
+
+Status XGetWMName(Display * *display* , Window *w* , XTextProperty * *text_prop_return* );
+int XStoreName(Display * *display* , Window *w* , char * *window_name* );
+Status XFetchName(Display * *display* , Window *w* , char ** *window_name_return* );
+
+## Arguments
+
+*display*
+
+Specifies the connection to the X server.
+
+*text_prop*
+
+Specifies the *XTextProperty* structure to be used.
+*text_prop_return*
+: Returns the *XTextProperty* structure.
+
+*w*
+
+Specifies the window.
+*window_name*
+: Specifies the window name, which should be a null-terminated string.
+
+*window_name_return*
+: Returns the window name, which is a null-terminated string.
+
+## Description
+
+The *XSetWMName* convenience function calls *XSetTextProperty* to set the WM_NAME property.
+
+The *XGetWMName* convenience function calls *XGetTextProperty* to obtain the WM_NAME property. It returns a nonzero status on success; otherwise, it returns a zero status.
+
+The *XStoreName* function assigns the name passed to window_name to the specified window. A window manager can display the window name in some prominent place, such as the title bar, to allow users to identify windows easily. Some window managers may display a window's name in the window's icon, although they are encouraged to use the window's icon name if one is provided by the application. If the string is not in the Host Portable Character Encoding, the result is implementation-dependent.
+
+*XStoreName* can generate *BadAlloc* and *BadWindow* errors.
+
+The *XFetchName* function returns the name of the specified window. If it succeeds, it returns a nonzero status; otherwise, no name has been set for the window, and it returns zero. If the WM_NAME property has not been set for this window, *XFetchName* sets window_name_return to NULL. If the data returned by the server is in the Latin Portable Character Encoding, then the returned string is in the Host Portable Character Encoding. Otherwise, the result is implementation-dependent. When finished with it, a client must free the window name string using *XFree* .
+
+*XFetchName* can generate a *BadWindow* error.
+
+## Properties
+
+WM_NAME
+
+The name of the application.
+
+## Diagnostics
+
+*BadAlloc*
+
+The server failed to allocate the requested resource or server memory.
+
+*BadWindow*
+
+A value for a Window argument does not name a defined Window.
+
+## See Also
+
+**[xallocclasshint](https://linux.die.net/man/3/xallocclasshint)** (3), **[xallociconsize](https://linux.die.net/man/3/xallociconsize)** (3), **[xallocsizehints](https://linux.die.net/man/3/xallocsizehints)** (3), **[xallocwmhints](https://linux.die.net/man/3/xallocwmhints)** (3), **[xfree](https://linux.die.net/man/3/xfree)** (3), **[xsetcommand](https://linux.die.net/man/3/xsetcommand)** (3), **[xsettransientforhint](https://linux.die.net/man/3/xsettransientforhint)** (3), **[xsettextproperty](https://linux.die.net/man/3/xsettextproperty)** (3), **[xsetwmclientmachine](https://linux.die.net/man/3/xsetwmclientmachine)** (3), **[xsetwmcolormapwindows](https://linux.die.net/man/3/xsetwmcolormapwindows)** (3), **[xsetwmiconname](https://linux.die.net/man/3/xsetwmiconname)** (3), **[xsetwmproperties](https://linux.die.net/man/3/xsetwmproperties)** (3), **[xsetwmprotocols](https://linux.die.net/man/3/xsetwmprotocols)** (3), **[xstringlisttotextproperty](https://linux.die.net/man/3/xstringlisttotextproperty)** (3) *  
+Xlib - C Language X Interface*

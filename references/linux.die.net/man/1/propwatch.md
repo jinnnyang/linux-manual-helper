@@ -1,0 +1,56 @@
+---
+title: "propwatch(1): monitor X11 properties - Linux man page"
+source: "https://linux.die.net/man/1/propwatch"
+---
+
+# propwatch(1) - Linux man page
+
+## Name
+
+propwatch - a tool to monitor X11 properties
+
+## Synopsis
+
+**propwatch [ options ] property-name ...**
+
+## Description
+
+**propwatch** is a tool to monitor window properties of root and application windows. Nice for debugging property-based IPC of X11 programs.
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CsLRXHAZaPXLr6wz6QThczJhIjU2ZjMRPIt8yweO-9Ud2I0fZ0TH-49InB06guGl0eAAnPImayYFgH31Va24kn3cWj1wX7kriOZTr1vgzRLKX9wTE)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsu9Oemq_Bxpl25lE0PvfLrOe6dwAaiuFdajyL9huOx_q7O-O0j4P6eak33AOqm3dTRDj65aPjELFN4Y66-4vlJehfBbfRav-CAcgFkK9OVhMW2QyG27Hole2ELTixEvb1dLqzQX0zwGuOAmwOwc5WEE6jbmXUAQc0o3QBLY6zzhs6GgyRSWHyq3LclnDCcItwv1KiaBQUgUYWrfWjPL8DktUKQSCVTGG6wloE8IQzFFUx2t-2FMBUedVHbGjg1ecur6p6VMxY-eUNuDN-RoagmAAJreandSb36bauFLe-9hqpCHo7CLfnXLfWBwMH_1D9Z9CgSPrFwutfUJKdlMivw7c60rxKH8Lkvbft0zfpQztvyoGm_XPOxONsK2pNXmyBBkLVfVAg4KVYmNyYjv1C14UsGZ4iUQJwhOlOOOZFKHWAYIZwuSneSwBVhWxQ72JxQzR0TfdWuvDhgURME1nci0PIUNgR9uz4CdtQaNTXisHNdrYEX6m3eocDldSnRsDDpq4BHlhHTvZwCpT9iGsHr1Sck5A43E8ZMNqUGCbiCr0wIaBOjYpkpP8TTY1iHpMhOtsv9r9uly8dIoH8Lx7YBTWU1_lcEHWfduG_NoYPdddcxX-J_V78VYKApq23MkbmEGJ6TpJse7HKyP9_-7pO1AGdIxu14cEJCCmMyGtbnIyvQ_hz1qE2pvPZPUtxTCPDOgAlFWk5AxlaFRQJ8YxhRZxJWRsiwkTGlLka4A-to7pTtT_eJeTzs4XIUc0Wg3rH7VZiwFD5cn4VAWigmzkqAHnMpZbSngvuaS6iyTq-l2lgjkTIj_FMECtb74VOSf50y3qdC0tl5j0Hn0qKLfbSPQ2Noy6HPE2474W70jjhyf0gvv9oanllpTbbRmf9fE6c0QBVWjlSnWIGdaHTCsDcEnq_ck-fZTUJNV6zbWYrRjgtyMAmlxMTa2fx3WchHwjEeIJgoFgJFkHbJDM69joBZX2dfoSpIB2aQbrCw0Cihm_OlLoVBycxRbPRU8aGJlRbJl9ITaAMYSbvbsOyUaiYdNry4Qd3kV8YElVtp6Ul6Rw4NUBDt8E6HLK1ot0LVQdHRopfdoT9QgDopok5Tby5Ch2pfrA9CgMxLSf7ngK_GcQbWtv_zJgnjCgvGsCAgFWQpgoENY5DF2rWicUgyuQT8yCBjCLpm6Y1DDkvvCaHSCptD6NM-cwl0pvpEwGEV9dOGdpBDpSzMBJNXDUVqQDwcUPoxwq1BZcvVRi-r5NkeApdb2kGm-LPDzapyuXou89rF0YKoZHd6qNA0vF_dOs_dFcrivEcxqbdfV0MxMJRC3zID5VWuoPR_2winRplUlOk-RA-lZsViiiJEtlX0AySQnYFxIWbswVIhGLbcmcQfFudrQqzzBeBWx_S3EmJlgnnzTi1GsHRU2rnfzrfDeR-uihlEB2ac5MBSNs7wxBuoHr4uSKGPZQU7CTnupmblb1OhBBviFcgXXh1mRxXLig5T1Z7zyv6Ad5zVqBEFvUhjqUIWIwZZw9wGI_QyZuqsuow4-hNpEwlypQ_6XryxraLv4nGYvWjKLOwtPfF40zgrDFzCgKJP9L3btzWd6bTDPEVKcWIL1Hew5dxtvPux-qhJX505us3UUKadUzn73jO5y5mLNSPzp5PEy4pk9P-8lDO2T2oBb1n_ASa6BN_tgjOCxDlLTTHVsrOLwNPey6Sc_dO0&sai=AMfl-YStn2ye9T8J1LoWl5gGB5z1Yj14FXOw988PDm_GIIAFrF-ohtzO8T40h2yuaIbA1tBSh8CbLnFyIGuKUG5XmoLz25rx5088k8ibE_kb1vxM-jhlpJrsDm26XISY4Rx9a2a_U-Tn1isjVqsOKwgIbt8zlM2FEi3ZQ4NKFmj9F6Wim44uJfkkxSznK_5A-2nVKt5BqfPrSVOzBspNR25WVJGtyKg6mQ7YzK3319kfGjI6GVHsQiZwIE6rMe5D185wMgnbmQO_Ip5By2DJXMhqiqkl_3-l8iBe3YIfZz5KRWT0qPYYx7bv_m2-MmZOv1yCzvVR-Lw8VvZxMn4j-M9XtwoQ658Vsrv_i5vzsiCJMnmhlPscHAuEEIjp5Fk_mdPGDUd7M2RADD_5LaP2RK-6uAQ08X_nWS4ovtske5huGmnJuU16eoYr34bOmD4jDgJ2FewmjDVP65NngKA3gOrqCv1d9rHd1MXChBC9i47EJAAEPjhgeE-okzrDsMjSQFSSO8qMpIeb1feKxekg8b3qukFj6IMv7DNUMSkhSwHTiYoQNule0OQiMEPt5qoOt31bhz3mshGfZJLT5MnoAaVwoDmohH7WL2j46_4nnghn6VCgjZdTYLUhyguCpJw9EKHWZQ0OIYDpCw2X3IEuv7jhORwzpMBeJgW392WTNbPG1QWVLa2L-Bghph_ngd8Y7NrQ_aoRw_YJKHuwamsLzu-lDQhPnwtDFKJlV7Ef11Wj7igC2C7wqWg6HJB8oZCa_qA&sig=Cg0ArKJSzMyqiK1R7-KG&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUbNC1nnsLhTgZfsxQzYhKCF2ojibbJqdx6H__Lc93fQbczkKIice6klDKcA9z9t6nFRCb3stB6jd_SZqGSnocjx8qiL5jH0gG_HQ1fZpRU2aoQ2WCEmHoJtIgqw8Ip56j0RONL0aZ_dxlmpY45L_5IeMZOsZhPGcD0vVpZqx-MlDLQkISYaDJaO4xEXmMONRIELzz_NGvyKRQajKVTyZY2aJ9jj-jvWhmoP-58NFqCcjlbWAx6DKlyMUSiCYvaddxGf1h94-x1eFjjl_Uk_qXWAQ8fzexSnS5mbLN478T9TluqFWO0KcTNLAUbHBJNxmVSjfhNPDexjlhR-YcPJvRqa4jFhjMsb_vT0vqcFbt47qzRLsf7tNGC2OUQcUBozaz5oC-ibS0s3Kqub95EdfvPpyr7GyNUIjjvP0DYfP27wgaPc-I3rhG_-K6PX4EGwaYbG09XwPMgj1w-ss9eEZagw9N5VaFm7VxSqmfHnKC309LHcDiPGBoCbkQcroVsq3NPP1PM4tBUoVaRu5oXtzipc9ltRRzT-x0oSwLySm192L17mF-jUMNHwYhouKIu8KWUY6_DaE9_udRcG648DCu_o9o5Kmva1s5XkhImeegBE6cKHGoF6CmjWqGsMZnhhDwLF_CHn5UPVy0pQm-1N_xwRUcVg5JFoJ4-uDFua0oCsyvzRIRIz1Rh12DeoLrVibya-DrXMPicPPcL6-31a2jyR3W3NA-jyHHKYa5l_C_vHUIt6xQN594K39vNmhdZaSsskrv2lguxBp7rA0YDiefDW5InYqBCy4iceiNVpOyOEgNN-TxeBHpXzqa_KvwWlNQruW34sBBtOdnZnCW0EvBUcHI8ZA-OoCpMEib-GwasD585GAkAVmIgWfHUqqGveUsuzV6lGuJ31LXV1TXywQkD3fDu7txGSTrA1b4CLVEW6ufYwt3r2Bz5fnwLDS4Cng_S6e6rrXiuTfOw5vAMCsrYFNuEOwGPAEYJvHHEG-A2jBBUw4l0laDyzFqmCGZnS5kssFcVepshhIaMP-3BlV3MywuwLOd0FcqiqHwHGYfiZsBFojme5LgmaD18BWKY2UWZp_v1aGzHcfn3e04KVYOTcwsV9gFKGPGpbB_ZCbPPgF6_KE0gQL7TzphregaoBZSbeu-zco94Zv01n0YWyLvXMLcCoJF3Dpu2mqJMHz-7b5VS4IvyZDkQggh0JieK1pkVfQDFwGE9qbH4ZRH4ujXmouXeWuUXAOneIMdqXEJRLwwPHZU8hlDW6-YtCIWED2x4wSp0GO6IKaFqD8VBxYxsnvXkqRsDWi9wU2kgETvAp5jCkHqdRUWu0jIaWvg5NJanTxf_1juqqavl481NyJuQYGtSDEiEn6w9ojg61qICMrhHGZnpXymrDAdMFgrBB6crwYGeOpicj58KyMuXKU5WNCtTrm6uhdzVXBoTYfrJad01Lhah7GQF2yAW7oIAGhytAmD95jHTKawoRapl-Lamho8P52xnKBLll2KPbNr4zYTdYLe041o8wC1IiSDIC8hvgTi3fEMP9HaVfDDOx-x68AWlYuzMbRIMjt1ykh-Cd4beQ5OSrCWxds13XaBNN68waBsWruPMA_4_hHTk-65OwbjroXn3K4jxvzFuAtY6aiRoTggWBIaS3jJpP67G0DBTh-EB4rPS0uMLexR_znkVqzeBggRG2FWuTdCvx2qSFxi3s4ALc30yBS6DExwzvLhRVf6zCUPDsChq-y2Lc6v1KwD2jwBauec9fHV97uhP4wmfaAliyzy_0Gyo4b6kH4GrdeXsEEEiVDglSXluuuONgKixOeB8qceznBx7rNbutkYEeSTZe8zFwLskHJ1ic9G1O0Ii3l9VjKDuxrcRT1wySk1CmD5ZQVSwX_dlpWGU1KcEXiTeGmWshMWr75xB_yWmmGM2yDj-QPMpGIFbQRb48UBBYbq-QCKIQSwDFqhCszTyDO8kdOc1oqXwbVQxtlwbkoPCBODxxFCtNutDI20VFYw35oT4TB3CRJJAcKwMeUzMnverF2g3QzfJwL57dqrX2iFddSjMmCvOSLy2TN4nfpNqUItd6p6swSY1VaWexgYzVDuyyjs3_HzgU7Dz_jSmbWtxEcm1DaAvSdz4nLeK8Sj73awncdY8NAhft8uZ7kVIvsNsyQRfFydcBiJ1wHf-_qfWhaiVqf2S4URh7c3KAdXtDNqtRTKiFTQggC68np8FK2I6EGJm2YhcXRFyiyO8oYfcmOL25ViH5VuaI1HaEUK5J_RW09yz8_FG9DsjTstAqVl94jIZsROD5Feqgo19cyjLsxrUekIEO3QmFoOAHwjSp3AwrxeguSGsFR_p4hD3Ec9KZtccam0ES7dbB0MTA1WK)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSUvVYsMEWL0qOcLZuSLlkTc7LQtw9AX6ft1OEQGrIpbz2_tal0YY1XY059xKaUQ_8K8o9XBjHfkDJ3Q8L4Y_ZSNB4QfQ) **propwatch** uses the Athena Widgets and accepts the usual toolkit options like -display and -geometry.
+
+Additional options are:
+
+**-watch display**
+: Display to monitor the windows on. By default the display specified in the DISPLAY environment variable or via -display is used, but it is possible to watch another display instead.
+
+**-verbose**
+: be verbose.
+
+**-proplog**
+: Log property changes to stdout.
+
+**-kbdlog**
+: Log keystrokes to stdout.
+
+All remaining command line arguments are assumed to be property names which should be monitored. If no property names are specified, a build in default (WM_COMMAND) will be used.
+
+## Environment
+
+**DISPLAY**
+: specifies the display to use for the propwatch window.
+
+## See Also
+
+***[xprop](https://linux.die.net/man/1/xprop)** (1)* , ***[xhost](https://linux.die.net/man/1/xhost)** (1)* , ***[xauth](https://linux.die.net/man/1/xauth)** (1)* , ***[xwd](https://linux.die.net/man/1/xwd)** (1)*
+
+## Author
+
+Gerd Knorr <[kraxel@bytesex.org](mailto:kraxel@bytesex.org)>
+
+## Copyright
+
+Copyright © 1997-2003 Gerd Knorr  
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.

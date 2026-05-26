@@ -1,0 +1,65 @@
+---
+title: trace-cmd-listen(1) - Linux man page
+source: "https://linux.die.net/man/1/trace-cmd-listen"
+---
+
+# trace-cmd-listen(1) - Linux man page
+
+## Name
+
+trace-cmd-listen - listen for incoming connection to record tracing.
+
+## Synopsis
+
+**trace-cmd listen** -p *port* [ *OPTIONS* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-BNG5oPYHULmaNZYfqss1KH5BeIO0pjIg4si0H0n-7WNEv_x_03yZoSZICcDeu3CHaWd7PvTJyn5lAz72SUEQXlFqSoBvfuoS0HXfUAjcnq3ldbECQ)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssGPuyjoIgxJnnAOyoyWKuDgi4MqWE6wLlF1dg_0C5nFubU6gGDmqabipT223euVK_QzP0aytWj7LATqez2E8F51TIUkhqQZvC5sustxuzwHCCwBPAuevUnWl6lVkWyLX8zmss_rr2ldGK2__9MfBZ4x1-CAVoMko8LIyk_q2rnZieRnsfedLywe_7-uuKjoinMdNuNYnSWuc3kLtJjfRU12L-NNd_g2KxLqV7aAMDodMth7Q4g-4LhGA0YxlLS5MFwp6RaPACaSzsah22QSFm6WBnciLkM-QDx3xQwAeoASoVJpWCPz5NNRSvx3TFwzwVW_DAO4_bNMyMD-N8gEEXm3LQ56WMOBZ49_KOuxW-JEbc9v-__wqwedbPgU5oWg0WvOsxBku5hA6Ea2IoXEkz4eyNROo7FSKrxjalI7-aJiLVcitHwcvaWnPHrJVxX9VQv9sNLYsAphouu8qv_7402qKC21mw59V2cpfbjKom0pUOnVimE2MbnwRYBGLgpXuXYolmB5uR6W6lo6wWruLhOkMrJ554dc5s6HVyItj1Ydx4mXKsrtYZ0gm3AFO2jyEC4ecggThuzMMmQi8L56RiBy49xeEwnXqct0C0-nyNkN7RYYzNla9IbGIMNe5NFCZCcSbUTbqGwWlnP6riWgdUPbire0-ZSP9MMAR8LDVLeGV2vP4t4uAJUyaip832LhfWpgbDvvbthi0UH6fTmsd9TTBMMXQ0zXYlT3rKzNtqAoN0CUbE0rN3jDI3LiB8VZMc53xctdC79vgSKS0NZWP2YVMjgSP3UAtcC9DUVRbd22u8nRNWnQozCQef3c3l7mdH16zoo97ymIb4RI2fyK1K7ALAiCyO863r49rXfXj-vMlpiII_ERl2yy8PZ5HIEszV7c6EiVWjiNtLF9zCj-4xLKk3sKJGJRbAp1zLRpkVT0S2bUlGqBZdggyfrhj-tw9Z18dUXgFRT4M1ZOoXmUi9HbKhqGBbSv6MUMvITgHM5XzB8GrsvyW1Tn4tdmyLe0-2lA_3O-lUXwcyKgWuiLGepSv6gD-JyIXu5pK6iu0xuztx-2-b5sw_5SEs8qp7GWaRRMJSM7UuXaZVMkcjNK-pfq8mHGyvYxgpKFLRqsxm4r1pzS_QH4V7Hj-JPXrDakft6-7YfRsayAlSnT9GkyYcRLfQmr6HrmF5v8jaGRNRu8eTQf6DrNquq4evBJWAt5vESb12L_ZGyRuG9HSePICGCJAv83__6dNgFpw9nTZc4ExLwgHsIC9XHDk5U1xSAb4-gEI0MXcsbp8fva498IHEPt0gn9PxVk68j4vEO0sJQcXDYvoyOmetU_zmTz5Gl-zRiG8pdfTXc6uVtinXeIxYRLpT57BtBy2hmCj1l1TAw5R0CmXXijlvzZUJ8exB0nzfTX2j8MUQ2vjLVtQNVWWMWsgwEmGwB7dRT0jvnZvBWsfL3d0IxnPBMJlHNNeGnkRftYTwcfDJr3B_SX01wuI8HhSuWmu472lCJKsyvtsFfTTbrlUWH7IaVhdO-wo_OtdhwqLHmYYcWuf3hrlrIaL-ABjN4H7IcEi4S5b1G_CR8hV-6prZboRDOOqo_0JIbOFcpeweJfMcCINKQ2KKvVU9VbKiJKZRPOoqgtxfeFjtl5FSBLYtFcTWIYDYXZUl4h8_rnPtA7Zl3W30l4DOunWtS5myotS1GyxfFBXhXFo1hqVk&sai=AMfl-YQjTH5SqopbIl_7qK5NC9nuTYcXHISJlR5Jqc7y1uDj-v2poaNxLerb9ceaAAilFs9DD8gaPQuOI67NwlVYqfq4fyKvZAK1kRdR89zSGQxfyKN7_Yu53S7vwqdYuWJlPj-IqZ8KQVs4mZtB8FtSXK_PLHku0ENTq6X63EnIITrrtF9JHvaLMHA_nUpqH_-a3STIQSrZfuda-Au1p-dVSuY8lxf-It5ZU2ke-PV8ayYrn93h73FiBVVYMsAv3cTtDYw3PKTPCEaNjK0aS0nO1x3h7ahc2JtnL4sa8Rul9JmpBGPyoup7zj1w6Xw29sMppoO4NUpGlNZs6bjW7DAB36jkRtxoPghofz78sidNyu8SkRgW0tplP3o-I4OEUSDjaTbd3HjWnqZe9Oi0LXpAkT9o8XalXASQ_46WW2g7VL3pR1jciABZx_OwOA3MEa2mvgiiNeaWKCgVvrDL0UHe4H8Rrq7P07lWYYllz5oXJ2N8pI1ASv2sCfVDPF01wIUiNF67rXlvnz5hIYNwR3LAVc0Fzp5c1ABcmlhZXBT21u3urIHt3P__FgB9OvLoWOOHP9wEUKUib9h8_IYuKTiC034p9EZjrnpmi0L5azYutd8bKrKb5hznNP7zEyjCEGgU6xFiKqhEqGwq-F23QWX1Gejndh0LvB3zs_dKPgI5HdLyIYHDyVNVz75n8xeBo-RPAgrJ7L5SkNADSiN_2dzfKzXVdvyunOrm53L8FlgtHZCNkM0xjvGo5Af5yeGAI-Y&sig=Cg0ArKJSzG0-QqgntWMc&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXU25h4nUoeWd6xe8IRI5eJNMWMDuyCxScjrTL7EnEc5uf_Ox3pYuO2rBhu10CxLlGkDtNh408ADO_bMuFDUP_sPe3zhCTXnsCPGzK9A975r-DXTRNNZ0ij1vZogsvUMHrWZMJGUoXhuw6cDdQfPfJg5Py3VPSZxZQC6abdml0aIoQF3wU06EsYbZWZH5iPQtoaNtMBSqG0xHzT64rTqoyK02HksIhpCiYroRA33Ar48Iq8PSq6s9kaP2FQFKvzzjtXKiiLyHCIPFvV5ChtmAauGk3exmCZBOG42vgGzvqQldgaVbW-wSTZ1oXAEFKNXbpFBAqb_6mBSl4cg7oGvIWf8A6Ky4OYQR_5Cfnfv_j19Ycap4-gpGtwZ-81dQ3l62xo1sclePIGPne8-3JrBIm23LEtI_n8_O9yOwl4JA6h1CtjLXH5zs9QorWC3_JngBdRda3EfeBQtVXCgBPzDo5eAoCQ_eTQIofH-VevdH6HHmBBeafABbP6STYkj22JYcy_zgnV8bZg5bWiEzytx7WhGAO8xh2WH0dDwjlxCFXMJzUWBcBUQpo-P2zalGwCfuuuwBn98Gj1dC3QkLv5zqz4CTVMBHgdVH2US3lZIoYhLF9vZb_mtwqyMgyiXHYelYjW_UKbRqZzJAG-cKoL19h5jTcZ12UaVq7CDRaf6AIByzgKu1ma_H0smKlMESchjkM-9a0nx-aKoaxzfp_05vjY5wmL24YgynLen-yocfTK3SeszghLyX3EpSYy8lIDCzKI_I1T3ySRSMLax6Zte58A0A54TJOb-9Wfp3yNSTGaYACnGHMuHILSvht28sJDjWf9fe8HX4XQdahzFleVM2Vm_dIhi0c1ppVw_v7mSONZjkiDx71uWNNBocl4o33MZ-GQ8yWu85pL9KqP-SzZIp5MDVSwfBYiTiWxZP7yfqfY7CtG54SN6_pFF2SGJYI2GfuDxb-bMbORVtrlYQkGZVaLDjCs2ZGIJLRznfsuATc55u7z0b_jAkU3zYQFBpscVqo1Pu_FQBCjH7yiF1qMkLKBF4MACItnCqULV5v5yntk0MhzqJvVnxHD4T_cYWxDP0wfCxDtLGCljTwtTvW31fWctUXvR3Y4VE7VLL8c1MjZ_GTbGeJrjmPuhC9Vssz9ATLmFGcWGQ2CN1tHuyVErckOpaxuZcE8bhWlOS3SeFuSZZAJj7tBuQUA-VIFisnGmCMJULcNfPDYMnLNpGj085WHMRPGDh4wITSk80HulLSBlH__vkSHIE2MXM-_b2AizpjoM38OJvEn_RLRblOL6LVZrZ69odTsH5ZSEBwCmGRF_VGfvr8VK7pnYTGGdK_UIR5Y-b0rhOWPLOWtUr1GKKMI6amJII_YjsUAgJQtLS9752MflA_RXXCvLsmVXsW76SXFvURKa8CezubX3yrACXqCwUP4u9SCQJEP2-deRr1kj4xNsW-IXHVESBpjSszhgUyHtzLR3DFV5Tq2Q5nEMnev9_8PI8ryy5qaZMP4CS61w7shYT9-9U8hv7lm7LmzCS5q-N7bbrEo9a8I371obT3Vok9ccoYXPmUFntLFKyZt6Mm8lEX6OaBZ4mrG0dIDVvd7_RZZsP9bhcfITwVo3K6YdNjGBRSxvDa6pXJNo79qgBV_TUE1V_Hi0YYA0nCm1z7SCHHEY8eXTyHo9ghqWIW-Kyv4VpcERTq5tM7TgS-OitBNUei6JcnjMjnwEoEMI-ObnneCgK5eiQKEDZfmgs0JcpGpkghm9O7v8MVCPu55RDXGB6UI8ZqPf3xC5wr2JgYHqO7xYKsRS328xDvEAXZ36mnEQvMmpSwo6Df4656f3ZNSC-odWgu3UJXRUhH8rK2ZWLNTq21Vt0QKebKxb2rpqN-X1bWVyhClvV7ozOHHsjXHGmqWbotIbypdytFQJnOglmkm6urwRnwjYLQT17xHECMl3vsbRXKqTiez4mtsr_mKpsVHUus8r6nTK0-LRvhmcmlpe-whTVD9ojh_79WY5YyCwnF4H5PFaaWZPgTh8hffcRL0qf_BjkhQI3aYYMcJTfV0tvw0kc7PhBryKSCPsoH157uobv91pwyUfpHDCsbABq3_ZAprbZCslrfe6OEbUfFHDNCbB7DjZJvEMurRfCeIAwdc44czPx1nDALm3cjBt0EptEhKnvY4INPkDUDopS-PqZEPe1DP9YYUzXbCAnEZw7U5PjgLwYbnUHo0jUOhDtFXRLvw8vCAyvKP0r0JlGPBVrEYSKjXLH1lFF9l67uEEirlSmA_fAwT3UI3WtG7OowKtqIGRLeyxRJG2a_M0GRer4AwWz2dnWT_2TBelwnFrAU3s-8PrOZtDGuDbCA2y9wvkTh0jGP9KQ6dHpsL2R72)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ8phgwsA471ul2jl50auH-oeiZS0wRLFIyrBQZBAV2-hmjtga8NMO2p8DJUHA-AqiY5Is06tangHCEBQKjM9LNF3tJgA)
+
+The **[trace-cmd](https://linux.die.net/man/1/trace-cmd)** (1) listen sets up a port to listen to waiting for connections from other hosts that run ***[trace-cmd-record](https://linux.die.net/man/1/trace-cmd-record)** (1)* with the **-N** option. When a connection is made, and the remote host sends data, it will create a file called *trace.HOST:PORT.dat* . Where HOST is the name of the remote host, and PORT is the port that the remote host used to connect with.
+
+## Options
+
+**-p** *port*
+
+: This option will specify the port to listen to.
+
+**-D**
+: This options causes trace-cmd listen to go into a daemon mode and run in the background.
+
+**-d** *dir*
+: This option specifies a directory to write the data files into.
+
+**-o** *filename*
+: This option overrides the default *trace* in the *trace.HOST:PORT.dat* that is created when a remote host connects.
+
+**-l** *filename*
+: This option writes the output messages to a log file instead of standard output.
+
+## See Also
+
+**[trace-cmd](https://linux.die.net/man/1/trace-cmd)** (1), **[trace-cmd-record](https://linux.die.net/man/1/trace-cmd-record)** (1), **[trace-cmd-report](https://linux.die.net/man/1/trace-cmd-report)** (1), **[trace-cmd-start](https://linux.die.net/man/1/trace-cmd-start)** (1), **[trace-cmd-stop](https://linux.die.net/man/1/trace-cmd-stop)** (1), **[trace-cmd-extract](https://linux.die.net/man/1/trace-cmd-extract)** (1), **[trace-cmd-reset](https://linux.die.net/man/1/trace-cmd-reset)** (1), **[trace-cmd-split](https://linux.die.net/man/1/trace-cmd-split)** (1), **[trace-cmd-list](https://linux.die.net/man/1/trace-cmd-list)** (1)
+
+## Author
+
+Written by Steven Rostedt, < **[rostedt@goodmis.org](mailto:rostedt@goodmis.org)** [1] >
+
+## Resources
+
+git://git.kernel.org/pub/scm/linux/kernel/git/rostedt/trace-cmd.git
+
+## Copying
+
+Copyright © 2010 Red Hat, Inc. Free use of this software is granted under the terms of the GNU Public License (GPL).
+
+## Notes
+
+1.
+
+[rostedt@goodmis.org](mailto:rostedt@goodmis.org)
+: [mailto:rostedt@goodmis.org](mailto:rostedt@goodmis.org)
+
+## Referenced By
+
+**[trace-cmd.dat](https://linux.die.net/man/5/trace-cmd.dat)** (5) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWBn4x34gCQXk04LJdZVjMOa3pK2OcdNoYPMJfyGbWm9MZoy5ipOnYU2AUjam-g6J8x8MlsFVWSvyWnprMZchD2bt_AOhS8upKizpzFGH1GxzvJWUT9puT75B0tYiE51wjx_wRtTNfc_d0hfjasC3cgKle09Vl4FAc3kuHjRcMZnMUy7Fxvl0qn6l4syaAM67yD2ZCwUzFMh0XOtdKd6l7FczZk5D5HkDF0cRCIvXQLwxv87Bo0z_HTWQYUie-Fi78BtnkGHlxiwGgAMxG0XgW5Le-ihaOI7y7zgzeAZi0lx5stErdGyf_PxEzngG7uIA5EdLmqWscXGpa2iLtEauCPOGNBSTBrjvxJerK3XfkzjVNMXQkhEgaiYCaA7iLfEhO0WqopOfNCz9UisRpnygQX_3KuhG1pn1VNnLcyMDcidmrKqffKZM9Njhki4jhHBsy5KQklEFPEhomIpy3r6IQal8eEL2Hr8gX5IUSn7aziNdG8DeBTRxljBb_EXYgTEtFeRAn_Xk-_8dLMfNRBX3f3sRPpB97rxzy43qlnyb3Y_8x_yR5uY5LmTrmT4kD0LxVAyxJa18B-biY3HzqS1jN76TPYGt-NgSp5F2rec_lOulortyrRk2Cote09EWr6iGXaf3FbmkszkLJOoR8D5jAjax_O5wnWBlgLLm_PozoeRXkw08AumDtYSaWxOZLyPW_DdSq23GWzzy7e_D-IB7CajJQrdZfhBuVIswdvJQ5vhpOhPyPk_waBAtoxOXKikSICnavdhRpiQ4GVtTUvsgqsHOmPLN60b4vLPld7EKtyCbLONqfw8sJFe23jTIIL0X7yonzh4Ud38KrH4ko5g_fAndON9lPUpGmt7tQOexYSPXe7Ek-cBHFy5w8ImUugFTRoJMpffEsvJJkknLy7rsWfknuYYgLQysSU6ExHE_EZgP3k9xWOgKZ0myWMm2usi-OKvAmx0gg84lEXlr9_z5-vI-wy9BJHMfTKLnFYhcRukRuf6YV58XZtN0Ktcl3O7WLQFjZizZRFegs0ur2dfvPIr688Hg72PwrGgwUameT2W3dooTqBzzzWN4qsknGp5ECtll9E6RCItF7OtbqcIE_E_CM6g4jeLfhU0IEo-wpEqjgnP5z0ICayoq9GreRho8wcxQxUrDEzX8sKPTuWSFT7wxOwvu6wWDhw7SJQGwjRQYNeDRiETsP52XrqGsG84P-QcBKmB-BrLOiIUTy5vdDdNVmqzYS5UzEQRCH3AcAUZ4hBA5Fx3j_BtDql77mSYmSWga2hCJXEt0bbNl6OzGyn5Yz0A19pyBVAD-o6vTE9JnV54A5eDy-qE1rc9vdsv1J0rddcUy7yxRWmcZWcINbejtpOGX_a8X6sJ8DJeBHt3SEj5ljXmvHTnR8GJUorLdIDt1Hzn69U-tvbSNGunXlGrAgvnhtFv_HaKAQLiwV-LFmZ4lFb0wZa2MiCXGXnO4pDK5I8z1y2qloNySzt9yPC4hJrxkZ9Hx9e21JBL2Kl9NmrB1z72JLeVDA_7pzxOOvGg4McBPyM6EnMjbcIX6YuPwhzdix2acAN454DFVC4ICidaU03PgEUx8oiNpDzHX-4NPHAP1yka5MY4kHD43Ov_ECvi-MIVafO6Z1w7pCHaga7gA1de6438_mOocmb7bmh0X_UAmDlmhkjGEVtJ_LLejTzl0jEAaGyQNlusoDVXQBpyBiQlakcWdprzsTU5GG52JOZc8umz5CsjlBUkxfNulZendYiewLkSyngB7NqM1-GttaJYh9aSumi7wuxJhLl-f2Umslfy5ZruBXQAyhwwyLnX6W_u7MUajhzt__V4zeHOn4m9aphQASoYTJK6poUV4AF8Yzscf1cBHx7aS5-ZCMqRkaHzWh1hznC8HnOUoy-RvRIYm7Z8kmjbxW5cpN-GKC_QXczZXIzIOfAsfwomw8XTLe26UUVV6UZ4HWyPAI8DRifEBoPT3FFLXGY5P-5gNSVSudK5fhF8o-9ph9jyZ3LLAs8zkh8UuPXXo59htUa33NNwox98mC6utnKYRjHmhXlxvh5N60hb0-NRec4FLE_VtEH2LK0EtkPvmDVU6RNbGMhce8cPpS75EOUYliQWs4foM7CiyNJ24uU7mR8eSEPtTXFfy4mMgT9A2OAEoqlRSOCn0uGTWuJdoOTNjuZtT6VEQlT9SyYP5wruI5JCF6q-Qhm99mN5jLfeQTNpUBNkkALLwKAqIWAi_kvFJIsccotencKyE2fSMzEcddokxNQ8lgSoX_Fb4b2UW9HBSPhmGl8L2l0yyS1AtLl1-UPg80rb9MWDMtITphCq8D0xFKC7NHbI81xzfQUjF0C-TXbK8EQ2eDBHMV4PhFcqRP4qcZKAT4U3xF93RiMHojWBsJjkYRMH5AELjBSNKDvnRUPHXGV2ldIVh4GvDrkZ9304DXd9xbHTOE4hXR1TapogyKoobhPIUtCPVnMmDTIrdJb3SW8cxFcudScM9joiq5j&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaR-gFX5dPqE4cU_ER9vwloWXeRmzgRLCXC_-mDvCA8o98CkiCgVcfY2n4AdT1gM235OuJm_tkoPMpCx9CKLmP7GyYRFNQ)

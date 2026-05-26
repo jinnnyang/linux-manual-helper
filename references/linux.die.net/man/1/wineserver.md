@@ -1,0 +1,81 @@
+---
+title: "wineserver(1): Wine server - Linux man page"
+source: "https://linux.die.net/man/1/wineserver"
+---
+
+# wineserver(1) - Linux man page
+
+## Name
+
+wineserver - the Wine server
+
+## Synopsis
+
+**wineserver** *[options]*
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[Kamatera](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C0YRZDFICapKNILG2geAPy6zisQnGjYf_gwGn5dbw7QyS6dLgsgEQASCHifUBYImLxIT0E6AB1pC47gLIAQGpAmy8CrPawrM-qAMByAPDBKoEiAJP0Bwbmg5Mc6MJzl7G34pNtr8N6OwiG8lgF_Etxf4uGl_k7HqMZAVRzOtDlc4u8e9s5b7QbDrDDT1Rk8vgz14UGDJ_iMMDH4rWYWeEtk_UaDK0fMECzaqMY78jnAwDFr0DLGHFbwRAJYPajSQVepgykiNDi3cR8e3zzgsTlIVqyHIKGOPZSWCJRL2BVAN1NUbYKpisdwMWBLfYjdmsg_pOOj7kf0Hw85uu2vz1SHF_yCrQMIhr25W6iPTGae6SrUxP254ThJdWmcmLIrykwEfX8FLlYT6Q-iLI0F-IbKbPZlXp7s6l2uRZcTGeJk6KddWIoSOrnrWfgSlzMpV-7FgF4NY8hji1B1fABPGsgMapA4gFiMCd_yugBlGAB5Lvx5EBqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOliTrN7DnrKUA7EJyVW3eb7yXnuACgGYCwHICwGiDBMqDgoMjt-xApXisQKW4rECkAEBqg0CSlDIDQHqDRMIn8few56ylAMVMVsABh1LljiW8A0CiA4J2BMNiBQE0BUBmBYByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAEjyAUESCjE4NjI3Nzk2NDIYAbIYCRIC8FkYUSIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE&num=1&cid=CAQSiAIABaugfcFGucTIOd3AUDx0VftIfv8iDxmX8z3yVI38b84sb2LpnUl2dCrQjULwmPoY_FstOYwyeKYPNnEAVTylwCxbdqVFywjpD4JCMNxdtw55FqW0SbA8JA-SqJwb5fapxIX0KEp0oQehq-sId9s1mvHpHsq2kq15XVfLIPUqOLyrL8Jc-n1h9P2akk45LcN3orQNowWP_qoRN7QG1yTYAzvBjSsMtfLwMmMWouQQE00_kRUkOpRpOsWFYSzb6p1U9kwm3o5ajmvPiEg8TLurM0u-uoA_P07lMj2ci-8vIk6S5AsFcC8cpxJHMWNfvoi7DX-Ubw_Z3AeaGsUrBW3A70NYtNLHLuIYAQ&sig=AOD64_0kRZ1II4VizAcrOLJSftb4sy_3FA&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://go.kamatera.com/visit/%3Fbta%3D35465%26nci%3D5344%26gad_source%3D5%26gad_campaignid%3D11809546248%26gclid%3DEAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE)[Sign up with Kamatera](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C0YRZDFICapKNILG2geAPy6zisQnGjYf_gwGn5dbw7QyS6dLgsgEQASCHifUBYImLxIT0E6AB1pC47gLIAQGpAmy8CrPawrM-qAMByAPDBKoEiAJP0Bwbmg5Mc6MJzl7G34pNtr8N6OwiG8lgF_Etxf4uGl_k7HqMZAVRzOtDlc4u8e9s5b7QbDrDDT1Rk8vgz14UGDJ_iMMDH4rWYWeEtk_UaDK0fMECzaqMY78jnAwDFr0DLGHFbwRAJYPajSQVepgykiNDi3cR8e3zzgsTlIVqyHIKGOPZSWCJRL2BVAN1NUbYKpisdwMWBLfYjdmsg_pOOj7kf0Hw85uu2vz1SHF_yCrQMIhr25W6iPTGae6SrUxP254ThJdWmcmLIrykwEfX8FLlYT6Q-iLI0F-IbKbPZlXp7s6l2uRZcTGeJk6KddWIoSOrnrWfgSlzMpV-7FgF4NY8hji1B1fABPGsgMapA4gFiMCd_yugBlGAB5Lvx5EBqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOliTrN7DnrKUA7EJyVW3eb7yXnuACgGYCwHICwGiDBMqDgoMjt-xApXisQKW4rECkAEBqg0CSlDIDQHqDRMIn8few56ylAMVMVsABh1LljiW8A0CiA4J2BMNiBQE0BUBmBYByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAEjyAUESCjE4NjI3Nzk2NDIYAbIYCRIC8FkYUSIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE&num=1&cid=CAQSiAIABaugfcFGucTIOd3AUDx0VftIfv8iDxmX8z3yVI38b84sb2LpnUl2dCrQjULwmPoY_FstOYwyeKYPNnEAVTylwCxbdqVFywjpD4JCMNxdtw55FqW0SbA8JA-SqJwb5fapxIX0KEp0oQehq-sId9s1mvHpHsq2kq15XVfLIPUqOLyrL8Jc-n1h9P2akk45LcN3orQNowWP_qoRN7QG1yTYAzvBjSsMtfLwMmMWouQQE00_kRUkOpRpOsWFYSzb6p1U9kwm3o5ajmvPiEg8TLurM0u-uoA_P07lMj2ci-8vIk6S5AsFcC8cpxJHMWNfvoi7DX-Ubw_Z3AeaGsUrBW3A70NYtNLHLuIYAQ&sig=AOD64_0kRZ1II4VizAcrOLJSftb4sy_3FA&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://go.kamatera.com/visit/%3Fbta%3D35465%26nci%3D5344%26gad_source%3D5%26gad_campaignid%3D11809546248%26gclid%3DEAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE)[Sign Up and Try Now - 30-Days Totally  
+Free | Deploy your Cloud Infrastructure](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C0YRZDFICapKNILG2geAPy6zisQnGjYf_gwGn5dbw7QyS6dLgsgEQASCHifUBYImLxIT0E6AB1pC47gLIAQGpAmy8CrPawrM-qAMByAPDBKoEiAJP0Bwbmg5Mc6MJzl7G34pNtr8N6OwiG8lgF_Etxf4uGl_k7HqMZAVRzOtDlc4u8e9s5b7QbDrDDT1Rk8vgz14UGDJ_iMMDH4rWYWeEtk_UaDK0fMECzaqMY78jnAwDFr0DLGHFbwRAJYPajSQVepgykiNDi3cR8e3zzgsTlIVqyHIKGOPZSWCJRL2BVAN1NUbYKpisdwMWBLfYjdmsg_pOOj7kf0Hw85uu2vz1SHF_yCrQMIhr25W6iPTGae6SrUxP254ThJdWmcmLIrykwEfX8FLlYT6Q-iLI0F-IbKbPZlXp7s6l2uRZcTGeJk6KddWIoSOrnrWfgSlzMpV-7FgF4NY8hji1B1fABPGsgMapA4gFiMCd_yugBlGAB5Lvx5EBqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOliTrN7DnrKUA7EJyVW3eb7yXnuACgGYCwHICwGiDBMqDgoMjt-xApXisQKW4rECkAEBqg0CSlDIDQHqDRMIn8few56ylAMVMVsABh1LljiW8A0CiA4J2BMNiBQE0BUBmBYByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAEjyAUESCjE4NjI3Nzk2NDIYAbIYCRIC8FkYUSIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE&num=1&cid=CAQSiAIABaugfcFGucTIOd3AUDx0VftIfv8iDxmX8z3yVI38b84sb2LpnUl2dCrQjULwmPoY_FstOYwyeKYPNnEAVTylwCxbdqVFywjpD4JCMNxdtw55FqW0SbA8JA-SqJwb5fapxIX0KEp0oQehq-sId9s1mvHpHsq2kq15XVfLIPUqOLyrL8Jc-n1h9P2akk45LcN3orQNowWP_qoRN7QG1yTYAzvBjSsMtfLwMmMWouQQE00_kRUkOpRpOsWFYSzb6p1U9kwm3o5ajmvPiEg8TLurM0u-uoA_P07lMj2ci-8vIk6S5AsFcC8cpxJHMWNfvoi7DX-Ubw_Z3AeaGsUrBW3A70NYtNLHLuIYAQ&sig=AOD64_0kRZ1II4VizAcrOLJSftb4sy_3FA&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://go.kamatera.com/visit/%3Fbta%3D35465%26nci%3D5344%26gad_source%3D5%26gad_campaignid%3D11809546248%26gclid%3DEAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE)[go.kamatera.com](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C0YRZDFICapKNILG2geAPy6zisQnGjYf_gwGn5dbw7QyS6dLgsgEQASCHifUBYImLxIT0E6AB1pC47gLIAQGpAmy8CrPawrM-qAMByAPDBKoEiAJP0Bwbmg5Mc6MJzl7G34pNtr8N6OwiG8lgF_Etxf4uGl_k7HqMZAVRzOtDlc4u8e9s5b7QbDrDDT1Rk8vgz14UGDJ_iMMDH4rWYWeEtk_UaDK0fMECzaqMY78jnAwDFr0DLGHFbwRAJYPajSQVepgykiNDi3cR8e3zzgsTlIVqyHIKGOPZSWCJRL2BVAN1NUbYKpisdwMWBLfYjdmsg_pOOj7kf0Hw85uu2vz1SHF_yCrQMIhr25W6iPTGae6SrUxP254ThJdWmcmLIrykwEfX8FLlYT6Q-iLI0F-IbKbPZlXp7s6l2uRZcTGeJk6KddWIoSOrnrWfgSlzMpV-7FgF4NY8hji1B1fABPGsgMapA4gFiMCd_yugBlGAB5Lvx5EBqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOliTrN7DnrKUA7EJyVW3eb7yXnuACgGYCwHICwGiDBMqDgoMjt-xApXisQKW4rECkAEBqg0CSlDIDQHqDRMIn8few56ylAMVMVsABh1LljiW8A0CiA4J2BMNiBQE0BUBmBYByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAEjyAUESCjE4NjI3Nzk2NDIYAbIYCRIC8FkYUSIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE&num=1&cid=CAQSiAIABaugfcFGucTIOd3AUDx0VftIfv8iDxmX8z3yVI38b84sb2LpnUl2dCrQjULwmPoY_FstOYwyeKYPNnEAVTylwCxbdqVFywjpD4JCMNxdtw55FqW0SbA8JA-SqJwb5fapxIX0KEp0oQehq-sId9s1mvHpHsq2kq15XVfLIPUqOLyrL8Jc-n1h9P2akk45LcN3orQNowWP_qoRN7QG1yTYAzvBjSsMtfLwMmMWouQQE00_kRUkOpRpOsWFYSzb6p1U9kwm3o5ajmvPiEg8TLurM0u-uoA_P07lMj2ci-8vIk6S5AsFcC8cpxJHMWNfvoi7DX-Ubw_Z3AeaGsUrBW3A70NYtNLHLuIYAQ&sig=AOD64_0kRZ1II4VizAcrOLJSftb4sy_3FA&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://go.kamatera.com/visit/%3Fbta%3D35465%26nci%3D5344%26gad_source%3D5%26gad_campaignid%3D11809546248%26gclid%3DEAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE)[OPEN](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C0YRZDFICapKNILG2geAPy6zisQnGjYf_gwGn5dbw7QyS6dLgsgEQASCHifUBYImLxIT0E6AB1pC47gLIAQGpAmy8CrPawrM-qAMByAPDBKoEiAJP0Bwbmg5Mc6MJzl7G34pNtr8N6OwiG8lgF_Etxf4uGl_k7HqMZAVRzOtDlc4u8e9s5b7QbDrDDT1Rk8vgz14UGDJ_iMMDH4rWYWeEtk_UaDK0fMECzaqMY78jnAwDFr0DLGHFbwRAJYPajSQVepgykiNDi3cR8e3zzgsTlIVqyHIKGOPZSWCJRL2BVAN1NUbYKpisdwMWBLfYjdmsg_pOOj7kf0Hw85uu2vz1SHF_yCrQMIhr25W6iPTGae6SrUxP254ThJdWmcmLIrykwEfX8FLlYT6Q-iLI0F-IbKbPZlXp7s6l2uRZcTGeJk6KddWIoSOrnrWfgSlzMpV-7FgF4NY8hji1B1fABPGsgMapA4gFiMCd_yugBlGAB5Lvx5EBqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOliTrN7DnrKUA7EJyVW3eb7yXnuACgGYCwHICwGiDBMqDgoMjt-xApXisQKW4rECkAEBqg0CSlDIDQHqDRMIn8few56ylAMVMVsABh1LljiW8A0CiA4J2BMNiBQE0BUBmBYByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAEjyAUESCjE4NjI3Nzk2NDIYAbIYCRIC8FkYUSIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE&num=1&cid=CAQSiAIABaugfcFGucTIOd3AUDx0VftIfv8iDxmX8z3yVI38b84sb2LpnUl2dCrQjULwmPoY_FstOYwyeKYPNnEAVTylwCxbdqVFywjpD4JCMNxdtw55FqW0SbA8JA-SqJwb5fapxIX0KEp0oQehq-sId9s1mvHpHsq2kq15XVfLIPUqOLyrL8Jc-n1h9P2akk45LcN3orQNowWP_qoRN7QG1yTYAzvBjSsMtfLwMmMWouQQE00_kRUkOpRpOsWFYSzb6p1U9kwm3o5ajmvPiEg8TLurM0u-uoA_P07lMj2ci-8vIk6S5AsFcC8cpxJHMWNfvoi7DX-Ubw_Z3AeaGsUrBW3A70NYtNLHLuIYAQ&sig=AOD64_0kRZ1II4VizAcrOLJSftb4sy_3FA&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://go.kamatera.com/visit/%3Fbta%3D35465%26nci%3D5344%26gad_source%3D5%26gad_campaignid%3D11809546248%26gclid%3DEAIaIQobChMIksPew56ylAMVMVsABh1LljiWEAEYASAAEgJu0vD_BwE "go.kamatera.com")[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVzF5z3wpWTfJkwHxqAyKbrNc2hY-z_ot3aZ-FtrS3bm_wGSj-ySUQaFN4xgqbFS86EDujfIGjIlKBfX4IV4xw_H2ULzhqYxoOqyKCWNpzg4890rzM5pSPcwIquhlJXLFUiiUTEAITCbxXzgEWPm8klOnYWGnPWOoknREE_IHDsUkn735SqXTB1hxPB-SXdUt14cwYqqoMsikJ18hmNPXYhot1ZMsZ2brsMu2tg-VGJ8H2xKQaeiG_hKYyAYUgNAYJSVvshC1vg-c6KoXNu2P_x_S2an5t5C87aByMCjJo2rYaY8QCWfLwjq-YitN3cs9QxqJ8U9yR7QwHUv93AdVImdv8Th1sI4yenEM2HUio9ijc7OdVAlXMgAUuzlBDnjt7-CcTjOdYil5niUxkDvswygSYz_DCmSPINUHP7Pcg3_rja1pOrTaeKiz5f4dqTy8upNvQcHTpTnPSZzAljdpiEQJfNAoqg36lTp-gS8oVfk4KHKiixIIotf_wNZILp5nYEm61ejMEIQl7DEhgzO5aMX3cXvla2-utma9OkK6mMxtdNV6KgexNbvm43TmvGm1vSxDxW6VRK48INuItR6bBkuSBiWm4igUhc_Ue-T0ucI20qWue-dD0dMqjnLwLKWWg802_JhExpwB-E3VjS_cq6oabBUV1E4QbzAw4LEMNwC00dF33XNG8j1UmtvH2bHcct9eCMgx6V-JmS0DwI9ILbVhCbNytumerGG9RYKESzq3SmxZ-szFyVvYEgDYwyQUGPdQpDxgwnUuoOrI2GFBGyzrRFaQ2aQcsrFh6EKIq-sh8RKyJFMC9d05qTcjXqYQeb8S5kKwoOnv5UTXa6vObftMmtedHmDJIuHhPEZYcUgA4w89Yp4YEtJ4n5YuhARiBk13pgPY4aZJtd02Bnwe8RxSH-hA58c_IMqAd-rl22OPadI1lPhJXy5tEZj_plwf3AdqSM6vTJb2SvGSd6kvQV59LhwtzYyG7R-8gEONKBrYbbGC2NHGHf4ew-f6gTTA26lBhP11erGr9lqSpqYF7GqFFiaNGQjkTBckHqtvFiAA2mwWDI_Pyj5K9VP8gBCzMRG1otRhDN_ZCtSI114fxaOa8P0KtNL9xGkAYslI7uMiSZe3XW75vq1VtM6qLcw7gSArD1M4JIdVzBSSGnHZmeY3BT1nJJCRdTr7zV1QHYyCsYBAjiR5wdbGXT2wLH7bxcv3LAx0rgn_vZXbgd76LDIzEppDob8_rVWCn1qFJBj5BTRGSQCZ9XZ_SzVHAECEJrc4C6F7nBJWLJhFmyGMAoiwp0r6zaJafRzVSorbTxQPv0nw37uEvEryXkt5kc65uOQfn9joWvZRvyPRvcQLOOCK0K2RNUy0GB7lsWc_1r0tVkGzavcmnKTmO0ogDD5CzCIS1GrQwnAbG00IbF4uWo7arpZoisTccSVi1o1ZzShaAgtzYi-EXtoLX0wDRPDQZpSlxroBdTB25bZc8Og5PWDATSuDLuCR_OSb8cv_HY1-nEJwExBkj1VCXbyAEMw7nl7pe7TZT8Mxr4R3ElZfT3-XHUYmWJ_66bzs6GkJHCixdeI1rPR8Zw_x5aC458gwif1W79EDt7WnLfBwBeT1Zs2eUcdPibNu03K04fSvg2NGa29iuSxJ9Z5W6TWEoh_6hIkBNNSlP4KlpKNcs-rNExhcqNvcbny95DF12UHPltgLjQjZiu9lAATDfrR5nXufRvCTvKDxUSKQXHiCTQNb14ViIX4bebtA9RuFdomj55syiU570ZyAAH8s8mbGjyAZS3eIcc7z0yawTmEtAF0EWPT2DZk0mbyNSu2qE1begouksW6W1CGcJ4dWG5-fQwvQ-9BKwMVkWdTjNpXhMNnWPhQdqHf3MpaBELD4GJjnzr9p_fWQKXQ_Z-hEY880BvFDOzY2fI39_MfbvXXXKBjm19A8170D6xCsu_eM6QMtkpK8cBZ3zj6XB0FilvIul6XYGKktXSqBvuEc6cpNAAB8RvHGatxXnsGsGfR0I6LX4WS2zbbM5l4WAD-kvGGLb6KuCZgCUtwAr8g9mllBwsLW47PsJMhQeB9oLCCkvXgrihwmWtc-IDNzZvfKie8ATuBR1bUOCJvHpuaX-Z2zsNtVh7YhfweFd_PMLaacuLy2OZBNE1AoGAxrAIhniEVzTpOeayCBrWwAEIIlP3dSEpuX3ZW_eb46JRZk5b8jB6mP7dP84f0psBFHfbHFxth0Jvmjob5VsgexbuRD_71JyKF_zG9rI2o0dxGSkfBqMGrzAxY0Woqkya70QNz8WRWgRYUdDmGiyF0fDUGPa1I1ahCf2r_7dg3eDgBPLjtZFuFDzhTWjQ3Lc2WCs9y8oT_fECnQML4IcKgLoNpn5EuinW5gpomZO7n19tgw6BbXD-YnIMnqaEWj8DsNdtMGEgf_5XuoPBCuFvTUKv8gisN140QPpyvTxWiLmnu4WCoSWJP3okwPI5JHY9zf_69ENZ16YWrWkVuWdFJbxmpsF1sgTafY9lo2Jhe6IDdHLyFBiZMpSO4KMIu1R-IgDdKC1mXZ1kDi4CJYzpwKgnEEWOAyYmFzdi6NMDNHLCklQ0Ta77h4d4DhNvp8W0IMLgkqp6U26jEKsD72phL-ayTRK4RRsjVb7KEvBDARAcWZVscqMJphBwFiv5DLRRelo2sHUAYccyhet31sy39mTl2r8oerkoJSJdSUChXSAuFpmuOu2WpRolVH6fouifuAtrGjzI3tBf8pQhbAvG6D9Jb_9FFcFrpx6C4iIrBUwlN_uF0b63jTCm1k-lLxXvnCbeftO_howkfBk62iQea1DCEr5MGGF5qaCX-9pJ2P2L4CpNknHGKeVkGZYPbcuo66ENUfKVbgs_orgDWhkiHVu0kPU8g-vKgV926s-AJuH1VBPb0UlrqJ1Oi0SOasmlL_-eYJeOlAKIiY0QjpgCnzdFdGvYNyp6IhbarpKx_7zTbDpZyjHoenJpJmvIER4XyLgRqK44A6_dBDvN3TwKnRGqwtfsNQD93AQwXrigDjsV_e6fu28&opi=122715837)
+
+**wineserver** is a daemon process that provides to Wine roughly the same services that the Windows kernel provides on Windows.
+
+**wineserver** is normally launched automatically when starting **[wine](https://linux.die.net/man/1/wine)** (1), so you shouldn't have to worry about it. In some cases however, it can be useful to start **wineserver** explicitly with different options, as explained below.
+
+## Options
+
+**-d** *[n]* , **--debug** *[=n]*
+
+: Set the debug level to *n* . 0 means no debugging information, 1 is the normal level, and 2 is for extra verbose debugging. If *n* is not specified, the default is 1. The debug output will be sent to stderr. **[wine](https://linux.die.net/man/1/wine)** (1) will automatically set the debug level when starting **wineserver** if the +server option is set in the WINEDEBUG variable.
+
+**-f** , **--foreground**
+: Make the server remain in the foreground for easier debugging, for instance when running it under a debugger.
+
+**-h** , **--help**
+: Display a help message.
+
+**-k** *[n]* , **--kill** *[=n]*
+: Kill the currently running **wineserver** , optionally by sending signal *n* . If no signal is specified, sends a SIGINT first and then a SIGKILL. The instance of **wineserver** that is killed is selected based on the WINEPREFIX environment variable.
+
+**-p** *[n]* , **--persistent** *[=n]*
+: Specify the **wineserver** persistence delay, i.e. the amount of time that the server will keep running when all client processes have terminated. This avoids the cost of shutting down and starting again when programs are launched in quick succession. The timeout *n* is in seconds, the default value is 3 seconds. If *n* is not specified, the server stays around forever.
+
+**-v** , **--version**
+: Display version information and exit.
+
+**-w** , **--wait**
+: Wait until the currently running **wineserver** terminates.
+
+## Environment Variables
+
+*WINEPREFIX*
+
+: If set, the content of this variable is taken as the name of the directory where **wineserver** stores its data (the default is *$HOME/.wine* ). All **wine** processes using the same **wineserver** (i.e.: same user) share certain things like registry, shared memory and kernel objects. By setting *WINEPREFIX* to different values for different Wine processes, it is possible to run a number of truly independent Wine sessions.
+
+*WINESERVER*
+: Specifies the path and name of the **wineserver** binary that will be launched automatically by **wine** . If not set, **wine** will try to load */usr/bin/wineserver* , and if this doesn't exist it will then look for a file named *wineserver* in the path and in a few other likely locations.
+
+## Files
+
+**~/.wine**
+
+: Directory containing user specific data managed by **wine** .
+
+**/tmp/.wine-** *uid*
+: The directory containing the server Unix socket and the lock file. These files are created in a subdirectory generated from the WINEPREFIX directory device and inode numbers.
+
+## Authors
+
+The original author of **wineserver** is Alexandre Julliard. Many other people have contributed new features and bug fixes. Please check the file Changelog in the Wine distribution for the complete details.
+
+## Bugs
+
+If you find a bug, please submit a bug report at **[http://bugs.winehq.org](http://bugs.winehq.org/)** .
+
+## Availability
+
+**wineserver** is part of the Wine distribution, which is available through WineHQ, the Wine development headquarters, at **[http://www.winehq.org/](http://www.winehq.org/)** .
+
+## See Also
+
+**[wine](https://linux.die.net/man/1/wine)** (1).

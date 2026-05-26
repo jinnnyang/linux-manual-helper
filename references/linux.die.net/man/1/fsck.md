@@ -1,0 +1,70 @@
+---
+title: "fsck.cpm(1): check CP/M file system - Linux man page"
+source: "https://linux.die.net/man/1/fsck.cpm"
+---
+
+# fsck.cpm(1) - Linux man page
+
+## NAME ..
+
+fsck.cpm - check a CP/M file system
+
+## SYNOPSIS .
+
+**fsck.cpm** [ **-f** *format* ] [ **-n** ] *image*
+
+## DESCRIPTION .
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-AxC_puBJ-kFcpb_dT4qoJ0qZo2WDqFMtQ8M082BPQM2Hohzp5yDM18tZh9-GgkqZbrifztrOlWn6nJMYreDvLpuQz1la0xj_pZ40R1HiwsNtA7xjM)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsvvvpU5Un5AwaiwmxrhsbLpn4SqTmoOyDJLOOrv4mhucTw62895VNuOt95ZmChHHGJPfRjz1jW761ciZHO5XPISZ9Oa0Ffk4erfqJnBukm6Xe5WbhWyvIumFj4fW43c0Lof5j2new0fAt29JXtRuqomwwqd49CrfJONLi1QBTuFp0bmNQEi2lIt2jGWCDpzlrGzrLc0jRL4SALnQtDqR9HyqPSiU2-_Hz4ZtUMhpmJw1YkCXlutrJz_fPm4KKcmy0EU5HtUrIe9A9wiNjPAEuaMnekKKaIHB-yfMuU2TVxu_NcGL7TiIJ43zB9WIKPGqcfLtbd4yeUIk5-iRX2mL9b75LxryaRQhlukjlynqD8vocII_QZSSQvWcaGmi_cSK3mR0WZM5YNKatXnA9j-cPueESijH47O9Qld9ugD9dbugRKOVF7ZeruCUgnQc7svH8fDXj5BoM9rAycs21CUQmt-BZlPEUUcdkiy-ytxUZKLiehCRm0dWIEUbyh_1Sl1YNXjlrFWwpqGw3o8QKlSDm2nFdD1TCaPgmVsl7k3ouoAtntnoX9r8pXQf_ijk_bsXr09GqZR4KmPe6XcGqF9mrrikMGZrdG08g3z1-EWGNTFdjanjB7Q49L5rK2f3goFtxNCbIizM45VqL1Fi7MBYl1Ha6fzZMasLfnIYqaU9JG_W-WtkR1tswkQXmcDepZdLjBIL67kvF7KE_JNS6nNybRd60V3Ue6mWrgHUmxa79QZO_eegjZGqKF8G6DscPjgLGl7gBlqyOCBwJyRdRAA6ey5mYO5kNVay8aaTKgtXRy88xUYTv6wRoc8p6_4aNMjMJ73iNIZV-bYl2_gWqPGFN9Os3ggh3M-dGMPpPnLXQ5QdRRx7TSvaD0k9Yx4uxz7zEvIa4p5WHNsFgTuU7NJg3GWgMSqtNivWOS5Itn_5PSbZ1nACBU4y8jWdh9L1EnHcekdoqdnQ_dq8COxOxzxZTkPnnShv-MrkSUOCARPYUdLIiecHw1-S_obgqjTWBqyyxik4I-gvBktvUXE8TgNYZRNeFylOOaBlX4ixpYegni91SdgbvKXtzLhBDo0wEL9RBn-tYjYaOa6hmh-HViBHLuPOkUjB_PFuchFqyjMdKR1jSA1_L3JelkDrKjrOYpucFVhD1dalBRBzXaMCEEhltBwxquTOxM5wzBJhPMJP9VgjKvgQwS31q5BmY0BKZfFcrGaublJsUMqGxJvJxqJUHLDULpU_mHfehwMtcHhEIVFU9XEjUWUaOgN6_oHnvRuzKO8LF1iZFl1s_FuKGP-RQWLZU8D_9soO2PRocuAwr35r9UY4M2laVH09h3oX4H5j3Yha77Z2742vtEmakBX8gZHe5WEL4AbimSmzlULCaHueTqRMPtXmheKfkDPX4QuNumcnqiZX7zqPqogiQ9bwPZm6JvmbMc8BvM4E_lxxyFWr3epEHjz3rkUIZ-UyvL6DPvubmPSgAbUBiLCGNtlY3pRgy2-VINmN4wRpd8EvRCze98YhQOgRZoWHgvrNV7QFmUYibXqG-IHiykHKsGuJMisedhZ2DF-63Jj6QeHv7BdC_tN8ZLvaUHINAR8s-heJkKXzOnJObpzDCJcFO242HFFT9Z093Vdzr0JQZRg02TPzTGuI46Sdy7QAQ2eaJnEk1RbSGyC_rmCPvmqKX0i3uwMa0QRp80jcsnzQcJdFVRvJHfK8DpzmbWTnMgWyw&sai=AMfl-YS-_iazDUki4ieYFSwfb32TFIEjr4wXPQ203RRoB0rhLCrCBu2JekoTX0-H122O0rBiEB8iYeqri7xuXiSv9bdLP2wf4Kq88E7UMEruR9DCiP6FoD6zmJO4LQQznamo782G4XXfwUmQfKrunzEgdSgrtQebOsFS8QMTtFWMsfIFBZwu1e8q1hF3uMy9YvdqVZFInz1O8HFMumpeghZloLqfHrJw7X3q0rbZBZ5LbmCjASludtEcCM2lZM2mMae37vECIu57Xo1qJIC4lrG_AWqEQol7-GqPdQRialiKMwaxX7fNvHJbIienx245It6mtrfqaASoZ0fEoKzZaP0eC20IXf3YMBQRp2Whs9DqJG_hyy-VhJmtqZpibBQR081akSs6-9ivp9MIPQkxb0XX0XnuF1w83nJDrjeMrdIPG38h9AmQ2hLS8Cz4plgYDYIrGv9jFond5rFXDhQW4JE4ns0raTwvf4xaz6H_LKDyyXkidnerU_qBnAAerhnJ5dhQKbj-S27oi-FuenDByVEipTEASQD5n6SMzykYLE2FXYKQ9iSD2Cpq4ldrPhrrK2jjjfDQMdshb41Yjthc2EBr40LEYaxO0-vlHRKdJ9RCcli5VkmIlHdlfSKiEt0EmB0QxfkRANSR5D1L1HcSndt24-xDVJ9iKjK3Lh2gn79uQeWSMzCXZCJHhftlMlWQUOuSAebZe4SvGx7hXkjT7DKz60ZBJ4lUhJhxzVcvP1MS20lLScd5WV1CXEuGykvBAF5QbAE6Hz9jjfBIheIj0rt_qXTAkCvu4vuX3bWW_2s-JZjWF-Qi0Em-x8i_Sb6HmxeyhQH6QerFAsddw1a0gU1Trk_f&sig=Cg0ArKJSzD8McEazpiLT&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX9Am7M1OFmCNw--5z6AQw_JS5OtB5ZTkHrxNUXd1Njcgk6RZbqX696IcTUhfmqi3o6dRqfMPvaESxqFyd3V_D2dWIzDT7hLIswM7HchGl704bn8nxHtRJB1z4MxQflwOMa9adzmRd4zP5psaTAs1Z7i7EGhQoalgWJQzEqe87IMT9HyIcuGwDX0uzTJ8pw3JEn56mtzFeKuQeVu7vpsCdhRa-VpmjOgS-wE0hzOapkuTh9qbZIxe_eMrAbERTLEjGmIqnkP2Pt1JEIXKpIK8Phh9eUN6nhKtszpdV9EDSE6f8yn9nWuzoISLkmPYr5Y8gl-UdKxGwzCCYKyUW_0wN1A0QYR_1ABuIeEhQtDdPL_if3cWomy_0m_hwfOm_PSzzj18e4vQmY-sa0CHCbYFaELMBZNSr_Nlhj2nnSUJCwCs9EEP_vIQe15QfMYbfrrayiAgjk8kADhr9UyXCcHw9RINgRIMfepJ7dxFK-lk3n-h8BPEhotL09CL3h1Rvev2Hz-hhMtflvKXwYSWcLihdpA8blFfmMa7XKt-PZt8UHx8Cfz_AUelSMMs6MU9IFWr6iIwT8PIvqu3W8l5NdN2Kf6rJDsFRp2IsZBO5gH6LfgE9tv3GXwf3urGbDv5WTnbEsiPWsCcqWTk-JztY7c1io4YBWc2daSgB76WzP9mQZO_f7lFenYjBMxr4wYwpbwFcCo1YB0NnRUtKBPYo1WiwmVPJoRV6F3JHBtXK_yvosa6cTfGbIInyqA8-fh-8pLtS3k83ccI4ZzerKry4tUnvb-kjhvO3rGnAHVzPlf0ysTHiRkGgBIBWfhweTyEi06CWVb7meAuIGDwkaBowpwvLpqbYz2H-CDq6QfL3qrIjQ4fxG4r6T4J86F361JJTf54nhzWEQ1ztgrU9nmXU9C9PojxGEPNiX9kTH3dkuAT_1CJbhngNLcnIej8VrbtkpFFPIsNMrbDL_LXk0vZJVI2Q6WsTD1kjfBqjb-sU5rH8sWOGxxqijk6NxXM-z2BlzQkLpbXbA3aQguAPN_XxN1eWWwtT6u2AHzPCnQb2aKjG79q0zOtf6PZN72mL2_MMrMmZMosTfqoViHzJ8Kh3TmqtoqH1hV2nhUSp5AVtxiUQ1hbz_p48QZmp0Yqy5aWSCUqNjSW-eeZ97metAgpk6EooVmb2X9HWvxt30aIoQBQtmFDmRP-sxD3R8LJNYQTcCFBTK1F0AWIg3abo-zU8gEkoFeZ5zilW5MTINGAgEUnzzAyXH_L9Hv-S0-wyqZEmnQkEJuE9oZPO7UCzvXHzQF86_loOkqAbk3qkCmKxvrXZlXQpSp8RlArJFSTlCqSVL32-i8nIlVSYCp8S7hWHc9CmOP2HyDtfqM0qfaaz39Ne85hEd28FqkR_1q_BwnMUX1bH-vvLu9H4pfP7WhCcfF5osmJp9WouVutO37lOdwXpSqLXRbXADrav4L6Bg68FKek-E5Z1B13vZ0pHJT8EucFmUKxg8Kr_9PQ3oTwVNw-ZyDZOM7sGMGzUjVx9xzLkWarv1F-DK4dGgvuvps0NnY5kCzsybsutlUpEaO41k4Y7fZEKTfpEoFnB64fHznP7VzxsyMOjbKLxRjW4K9hRorR0dpRDjK7XSMQD_2ECbhyS7O_OLGtovLV2DDSfIC2iNk44Sfl5RFJVH8Mexh9ILVW4c4JBgYeRWIROQXFeEm2plNfUDJ4lJBKW-83IYWkLFPj282Zpm8YDJtsAgqzgr1RdAoMkWz8pVjdjGyWVSkU45Awi_0yxJN2zEwJj10_eFdzf4ppjnZna22Y-PJLLJUCirq_xREUmAK0s3J3nGOukGu0qWRgOZumvs3DO6uOBAlmQWhQpb6hNYEZjEdAu-3PFPf5uGhpZj4QZBu2KaWRJTLgxMzDoqEiZmotlCJ9wD3KpimxAAcueA_vK8tuhj2F9yXkqfnRCK_Y7t_LcZZsoSN1drgGpF0CBpUtydBchD4ffe33DZNjQjMLRqdkgIG_bHw0-H9Kns6FvXl_vPoIEbZCIz-I6R4b97hb8ouI7A86t4Z-uFtMBrTBYWPjTiqlhdLtX0zwNWri1tKN5Ld7iGayNC5xLpvzu6rnGy04zPto2FnB4cuLGQ3bCzjMhU0c8HokvS_IoLpq5ylTrZ1zF8F8jlwUXLnKDuWcGOgNizxvBl0_gIBH_taZTZiwObw-WdibwwcwVYfTt_7Sn6NyGVAMvBhf7qoSy-k4q5ZTBdBxfyULf8FT53PPMNlYZ0uZ7zLgydnborG10B_e-HcVPUUfSL0fnUYbHCoowzDAaDwdDQ7DsmgMEl0IdABheE-6Kt5TT-pSvRSQ8e5btSwIQ2IxAts53SEnL4Phv0vlkrKQNvlTtQTwrTZfKto6EYlRSRSCurFAH6Nw0Bf_ngDdPafXThUq8pYgdUf9doN3ehXYsD4Z1R5UTE-buM_Vsy2w)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSzOBJU3oaclo3JRsllbrnDyIF5cLmmwB2xmvOc6yQ8HAIWeQKWJS2irnFxXZE3JFYx-9P8_YBIQt0s0JC__tH88gWpuQ)
+
+**fsck.cpm** is used to check and repair a CP/M file system. After reading the directory, it makes two passes. The first pass checks extent fields for range and format violations (bad status, extent number, last record byte count, file name, extension, block number, record count, size of .COM files, time stamp format, invalid password characters, invalid time stamp mode). The second pass checks extent connectivity (multiple allocated blocks and duplicate directory entries).
+
+**fsck.cpm** can not yet repair all errors.
+
+## OPTIONS .
+
+**-f** *format*
+
+: Use the given CP/M disk *format* instead of the default format.
+
+**-n**
+
+Open the file system read-only and do not repair any errors.
+
+## RETURN VALUE .
+
+Upon successful completion, exit code 0 is returned.
+
+## ERRORS .
+
+Any errors are indicated by exit code 1.
+
+## FILES .
+
+/usr/share/cpmtools/diskdefs
+
+CP/M disk format definitions
+
+## DIAGNOSTICS .
+
+*image* : *used* / *total* files ( *n* . *n* % non-contiguos), *used* / *total* blocks
+
+: No inconsistencies could be found. The number of used files actually is the number of used extents. Since a file may use more than one extent, this may be greather than the actual number of files, but a correct measure would not reflect how many files could still be created at most. A file is considered fragmented, if sequential data blocks pointed to by the same extent do not have sequential block numbers. The number of used blocks includes the blocks used for system tracks and the directory.
+
+## AUTHORS .
+
+This program is copyright 1997-2009 Michael Haardt <[michael@moria.de](mailto:michael@moria.de)>. The Windows port is copyright 2000, 2001 John Elliott <[jce@seasip.demon.co.uk](mailto:jce@seasip.demon.co.uk)>.
+
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program. If not, write to the Free Software Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+
+## SEE ALSO .
+
+**[fsck](https://linux.die.net/man/8/fsck)** (8), **[mkfs.cpm](https://linux.die.net/man/1/mkfs.cpm)** (1), **[cpm](https://linux.die.net/man/5/cpm)** (5)
+
+## Referenced By
+
+**[fsed.cpm](https://linux.die.net/man/1/fsed.cpm)** (1) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVl5wzYmm9kCSFiGEvNUlyvNnB0FaGGFOtNRdqdO0pgoIR5R2b2fZSBDV6FJhzRcf0v_KBaT6qUVMpXL42sJ4_9yFEDZ_U8IdOUgDCgASD-J_UymJHGrdeJuCzeXdpgvL8fbbhJEDOezcoxsCCCUrL1HCAx3ARsc3BhooEx2qjGV9mreUojNmTj2jS5DGPNi8zXTs5nDn6n9gmBhwYziW10Sk8jD8jVyZJ23_Jrkv64dtGWHvIeuIQ33ymPwUCTEbsdV60pSAFAWOXWPAhCrhVGBbnvjX2h7Gvwu1s4Swao3nSKYVJdBQTOHHiMnDEyFMyJgIUhO6mivVU_Drf_fWTBD5ua4EfHUpzlLT7cc9bB_tjC0MMirKF0Bnb4FO2wy18fdcfyOTB2tMhY-4PRwPkmG2UM03ChXIZ57fdhJ_AsL33vjYkFUuPB1DX55FDmsFhF6friGcWvhAxiwJqdpibX2-w5ADY-9qH2MBnC9mXhtpyrrjhy4mEpTD0_NSUEkcIS4G0JiBuDDqf-zoVSsO7z_ojaqF_RMOI0Y8i3zrAs2POnGRQweQjTaeUTj97eaOVQ_DEn6qwhn5kMxjnYqaAAkGinpWTNEanEx4eEFYQSxh9c_fmqvcY6nKqV747ldG2d5DzPcKqReWj2Yel4oIbEJ7wyzI-rhrU9TqcMUkMuIacgZO7MsCoeYO4l96lOGcCfVovcbfywD1AGCnbu2leAmfVA8s5bp-kpS3BDlfFHMDiX7gBcD5kvJeujzOTqsy5mvr3aeYQAxpo6UZU42qVN14izmGfc15PbCW56KJdJPx_B-eC73ZhxCA5Tbla-cLe67fBCwisI0itVYMGy9gTrjjT4ZApBDUKpzQISImqB6hcsA9Olq-5h2m1X3rpZ-IwULSfcU88OF2etIYWPcpgCUYeoeXo7cidG7lPuRfIOL3Z1LeWkdeOWMlaJ5IQCROotlHiD6ZT0wVSB9iShAuyPzU5SgRCIkM2WGzTIcw69Zh8DNXXmkSc6Ucsru5323Q1H_EJx0NsH1B_JZbCzS7S-AaR12Q4z6XSFpoMZ0uPwkIKM9nma5ERaigSdAuipGZd9FZ0EWbJOnfSpLqE7zusW8ixscyP7YnFu-svoGXPbN_pHVOHvQQ0V-wopaIlons_ZgmmRMSIJzLQv1AhlgGsf6F6RQtpqMdNGu3ecz7dPqTboMefMf7y7p99lfakQvDEBAilvwQTuS0qP0KQZ3qZtEDVKb1ZHilp0HOTZP53QfzAN58zKoRIg_aph18K_foKKHbLW-Kd8cn1sIbNMlZtuRLXo3bvJF_NmGVBaFcG7_5SitW9qNwNkHakDbVZM-d2TW0QQswQnhF88tFW933sRwY-JeVvOYFWzrrLLfV9_-lSBv2LMUhuA_tJEP-SpGjr8d54vB8d4jSedD4CDkn5BBryVuo284A8ejBmj7luWE-xBtLCNeEcGh7GP3sshg2cGJyMdDCaH08bwDp4uUpyXv2JuDYOX1IyAgA5JovWpLVzopmkP5chdvD72ahX-SYavdLz2IGjx68p3vJBEHWxlJpy7ow0hHaJh1y8JzLE8AxDOodfpFY5E2MK7PU_3nC9bHtWu8VBues9FTDMrb8eYwdy477CQeHTZ-Xhnf0zOmVCIraiWdTUxeFs16AZCD8cg_0j6i3F-0FsrtRnO-L-C1VnBSPQWhI2d2y7g2wpEksT322bQ4eCPs8dOhY6vOtZdaeUBbRvXxWdsOyCoX8DZHD2LnYgda0cUhmk4nTwHns_X2pmtwcsXvIweGYU6CmUyCnBT_vNWiS8PAvmxtOMPMlumPlLZXARrj0E1th_LIIy4ElUi44qBD6iFO1T2qu3YdBjonNa9FM85MP2PCAoy8KFqGRdshRkZW9vPqm-Oj5ONZcS1QhtBpEG9wHoc0kt615Q3j6zMTKR_2jzJDQxdYJFh3ZUf18PhAYsMlUqaxxabyxBBRASIaruZPT665tJLEpIQIJP6AijPvs-lNckFUtvXnPCQVN_mmfrPwha8NQnLWSyDdtgLgVHBRlCIspi8CAZZoyISFIJuslLFleFbaF2jLY3Owq-GD8W_NhMneSmp4Z5fzryYWmaV3-1zOEXmjYVCIwJStFMXhGIavsUQCdoLZiLYEZ-DEAzcOBmRjZwbXiRe1gwnOXo7ulvoPAkP4ouj-lzWO3eYpxFn83OQ_AdUAjqX3lfwqEF9lCFcuPaG98pBplwX1bocCSOBMpJ06f6-wVcPV2jeIBQXNkjRVX5xsVb5BQ5xR_xW7GE9AvY_cJM6NFj1xscITb5MqcDoClR5gKr2cD3zpYbNXb6vo5nE3Xo03M3z4dr9PXF_R87E_iPF2nNQ_o0mYB1wJXxGA0gbooo6Nl5h9bEAgMkNkBHxZECS8pUazsQ_HHBZJxJVRCEqP6ZNEyDTmSuS8sKdJt0xYP1aC1RUO--nYAzsl4aKMIz0bv-GNz9IIm0Tk6AS5bRpDX1chwISXhYUYlEMfI3wHdGLhX3Aylk-pM0brbq5xfjCRNN09Gu-KGMItUSTl6IKtBJgyS9LZFwJXac-9w2q1ynyBD1Vi0zEFgKMtxfj-FI4JIuvq47fyx4&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ4N3yh6nmsaBctYWPER1RpJz3tebzX0s9944UjjCkirTT4YJz2pb4ZY3bJPb2-QWj23cOZG8zJRFCyxBXd69RDRnZiJw)

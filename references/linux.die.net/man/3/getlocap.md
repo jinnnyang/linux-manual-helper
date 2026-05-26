@@ -1,0 +1,61 @@
+---
+title: "getlocap(3): logical capacitor - Linux man page"
+source: "https://linux.die.net/man/3/getlocap"
+---
+
+# getlocap(3) - Linux man page
+
+## Name
+
+getlocap - retrieve a logical capacitor
+
+## Synopsys
+
+```
+#include "mlo.h"
+
+locap_list ∗getlocap(ptfig,name)
+lofig_list ∗ptfig ;
+const char ∗name ;
+```
+
+## Parameters
+
+*ptfig*
+
+Pointer to the figure in which the capacitor should be seeked
+
+*name*
+
+Instance name of the capacitor
+
+## Description
+
+**getlocap** looks in the list of capacitors of the logical model pointed to by *ptfig* for a capacitor identified by its instance *name* .
+
+## Return Value
+
+**getlocap** returns a pointer to the given capacitor.
+
+## Errors
+
+**"∗∗∗ mbk error ∗∗∗ getlocap impossible : capacitor** *name* **doesn't exist in figure** *ptfig -> NAME* **"**
+
+: No capacitor matches the name.
+
+## Example
+
+```
+#include "mlo.h"
+
+locap_list ∗exist(char ∗figname,char ∗capname)
+{
+  return getlocap(getlofig(figname,'A'),capname) ;
+}
+```
+
+## See Also
+
+**mbk** (1), **[lofig](https://linux.die.net/man/3/lofig)** (3), **[locap](https://linux.die.net/man/3/locap)** (3), **[addlocap](https://linux.die.net/man/3/addlocap)** (3), **[setlocap](https://linux.die.net/man/3/setlocap)** (3), **[dellocap](https://linux.die.net/man/3/dellocap)** (3).
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[This 12-Minute “Trick” Relieves Shoulder Pain For Good](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=12cc5b6853a206ebd8a122474a2aac38&acid=35131&data=M-25kMVNguPtXM97hf7RfCKyJc2ZiG5O-B8kxxGTIyV7KtrkSgMvs4SfvJQLVjpf04xHsTiQIjA52ZR1IIWl0816Z2UxM937Bef-TlN6GQtY9D1EwIjekFIQbsv6CdNtda4qXdXcHmytrhcYt4h6di4ci2YnNG_To9vuoKqkMYCOFtAW6_8NcUmCEtr2FdYt2no209xJlZwHMRIjN62vEOg5A4EVDC8MO5EEj-lscYNoDWH4joGUZwJgsvc1FiwJymJcJ4NoFmbYiSp4M8hAyDDld1NDtEmU7VH2zho7HuE7IiFE9laKohPG_LA64IVIva4CT7iI17SrTlCbe7xiPJu0xs1PCoUGYHXDBXyztxdUZlm0EomwtR7XpFANPQEYHthCX7Oou7UZYX-gTmJntJIJwJ_iT6k6978kMqJ9XpxYKzpKgdY0KP7ovgnHMf8Y0LilXLLfNtG4B9d3xZu7EcU-nEr6zXZojPrs_prfoxH5-2w4_2G5VCboZv-FZ4yp-RdQs9TM9jTR9KPuAzvQ0Q9-7aGHZFNkb4vXSD0T7G75_nCuRPTRJJBLWfG1uOIHuPhdKypod3n-GpaJHkIJm_lobda8kFAs41UqS4fUxV9wi5XI2pjwNwVZRALZLc0Bn73TBEwT4QNwGzifxQtkUPRXA-Nwa3bicKPARo7rIQXic3JItwCXTFKE9ieC_lv3nLUeMXj3uQaepa3U3UsjFO2Se-bzhMH2zNbplJB9AuQeoJDaG6iGPDyOJf5KNgho5oWBNqMqY2NftaeyRNO485Cvfl5gKoEXbuKJY6r9GzF-lD4RHLL0wKxpR6Fvzc2tB9i9XspcS7i8yKv2ksiY0QsIQLxf2-yb-SCfPe9tt4a2qLpqT_qI7c_nUQbHOBbO0hcmfhmhQRpwGQnW52wHc3JbTwAGIabJOnAv5DKd4C5yXuaIjs26g7hq7TSxrGYKbTkZ6gWvHN2Kwnu3jcpMJVpRT3MZa6X54amsbBmWbDpPhwaRwMdmXqH_Exn8QWmf6KxyPqnp-m_DaKqP0FoA8E6LUBFX0lGbJ2mtnM7Vfh6w3K3ne5cuW7cHLylTv9ZlzoU4ZY-S7k0ZmQqsmsI671bPFEQ04BlmlOYjzAPcuGWnWyStfQ7MGoPn-JKiKDgNPdM6mcbnWySZOGm4RQlPUOnIVlBmxNvKYsddVQeEKLEPG4HwxvwhymHYiNy9DsVVWofCkBkAy1ItbXktwqV-M_4vF4V3dIdvthEDbwqAJU4h3KLsaVPQqixDipECQeRA2519cRB3SWRARaUFbxMS2guyloVdSfFmJ4EEZgw71Ve7kZGWzwCmQgvIJ1MznGwqQ61oy0Ep4u62wk3WHUXjhSyNGAbBRicAsUDJJ268HRtWOxOMAjUsKDuCxFueBsJQFjB3F0cobY47reS4tdm5QBYX6uZit8LxX2KAg4QN2BZczPBnu5jcqK0rKBkxgo7nuI2ZGjTJ5sXAZawABhOdL4H0t5I4KlwRukeSW9SxWuL1JtK07mowLKhhOPs3VkHBH-Lb3jSCTaSxa3eKdEjhAx78upOsPSS6PfM2nDDzhV1dyBrlOgwajznhTh8Ehgudh5v7UQxvMbCxqvZ1XoaEH_xHUOJ73z7q3SvK8aj6n3UZrkW5oTBy17-C__z9ftkK_2iAgYbIrUUD1FCECzUp7ZewSysAd7iu54rj5k33-Ig085G-MztMPSDHtfRPC7kWRVS8uPA-ItUcuFlT_xlZompCcMq6Omb_JJLuFeQELgBBmLgWf9U8l6_DYq5glJWAjz4MM149pOE4DhKIEtOVepImOC18Nr3Tw2DQkrmKpAOqs-Qsy1lNS0r_5iRf0RQvZUCcclWuG3RGDcKg50MrCYcPa8j0OOJTmCAwHqbt0USijn3Qi0Asrmvg34vuZuiyXVlfVlTCAWnb8phlNbgsoT7jgoGbGWLFwSoWJucSfKwWDwGcvPI-6PUKx-kqEngfuSvX-vbVX6QjMsZJN6ndw41xBEShP-CyH51ybgjOeycqRsjNTTxrnqRVy-pOrjqDuLI-pcSGBP_5bUEp3PdY1t_hVrpbtURewp1ZxPwkA_pi6iLLKnWyn-WMZ0C2HM7nZDwI658SbMqq9eevt87cXIiTXoCKYcrzReugiDynLi-AUOBuV3saevd8fcK1aPWWhhOjUe3BHnaTYADYBtXIIMgbn1tkgUzT0NTTEUR-S3TJvoceTqjXP3Jq9l8RoVL7s1mVxJO7LgXIHZZJYkEmCg&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.025866&tid=102&gprice=NneYogyyX2s0FE1SSuRyXmo-rDr72PWHgUykAtlwchM&campaignid=4849826&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DC5mSmhHwCapPyD-WNkPIPz5mfCKW2hIR7zPzKtaATwI23ARABIIeJ9QFgyQbIAQmoAwHIAwKqBIQCT9Cum9N3tMrY1P9v3asGk8b-WQLIMpCsP75mHulT4d9eVydOgw211IhlWFAdgfM6i6jzVd7okti5XHW5IenWCJB5xg7OcGtToRgNYSlWC-CVkstaw9xhNrpGJ5C2j9PqseIEKCd_vAVo4wz0ek38A5T1_PvUCJ6I1D3PtC8uX8kMHLxAQ9aHVuAWtMxxWlSxVois3zd_ioqu0BcUCc67pdWJ2QtYMmm8aphSaFd2dZK6cp0WbRyFkuugvSR6v7gs1ht1mpGkk7RoKuanHcPZZghaImGZwnA7S815wK-WuGuF8lWO7Eoko8pkZj3puPpzOnEHvI38AYxOABftInDRP-7FgSyABtTqmpKQze2Z3QGgBiGoB5PYsQKoB5TYsQKoB5XYsQKoB6a-G6gHltgbqAeqm7ECqAf_nrECqAffn7ECqAetvrECqAe_07EC2AcA0gguCIBhEAEyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDkBBIvf3BOli1pOSDx7KUA_oLAggBgAwBqg0CVVPqDRMIr8vkg8eylAMV5QZECB3PzAcBiA4J0BUBgBcBshcQGAwqCjkyNDY0NDU2NDRQAaoYFwnNzMzMBIjTQBIKOTI0NjQ0NTY0NBgB%26num%3D1%26sig%3DAOD64_3i6qyOtw9Jh6apPysbmnFQ01NUqw%26client%3Dca-pub-5823754184406795%26adurl%3D "This 12-Minute “Trick” Relieves Shoulder Pain For Good")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=12cc5b6853a206ebd8a122474a2aac38&acid=35131&data=ZuxCpp5p5gmJAYvIUbEMHOqBzihkIig-IxdF9hCtOdUTdDd8judTQxQ2YdtaGRkD7zWTGjyuxTxlX2_GCXZWY0Hl8jnhDJzD1Klti7ovdDRjN2aCuccPc6w1xjiEqwjjm3P8HXTNjNpMSmRzCjiQdwRD1yeKBckpdSSNvFOiYO4X3dpTQ_AjzCgbX1_pnGkLwB411zN9VlVHx_FVLNOusVws1supy9LAYVOxsBzDoS04A6zMMy9V4jfXSgO1XlYlO8vgtcHIAy0Poqb1vItVPtSCRciJ5wbyiLyTlJOv697qrrm_qTQlv4GsE1IxREpslULuloERpHQ2vtLj64qgohtTcCE31KcaizxC_5zkjXpATbmH4gzqBUEHm_X40-k3Uyd43rA4qG15WV2JTmxDvJk439jQUNMWE86vz495JPdWzkwZd1nbQHgDQltMXgjN1E4kJYcNCmDUWQaztfE8QMeRSE_aA8pOoL04FCuYqfFvm_-NcigYMqRArqwy6y_qaUNUdrc3pGgREzGIPbsVqNpPJ8A8RSEgfxuCsjTzdjh3aw86D4KxVnY3E4jZjJCwYYjYSwDfZa8PlB5r3moDWybjKobNeUHVY-okc7XzI4k4rO1aILKKhdtY4IN2EUlPT8-yoUv9I3AGH53S6nG9ReHbJmxkr-L9LzxY3ZUoV2FY2ppStXtjfUSI1D2TG5PjxDoAOY3odrODCXobbvAjuXH-RO892e4Gjr2VAokIV6stgQdPSuBK3Ny-vsq78fGD4OCj1E6cRfGfY_bXIqY2vslAD1jNQLLba9TsbQ5YYVdkadTwzq-UVHBj-OIg3Eyv8Msfizb9qlYhk7EC2GRtYAdoCEpYuyu-9V7o4MR-xRPSoAopXuFB8g1SmqI_HpIQ98JYnAfRGykf2BZwORtI5lOuYyZfso17jvIG-MHZ7j955rTnH-kDIkWkCC_LZcXP9hdebeLrSnyD0DP0Y6v5xpXEgO0We_dBA6fhzdlBL2NXzFwABsiBP2XwyvKCwRP4-AzaNBiR2YMmniHS0QNOVmnMWb_fZm5H86PerW9jnfhf2St5dcdUAJxroGqFV89H__NGtQH4livgKKkfXy36xmOaU9338SawvRM7I1m-KNbgXvLtK1FFipCzer4joXe_eNRFVN7STwJpZOvwDJv-oGkCICHHvptlquVM_qE-itUhxHXpsrKRpDmNcGjRYxq9OU9ScHJMIwUuu-m58-WBNVKdPwQdBOoKtJDMqNgY8CgaeSSKp43iq7S0dV3pMulqU6BvArR92CxVArY4MldmDIYVqFJaHHeMF27oyJIs7r_4WURz7BSIQdjGjoPJYo8F9kBTy_hlBtl0kPX5oAsqB3B3IrSRFO4LJrfZpQ9vG2ALJ-24hrZHXLDn0wUovcp1J7aDRlXYCF70D5m6I0sBwhgImtnfk2ZYfqOr0tcBK_vc4gCURDqQBRO7f1VF7E4_YdmchGJDgDvVXx-d8QTtWkNIQ_W_974Kmis0NYtnlrSqbB40FmQZjA7-puM2YCuEU5bnWgmjul3cPqlAxKnYXdVJkfZ-eiRsAkIFnY-1OLF-hMOSrbg_BeKRmwIBJc18n6fb8RgD_Co2jXE33mHm9zdGErLn1bnofTqPYIs0PkGQKFaDYuYUbTkerAJ_q-nzy2I6EPGUB4IpGftcdRpPryHtCs3Lj8OoRs633_kFiodgzESa2brmUtLQUPIJyLYVcTNEdivBf1K-FfNG5eG_Kg&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.025866&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQDEiEwTOCgiZlIqWN6JDIoNDZefYrkMmyF3HHM5hIRrz8VYUuUgL4pBTO4p-sTShCK1YWzkTM_njkEZ1efeMVsIvjHMA)

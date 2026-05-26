@@ -1,0 +1,62 @@
+---
+title: "edg-gridftp-ls(1): file/contents of directory - Linux man page"
+source: "https://linux.die.net/man/1/edg-gridftp-ls"
+---
+
+# edg-gridftp-ls(1) - Linux man page
+
+## Name
+
+edg-gridftp-ls - List a file or contents of directory.
+
+## Synopsis
+
+edg-gridftp-ls [ **--proxy** = *proxy* ] [ **--timeout** = *timeout* ] [ **--verbose** ] [ **--noauth** ] *URL*
+
+edg-gridftp-ls **--usage**
+
+edg-gridftp-ls **--help**
+
+## Description
+
+**edg-gridftp-ls** will list (to the standard output) a file or the contents of a directory for the given URL . It will return a zero status on success. In all other cases, it will return a non-zero value and print an error message to the standard error.
+
+## Options
+
+**--proxy** = *proxy*
+
+: Set the proxy to use for the GridFTP operation. If this is unset, then the underlying GridFTP library will try to find the proxy in the usual locations. This is useful if the proxy is in a non-standard location, or the caller is a daemon which must act on the behalf of a user.
+
+**--timeout** = *timeout*
+: Set the time (in seconds) within which the listing must complete. If no timeout is specified a default 120 second timeout will be used. A negative or zero timeout will report a timeout error before attempting to contact the FTP server.
+
+**--verbose**
+: If this flag is set, then the listing will include more information about the status of the file in addition to the filename.
+
+**--noauth**
+: If this flag is set, then the authentication of the data channel will be turned off. It is on by default.
+
+**--usage**
+: Short description of the usage of this command is given.
+
+**--help**
+: A description of the usage of this command and information on all of the options is given.
+
+*URL*
+
+URLs of the following formats are accepted:
+ftp://ftp.server.org//absolute/file/name gsiftp://gridftp.server.org/~/home/relative/name.txt gridftp://gridftp.server.org/home/relative/name.txt
+
+Note: for the URLs without a tilde, the server configuration determines whether the filename is absolute or relative. On servers which do not restrict users to their home areas, the tilde notation will not work.
+
+## Author
+
+Charles Loomis ([charles.loomis@cern.ch](mailto:charles.loomis@cern.ch)). Later modifications by CERN IT-DM/SMD .
+
+## License
+
+Copyright © 2002 by Charles A. Loomis, Jr. and Le Centre National de la Recherche Scientifique ( CNRS ). All rights reserved.
+
+The software was distributed with and is covered by the European DataGrid License. A copy of this license can be found in the included LICENSE file. This license can also be obtained from [http://www.eu-datagrid.org/license](http://www.eu-datagrid.org/license).
+
+The underlying GridFTP library is part of the Globus Toolkit ( TM ) and is covered by the Globus Toolkit Public License. See [http://www.globus.org](http://www.globus.org/) for more information.

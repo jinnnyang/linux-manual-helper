@@ -1,0 +1,53 @@
+---
+title: "sdl_init(3): Initializes SDL - Linux man page"
+source: "https://linux.die.net/man/3/sdl_init"
+---
+
+# sdl_init(3) - Linux man page
+
+## Name
+
+SDL_Init - Initializes SDL
+
+## Synopsis
+
+**#include "SDL.h"**
+
+**int SDL_Init** ( **Uint32 flags** );
+
+## Description
+
+Initializes SDL. This should be called before all other SDL functions. The **flags** parameter specifies what **part** (s) of SDL to initialize.
+
+**SDL_INIT_TIMER**
+: Initializes the *timer* subsystem.
+
+**SDL_INIT_AUDIO**
+: Initializes the *audio* subsystem.
+
+**SDL_INIT_VIDEO**
+: Initializes the *video* subsystem.
+
+**SDL_INIT_CDROM**
+: Initializes the *cdrom* subsystem.
+
+**SDL_INIT_JOYSTICK**
+: Initializes the *joystick* subsystem.
+
+**SDL_INIT_EVERYTHING**
+: Initialize all of the above.
+
+**SDL_INIT_NOPARACHUTE**
+: Prevents SDL from catching fatal signals.
+
+**SDL_INIT_EVENTTHREAD**
+
+## Return Value
+
+Returns **-1** on an error or **0** on success.
+
+## See Also
+
+***SDL_Quit*** , ***SDL_InitSubSystem***
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">[![](https://tpc.googlesyndication.com/daca_images/simgad/13453215158435146535)](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C2no9OQcEatfmHe2G_tMP66KDwQqflu6GhwGq6O3S7xSkkLG1_g4QASCHifUBYInrxYT0E6AB7LPywAHIAQKoAwHIA8kEqgTYAU_QqX_kAgffbMkfdIJLLi3giim8JFUJ5eVxq48PogQTucZwFB9KEJuxnpvxIG35_9Mx53z1_W4zVDbQqOliWekC9gEprsRZW8q8Rf_0VGVme4y2duObJMnWiSBiaNLKqG8wguqCKGndfJ4m3fyVeOv2Uq9ou69b5CadaPrMgO3Vt5tW28z-LHttC45QK9t4QfAphQ9SEBF2PSrus4C4uCjQ4Gup1r6AKSTbvId6GvYYuGkAiANI8F88qTKx16AZhxfNt3GQOTJ_gTDr_kdkQP8Bb5Bpet31u8AEwreU-8cFiAXYref_VqAGAoAH_MuNvwKoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WMTz77m_tZQDsQlWqbjMGQa7mIAKAZgLAcgLAaIMA5ABAaoNAkpQyA0B6g0TCN_s87m_tZQDFW2DfwQda9EgqPANAogOCdgTDdAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjkyNDY0NDU2NDRQBroXAjgBqhgXCQAAAAAQM_BAEgo5MjQ2NDQ1NjQ0GAGyGAkSAqpTGAIiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl-fzub-1lAMVbYN_BB1r0SCoEAEYASAAEgKHhfD_BwE&num=1&cid=CAQS-wEABaugfftOU3sRw_GKdQsjD4I-JzdxpBoxOIYHZFR7SDlzMvksk4NB0p_hMGsGzCjAfzrKj9V5T_STy1v_YK1n7APIrBp_LdOV_kfZTsBz3Nc2uqR8wHudp31kfLB6K-UrEdcxHkUWQYV4TM1ak4yQSROBh8otYkl8GxWmvyCbrbg_c_VnSFkkyeoyjJVTOMcrgjqiylVnsOTdTXuQykoeeqF8WvuW5D8BQkxjLl8xuD5Jjim6t4UNyBWMX5eRZl5LCLq7XMX9C9PHUGwOUwcbkto7kk8-RPVNSx0wi-wUu94tuXwOYMVIlXlEGFH6VJ1NVH2CUAUTB6UErxgB&sig=AOD64_2iwKm7P4m5Jb-YgMHeGMzhXZ8naQ&client=ca-pub-5823754184406795&rf=2&nb=2&adurl=https://madmuscles.com/funnel/taichi-v163-unsx/step-one%3Futm_source%3Dgoogle_display%26utm_medium%3D191115893698%26utm_campaign%3D23353480920%26utm_content%3D799220720635%26utm_term%3D%26camp_name%3D%26asn%3D%26utm_target%3Dv()_tm1(martarts)_tm2(taichi)%26utm_adname%3DTaiChiQ5CLV2_v10_cYM_dYM_pic_MM_tm1(martarts)_tm2(taichi)_len_p(google)_aS_gM_970x250_29-12-25%26gad_source%3D5%26gad_campaignid%3D23353480920%26gclid%3DEAIaIQobChMIl-fzub-1lAMVbYN_BB1r0SCoEAEYASAAEgKHhfD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVmdGmpQy_EBHEaNC_ACwtP7Hgo47WYJ03I2J1kQbPKBUy4poM1P1IC5rU7K6NuAjkuEWttjOu9T_fCEBPjfBwNoM16_yHKmbLzRg7UA6nGHGpZyjmZriH5gL3upbyZxX4oFVTHJaOqVdSJ1ag7Ot785H3sUhvRJVeb07WTOrgMrJ321hwrxNljz6IYAC3kq0bIYRuvf812ST6DWMrhq1Q-XLPqTQ-xTDQ5zPEO7xgSJjVRAE5oEkpHBtG9zkhkbfE_bFPqNgeqlb9ld-alfkDF34keUt12h-_SwXlOn9AzPizuuiVicSOdkJt9lLicob9cZx92llP6mKrXujXik2ieYFnn-_86U5RRNzrHB1vnhjwCuVprKq9VPn1VIXHaroHJmDI6qljY-i9h_PD6pJ7mxNWSG2JgKrUYsk4ZhDFvTMd5otWkrHXGds45Z6rvGf2Qpz-DAx36yc0o-yjxzEeIP-uAa9ErSQAGVyBPUbQAeRyMsbQCLLD5o2hsrXfPu_cGgHSJZz5hKcGX2S2WCodrl0p5U7urgEEi_VQn1s6mJcwA373ySXOOvcgz7MeVHWPbrF_6GU2of8MjZn3uBrV66xF3wJTn-ZP15ZStzudwAWNPPuIZcvBQ_njWqrbTTYxj8omogRJWA_Rty-g5g1SOW6qUKgY-YfnchijSMPimDfHIaAO1gd2bZzsLqW6Die_9OYkaQc4HKQUbcEQZ27Wzi0n0T1epHz3YKeHswqytBPLv0k6PAaRW2c6tIOEZoulkzzE9MxSm9cthONdPR1pFc7O9gYa9Dm0DjlWAG-LqMINyVH649Ty0Ez_bi5f6rqcPLCQ6FV44KlwW_8GtV_EWrJFI3r8xjKz2kcc275_3M594_2R20y5iYrn2bs3JoyVW810p751s4u6rR-VoT5Nr3DO30gnXA9Z0sQGeF-bJ4rWwO2IicP2rnVjmf_0AuId3gGKLQ82d1sG37zrrIF6ep-T5coh3Zo7D292-77W2AIA973Nfe3oiXsuZb1AfYohir2sxsyrc_56KOLmG3lCRKAJzrFaz2ekpkHfvbpaZHXf7hu8B_Z0YRuFJ7wR3AXO17UDlJthvhbN6UXd2TeLj1b1ASrXIEFD22Q21cFQLcUbs1xu08qRXH0aFd8PQQyNRtelfPm7dCv9MKJXfEEQPWJormVC3_-exfPb5ynLJdKRL4WHBe0kah8aG4uXi6K17wBAoAN0yvSqIOwwfgavWnUa9XsPaqberBMW8T8CmI4yJ5FoNqHOwDQBqbYtVOm5BvqEJlNb_KzY9rP563xx_uCfpBb6dHntXGMcvvWNjLGGvPH5H0mRCHagO3AaZ7rncd5JmAPQL1vYNBBT-oTRc9k0_FT_hZRvqEa4XiYwJWA7dfDfxCJRoqgi2YfW7nADp5CKScsGOocHIusrPfXPZjBI_gPYQ7SOHuMKR9MTY_Gm4lpTUFNbcC4wrAHeJQskuIbxEFWGmz17fPQQ06zK3xp95vG0KvXdFVEnaVt5mKfMyBLT8j59DbJz4gcUefao7t3u9wk-e7gx7DeS9cMohLil1rUZDKMtbbaps8TeNFNUiFiVJSIS_DDbtZIz-xHS0Bk85cIjp6asFV2hbvx9btoOvMUGZLPlj6j0uDQCAm-mk9FqHH7T7Pq9PQ3eEm_mFmSx18eNyAmh86NAtWXiBElq2tBqQ4YNSSHTihd_1ZwfPzwyBfvw_zcLRbdjOquooGzwuNpSHuR5Nlyx8YhivsnyMWPvvbamUNjAsVE4Rr-NYAO5xpJHCm6TdOsUYFvU3Ew5k4onzFaOjwFljVkfLG9dE3ajXlc0nIDutydEyiwrt-3RzJP-XalA607Sl4JJrvEm5myM_Y630K7lADx4GfKvBC4wxqpy5paBZMeYdwVYUbJuuteUAHVktZKBt9FQmGGZNHYMBA8NOQLC51_KZKPriD51VSYl41NvT9wr-tm9tn3o3O9ibh9KDcBJvIvakk6RZCoJ3GCUk1W38SRZUi7Yg27FQfTH1yu_PCCQ2Xx5kaPh6UhuLYWYuKbd4UoOQ3JI8yvV13ZdXm3qouaFQ4msSwL4kU11sKHo9oaFqBI4cUGyiyH0Pxi8QT10-A66Z0Nfi4-EXAw5ZSgrtYJazWiuZ7fRFF_4im8w_f3uhULrQ56p-m3GFjtEddJVm0d0hY6CxSaeAws9NmTD0B5ZjRGtZjnpkJGmB83Qzue9PY_PhqlWHoSuw1pl5iF1uhTkq5hLaMZ4yfMxuLx5unJlSQSn4gwJq96RpO3IAd8ZOChMv_a-cSYEyLzRXdxrlopCS2J5lipucGmICw9s2og8hNhjde7WDLJrYuy-ZmTLdVo4xjFibXFpLxLk-BJWSIAholgzpy0CRwTlaJHTcpm3bLoJ4nqKB-m6MBlkD2EIpAcDoOwm_Su-YCpqCAck5nKlX-DLg1L7LPWiJHt5P_XtSUHuFayoWu58Z7NkzCr0BaDTLMvUDYyuAHKkxXNZlkOEpSQXrDsB5EN3b12Uozbg2uvSB5tCrne1uiZsTNtl47e9rKVN2bBVVjzFSJd_ZmJDyuYx5T9ikn2783a9_orkldDb3VfL40fbIgd1obNH3vMQgkd9K-00513vj_q-IF33H1TQM_3C_TqPCKNoHtpTntmosVfro6EZZ1ru8tXB3cAx1cMwjegqo7rXVCff60gprNVsmgakiJgVUPEKe4UUlOHyFAbHVRhZbN5EbRFYGesq1hpfD9jRmABAaSzRGEN3a55lx4Zbo5HoAQlFxYnEjdaBMsKz9slRz1gXBRvpCoLQCeVuYvNI&opi=122715837)

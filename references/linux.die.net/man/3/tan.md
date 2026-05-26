@@ -1,0 +1,74 @@
+---
+title: "tan(3): tangent function - Linux man page"
+source: "https://linux.die.net/man/3/tan"
+---
+
+# tan(3) - Linux man page
+
+## Name
+
+tan, tanf, tanl - tangent function
+
+## Synopsis
+
+```
+#include <math.h>
+
+double tan(double   x  );
+float tanf(float   x  );
+long double tanl(long double   x  );
+```
+
+Link with *-lm* .
+
+Feature Test Macro Requirements for glibc (see **[feature_test_macros](https://linux.die.net/man/7/feature_test_macros)** (7)):
+
+**tanf** (), **tanl** ():
+: _BSD_SOURCE || _SVID_SOURCE || _XOPEN_SOURCE >= 600 || _ISOC99_SOURCE || _POSIX_C_SOURCE >= 200112L;  
+  or *cc -std=c99*
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgIhsj7YCap2IA8Ssur8P8JSHiQef5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3wFP0OWsVyBni97TsDiCzhPSHs1obiwX_h9UwSOwowW6Q0W6WXK-m53_QRF-Hh2vHKhr1Uo7GpgSjPiLFSjMp-xLVlX8l8NJKg5JhDbisODqI9zgnGyGW5fg_nu8h1cb7scwWKmkVbwHdL_Fl0Tw0u-DjC3NnsSR6NfPr9DRc4mYCvhXuZpbqWPRTDJGIsakKsxaVBMnx_KTc01zF_WAcREN5TF_5LtdJKTs3kuhOnqqA6sA79PBao7rfG74Dv_17vcSJsFPw50crETtIAXQJArt_lt7rwbuk92ib7sd0SvhwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYv_aAsf6ylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIrZCBsf6ylAMVRJbuAR1wyiFx8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE&num=1&cid=CAQS0QEABaugfdXMKCkavxRrYLZIq1KSmdb7pew3XFHXE32hs_08uicLgdqx57I0__lhuElMXO-camGCCXlB3xxoPZHJa8ng6J9jW9cuQ4E9ZZLOmHmJX2giejr5v5o6piSADbQWMBEhkTk0Rg0Fjc-eKSgzjFW_MAlDARERCA9dBlNek7MX7MIXPcV__ydUxj1f993kx6d-jLz7ZAl5g2i6cVSisZea9nHIi6Cx8TyNqQvkNW-CrCaTi_AqtmvTfdOafruDtkFgjcRX-oOSTsJ_18eXeRgB&sig=AOD64_02NemneOo_JtuRx_in_FJJRc2-1Q&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE)[9.9元囤算力，  
+Token一站式  
+调用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgIhsj7YCap2IA8Ssur8P8JSHiQef5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3wFP0OWsVyBni97TsDiCzhPSHs1obiwX_h9UwSOwowW6Q0W6WXK-m53_QRF-Hh2vHKhr1Uo7GpgSjPiLFSjMp-xLVlX8l8NJKg5JhDbisODqI9zgnGyGW5fg_nu8h1cb7scwWKmkVbwHdL_Fl0Tw0u-DjC3NnsSR6NfPr9DRc4mYCvhXuZpbqWPRTDJGIsakKsxaVBMnx_KTc01zF_WAcREN5TF_5LtdJKTs3kuhOnqqA6sA79PBao7rfG74Dv_17vcSJsFPw50crETtIAXQJArt_lt7rwbuk92ib7sd0SvhwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYv_aAsf6ylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIrZCBsf6ylAMVRJbuAR1wyiFx8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE&num=1&cid=CAQS0QEABaugfdXMKCkavxRrYLZIq1KSmdb7pew3XFHXE32hs_08uicLgdqx57I0__lhuElMXO-camGCCXlB3xxoPZHJa8ng6J9jW9cuQ4E9ZZLOmHmJX2giejr5v5o6piSADbQWMBEhkTk0Rg0Fjc-eKSgzjFW_MAlDARERCA9dBlNek7MX7MIXPcV__ydUxj1f993kx6d-jLz7ZAl5g2i6cVSisZea9nHIi6Cx8TyNqQvkNW-CrCaTi_AqtmvTfdOafruDtkFgjcRX-oOSTsJ_18eXeRgB&sig=AOD64_02NemneOo_JtuRx_in_FJJRc2-1Q&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE)[打开](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgIhsj7YCap2IA8Ssur8P8JSHiQef5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3wFP0OWsVyBni97TsDiCzhPSHs1obiwX_h9UwSOwowW6Q0W6WXK-m53_QRF-Hh2vHKhr1Uo7GpgSjPiLFSjMp-xLVlX8l8NJKg5JhDbisODqI9zgnGyGW5fg_nu8h1cb7scwWKmkVbwHdL_Fl0Tw0u-DjC3NnsSR6NfPr9DRc4mYCvhXuZpbqWPRTDJGIsakKsxaVBMnx_KTc01zF_WAcREN5TF_5LtdJKTs3kuhOnqqA6sA79PBao7rfG74Dv_17vcSJsFPw50crETtIAXQJArt_lt7rwbuk92ib7sd0SvhwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYv_aAsf6ylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIrZCBsf6ylAMVRJbuAR1wyiFx8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE&num=1&cid=CAQS0QEABaugfdXMKCkavxRrYLZIq1KSmdb7pew3XFHXE32hs_08uicLgdqx57I0__lhuElMXO-camGCCXlB3xxoPZHJa8ng6J9jW9cuQ4E9ZZLOmHmJX2giejr5v5o6piSADbQWMBEhkTk0Rg0Fjc-eKSgzjFW_MAlDARERCA9dBlNek7MX7MIXPcV__ydUxj1f993kx6d-jLz7ZAl5g2i6cVSisZea9nHIi6Cx8TyNqQvkNW-CrCaTi_AqtmvTfdOafruDtkFgjcRX-oOSTsJ_18eXeRgB&sig=AOD64_02NemneOo_JtuRx_in_FJJRc2-1Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgIhsj7YCap2IA8Ssur8P8JSHiQef5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3wFP0OWsVyBni97TsDiCzhPSHs1obiwX_h9UwSOwowW6Q0W6WXK-m53_QRF-Hh2vHKhr1Uo7GpgSjPiLFSjMp-xLVlX8l8NJKg5JhDbisODqI9zgnGyGW5fg_nu8h1cb7scwWKmkVbwHdL_Fl0Tw0u-DjC3NnsSR6NfPr9DRc4mYCvhXuZpbqWPRTDJGIsakKsxaVBMnx_KTc01zF_WAcREN5TF_5LtdJKTs3kuhOnqqA6sA79PBao7rfG74Dv_17vcSJsFPw50crETtIAXQJArt_lt7rwbuk92ib7sd0SvhwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYv_aAsf6ylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIrZCBsf6ylAMVRJbuAR1wyiFx8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE&num=1&cid=CAQS0QEABaugfdXMKCkavxRrYLZIq1KSmdb7pew3XFHXE32hs_08uicLgdqx57I0__lhuElMXO-camGCCXlB3xxoPZHJa8ng6J9jW9cuQ4E9ZZLOmHmJX2giejr5v5o6piSADbQWMBEhkTk0Rg0Fjc-eKSgzjFW_MAlDARERCA9dBlNek7MX7MIXPcV__ydUxj1f993kx6d-jLz7ZAl5g2i6cVSisZea9nHIi6Cx8TyNqQvkNW-CrCaTi_AqtmvTfdOafruDtkFgjcRX-oOSTsJ_18eXeRgB&sig=AOD64_02NemneOo_JtuRx_in_FJJRc2-1Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgIhsj7YCap2IA8Ssur8P8JSHiQef5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3wFP0OWsVyBni97TsDiCzhPSHs1obiwX_h9UwSOwowW6Q0W6WXK-m53_QRF-Hh2vHKhr1Uo7GpgSjPiLFSjMp-xLVlX8l8NJKg5JhDbisODqI9zgnGyGW5fg_nu8h1cb7scwWKmkVbwHdL_Fl0Tw0u-DjC3NnsSR6NfPr9DRc4mYCvhXuZpbqWPRTDJGIsakKsxaVBMnx_KTc01zF_WAcREN5TF_5LtdJKTs3kuhOnqqA6sA79PBao7rfG74Dv_17vcSJsFPw50crETtIAXQJArt_lt7rwbuk92ib7sd0SvhwATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYv_aAsf6ylAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIrZCBsf6ylAMVRJbuAR1wyiFx8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE&num=1&cid=CAQS0QEABaugfdXMKCkavxRrYLZIq1KSmdb7pew3XFHXE32hs_08uicLgdqx57I0__lhuElMXO-camGCCXlB3xxoPZHJa8ng6J9jW9cuQ4E9ZZLOmHmJX2giejr5v5o6piSADbQWMBEhkTk0Rg0Fjc-eKSgzjFW_MAlDARERCA9dBlNek7MX7MIXPcV__ydUxj1f993kx6d-jLz7ZAl5g2i6cVSisZea9nHIi6Cx8TyNqQvkNW-CrCaTi_AqtmvTfdOafruDtkFgjcRX-oOSTsJ_18eXeRgB&sig=AOD64_02NemneOo_JtuRx_in_FJJRc2-1Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3YuBsf6ylAMVRJbuAR1wyiFxEAEYASAAEgKiBvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVoWGjhbrfKOxnwtrsdNx4LRb0G_BKfer09xeA5vikVcsnwccflZDd5kmmdbDuXC8fiY8Lh41NXR-zd2V5m0FB79ZtMTOLiu_CMFaZw2AlOHoAre1HhMwMEAGliUR0h9tlQJyo9b2pkEmikEr_qSDK2cSDUKDOmOYqZPU-TzJYvPrSAkrEeA0Q7raiagAzY7GkpmVopJ4EwfKbNA_d78j-v_SOohY1e_vpG44_E4RWLiDfiG0idOhq7SIBxw_ls0POF4X15GPu7WZX1lGJyEMXKQtetFKLnBE9h8SWRpgNKRNJJtwJgaJxXkDsfApBjzSQTxcRmSGJeXhknlTcsX5qj4wjqX6h3-xg5vxlX8mV6vVEE5O5NZcKcerkTExH2Sbsy_NfCchRfDYssBrjVCFiepGsOmP6saLqIYpLV2nrfw86NPAl4GgmymG7qNbHf5XB1ECq3q7HpbADUzk18sdkzACKButVK3hTTKKeu7dGDpN8QLFi6atUAR5MSpz-SrN2AMH7i0ZZeLQLpz7aAUaKWzdCArnjVCbBFcxJ50VNqUhvOowLWsQCnqRnQHQ8znieXrJr-Aa9XPabSxewSDnA-2Dgf6CQaIxzQbPXaSluRkDL_O2unp-F3UB_XC3pX3jopTpyurVMRCV7mxj7wZn37eeMetlR-1y3H5F2-TZEd4QxE3cS6hc8XskkRQWr5M9TYmM17fzfsfLCqdpeHMj0Iy7T6askf9QDpSpkGnioEAdP8O5B5MZgBI6dGr9ovFdXpyEP2Vs9EHOzkuZ9BnjexTehZAooFkmVzVJLmiHQHA5Nwk1IZJnKb7cW3-kK6quuN7Q6OSZUx1LoAUcaNhbEZQRrDWelut-AX3TvRj-a0MqXqxXaeFMh3zMBMRkHH0256Kh6HizV5O-8m0ad19oyHj86k5X1U6LeuPUvsMY7kU3zb8Vfu4BGsRg0vkbiF7C-aR1dNaOV87K-z0buJcEgYWbqOW-dET7ogiEIep4M_IKho41QiHw_c6R9dFPH0j-e-Ehmym7EoPkNdnOHwrJZtq4VHG07FkPO8swh1dmhM5WmlyBhbq_PHPVwYEAj-9Lm0f3SDflAkepGrLwqjWwdPkpQcP0Ydk7mURNIHy5bMFwvvkR3c8tVmMe4CtTz1g9w6FH3_M30GUE-GhSBzxeSfX-unzK-ndIGNtRE8MoKGflk-W5Q7QKmoiGm1mQUfyy4ETgb6lO_yS7nebiT3EZFcUXZoK1NdtEeyD6bIHJfjJH9mYF31MPn1FRUSj1SF2WNQ-z79vcSpCfL17rj92GH5PPEgnsz8s9ATUgpfAtBOE4UwcRgoMoxmczpGmj4Qvsnb0q1CQ9eQAxRQKyWiSCNE-LVE7JIdQ6j867nQMy1klxYoIBzJWzKZwgukZMN2A89YxHRQ9P3O-G2zb_OahZYPg4AqhcHpyXlC-Kqmb6U9UVwnlHqKCecbXUQP0HuyXDRHMRUvA-g_dQazfIXJd56Ifj5ipAft9onhj8trbCAMtpstWrujpvkeF3Nf0I9PeCbrpyVr-oVw0OSl47e6nrmGencaYiyuqnjZGVv6iCrSHfXwu46FIQgFlNGn6WX_trAKfyPyyKvy4425oOj6O86WAuV2Stpn81cXndz7nyp3nIJuwiu0HblxUTemjEWgrUKDqHYAiJ4Dng2oBW3oAmPeNKDkyrOGa7MyKr85vLRdN5QpnLMhVP_46tS34XxsMijbVj1TW-PL1Q81KQo9RG33cDHxHfIOHIJ2bJGH6rqF5Ie-qnzes0NPZtpT0pLFWi04zmg3eaPHW21TPBZxiUM1ed07XxUFmz9E6NN-hzjOiDX9xZYJ_WRAoVcU4fnhuLVC135RpHBK7jmKHPEFGJdUTiJ50Weteo0bc1MpKrYlJhBcry5Rf655q0aE8sksJb7CPTKBZPLZkKuRFylOLvPSx5VBVTa_CtnpQCpNcqA45Ii3jVcGGBvL8r1m43Ru3V4TwXaLvmZc0oZPgzAiiR7OQoqWkDtJiQsr87cCwUM9RAiP58Vxn84zgMFQUzjZ9zsNHpLTyiBFOtU9F8AR5WhChWA-xefhf3BRcceV16mwQTfUGC_0_aJ_yx83zt_rgKC2FHPKLQydGveY9Ax0v-_WIx_3V1dYDJi6sB8EmNLA8aGsh_WzhYttyQQ24xJo46HKaXXKDfHGxbOzSRziMtIJJC-EB764fxfljjLs0C2QtZpyoJVgkQyPBTQAKzvU9Fo-jm4lMjsSQxE9gRvGfdJay9xoUtKo-RagZWb-HakrISKhkJm7mnKg40HtHHH67r--wQrXW4ISdjwKE5eOFJRbKcH5repPlx3-BELGuNOM-K7EkoPTKLlFwI7YisO3zM8j8QmOUc7nUKVY9uNvR8mumRSpaVQu_pwL4a92&opi=122715837)
+
+The **tan** () function returns the tangent of *x* , where *x* is given in radians.
+
+## Return Value
+
+On success, these functions return the tangent of *x* .
+
+If *x* is a NaN, a NaN is returned.
+
+If *x* is positive infinity or negative infinity, a domain error occurs, and a NaN is returned.
+
+If the correct result would overflow, a range error occurs, and the functions return **HUGE_VAL** , **HUGE_VALF** , or **HUGE_VALL** , respectively, with the mathematically correct sign.
+
+## Errors
+
+See **[math_error](https://linux.die.net/man/7/math_error)** (7) for information on how to determine whether an error has occurred when calling these functions.
+
+The following errors can occur:
+
+Domain error: *x* is an infinity
+: *errno* is set to **EDOM** (but see BUGS). An invalid floating-point exception ( **FE_INVALID** ) is raised.
+
+Range error: result overflow
+: An overflow floating-point exception ( **FE_OVERFLOW** ) is raised.
+
+## Conforming To
+
+C99, POSIX.1-2001. The variant returning *double* also conforms to SVr4, 4.3BSD, C89.
+
+## Bugs
+
+Before version 2.10, the glibc implementation did not set *errno* to **EDOM** when a domain error occurred.
+
+## See Also
+
+**[acos](https://linux.die.net/man/3/acos)** (3), **[asin](https://linux.die.net/man/3/asin)** (3), **[atan](https://linux.die.net/man/3/atan)** (3), **[atan2](https://linux.die.net/man/3/atan2)** (3), **[cos](https://linux.die.net/man/3/cos)** (3), **[ctan](https://linux.die.net/man/3/ctan)** (3), **[sin](https://linux.die.net/man/3/sin)** (3)
+
+## Referenced By
+
+**[im_tantra](https://linux.die.net/man/3/im_tantra)** (3), **[sincos](https://linux.die.net/man/3/sincos)** (3)

@@ -1,0 +1,73 @@
+---
+title: explain_strtol_or_die(3) - Linux man page
+source: "https://linux.die.net/man/3/explain_strtol_or_die"
+---
+
+# explain_strtol_or_die(3) - Linux man page
+
+## Name
+
+explain_strtol_or_die - convert a string to a long integer and report errors
+
+## Synopsis
+
+#include <libexplain/strtol.h>  
+long explain_strtol_or_die(const char *nptr, char **endptr, int base);  
+long explain_strtol_on_error(const char *nptr, char **endptr, int base))
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-A368vN6YxMEKwckNCyxCQPAKpvZ23lEA2qp9mJYaxipOpmT1I98vk8UXgQ6_J7J3Abn5f_LCqj7RnA-uyFbAj5dSWDQPdD20wZQvvTAL3WwowccvU)[![Advertisement](https://s0.2mdn.net/simgad/12156120555578796090)](https://ad.doubleclick.net/pcs/click?xai=AKAOjss9GuLUYDp1qtr-lgZIWmXxyvnIdzPeZ6HB-vpOKzav-B8K78Czxt-J6FP3wNGo6thQGhKCN0ZOn7zkhi9LljoePcyWTlIYg_aZczuz0X7-i3g8hpDfO63tCM4UAvie3DnLoMBTfV9UbDORXoEN6LZQaPlnyW_CTRzA1v1iAjEWkrvqHmGe-C_o1JrioXaRcrQgNpHllOYVMQB0KwYvtChvbc3i2ELaH30fBhbxf3TifhdT7TBH5PoxjwolmNkK-ccVStbC8CulmkVE3gWMyalr9dciAT2lrNLonWR_M80wA2Jp87-YpdqofUd6vdmIOpk89JIJ0F1xvgESZas_k9E4hmvFA-8ls_6zaRzeU0W7JwKJwPS4yExrnYpIWsLNm-0OGZL595TL0pWwlGGdSa3DceHEJ4pImNZ4tk6OzTRA36LO-sv7wjmyYF48Q6Bx8OLym-fXARolIAZ5s74nsoaOVSwdZ5mKoRXGdUcRTC9UPh99ApdusgPMsMbOWwv0kq9A114WnVRuXd_msQISPgeivfDwgUgdOMI4Lsxx3qrBU0BtsyWufH_0r7IpouYW-eHU4ke_Hu_7Hz34mz0rBcvcA_xLfjUzwC_-NrqiVnRiaAPDOd8r60PBmOrXTV4tiNpwQK4qBahn-WXnWFLawC4pdxwsVEXwxcsaDyPx2af0owWdtssTc5HHNsbyCf8B4myzwXbushmamz4TEPkIgzT1yBydYCfVS48Y6Mpogueq7mvxOXPcyqRi9ddm7nUAmcZV8imVWRAdaCoAIT6jMhRh-mGCYtSZKuTBLV6Lmm1kagoTQGizHRQ2rJF8zbJPyT1gj2SQT2-b88SfpUGwxUA9fn_fncsg-faEnI2MDrmyVe8uXKKxcSWt7fgYwNvBrvJh-Z1pISBqD_VyDEgnQE_O3uOxaAS6KuZbcpzsIthwertYWXEPb2ZZ3t7msv7yLYPDvRDWczhVcJyHXV1lSuJ37nR9Dcqb0eP49-rzT39HJxrEgK3CULvZl4E-Rz3PnV0MSWa4p-hy_z8FHb2E5BjHawuBfBrT8y_Q7ERTD4sDOt3U-10ujxLAZKhEoyl0GIh4Y6ywVJNV16V7x0WCq7thOQecbpuZ6Q_LL9pMYvsW0P9tADAXAHUcyGf2XoBuV3UIgjGZ-ggpNv302ouszyl4mp8ZEsovTNK_XswcYHFy2PjURVVvumasFOiDDzVGYA6nmCD3UZDy6KYbnJJ8Nj6M0t7dPR8o32o-h9eUC-6S2ZvwjkYpEl8-L9fvnccK-SdbiLCas1mwrBeRU9HSZrbiFwb5zpTDpJtcPRi2Aq-Do1fDNHvjNhebgWzlFUuHB3RwlMdfnNRPFuKmC4RUj0Hb__Se4RXRypJcb2Y3Mb3Tqnu1zkwRBe9ymrNs9gNiLJ7Q3p5ykZ7tgLsxN7o9qrLuBNOcizjPHzxgc8uWhMdvqT-ANAK5hQNw5qafQGoJBki5wddjwnJQfQ9VLlBrRXqTIrH1NGWzA_nq8f0NBusCdVpRkl6xCUULsYEmGiv-Ni3PLcEcj_P1JdxkHza3Okff6LrhWJZkqyctEseQm4hZ_KlrItCY6GACuHkaUzknrne7x2mYV3xav8tl2gXZTNk3mTJVVnRT&sai=AMfl-YSplUukBpBmUe2-I3SWGEJ8b-c5GsN6hliUcN9Yz350ERBb889Z49cMM8iVWpW6NAjeYlC9DXy1YIopxtsCzGzWemTsiQKQsOVh6r-0wZFMgXNjwdcUfMwoKdzauQXEKnKTb7HdSC0tjMk-AnZHrdNCC467QNKkKIcLYa9vl8TA8-ABRX3dhPuKb2U37gTxnwcpELlc5BhII_4Dsb4maX65qlYKsgMom7BZe_4ibwVx9CytAwkJyl32JZRheuPQBiEZI0woer0y39z1tACOvjz87tKhTdErS9sEU0sZD9020ajDMuzN4AP_18HL_trq3GPtzEDTzIF4jfODLQuOZKth3_j3s3NwX4tQWCwPydiBiyfS68Neiu97b8Di6L_R-tM-99D4KZ4L2usEYbRZGji7VbKrO6Ns0V-K0FnvNniD5YWCrhvj5bZiHw5UHQ-LYGc2laGAwOst9Ka15ngwKbpl3ikICdrhUQ2rVtOMKuqVQ95AFYMbSvIEC5ifLax94-03LPXOd57z4DO5bk1ggCiIW76lpp4QNSylE3833DG7TmYaqzH3GxL5JbRLN-m2Gf94pTLy6VpObppFjpDASLZL1whpkz1G8JbxTab-obseXsBKdb2EYkf-Co8Ek_5azdKSQdFUB_mjK31I8Xl7AzxJCGnl1P4qvPaEv6G33-SO-5hDSePEmn8drHT0BP0ZxSnlF5e1h9iMbQwAwvCmgduMfCMNNzt2-vXWEpvDBA1EAXWoMvYj6SnW&sig=Cg0ArKJSzCFgn1j05kH8&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU4X83pBJ_QYlh1cNwcB0xmy18dJEpMMPcacSo-c1l35Ax9GqcC8SvVOmJewGq-QzjQ6bTHY0QM2FWtO_jhvclb4kJlCnTRF5-p_srVmuN_xK2BHhc2YjybAzrQDmwQRqbA2uPwDZIiSWeT3twrMPF7liNlp4OW1czhi3iYwgCRDAC76OcC4_Y9IIXnRGHuWAn_NLxZk0srkyjErd3VMgpnidG8llYVAZRZXkVmA5444Hg9ZMCJi3kIpmjFMcnKJiv-rAB2gK4B0ow8vFlUEVQsSDwmfYIXUlJB3YbKQ-3TLjtyXlmvzMjWSdBaR23g_W8KrXPXuXBzd8aJCLAmqBAVned1xMg4LQ-Ymy3WbQ8r6brf-9-J4KoABhDXTaVuZiHd48HWFyAGl8XNOY-pZJCOuwD2VVGcaxu_tGo2_s7jll9PJB-QxR-VyLZX05lExAv_G6pynjoU0e2OVeU6iJ-X3U4dQV6_oG5jqAiwI4zsyKKt1EaT02lKBCvlTyrjXY86FlwLLQ_Xmy1A0WGVxYjeiRtq4BJKuAIbEWfHeJSkg_KaUmIkv7VCbMeyS0X2Cw8FYjiFjMFM9ch4GN2dhr0q1BDy84foCOi_5DJGBxMHOIAUiLl4V8vuo9Ae7x6v-6ghbx8VYzLu34g2zof4mb72Ai1OFa_kIs3WCpzBcXR-5rtu500yOmXQ3YusjxjnunV4SiA813Ab5GWjPmxtQwkUPf79OtDZRT7NPDAz8GYyWw2hMi7SMml4qJdX1fT9dzMcISEshZuQglw4jPCZZASWDXWd3FRkc1noTfarSz9giEgm8ZnExXfkwCxsmVuERScwdQ9Td42HDE5xQhPGQ2YJYod0tzMQBTkpNoSqESqRyHwop9TCOm1f_5u7RlhgL1zwbYaM2DEY4_tzdKivhCVfDKWeSsnTfvhJFB4D7_CQLhwtasmMcPAmKcSVmGGyRrQXGWZsNENsOVSv8ERC2Qftebic4pfOO_UX9xrKnijh8Hq2AIS0heGmp7dRSa_kwQjfUGRCMZMZcX-aE5FIruhxnqCt5ox3unqugIiBFojkqVqdKSBPp91NXT17MGOzlyXgF7KIQF3nWOq7GaFhbxSVZTXP6sdzozNdWV8rWh0TRUP4Hk_YgdIE8IA4ZgeAU45a6AwpS4ej0hUDI0WjuycAhjpdk2Z2M7zPttxT4v1tnmBWPQj9_WW_Z4JunkgS1VXixxcrYt0HD8QJ5-KkT0vABxEbaRZaPMjDKX_fQQepZE8CNI_DMWNQG4Hs3v8IGV8JZCbmAdWqoqdBH1Ih0HVsFaaksRd4-wlTw9omu2BAQlUIVMEpQcTizKV2b5UjBN6qLkziPN9c-1R2AS23jVyegrtlNO7nfJZqMN-s0uv38KnMV2S59OLTRa6fBJr5VEPqc0_MlJOMddMb9dcZPN24fkUu8zgu2KhAOPqt57UUSu-F3N3wd0hjGQgoTgFznescSOsUjvU1_xbqosdMHEc245Y3ZajIz1QfZn-CMTUFfT_yu4hu5Iun72645tGLAuRwIoywKFqwocwzKMPfCbureXxFkPMk6FOCmT4QxffW1CDqPvBJZHpLTbWaI1KDKv5ZdfA9ZENUfuwXTkfGk2aDIvgw4h3E170NSTqF_V_ZyJfulkhoOY4eHouM93o2CtQlujRETs1n7t9ob4lAx1en_Q8w5CN1zPqwgy-GOu6zdfCXYOCrQxFbi98n8QPMlReozakll_80f1cWb4jcUpzDkoWMqX9IMK5bBstiQsvYZyVcAbkkhshLOmV_vJjktMhf-oBHNivV3sS1vuSaMSiJutcngQA50k1pXsWDHbZ6r6dBJTa24t-zzqzYLwpFYVFxr7QoIR1HhbwE7m9BzDfnZH81ea9KFhjej6QTD3wjXvKBM0_fzW8fDsJxQp0-i61fEKIggIGrh7PfIEkTMsBsQL15M_m3MW3Or0As3PwIgWBMqvv5Is3gyfVh9-OqO6UY67VaxSK0EFhmpU0rfvtGfD37IURS3etVry-DiH7-Kw4Y2m503xID6fWc9CzJ0yPa8sEAf9mtE07rPb7J7zjBm0CKeWe8mEwtj1A8O-QSaWvpQ449Z9yQtxRUHs9xZVwbvFj7PZP_UcBByq-oCVGKvSiuViB1qW77S_XxhdQkqq6k7aAXC3k1z6I__ic4EXvW3k74SkTvSHXLABiZC8Ii-Ba3Fsj-LCc9ZcvkNSrXiUAHn8q8ZkxF8u3ihGkPq8HSLoNWk_CcAVhluJid03ietbSFYWNtee5YLg)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTiezKeSYfrs188vxShaS9Dgfgocu4lLnaTIKOW5ER3mXa0taBQs9uprYiH3TF0jTI7LJ9pra7vjX_BpQ2nA3OHh4wYvQ)
+
+The **explain_strtol_or_die** function is used to call the **[strtol](https://linux.die.net/man/3/strtol)** (3) system call. On failure an explanation will be printed to *stderr* , obtained from the **[explain_strtol](https://linux.die.net/man/3/explain_strtol)** (3) function, and then the process terminates by calling exit(EXIT_FAILURE).
+
+The **explain_strtol_on_error** function is used to call the **[strtol](https://linux.die.net/man/3/strtol)** (3) system call. On failure an explanation will be printed to *stderr* , obtained from the **[explain_strtol](https://linux.die.net/man/3/explain_strtol)** (3) function, but still returns to the caller.
+
+*nptr*
+
+The nptr, exactly as to be passed to the **[strtol](https://linux.die.net/man/3/strtol)** (3) system call.
+
+*endptr*
+
+The endptr, exactly as to be passed to the **[strtol](https://linux.die.net/man/3/strtol)** (3) system call.
+
+*base*
+
+The base, exactly as to be passed to the **[strtol](https://linux.die.net/man/3/strtol)** (3) system call.
+
+## Return Value
+
+The **explain_strtol_or_die** function only returns on success, see **[strtol](https://linux.die.net/man/3/strtol)** (3) for more information. On failure, prints an explanation and exits, it does not return.
+
+The **explain_strtol_on_error** function always returns the value return by the wrapped **[strtol](https://linux.die.net/man/3/strtol)** (3) system call.
+
+## Example
+
+The **explain_strtol_or_die** function is intended to be used in a fashion similar to the following example:
+
+: 
+  ```
+  long result = explain_strtol_or_die(nptr, endptr, base);
+  ```
+
+## See Also
+
+**[strtol](https://linux.die.net/man/3/strtol)** (3)
+
+: convert a string to a long integer
+
+**[explain_strtol](https://linux.die.net/man/3/explain_strtol)** (3)
+: explain **[strtol](https://linux.die.net/man/3/strtol)** (3) errors
+
+**[exit](https://linux.die.net/man/2/exit)** (2)
+
+terminate the calling process
+
+## Copyright
+
+libexplain version 0.52  
+Copyright © 2009 Peter Miller
+
+## Referenced By
+
+**[explain](https://linux.die.net/man/3/explain)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskV-oP2qLL8kcpayHhGRyp0pd3Jf2pq8MElvZLcMWsNp1eKdkjxUcHCur0RgntsMgUojcNFNtRtxdsVPg7L3wYVNXYUh938z_0X-YTOOvkjnnAyQf72y7iK3mpeBJ1I6812kZhnitOK7Ek-SdnHZQ2EwtFJS6UBcIZ-C8lSQpsiK5gX84c1h9z8SeAKPmUkJR4N0e8vrTumKZ34EzcNUfp6mN-TZKXNFb7BjH6WsOHpSGcnS_o1ehuiR2kdpV8gxE0fKG7d5lnNGvYFVMu6vfiPkriyicpDE6hN_QRniGrpWZJiNXBtKtzm3IEG0gtAapLV2jaTGav8CKRXWVHinNwyPQZf8wxyUDCnmW5SxsmX4IZ1oKTPURh-lQxkayLyhYw4Y8YJx5CfUaQ5u-NBQ0mJtCp_fCdaa0le4LIVrrOySbm_nGSP3s9jLf6W9YPH04GBmCi7xFzYYfzQUFxOa817RnsSX0yAW0yOJjduUyGMS4WJpYV4AXw6TZqfI5trbbXw8cACH27hR_K6ns8DDxGqWOD8Yay19rS730g1t9bE1jwcYVWxwgQZl2I6ehD6spOEgJxM4vXoiJZUJEYmQ0Ujb8I3ulbiPg_tiJ7j1K16848XIAgfJdWcqjIH_yqgCme6vsAPDrQePArZYsVf7E7YiaDwx5RyWSkHcGh2w-4ghRPjfVWRt65motWNEOTEm7vPgVUb5myjvTMe8tOyNXLYkR6hy3UPbuZg96WEALT9MAFcFBQAQ0sZVMyb4P_b2pImmGrGFDjpAdo_gOfyBfdxEP22fi3YpLRm1UgMzSlo1dCDTRHQ0U3rKSdB2aVk76oZN8-JmhXy-etMqURUjjTmnmFHB0QKt3U89SqRkK-kcDmG4t-hdDf6lo5hCZzBaFli1StlmGultkj9-ttVTW3A0YZ0COfbQtGcPe5tbuUpH0GdqiYvM3apGf0WCNqnCAwnxP3-OQRUNGnpmADYwsbsI-5WFZsxwPAadm7qbPQ0R3Pa8CyUDUWadtnq_mc6ifRyD5aWqpkmJLBRpbTQpOnDc9dC5e5WOR7EjUfyAWLn6eFrsqv7LkkNCrf0vBZAKp2g2WBrRvHuHpey00s0QRUaBQJZenMPxis1SPPUJoENfpOG8ZKF_Kp8BRGf267MWgqsLuk-zd4O2gwIDpRYHEXH_PeO1aPNZUUPLWGZhtKRWb9iF0It_3bSCYiJ68uJafNiHAJ9nWcLJWdnyuI5fHFTdebNVqpfT3YcDiCTrmfggpAohXEkPb_nhkYBcgh6uFAahUt57F4PldgmdE7o3UjrFlKBWoqqpTgDwbfUKt8UdHg8z2Y926c8x0CvUAgIP0dcDdO8BhQXA6FUocaW0H15ts-PB1vaTtqWoEn1_k_MZl4cg3SPGiec35NvlfwlajGsb2mX_WyMau4vEJaT9y5qcqUZGpBV7Az4wK0yxkSP85geN50-Qsw_MLZSa2YhZKhjdUbytG4rFrfoTFnDPwyxQ1Zv0gTGhB7cj1MzfQ70Ljt7PG8oF1CxmgdB9PtKZWtFMbLUiG6xvhhn984BU327cNU5NjYc4QHvnII65KI1nm6fvrnsFQjdAw3I9a_oM6La_erdnyTwsKKrO6WVP7fkVHtSdpsMuVapEmXGeTmAkOhpIWFs_EL0ZA5IAHdIwI-vz696jJGpp8bzcNoZR6zIF7wGQU2IBGjOat1ugVopToCAfh528kGYroITaC8OWDKW2vEbzeEZVeYsxHtz-7YgZgDNFT9Y8NHaMgMLgYI4axVMpuGXJhYyHNxdx3X8U0xkIhixbvDf9JK0vaZInn6pLTmPbjvIxzjiiS6bZtN6--ywAtGLiEZU9ndl-fGsstKyf9oNIiw_lMA_CIVpkrLH6Coz5GNCzhLA1FCFZGmtO_FxVTaEK8CwlZZItoxvK6s67FJ0gRVWURmNaARMWOnHz7wxiQuK0Y630Bz_bo9iAHVwMjo57bnWSOUF7RQ0nN-E2T9RffY79ohSQU53BbVl1glopkhMi_el5_amrwP8KTlINRaEbLqXGTnsnMcknPLqaJjUPtgpS5p70rSz4aB13Q-a_fnv_Vyb8t3SrG0L8pEzNin7D0xFhbZVJUBh9MyCCeqz4Fn3VUkT3L_EMdemklRwhJxVuDUk6uaqEQG2GWVTT2UGvEsZCCE2OR4Xr6cXwfp9cNCo_kJLSEHfiRFx1EmIrOuI055Dwnu2xGokuXvZGhYIvJKv_46DfZ8W2VuFJGCp5psshn-zzpfH2uqBz-FJMfPMsVQFVde5o834ToNFs0exvFWxUyTctlql17u02zHGE5JI-NxkQhGHv3Ib2APWfwU39jeGgrpXwkFwOSUQzClpl1zgfVdJNWbISJhjD0ZsAGNDea5NAm8c298vU2BWjyw6-aiinrmyvBxNfWPe9OPKr7EQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTZi5rLVN6DE3yhxEo3OJmDbfE7P56vjtIrppsUxel3VJcAfZsrJR2QqXfexbhshvP_-XObJVaZM7zd63ZA6onfZsUVVA)

@@ -1,0 +1,73 @@
+---
+title: gcjh(1) - Linux man page
+source: "https://linux.die.net/man/1/gcjh"
+---
+
+# gcjh(1) - Linux man page
+
+## Name
+
+gcjh - - generate header files from Java class files
+
+## Synopsis
+
+gcjh [ *OPTIONS* ]... *CLASS* ...
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[Now Withdraw  
+Without Waiting](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C3VjakKQBasqvHfC1geAPtue-6A2Ss-f6hgHo27LC7BXWw9PYlTAQASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTbAU_QpPz-Xsiwg4ZLKPrWY-kVLa77Hd6IcK_UV71OtzYN9Madf5MQRo-tE_qv3Q-mg7w9TzBVIZvBpd9OROpF1kQMF4YIZ9tGvHmQfziNM_J3WaI0KqANUhPVmTel56hTu4AVvEpjzma_hjthtMvTO37t8ld6IWtLJ98nvFQ9W77GXkQQUOhW16A4dlF1DnWdOGBA1kAe_W3XCeNjOpoBi_0SxZ_2Som23R0BdLMIZWwV224SM-hUl20Y3qcqOBuEgBOmUQDifWnMJ8606ZjfTw-jmjj7jVS5FTfuQcAE3N-jidUFiAXCoYOSV4AH9rmSlQOoB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WMyitor5sJQDsQlWdA8-udY6J4AKAZgLAcgLAaoNAkpQyA0B6g0TCNC7tor5sJQDFfBaAAYdtrMP3fANAogOCbAOx4-A8xjYEwvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAA2OYDQRIKMTg2Mjc3OTY0MhgBshgJEgLvThgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE&num=1&cid=CAQS0gEABaugfS1Xip9cfNnOn6kvBb_B_2p9thmkP5y_RxN8eyf2OtT--2O-IesQrCO3LBUJxXg4nkH096bYHafvq0Wn9o0zLpRotFuku3gIjWwihAOIu_JTkhWRs6AuVOzpRfm8RKt6_OUydoFP6CRAE1bsVab6H5Hwi2QZRf1eu9BjD7SHKBjVCG5bmaWna1_YUgQSDS-zmAdTEsoYXfDLhm8NshcJHFmSUwm-EfC1jSSmAorauwGDm1piztbAZ5ca2Tt64AK2SJI-J-VyQNEQjgZejhQYAQ&sig=AOD64_3lKSwwfHBzD7WAuDxuhQUT8qamXw&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE)[Try our 40% off challenge. End of day  
+drawdown, use a trade copier, & no  
+activation fee.](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C3VjakKQBasqvHfC1geAPtue-6A2Ss-f6hgHo27LC7BXWw9PYlTAQASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTbAU_QpPz-Xsiwg4ZLKPrWY-kVLa77Hd6IcK_UV71OtzYN9Madf5MQRo-tE_qv3Q-mg7w9TzBVIZvBpd9OROpF1kQMF4YIZ9tGvHmQfziNM_J3WaI0KqANUhPVmTel56hTu4AVvEpjzma_hjthtMvTO37t8ld6IWtLJ98nvFQ9W77GXkQQUOhW16A4dlF1DnWdOGBA1kAe_W3XCeNjOpoBi_0SxZ_2Som23R0BdLMIZWwV224SM-hUl20Y3qcqOBuEgBOmUQDifWnMJ8606ZjfTw-jmjj7jVS5FTfuQcAE3N-jidUFiAXCoYOSV4AH9rmSlQOoB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WMyitor5sJQDsQlWdA8-udY6J4AKAZgLAcgLAaoNAkpQyA0B6g0TCNC7tor5sJQDFfBaAAYdtrMP3fANAogOCbAOx4-A8xjYEwvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAA2OYDQRIKMTg2Mjc3OTY0MhgBshgJEgLvThgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE&num=1&cid=CAQS0gEABaugfS1Xip9cfNnOn6kvBb_B_2p9thmkP5y_RxN8eyf2OtT--2O-IesQrCO3LBUJxXg4nkH096bYHafvq0Wn9o0zLpRotFuku3gIjWwihAOIu_JTkhWRs6AuVOzpRfm8RKt6_OUydoFP6CRAE1bsVab6H5Hwi2QZRf1eu9BjD7SHKBjVCG5bmaWna1_YUgQSDS-zmAdTEsoYXfDLhm8NshcJHFmSUwm-EfC1jSSmAorauwGDm1piztbAZ5ca2Tt64AK2SJI-J-VyQNEQjgZejhQYAQ&sig=AOD64_3lKSwwfHBzD7WAuDxuhQUT8qamXw&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C3VjakKQBasqvHfC1geAPtue-6A2Ss-f6hgHo27LC7BXWw9PYlTAQASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTbAU_QpPz-Xsiwg4ZLKPrWY-kVLa77Hd6IcK_UV71OtzYN9Madf5MQRo-tE_qv3Q-mg7w9TzBVIZvBpd9OROpF1kQMF4YIZ9tGvHmQfziNM_J3WaI0KqANUhPVmTel56hTu4AVvEpjzma_hjthtMvTO37t8ld6IWtLJ98nvFQ9W77GXkQQUOhW16A4dlF1DnWdOGBA1kAe_W3XCeNjOpoBi_0SxZ_2Som23R0BdLMIZWwV224SM-hUl20Y3qcqOBuEgBOmUQDifWnMJ8606ZjfTw-jmjj7jVS5FTfuQcAE3N-jidUFiAXCoYOSV4AH9rmSlQOoB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WMyitor5sJQDsQlWdA8-udY6J4AKAZgLAcgLAaoNAkpQyA0B6g0TCNC7tor5sJQDFfBaAAYdtrMP3fANAogOCbAOx4-A8xjYEwvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAA2OYDQRIKMTg2Mjc3OTY0MhgBshgJEgLvThgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE&num=1&cid=CAQS0gEABaugfS1Xip9cfNnOn6kvBb_B_2p9thmkP5y_RxN8eyf2OtT--2O-IesQrCO3LBUJxXg4nkH096bYHafvq0Wn9o0zLpRotFuku3gIjWwihAOIu_JTkhWRs6AuVOzpRfm8RKt6_OUydoFP6CRAE1bsVab6H5Hwi2QZRf1eu9BjD7SHKBjVCG5bmaWna1_YUgQSDS-zmAdTEsoYXfDLhm8NshcJHFmSUwm-EfC1jSSmAorauwGDm1piztbAZ5ca2Tt64AK2SJI-J-VyQNEQjgZejhQYAQ&sig=AOD64_3lKSwwfHBzD7WAuDxuhQUT8qamXw&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE)[Take Profit Trader](https://googleads.g.doubleclick.net/aclk?sa=l&ai=C3VjakKQBasqvHfC1geAPtue-6A2Ss-f6hgHo27LC7BXWw9PYlTAQASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTbAU_QpPz-Xsiwg4ZLKPrWY-kVLa77Hd6IcK_UV71OtzYN9Madf5MQRo-tE_qv3Q-mg7w9TzBVIZvBpd9OROpF1kQMF4YIZ9tGvHmQfziNM_J3WaI0KqANUhPVmTel56hTu4AVvEpjzma_hjthtMvTO37t8ld6IWtLJ98nvFQ9W77GXkQQUOhW16A4dlF1DnWdOGBA1kAe_W3XCeNjOpoBi_0SxZ_2Som23R0BdLMIZWwV224SM-hUl20Y3qcqOBuEgBOmUQDifWnMJ8606ZjfTw-jmjj7jVS5FTfuQcAE3N-jidUFiAXCoYOSV4AH9rmSlQOoB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WMyitor5sJQDsQlWdA8-udY6J4AKAZgLAcgLAaoNAkpQyA0B6g0TCNC7tor5sJQDFfBaAAYdtrMP3fANAogOCbAOx4-A8xjYEwvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAA2OYDQRIKMTg2Mjc3OTY0MhgBshgJEgLvThgBIgEA0BgB6BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE&num=1&cid=CAQS0gEABaugfS1Xip9cfNnOn6kvBb_B_2p9thmkP5y_RxN8eyf2OtT--2O-IesQrCO3LBUJxXg4nkH096bYHafvq0Wn9o0zLpRotFuku3gIjWwihAOIu_JTkhWRs6AuVOzpRfm8RKt6_OUydoFP6CRAE1bsVab6H5Hwi2QZRf1eu9BjD7SHKBjVCG5bmaWna1_YUgQSDS-zmAdTEsoYXfDLhm8NshcJHFmSUwm-EfC1jSSmAorauwGDm1piztbAZ5ca2Tt64AK2SJI-J-VyQNEQjgZejhQYAQ&sig=AOD64_3lKSwwfHBzD7WAuDxuhQUT8qamXw&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMIyre2ivmwlAMV8FoABh22sw_dEAEYASAAEgKDt_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW7EfJZkfNurwhZ6C5ZskJxyeNMvJ5Sp18JG5cEsXWpssxBFoBjraJQrKN4jG5YSyXe3EDkCn1EXI41kjR_aqCLSeqCX-ihnPw7dCZD3IWtLe4oRoTM3DQ4n4_xs8JcB5nIOu6kjR_MDt6gIjXwDH9Wa1pRAFFOxo_xHb1NXMX8DeZqCQPX5QKeZNcPFms6RXxMnNfUt6thvXRjDPSij6MP7yGqCGRxj93IJrROER7d-mnV0bsJHSntIQEvxcx5cZlnRQA4x74XXfy2NQhbv3djwn617_EVvc8prqPFoS5PtxLgZ3F6hIYNIBwQNgKEPLPkRe_95HSBgO9hCCbA63kzhQn-3rB1SnAwSjc-h5v4UOn1UDyVi9C4MIuwtOgcxssp5WkxFi46gWBAK7lR6uwecTzPAbrn8roNyLfTj7Q2IoKc6ggqXluiYEgYCLcz519Abe8rFGv5xEF-_S8eyYiiykqAnkTgJxsj3csh_LnWqajj07W3zwLFqsl-dZsGKL-ssvTHhVlM1EbMGoui3DSuda1Yet_i2xET4Dwnfu9aqS9V5izn656N5jv0glOE8y5TgvkPYmN89o3Zhc2loLjs834Q4WWBcJ3iGzkiFJH0juXiN3iv_GpiZRNBFu26MFv-RLJTm6Zl4EOMUld1oBoQxDAZzGLZjpH-vS961SOJdHY6bH76zxc8VD2AxWrUw8qpqwbGvdL2HJzPOdS66IilgZp_IxrrsGsi_cMe7rOkxcEkAkzhNWQT2M3KWoqVfZquKgMxi5Ltkrtb__SQcY-QhpBANbMQP_d3mWKO9rq92O7xSTr-B2DA90_xAPU1-9F6txjHRdPJOiwAl89I1T9rywx0TP5KjaYuNAlLo_0QtEvNCX4QfWwhnz2L8DWxmaRSvIwVZZmDRmciO1bZfmP-EBwkBshBdTZwTYGqd5mgaMN29qjXC6uPRerS1kIOi-yOeSRm_RphUhCNLCBdBuG6U7S5IlLlCdDKN17hc0U1Pn4kSRNtxeIspTvsFEIWMGQYbAE_G-Q3ouJHC9WMqEj-4scHPUoZ5bEIRa5knl2Id4Gb_vkyCfJ6TL-SdqXOUdZKUVpHhVStRzL1CUwcJA2PkC9s7QmLY_-zwsAENM5IVjoaGy7lEjZ_k8uiUIXwKyVIsLCHvNVo2imBAYBLo_f-wuU6qPc5fb_ON28xIKmlox2swA-n_yDle77AQ04FK4WyA-FeA44b2UMVSjMq5rPky0TJlmilVEwn7yVkJy1IBXCgquVXNp6RGuG2k-7MR2fMLBwSTZnVNjIrJ2Y137nNTos1ZTkLBHkqJXL0Lb6Xg9hhCgloigpOvgYTpVVpMgcfc7vk2GpTWxyoAeztdqPSQx5Pnoirg-5Id4W175RV64gOGG6Uf8NpRm3yJdxCAV2TdRguYC0CkgD8flyG46uhsgXsDoVrGE7tjf6Ud_yF8e5uWnzHif4rOpp6Jj2Afujy6RO0RjQRZMQsWR8BRNS8DCm3fobW6GWPaCUaUl-SVotQKlMRZ4HZ1hc7DRre8uqppsrTdw0QMjsJHhTTIAQvUdoZrp_Qab8WJxScYu7HoW_-TRHrqoIXsqmcUbdBMiYRS4vszOXvKQmDkq9i0mDImYEjRj1flXvSA48LY99otUgs_6u48YZREgxfzS0BR9F2gRO9DkwNKOAyX9TqaCbWbLd_fUzW8hWFx7VLeAHOepeguc_Q_E_su2e0Y3OM6NRAoXiCjtQG_J2V1yx9J6lJanzIVY-YaAdhig3FgYKD4mCFY82ZUMTl6sVNaLDpQmMUL1uMklqbVtZXUupIPwCsGt9s-lRibrSGwEoJzPM48aE1V3gcnUSZPjFN_cxY-Xc-DQopXZE5TuVdE4H0PLWZmQlk9tgadDOHx6i2mDCfxc4yjByIIHwVuVxSYnX8CCyUo5UX1YnQMmEgs47uB_s-aeyB0mvzUdyTktwI7kq3sA3Km8wK2kq0pKWnCrlUNJLYJFKW9v4JWMNuwEfIcXiQXSBGE2VMF1mpJ5CFMRAQTOw1jCM3Xsjwq8oVavo_h8_FUXsmiYmQUbcNg4VZFYYRRX3DY-5k6PW05gA-CZFykkCRNfp4KdM4GPlsDZ23vAndY1r8-asMNq9ir8ZABDPxLOqgvB2nLnyqj9VOLfMGZqjYO9AQKIgCQTY6drory_DkZ3yRLFuAeqgJ6kFbeTdSH85yQetP_u-xDL62m_ZdRksJB4nffA1uZW2kRZJcATaxVKiHOerGglVlpxwjkchT-jq1n3qlAtorhMMHrfCuTDmbUq3S_T431Qwp4Z3sAnjo7uCtAUNWMCOWwMIL-nZW6ZcirMbseupWttfmsrBwciTr2HuXY_2xsVb0GepCiZl_0utDnC65-gO8Kb7RESTdDqtrhtEuYLM2MwWxxiCZ509eqcn2X1rVyeavkMhlbXdfp_ZX-W3OjVTvRddoKA&opi=122715837)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQoC4kBXqvEwwfyjlv0iaMqkwytO1zbFqJVvA9QdOdfEf-mvQqeXDpXfe8pwERu3E_yZwkgBv2NamQJ6KciWtXjERyyAQ)
+
+The "gcjh" program is used to generate header files from class files. It can generate both CNI and JNI header files, as well as stub implementation files which can be used as a basis for implementing the required native methods. It is similar to "javah" but has slightly different command line options, and defaults to CNI .
+
+## Options
+
+See "javah" for a full description; this page only lists the additional options provided by "gcjh".
+
+CNI text options
+
+**-add** *text*
+: Insert *text* into class body.
+
+**-append** *text*
+: Append *text* after class declaration.
+
+**-friend** *text*
+: Insert *text* as a "friend" declaration.
+
+**-prepend** *text*
+: Insert *text* before start of class.
+
+Compatibility options (unused)
+**-td** *DIR*
+**-M**
+
+**-MM**
+
+**-MD**
+**-MMD**
+: Unused compatibility option.
+
+Standard options:
+**-help**
+: Print help text, then exit.
+
+**-version**
+: Print version number, then exit.
+
+**-J** *OPTION*
+: Pass argument to the Java runtime.
+
+## Bugs
+
+## See Also
+
+**javac** (1), **javah** (1), ...
+
+## Author
+
+## Referenced By
+
+**[gcj](https://linux.die.net/man/1/gcj)** (1), **[gcj-dbtool](https://linux.die.net/man/1/gcj-dbtool)** (1), **[gij](https://linux.die.net/man/1/gij)** (1), **[gjnih](https://linux.die.net/man/1/gjnih)** (1), **[jcf-dump](https://linux.die.net/man/1/jcf-dump)** (1), **[jv-scan](https://linux.die.net/man/1/jv-scan)** (1)

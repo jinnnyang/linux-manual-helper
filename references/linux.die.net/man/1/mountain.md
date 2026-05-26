@@ -1,0 +1,60 @@
+---
+title: mountain(1) - Linux man page
+source: "https://linux.die.net/man/1/mountain"
+---
+
+# mountain(1) - Linux man page
+
+## Name
+
+mountain - random 3D plots that look vaguely mountainous.
+
+## Synopsis
+
+**mountain** [-display *host:display.screen* ] [-visual *visual* ] [-window] [-root] [-count *number* ] [-delay *number* ] [-ncolors *number* ]
+
+## Description
+
+Generates random 3d plots that look vaguely mountainous.
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CZ4CcrUWqLhjynP9u0rnxLbCfKig7UD1U6cWm3BANOKsYlCSGM_uw_UAJIjR3FOL5qPQDZ7YtcqsPpKFPsOCAtkCSSihv_STN277O4n0CoYhP3Uu4)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsuYpYd8fpTSLmZY73lQeM1DycADnUVn0peF3zrxdCXEo9Nn8EpRGzY7oUEai7UGd8hYWeyUi4uXJlUexBOAwhJfiX_I7x2yY63OnQMwHaGdthylv8HR1bmwbUPIoDkzWAauc9iIz0ClIcTZOOyXP6fpKK6cJf91yI0Cxl5u37Hc9EQdXgwv05tNnWnlZxSIkjn8u-9dDFJRoI3PNSFA0wjy9va_nH9J7HXh8x8ePkdhNWUYYXBahhhuBpRnFiHdluSGmSPL9PZZMuCu50JRB7q3RhJUtzfy5a2dmOLnVCO8UOD3r0IBw4YWDsCrhY6j_eKjvmExmqOlksBFJyTdGxTVnQVIQVIWnbOp7FF780M00AV6V2UBrORcexCBoBBelHQdkShFWlP3IzsDnHn21V401RKg9zkKQBn97ZLuRAn2WZQdDx8i3rIlBCnW1TYN_xuzywLDF_WC73GkYHkWOyiowGdOQXp8mpGGwLIG0lxCJGwTsbaU-tvM0G6mSxvkZx-TkwK4zOR6oRaa1nPiZL8o-isCSjKjbjW_iD60xyaxAsSK7Xr4u1VMXSqNDiw4rLsXdoTn_nH41iIY7te5bQrEkiy_nqqUzA3l1dY2cnuSNNFLoJuMuP7KE2UtgZodwaKQWEcm5DqT5cZwqGADT0rSVxpZDDURR5SxXYSwvc4om3Hln3JRNw3K-f55RkGe5ug8WeWpTnGezl70r7FHBhXXcTptPtqVzMs9nXfQR31U7-zQUl3NurWQ7kmorUYmpVQU49jRK-1IMxjRBtKU7OIFzwj3daGncZT8ifUfsT96D5g6hq3G69sdcauFU6lSYMiI7y3YUaagbIPTFr0_fI4dOrVSdYsxEN8TSgpL3f_IlAC6sYejTKIq8__gOnr8niS3rGCRADROskQ_Pg3XC87tOOuIJbnDPZ9M6i4dI0_ZfUCgmGLPQYNjKPQQsXujVr7QohJ05WhY6A7T9U6oivpzz8x7wzzTrsvOg6vD5UuaALE-dMBhBSku7iGypApq05qHXWwQhlDIJHvwrUCbSJTxWudX58_nqL1X4ffryf-sqCIkeYLG-J07i1zxMDLr5ObwpceOp58MetbRmxdGgrpOVskNc_ACcBXN0X_uTgOc1m0Rico0XrqCxA0JS7xmMg7xeAmuJX7Og3kh-9VmspZ7J2BE8yKL6c7CqVi2ZRC56Bo9_8cDQ-9ncX2opcP2r-N5qoQeWs5JeRO91YUAnxaQYuTvWcyv_TMCDsnNL689YtIvQbjfvOLhpq_aP9UvYJf4jWQvu-WEoir2e1P7CffPTkaPZcsJg9-UyOmU8NU_1tBh1upjN5S6pXSrYLXELItgxy8S8TloLrb6d7-_AeGyag1PTB59XXgOn5WxwS7pTwcTrfWNQSZZAsXjaxBulAWlFJdx86X5PqOGMcrRzo-47ObmSaQuETzCNoaYdyfDg-s3AdBDGuR6B901cuPYT8O9CjbXNPbAMQ1LK_3-TJ0HEOv5JCXPu-ojEx3NWkdAPDW-fovG8JW1vzJ0F189dDAywOHh3Xfp1xRF5LqTYWRHSPrUTqFzNV9y9Si-vN0hSJEhfg1WxsxoiegJFPGXiNJDv90ibZtOVZN66usPzJcD1FC7CenVAKNAixlLoUhho7BOS_-ymqucIAeGAIV5b_k7o519mSKylYmOgUR2GFu8cNzx6BhBxl0jUuWxZsBrFe5Q0tSxCw&sai=AMfl-YSaxRyuNyyDd4MiNgT42ceEb91fbkGQN0FK1PYxsQ8cOTwLKU02O9ZoWWJ1EWxEo5icrR8r2cIwGGRz8NDOnUmPyL2hMKIRXtFYW4ZiCjakhVIG7vv_2JxpulDa9llQf15BUnO7wzewo1EZENndYo6qGUXaKgY_hphTYtmbOL1eHM8Ja1OF1Xbh3dFBVgKTMuuvxMy14fdm97YEVILuQQbCJWCb8WGPGOhXJ24l6wua31GGSoa8QMJ7J7rio0DvBs_VlK2k_-NxqM7-POrhFd8vrXaEQ7Mk5yd3S38zp97968nqjwqdTdMWZxiJ6gRbvq9CjbQV9hlz6rFb1hzbGL6c1z8Rz5eRIfNpxNz3HguRJfYPJHMhNDaKBNiiCDFTIEqKPggsJP0lKgv2CbpBhnn5t6chZijyxD5ohIqVM3AfnyB7mdn2MILqZa1uPU5X4KXjMq93ydabCsGY2-2Zal5-PYzzsxmndak7MzU_BLofAJ7DuQH9A7wPuY7PtOUjGSwa36M43r-1ByigtTSRmbwQXvMblocTh81BfxjjLaV1wu4de_gg4hx6fxiGw2IJLnUDzXISWW8MqwkNXsblsG7plO0YteKxuZUextDAD8lzjOmxfWVSnk_JLDEseX3HAhiPhXP-bL4TSCZp7JAvwMWJMQN5_FHE5e-Bg_ZcaA-LQz6d02QD7cRH5rkaEuYOATS3_M3ogmiT-LjtAfQbYsSEgcZh-PYd7_lxnt7inQbWdxXwLMA1pG8RXWf4h8IhCSsDyUtl8Btj7lWbx7ja3DhVPtowlDd-7FbJiho4rtbYW-wqq9-zSr02u32VGNnRu6ePby9yUyGtJUQSYUcFx0-Ir2ehnHlbxmfOLNGwniIByaLI_aCRun500Uu1jv1D8J0BntBW1KcaP1xyrFFceYorBdhCX5V_gVzTUm4I793jjvlhBsc&sig=Cg0ArKJSzNpL8ZmZRmA1&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXQ4PGerA3YXwER_yujU5jmx9vJUlVyKpS5Y8LAuAcvLMyCtxDrkEm44t2oZlTb_CSiVKhZwmN_rjCrqzd8N_NCjFlyfBOv6VT7YhZpq9pe-hAeGMARJ1-fYmFWcButxtfFqgJOrDJVMhOS-xK1ZOTt6Mv9hqEipyQXmWZLOI8QTyiOWuUt6CMh-tPd8Nw0JG4twqhltQQNnJZpOL_NBrqj9uVpnwyL3h1woCKxMFgddY18B3yFNyjQEKBW96tarr643BLzz6XQW-_1khS4HfSoYKVbe_IqePNmQj_Bpxn9Psh2GKsGovYmggci0Rg1MZcb3JE4XAkV7kxeGW3S5mc8-GDyGJ07gAOkXfkksvaLOy0UkrlGBxnbQhl_nB7SfhjJAj67Vf_V8KuN45mF1LPk8IFZ_HrWYGTcwyug_d8XLeI4dwM50PdYYM2h1GUojU00RL6On0GrqEurALf9DF4dOqteenzlubUsOAoPeZoP2rhgBUX90n2qSVXLaRh2utnDxLnfM1dJY6lTPFXUxxE-yfPumRsgnhO81WnvozewAFWbPx5_gjoTraJImBy0TsPa_Cd0kQrUMbVJA1P0t35t0RvNwCg5NsU-M0Cg4G0zMo7ylyIeXSXAwefDDEkxCx70JpPOudNFMp-jeKEKu00m2dlwmBL7nWZ0mDHvbJTeJsRpM_EsBBqtnKUcqpSMqtrZ_kLF3pK3lpB0K4vS19bjk9L1VeU5hGccwRZwthIEBL7VWToP9DBNIKVVp7npeZl186BbxS7chu9PcQTDJzR_WIq7jxf9phw15TcWnFqIQQg0UB3fAuovhyYSdsDIayUJrI2xgJCkurtYVfTXMjYMgpY4_hnbf1vZ4bb1DhfSqzvVV5Qzee-ef79TeHhmhNu8xrEFm-BZD8Dzb1SazPkFXrbc-jRo9ISV_FjIvTWUxAww7GRALyF1OG9_VC4gnUrbxe4iwhM2dy90DKx9hIwKgpH1I2NoVeRaTX_yQBq9kJ9CnVOqr0EwzP-sysdS4MxxVga-FGUtC-MlGC4fUHtDZhl6184qY3xFxk3ENTOeqKt1JjAEoIp_G9fXdjAQrS8s296-Tlpoaf_nKgrATqkwSthhdhyy3I7rFv1V1MX9L9T9J0Xq5GiwV0NFEuGFAh8pcQfOt1F7lm67JGOQ4SlalQ-3TTKCKmnsFeZBV9uLR-Dame09ZPEbc8K9u0pIsZDNS01aGESU1sPsnVs1AqJY_OmP-UNl6i7flcaXiKKhDQ7wwwM0Pi0GEWjoInUPse3T-AOaVfYLndrYrMavuAgbiE3IXpyzx0cn6RUMyy8vJ9u8PtiyuRe6w0GFw6VVtY9FLWfhZ_Cgbh3kfQLKbQTNu6dy4xxTOnhUpBBNYV7yq4QHwLPdojAHvMxgBZJF-FUAxwWcMFZG07-L1bFO7wo-dNyU7wzJMqvsssSge2iXGjd_lji-U_j-v3c1TXpZboccTFvPjn9_GAH3js6JyHpsacunCDfI4sq0QDyQkgFALgZu4KdmSH-ZH_c2IG5ackGIY3TtvXsH2mV8YBkICiajB2pzxrrODw4Bvkn-jQUmdcGRwpW6WVE3mtY1O35WWUNyUr5gFev0ESXRTWKwyRlf7xqFycbbBoDrkYQVk-ndwy6LoY8RKedTXQd1j7x9fQFX9nuZGJAXcIUGy9TK9Q_Jogk-jRBaqoVquCcCiQbCuIGVfivB9PLzkS3JhSiILagN5FsZRCx5GPss7sT9zR2m_mfOFewI6mwExnnBP-Um8k1mdA7DqZka3Gn3EXu_tNlVdBWRrKr253RNJRrqNDWCb2h4_ZVTRzGaPURhLgQ8NxZeWOCN3sZ4uC9u9RIj-E4TYyW4vQ5Ycu_kSKak-v7omRV_AX17k4WFpx9vAeF4rEX_bZDU31Pbv2t3DUV682wgk_ngEPdaSJ_vEJJ2BzjA9jKAXjvrJihU6kR7JqESTQygZXc1SzrT6GWeFTPxCN9Gazff6rRMtGnHxf9rcx6g2_wrip-DRTpvKjIFB0epZYUP8DNIrS90BWuvX0benGMhxFkZitMgvUqtpqKZY3UQDA5noD0V831y9dI_-xVJdsW6E1bGspxre2p0NmFoc93Zqgj42kjTt-tgJKYfpiMlfLyJwJLaJ-musOAGc6L4kaK35R0HtNsEKtbEuCPGrEwachHYLB6ot1sUDcdEYoOSYzXBAODdXkxlgDIpFAGhFZ5wbgVggxObKRMxgR7O1gU4gQ3iG-xJGuMq3v9EQs--qK2Ev4Gd2IT0MH28BlA29yC52aaYsycA9k189Y121mwg-JOEskwPOREmCTxVaLm3gU41N0Mppljp_nsS-hKsVtrkhFbGvMA388Wz5XrU-xOXGHw0lU8wsBZ4E8XYq8ZTsEoINHuo5BmEcV8iaYe8SCkICg-802K1-IClqHaACiz45J5l6086DDSK3GKECZiLIcPYKkwu2a05xw)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaS46bSHS4Dlp_JeplgVRQeZQhm0ZcNmsqfBTluFq3ueJ5jJikb8vUt2FDnNSAotAhNtWOGsiZa0RYnwC_KphvvZcjp8lg)
+
+**-visual *visual***
+: Specify which visual to use. Legal values are the name of a visual class, or the id number (decimal or hex) of a specific visual.
+
+**-window**
+: Draw on a newly-created window. This is the default.
+
+**-root**
+: Draw on the root window.
+
+**-count *number***
+: Count. 0 - 100. Default: 30.
+
+**-delay *number***
+: Per-frame delay, in microseconds. Default: 0 (0.00 seconds.).
+
+**-ncolors *number***
+: Number of colors. Default: 64.
+
+## Environment
+
+**DISPLAY**
+: to get the default host and display number.
+
+**XENVIRONMENT**
+: to get the name of a resource file that overrides the global resources stored in the RESOURCE_MANAGER property.
+
+## See Also
+
+***X** (1)* , ***[xscreensaver](https://linux.die.net/man/1/xscreensaver)** (1)*
+
+## Copyright
+
+Copyright © 2002 by Pascal Pensa. Permission to use, copy, modify, distribute, and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. No representations are made about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty.
+
+## Author
+
+Pascal Pensa.

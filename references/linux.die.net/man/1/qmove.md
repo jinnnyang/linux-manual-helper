@@ -1,0 +1,53 @@
+---
+title: "qmove(1): move pbs batch job - Linux man page"
+source: "https://linux.die.net/man/1/qmove"
+---
+
+# qmove(1) - Linux man page
+
+## Name
+
+qmove - move pbs batch job
+
+## Synopsis
+
+qmove destination job_identifier ...
+
+## Description
+
+To move a job is to remove the job from the queue in which it resides and instantiate the job in another queue. The **qmove** command issues a *Move Job* batch request to the batch server that currently owns each job specified by *job_identifier* .
+
+A job in the **Running , Transiting ,** or **Exiting** state cannot be moved.
+
+## Operands
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Dhd2IL_J0t1PgAcXq0reoESjZeK0DIgfwEXkoNcVKjT6jfJSZnM4srGu7r10qUHl2UGIRQrb4TvtlapcMat-SP5Euz9EL0S6G-4r0g5sGx3Iaqg_g)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsu6sWtUrgzrF_7BY5rg0Ay_Z9rowgi-c5u4FmQwp9SYUPyd70bYQFFu-0Zu8fem9v91Vf-boAaI8t4-b_cdIDIUUqXv-lz5xTk2E10aL-nGaVGsdUqSbkKPUzS7vfDHSCDRz5yJr_clIrV-tti0mOH1DHOZg4RyF3BXBBeDKtZXKXV5DfvTENEZUsiLG6BzoWel9RsROfFptNH5zo_8jgNlrL437vnGNlyWcx-yteHncntV_rcn2iWKWqVki8WewpGtY4Fx7q-UCJo9nt31rRem3tmxoL3_6lFnfO-8PGBUvMAH7mvPksHbvSitHSnFQOW7VfLx8WciHDYcpACt05eEUlBMMr3Mcagltfdy-PT95U7HipyB8XHha68032qu7LGUMRl-3M8MaNgVADvz1crU9u3dYLbzeVsatC7l6JlMh3blE91cEGTz_f9ELtMwOoo5RHbLRs3DxOfxEr8a9jLvlWimA-FidNbN4tPuRM47-qtb0NOzfbNVEOvgu9xvLmS1TGRJ32g3SQNPfVQhrB9FkmuCypTT6IZCo7bbgSJXIFJVTb3r_qKJygpcA50AzZpL8L0ZLekZ8wAVDGK2odsNJTbyGDTp0P443H7d4MN4Lpiw2i9tW7liRZj-W1mbeX_Hn3p0LpbEVlDWqFqh54G7OFFf3Oo8VJEnkvBrYYZ_N67Ck4nCM03x2CKgybVm5jAWY-eRzmdsH_Wz3UW8wllU6Fac0rbgaG3EMmEnryqevjTnvl876n3lpwlqkPBeGns8zWofPd3qscFcEBWnIvXkTdokTfVXi5mnIEiMmwlo5EXuJ4U28WWwz1w3eI9vsb8DSaKA6h9eyi6I831DwLBMW6_Kc6-2C5GviPBgZukH5dWEhx86zpTbjIFcZXZsiISuoTBxvSMdS3YOQPp6U0o0sVgiW1TqnLW9l9DpuZj1bEU1koq_iWQsuAEWSWd8IF1gzUz0zmufp-rK_XnzJOWpvws8D5Yv10QGTGwBnySG47GbYZps76Akh5t6LcjJ9KxWlBxH9eX8ULP6SACh-_wG2pU23Gw4dBCAOtqev76Q588YtmXmokerRNjOdFoDlIGSaE84k1Z6Kh0aJTbqCYQc42l6Gd24pA5GfAfPWoTRwDRbeKingBemYIwOXKQJhPIun-hOJxu5OHKEk8vbpO2PTXA2yBMLlXy5M4REORX53O1ArPFDbj-vNINiFOVn0w7u-GARt1vVxl-dICuewLyZwpSmt3TFO-R32TAQSWIm2CIZVpYqQJNS73yiAcaJKH2IpXgzoGhwfwENYYsTLOdY1zM1RNiaWsvYWjm7UF2pK7CbbHb5FJ1NyDtsR0kz-sEh4D-DlTqTlj2n6wTD574Auax0u_kmm8upRp5RVN6cPfjWHZ2HYgO-c-tIpqYCpnWTVw38rL4hiBJIQsBiShZnRlbEja3Y2nKNUNz9hHRNG9SZ5LP0PW8SAC4VgG3OCpBZKXbvN-nuUhiz1WiYP6fMBu2YdwfiygF4A8kB3g9VF7BESqIang8sZ6m6Rf5SarCmV-MD6iijrDPBHVybqLonU84kdy96iJV1JQSC7MQEkrO5WZ2YzBw1is4cCgDxZlmimL-dqqd8fG3UO95gbySmDVe_CufTdXL8zkGCD5F63UlUk-w31KRwtwJsGtsc8zB265dXXoFd_HwWpYIJMKwq6NjnTvfQJSo6nQfKlmcJeE7UODrSwFz1AA&sai=AMfl-YQKsO4xo49GtCAvZukfZ2XmQi2eE1SVYeGmSiFcoL53brI8kho9GQrOxnXoSNJWrer2YNlruKhC9lCemFm-c8PxYLZoFysD-4UGnR4CH-8qn3CdUK61V2jMylVNXIaSfwHD7CpCqOtN9zptxkkNI_gz5F2QxHlE6iDXIvasVak-UWss3CowtTPf83M73wqMLRZdA46dl6a9qdd4Mj_6BbSNt7rdrl4v9CwMUK8OJ2mAGIC3_KrineQl_2715BEYPy7OfAMqUHr9t0JzcrcusKMSR1R0V3XUPHCQZqv-sYMDOH-amGFQ7wrt8HQPkjorTBGtOhJNigYs1SeTaHMPv2hDifqxVSPevRyJPzylhGGBeHrkTpoGngYKh2kgHB5q5MR6BWnU78SxxFbQ5Sv6HMdyOxLzRzlNdz99oedZAQB8kdDfF_Rrb1aVFujRu0b-XL_I74MSc1NBOTqCJgnjJ-YJxI_-zC074LmJjt3pszZZIlcwLFpsoYPGM-ITSLNdWLgdcVhO0M4WXG6ewaH501e_Z0Uje5yUyYwSpkv2xSmOXKzdd476CB9aq2KWbirjOV2D0Wp_TkORlyuPcRYecyq7K4nIjN5CFduuB7KmY3JY9OOTdjJ9TOTKzSvJMwG9OqdMNiUobl9rKBmKyK5jtLd8cF_qgz7MApe3gNURy7CSc8LoT2LO1O4-Rqxzx7pUXjBfu6w7KU1FhLKoUQdSTJbKX-mp-WmkRDg2maJcEbtK2Ni-KSdHEDF12aEma_ozTcI&sig=Cg0ArKJSzFMs_puLIuBW&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUX4i9_zXZfna6Gk0RuVWdhQTmaDVkxZGHO2swXBj1xorJuwrttezCqYwsQqepZLMaHLXU2yi-6_8-HywW2O4Dw1Y614Njt43iWtJwTTqM-uy75CRJPV8Pk0rVMRaALR3htLoVxexrri9qKPpo8-7Dp8MFpY-qJmG6OyxFAngAT8qA22k5x_FWbYtaXK_XpO501OXEGjCUyPvJJ2UFrnKQ5maeot7AJQAM4GozKCSRPIklJLpyrTTmubJMrGW3vA5dDNFJNIlCg8uQR_pfiHAO1L1DyqkoLpdCmCcC82giHCRE5LjzFCzdaBVqiqTYX_nKIzRiVUtD7T4jDFHoY7cnAs9BbWi0j36y1nlOZF7IETIq442xzcPMIpNI7Q0x8DD6380K_IO6Xssr6HCSwHrur2mW5tswblvTGuxowXPvx1W87hHsW43JLPmKALalE1b5U8jn6vGlBMbkbUaE68z_zWoiPCbcdb-wQYmetRYcqMDhkAVCHA00t-Y7t3ZR8Mif5cBjPZsIiWrSUxFbFtITT_81BzlM7ruYYqpzPu4ksLOoJ8Ut-cht-rlU2bJPWN6VjJz_K1axSUw6rQQuqXFzf65rXfHwA4fEKk2I51xMXZ64d-pPeYK37KqOU9cMP6HF9eEXp8wOjfBja7weBsc1iyr0XLxukKK-OaXgl5R9uZ2tI6xlxOhyMMsFFZR3P0sBiOy78j2zTpx50JTb9hkUR5bKMJneuR5Sjb9l1sJwFOaWWLZPwUellbc_ur2bksXqxpi9JlF2gtbZq3exa85eenPLAO_P2sFFka2MOrUA_Fh9aNQpAogkI5YkKUmTU7IIWtJWMq3MmKZZKOvHv8K2mk2Br7o2hqG7eGKpWtjsHcjzRAV0qc05pxEpYNLwsZJaabxsgnj-X8WoMFg-NbB92eMVZkKym3UWHmgEGkqBRSnVT3JUy9YjpbfFdi-IYbriE3dswZYSElpxFRtv9oGf-X1FHIUU6oWJGajut9pzG0wpKl9pFSQOEwh6zFAIHEYZ9M9lOYC8YXmjgNh-Hm-NmLNIRZrA5hmeUU9d5_-OE86fUM763AErzrYvfpcxIiFntNBesLeXauuuWl2b4SUVqgDw2Wgd9TmyVmwnMDBEXUjC9SUF6HGH0Kctbg_rk18ISUcE5PPChf27uJAlO8DQ5Jk1OV5QAecBL_v4IVGll8Nzje_Ki2VtckIpe7bMvTGVIxj9rLZ8lhjuSpRmx7jOGx8wc7xS5Ko2tZ0CTIq2K2wG_jmLIG2tN3X5Yea11HKvwN7P3QPLY1cJM4DnvsRsK0tiiO8sAMVYpyUkKjVcx9CK5Lr7b5FGTrWfhPqKglaTf8-9nFRf79-1l2wENkkVAlkG0RG--GYUJSb_kMhp8bVwfmMmlqTCgkuA0xLPO3-4_5SyJYaeYnUkaSxhpVRFE6EZOj3cp9eLGS6CBh2aWzepSG14e8d9Q607bPOm85wmaYFZ2EdLK_IX7Om-wA8FPqMRY6NJGcGnoc-xShYxT_9w2dFNDqXc84crnTy8FA_aUoV84hlLJhWnIe_yaax_dGopqdof75Bksk4P63Sz2LZ5Eg_MlGu400kxa8IyG1ZlqnMPwZcgTe_xavV_5M4zszmJ9jDumD5obGgGDKh723MxZ8Wx2ON5kXCE5v0O2p8Q8kPf9p-4XT_6gSjVvYCdbmQGFVFlqwzauPOm5oyRaK64hDXHgkAjVIrO9JIYJFuz8-lthaBLm_PazRr-MBZ-ZHmThDq_ZkkqKQAQEjOpNdZkwgAblaJ15j2IvxOT67bGi_phvdr0yQkz-nfHFWr6bbKYK95Iq47JoWRIFCleeZxlU1DL_7NV5ozafQPE3CHpvsr5hEJ1V2wICpcZoUXd_tKAfM5_LCN_Ibg20gWSeoQur1jNHci4ZczTz8u6ZEJMJEnEuY-5CSfVKyCo0QUE-2Kue2KxqngClFNvpipnWj3zAewLv3va_WFlADH7J7PqoPFP4ARj8yzbXsiZ_RM0CZXGvXFflSQLW9AP-XqMoUusaLHynZ6iiBMF5KXHU2z66YUOL37zK4K9YEJpE-varLeX22Wu4rOmBnZQShbdHJs4nfqdVIRQMwiQaneP1PGUBgWV70RFk9DVorx_7d427JXG23WXTe-RbejnMqllo_OchyZq-vFvRVYB44ZgUcQZ0SPtTthiszHKN4WkLop22_NUQ3ozFigKJ8rnfHmy9a63KiQC77jOGZuD5kGPoBiSyaEB8a7UO82niiQKyapziHbFwCq6Js0CB4FVu-1vgAFfy6kpm32XBs3oynpZLAYTo65WIek_mAiEM24VsLg1G3qR-boDvV7HlsNbGVrk3DpuKI87tSTiMJBtg8oZOy6WzsEo7kCUoYvzJuRb7qw)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTFyHqGgq_YVCWNr5_qcds3sqaBKoAXhyHSy4i3Z4BU9Iyf5HEqci_-kb40BhjX7uY2xUQBTv5btUBZskT9hs2AgwX12w)
+
+The first operand is the new *destination* for **  
+queue  
+@server  
+queue@server**  
+See the PBS ERS section , "Destination Identifiers".
+
+If the *destination* operand describes only a queue, then qmove will move jobs into the queue of the specified name at the job's current server.
+
+If the *destination* operand describes only a batch server, then qmove will move jobs into the default queue at that batch server.
+
+If the *destination* operand describes both a queue and a batch server, then qmove will move the jobs into the specified queue at the specified server.
+
+All following operands are *job_identifiers* which specify the jobs to be moved to the new *destination* . The qmove command accepts one or more *job_identifier* operands of the form: **  
+sequence_number[.server_name][@server]**
+
+## Standard Error
+
+The qmove command will write a diagnostic messages to standard error for each error occurrence.
+
+## Exit Status
+
+Upon successful processing of all the operands presented to the qmove command, the exit status will be a value of zero.
+
+If the qmove command fails to process any operand, the command exits with a value greater than zero.
+
+## See Also
+
+**qsub** (1B), **pbs_movejob** (3B)

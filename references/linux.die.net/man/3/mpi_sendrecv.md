@@ -1,0 +1,101 @@
+---
+title: "mpi_sendrecv(3): Sends/receives message - Linux man page"
+source: "https://linux.die.net/man/3/mpi_sendrecv"
+---
+
+# mpi_sendrecv(3) - Linux man page
+
+## Name
+
+MPI_Sendrecv - Sends and receives a message
+
+## Synopsis
+
+```
+#include "mpi.h"
+int MPI_Sendrecv( void *sendbuf, int sendcount, MPI_Datatype sendtype,
+                 int dest, int sendtag,
+                  void *recvbuf, int recvcount, MPI_Datatype recvtype,
+                 int source, int recvtag, MPI_Comm comm, MPI_Status *status )
+```
+
+## Input Parameters
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CqoBCkVtb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0pQX3BlcnNvbl9yZWdpb25fY29kZV80YTUwMmQ0YjQxNGU1NDRmLmpzb24SGkNNeXQyTG14dFpRREZWV0hmd1FkenZZczVRGAEiKgjYEhCcoQEYnM09IJzNPSgCMAI4AV3NzEw9YPPoqQTqAQgIBRAAGAUgBSjdxeiO-f____8BMN3F6I4BOAFAAUgAUAES0QgKwghodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanNzVy1RVE9sRjk2S01ueGlOb1hfcEhWd0FVZ0tlVDFaeFpDUUdPaUFlemRBWlBJLTUxS0gydHdlV3h4c2h1VFBvcjR0ejJVMU9vemFmLXY1bzB3TVFELV84a2VQZEhSZkVXa0JUTGlvVEdseVRZVU15cWJ0OENVUmpNcS03SGhpcHI2T2o2MjhhN1BUbl95dGUxZ0dtWTFnMEtHSFNfZHdVU3l5Mm5NaThBMXhDNFhNckViRjlRT00teEp5UkoyTmFlX3pyUGxyMy0za3JUYW5TSWRDWXcmc2FpPUFNZmwtWVF4OEN4RDlCQ1ViTUZLYXJCRnp3bFFSNkVhTWpYeFp5X1pFTWptUUlnVlhTY0xUUlRHV3VxUFVQLWU0NzhlaXFoNkNrNFpEaWRfSk9wWWtlcEJEWEZ4enN2ajVGYjRtTEFKakdTcmRUMHdXTkJ3bEZHYld1THdQRnY5VjB1dllCZjQ2M3k3UmZoRVI3dkU2NWFiV2VVUlptdFdnM1NGc21yM0x1a1FtRnR5OE43LUQ3Mk9PN3doN29seWVuTXlKa3YxTEVoME4yX01SUXdtd25ELVl0bGo4LWxadnFhRnRNTy1QTHVOMHlHTUIxbzEtd2h0VmpIeXBRblA5am40ejJvRkRJZkpHeUpSU1JsWWV6aGc3WUxlM2FNeW1aT3Y3amU1dlZSUDZzZlVoZWg1dDhOS2lyTnliaXpjaU5xenBqNTRJTTlLN2k4TEQycGtnaERBZ0xKd0N6b2xjR0ZGSnhXd1ZwMzdXTmEzME5pY3h0Tk55R0VnSURDMmxGUXpVSDh6MHI1aEFqWlEteWROcDN1RERBJnNpZz1DZzBBcktKU3pMR2U5ZjJ0Z2M3aUVBRSZjaWQ9Q0FRU2l3SUFCYXVnZlc4ODI2cFVMREVQVld3ajdVOU1wc3VlTUdUZ19SbzBVVGJKUXcyaHdELTVOTHpmQzBmLTBRVjBGZGtEUVgwSTBXdktkZkhWakZtZVl0UGVSSHU5Y1FNNXBXdzRsWmRxQzJKemFwRnpPeG5yM1BxclN1VjNnY2VwSkh1TE5fZEhaTVpRWFZ0WE00M21pMTU2bTVrcC0tcFRBYk5LRm1lYnFwWWppbVF1bFQ4eUFWT1ctNXhsdkQwVzJtcmlBMUdOekhYdjdWQ3RNeGV0OS11UTI3ZzJ3WXdyUUlRS05JRUM2Z1piMUV6U1UxaFJuZmgxNTRqRnZnMG5UWmN1NnVweklPakdud1pxWktmaHc4dmllZ1ZOU3NUMkVCY0pDbUFPaE1Za05CdUs3cXZIMXdJd1Y1UUVZNW9XbzZqOGhmQWJuVUtSWGY1Mm1QT2llNFJPOHVPd3dBUXJNTVhqTDg0WUFREgAaACABKAAwBDgAGh4KGkNNeXQyTG14dFpRREZWV0hmd1FkenZZczVREAU" data-ifc="[[["5,5,5,5",null,null,2]]]" id="noir-square" lang="en" data-creative-load-listener="">[Text and images  
+in seconds](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKr_livgDaszAOdWO_tMPzu2zqQ6dra39hgHjg_f--hWhpvjz0B0QASCHifUBYInrxYT0E6ABiMvZninIAQGpApe6sBpIv4M-qAMByAPLBKoE3AFP0NVrxI_xJTNVV-ut3IpS_pjJy7MtjORf3ej9ukyvEPCmQZsXOe3FdO43CjdtJa0ohUynK0NhslwSiC0PFiBbuoY1bQKBwBcET1-oy69uJtlD7j7-dsq0IqY6_r38o7_PDqZuR4GA5xHgjnjl1LNBheJEZgSvF-xxRcwcQ-0tnzLFbIUbYvfCIVosAw5nzf5E5Uate5_x4ekwc9HXjghzwhClJk4VKM4CxuChMoIUsjDdE_xf69kIBaBHLouqM5QCTq0bqe6TTeHzz0rSqCffXwV1wHeUkzuximduwATcvYil2gWIBfXL8rRYgAeIg6r-A6gHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYvK3UubG1lAOxCclxYZM12Oc7gAoBmAsByAsBqg0CSlDIDQHqDRMI07HYubG1lAMVVYd_BB3O9izl8A0CiA4JsA7Rkdn9GNgTDNAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAACArMFAEgoxODYyNzc5NjQyGAGyGAkSAuhYGAEiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE&num=1&cid=CAQSiwIABaugfW8826pULDEPVWwj7U9MpsueMGTg_Ro0UTbJQw2hwD-5NLzfC0f-0QV0FdkDQX0I0WvKdfHVjFmeYtPeRHu9cQM5pWw4lZdqC2JzapFzOxnr3PqrSuV3gcepJHuLN_dHZMZQXVtXM43mi156m5kp--pTAbNKFmebqpYjimQulT8yAVOW-5xlvD0W2mriA1GNzHXv7VCtMxet9-uQ27g2wYwrQIQKNIEC6gZb1EzSU1hRnfh154jFvg0nTZcu6upzIOjGnwZqZKfhw8viegVNSsT2EBcJCmAOhMYkNBuK7qvH1wIwV5QEY5oWo6j8hfAbnUKRXf52mPOie4RO8uOwwAQrMMXjL84YAQ&sig=AOD64_03d0TFJmXmJWBz4c6JMh6_7y1IZQ&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.meshy.ai/%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_content%3DROW%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_term%3D%26gad_source%3D5%26gad_campaignid%3D23733249525%26gclid%3DEAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE)[Turn text and images into 3D models in  
+minutes using AI. Fast, easy, and  
+accurate results.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKr_livgDaszAOdWO_tMPzu2zqQ6dra39hgHjg_f--hWhpvjz0B0QASCHifUBYInrxYT0E6ABiMvZninIAQGpApe6sBpIv4M-qAMByAPLBKoE3AFP0NVrxI_xJTNVV-ut3IpS_pjJy7MtjORf3ej9ukyvEPCmQZsXOe3FdO43CjdtJa0ohUynK0NhslwSiC0PFiBbuoY1bQKBwBcET1-oy69uJtlD7j7-dsq0IqY6_r38o7_PDqZuR4GA5xHgjnjl1LNBheJEZgSvF-xxRcwcQ-0tnzLFbIUbYvfCIVosAw5nzf5E5Uate5_x4ekwc9HXjghzwhClJk4VKM4CxuChMoIUsjDdE_xf69kIBaBHLouqM5QCTq0bqe6TTeHzz0rSqCffXwV1wHeUkzuximduwATcvYil2gWIBfXL8rRYgAeIg6r-A6gHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYvK3UubG1lAOxCclxYZM12Oc7gAoBmAsByAsBqg0CSlDIDQHqDRMI07HYubG1lAMVVYd_BB3O9izl8A0CiA4JsA7Rkdn9GNgTDNAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAACArMFAEgoxODYyNzc5NjQyGAGyGAkSAuhYGAEiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE&num=1&cid=CAQSiwIABaugfW8826pULDEPVWwj7U9MpsueMGTg_Ro0UTbJQw2hwD-5NLzfC0f-0QV0FdkDQX0I0WvKdfHVjFmeYtPeRHu9cQM5pWw4lZdqC2JzapFzOxnr3PqrSuV3gcepJHuLN_dHZMZQXVtXM43mi156m5kp--pTAbNKFmebqpYjimQulT8yAVOW-5xlvD0W2mriA1GNzHXv7VCtMxet9-uQ27g2wYwrQIQKNIEC6gZb1EzSU1hRnfh154jFvg0nTZcu6upzIOjGnwZqZKfhw8viegVNSsT2EBcJCmAOhMYkNBuK7qvH1wIwV5QEY5oWo6j8hfAbnUKRXf52mPOie4RO8uOwwAQrMMXjL84YAQ&sig=AOD64_03d0TFJmXmJWBz4c6JMh6_7y1IZQ&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.meshy.ai/%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_content%3DROW%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_term%3D%26gad_source%3D5%26gad_campaignid%3D23733249525%26gclid%3DEAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKr_livgDaszAOdWO_tMPzu2zqQ6dra39hgHjg_f--hWhpvjz0B0QASCHifUBYInrxYT0E6ABiMvZninIAQGpApe6sBpIv4M-qAMByAPLBKoE3AFP0NVrxI_xJTNVV-ut3IpS_pjJy7MtjORf3ej9ukyvEPCmQZsXOe3FdO43CjdtJa0ohUynK0NhslwSiC0PFiBbuoY1bQKBwBcET1-oy69uJtlD7j7-dsq0IqY6_r38o7_PDqZuR4GA5xHgjnjl1LNBheJEZgSvF-xxRcwcQ-0tnzLFbIUbYvfCIVosAw5nzf5E5Uate5_x4ekwc9HXjghzwhClJk4VKM4CxuChMoIUsjDdE_xf69kIBaBHLouqM5QCTq0bqe6TTeHzz0rSqCffXwV1wHeUkzuximduwATcvYil2gWIBfXL8rRYgAeIg6r-A6gHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYvK3UubG1lAOxCclxYZM12Oc7gAoBmAsByAsBqg0CSlDIDQHqDRMI07HYubG1lAMVVYd_BB3O9izl8A0CiA4JsA7Rkdn9GNgTDNAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAACArMFAEgoxODYyNzc5NjQyGAGyGAkSAuhYGAEiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE&num=1&cid=CAQSiwIABaugfW8826pULDEPVWwj7U9MpsueMGTg_Ro0UTbJQw2hwD-5NLzfC0f-0QV0FdkDQX0I0WvKdfHVjFmeYtPeRHu9cQM5pWw4lZdqC2JzapFzOxnr3PqrSuV3gcepJHuLN_dHZMZQXVtXM43mi156m5kp--pTAbNKFmebqpYjimQulT8yAVOW-5xlvD0W2mriA1GNzHXv7VCtMxet9-uQ27g2wYwrQIQKNIEC6gZb1EzSU1hRnfh154jFvg0nTZcu6upzIOjGnwZqZKfhw8viegVNSsT2EBcJCmAOhMYkNBuK7qvH1wIwV5QEY5oWo6j8hfAbnUKRXf52mPOie4RO8uOwwAQrMMXjL84YAQ&sig=AOD64_03d0TFJmXmJWBz4c6JMh6_7y1IZQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.meshy.ai/%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_content%3DROW%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_term%3D%26gad_source%3D5%26gad_campaignid%3D23733249525%26gclid%3DEAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE)[Meshy.AI](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKr_livgDaszAOdWO_tMPzu2zqQ6dra39hgHjg_f--hWhpvjz0B0QASCHifUBYInrxYT0E6ABiMvZninIAQGpApe6sBpIv4M-qAMByAPLBKoE3AFP0NVrxI_xJTNVV-ut3IpS_pjJy7MtjORf3ej9ukyvEPCmQZsXOe3FdO43CjdtJa0ohUynK0NhslwSiC0PFiBbuoY1bQKBwBcET1-oy69uJtlD7j7-dsq0IqY6_r38o7_PDqZuR4GA5xHgjnjl1LNBheJEZgSvF-xxRcwcQ-0tnzLFbIUbYvfCIVosAw5nzf5E5Uate5_x4ekwc9HXjghzwhClJk4VKM4CxuChMoIUsjDdE_xf69kIBaBHLouqM5QCTq0bqe6TTeHzz0rSqCffXwV1wHeUkzuximduwATcvYil2gWIBfXL8rRYgAeIg6r-A6gHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYvK3UubG1lAOxCclxYZM12Oc7gAoBmAsByAsBqg0CSlDIDQHqDRMI07HYubG1lAMVVYd_BB3O9izl8A0CiA4JsA7Rkdn9GNgTDNAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAACArMFAEgoxODYyNzc5NjQyGAGyGAkSAuhYGAEiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE&num=1&cid=CAQSiwIABaugfW8826pULDEPVWwj7U9MpsueMGTg_Ro0UTbJQw2hwD-5NLzfC0f-0QV0FdkDQX0I0WvKdfHVjFmeYtPeRHu9cQM5pWw4lZdqC2JzapFzOxnr3PqrSuV3gcepJHuLN_dHZMZQXVtXM43mi156m5kp--pTAbNKFmebqpYjimQulT8yAVOW-5xlvD0W2mriA1GNzHXv7VCtMxet9-uQ27g2wYwrQIQKNIEC6gZb1EzSU1hRnfh154jFvg0nTZcu6upzIOjGnwZqZKfhw8viegVNSsT2EBcJCmAOhMYkNBuK7qvH1wIwV5QEY5oWo6j8hfAbnUKRXf52mPOie4RO8uOwwAQrMMXjL84YAQ&sig=AOD64_03d0TFJmXmJWBz4c6JMh6_7y1IZQ&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.meshy.ai/%3Futm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_content%3DROW%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_campaign%3DPerformance-Max-ROW-Traffic%26utm_term%3D%26gad_source%3D5%26gad_campaignid%3D23733249525%26gclid%3DEAIaIQobChMIzK3YubG1lAMVVYd_BB3O9izlEAEYASAAEgKsAvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWQ2g4xv-aJM7V5DQFGsMsP67RHrZdtDzxgyfOo_FMl0fyJER_i6OGE2OVTohTv1whD8_PcUFiHAcv1MoR9EYRkn7MU4DPbQXewWrBBmdLBP3Z_KNkSQ-4OLJF7c-ABK4Ee-lYGGDTkUYLWhxGneGVDVKoXFC4jdNwZ3aibZRGgZyTW9Rwvzjcw2-DmasG_99gMOemjFA7cbx-eSiuVcoCnDCmQYA2AzVSX_PcbZY5Bpik0zAB89vitCVd0qhoAMkrI3NAcOkc6JW2Sm0nhCrBND5ndZF4CD1JWCGhnZMzcpzzZe4XVaDP-piQD-DDQ7iXjX6BFT_vR7kLjwbaYbLVijWzZcw5aSV5H6ZEn17mggSxDZj3PYcF_rTNRYHjX9QYXnGuncioQGDghIwVwMeJ14W5fvKTIwS5d-KeN18iO9JZzYfwkBNJuiH5CCW9Cr9YFZK-TFl0VUwTytPDzThGdn-Ft3OR2orrImlDdsIudrQTix4VT7ppd1-lBzh_PDBHrInMr33FAx_kSX8JJ4qN5oRxHkarM5v0EquUYBcduAciIX1zUGvMAO1gVR3eXrZFE2NhXBoLXNVdqOnLErI531ydtr6CwOmNZwjz3qGkD6JNm38JlF_ciE6th_wf2uU88zK3aJ_ZKRM4RSENOqjTZFsGBnFFWT5myZf5yfAI80gf4AGcTCC8uJUvcp5WJbx20zUOdfsWX9tswJCOrhXHvZngKmbqLAqs_iizfTZsKCuwcGHTxatUNqTYlJoCD5hGhnIQ8RUXUh2Pr244Vo7fBpTnNJvPuzjxwFEdrHehaKK8Cq9PUv4syKrujY1XL3AJJCGaDgEa4TWPGCPUGKgmHdlsIy0hF5g6nX3uORd8NbeZMxQ3s1tqOVk8ZiAg-tBXiLt3kd8M3l9KB91_NbEPWblCFkfAP656gkVCCAv0-SDMVU29G-MD_TC34jUKDHMpx4PWLqrhfVra4tqxggl7PZmyTN8e3Y_GYox8kx0xsEy2NIC3UKY_ONkU2UaeMlmJQSE2qT_wBnwQPffm4SXicRC5HipYIZmgpbVcHCA-rjIPbfxN7vtGUlaE6ltl0cVZdfigPWeT29BXY8dttLprW8O8VEGZBrfDdhu9lYZhHzHPXs9Ad-qmdKsCRpymM-xSRuj-DOPHpdcnNOpQvnwib1TgcD1gIlLHfN8w_QuOVfu6XtyK5BYU3IVOmU3ujRIelzifMj4JVetN-_q3P6FlPTs_tDIZI3_cBYayKhuXK7EagHeOnSCLpPVX0eWPSViHwcwcaekyfwMi_VD6PgrwK4GB7ycvoKcPGk-n0LbBU5GEmUxFvHe1KzzEL6QNeqSJPMGVJXE9nUUr6KAMABqy420JpECv_lltNlisDGgyiSlT9NILNIpZcfJ6d_pEf98yawI164MLAicdyGxZFyV9t5RKCcZfjcrGhElOnzaFSe_Pg87sWHnc7JFDUkpjXjQGuNjCm2mXUzyj7mUULWrvdPRQL6xkyUmDsCRhAXKMH7olkooBnyKl0KU6vqaULPqDfXPSoTotMWD0CnZT2wOftFKW5rvsUptWuKXSxH0NbK4khVStuDlwjPrNl6dkKx3FLYgVggnDh94KuBolgKxk8NVxDSUn3AORThsovREHmZZSLMh1PCrfF2kmiqcFQ76PJnD_csQIIkdOCS0JI1fnxd0ED9CxIQEsbsQmYZELd8mjuKfUy_yNf1_y66ofYYujuZ2rJMxKxo5k_U-R31Ecy954U0rqJh8sDRuL2Oex13HPmq9r0GxbUbeiXvHkngoofyYqK_vZdyBon2xCNH6M-xdQXmeFUO9lh0pCzuY5UI9qQ1XEfOloA1t-9wqgdD61t3dKr-uzovbj__XmXnkqG3uWtKuYNQ5IgNxX3eQfqkYR8Ost5__G4VlwSPik8YmL7DrBRll1qwFgtsfdIwhDJF8YakW7vAxJkfGu9-NSHgxRkUu5fRGURwnawnZxfq04aD6i_HqhWPb4Z3OP9kJVa5UEoS0Q3XPP8Pb4iRwilA2IYalADXl927QeUiuFzcIs1vjqmHwulzP19unRh0f93zvs6GmQwjKNj4hvJTEmIhUsYiZsAO1t-IXCwnTon8QCLal_ruB-M-v-0uBXE7s7P4rONuukXlzy40UZMJnd35co6bGPQJod4qSGcOUaRpOKaRfS7fy-3K46kxH4OC2HX6cNjdfOmBgG4lJA7YdzgexTjtePvvdPhDxSsAuIWh9czvY40YY9ri0Hl3FNYOt29fYxmCAGWx9wFgyHnalDi_DP4vivJBHZUM_GLB-FiaVVk3qF2WmQiQeosEZzFck1y7V0M1dwNu2quZO60OmeI0_84Maw5vkL7yoELjJPeW_I1e3ugbi0HSzesgvJ3UYqvyitLFJCY5rzjTVNTrIfg3oeR6aLmQBhkotlG4QOq8HpT1mDFbzt0WDk0VHy1doqht2asGJ9KLkgoBzyKPmCYOLGnqjVY-ntemVa5pTAXP2loRkOXYQASpu6UYgDty5hx-dORP61LuSjIviMiQ4-G&opi=122715837)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaT4VhCSVVRZ5-d_MTGLqtubICaBj-D2Dpbga16SP_0rC-PAz2DtowAiWgiuQCX3xHI6ECldpykSLftxBIxox9ErRbo8ZQ)
+
+**sendbuf**
+
+: - initial address of send buffer (choice)
+
+**sendcount**
+: - number of elements in send buffer (integer)
+
+**sendtype**
+: - type of elements in send buffer (handle)
+
+**dest**
+
+- rank of destination (integer)
+**sendtag**
+: - send tag (integer)
+
+**recvcount**
+: - number of elements in receive buffer (integer)
+
+**recvtype**
+: - type of elements in receive buffer (handle)
+
+**source**
+
+- rank of source (integer)
+**recvtag**
+: - receive tag (integer)
+
+**comm**
+
+- communicator (handle)
+
+## Output Parameters
+
+**recvbuf**
+
+: - initial address of receive buffer (choice)
+
+**status**
+
+- status object (Status). This refers to the receive operation.
+
+## Notes For Fortran
+
+All MPI routines in Fortran (except for *MPI_WTIME* and *MPI_WTICK* ) have an additional argument *ierr* at the end of the argument list. *ierr* is an integer and has the same meaning as the return value of the routine in C. In Fortran, MPI routines are subroutines, and are invoked with the *call* statement.
+
+All MPI objects (e.g., *MPI_Datatype* , *MPI_Comm* ) are of type *INTEGER* in Fortran.
+
+## Errors
+
+All MPI routines (except *MPI_Wtime* and *MPI_Wtick* ) return an error value; C routines as the value of the function and Fortran routines in the last argument. Before the value is returned, the current MPI error handler is called. By default, this error handler aborts the MPI job. The error handler may be changed with *MPI_Errhandler_set* ; the predefined error handler *MPI_ERRORS_RETURN* may be used to cause error values to be returned. Note that MPI does **not** guarentee that an MPI program can continue past an error.
+
+**MPI_SUCCESS**
+: - No error; MPI routine completed successfully.
+
+**MPI_ERR_COMM**
+: - Invalid communicator. A common error is to use a null communicator in a call (not even allowed in *MPI_Comm_rank* ).
+
+**MPI_ERR_COUNT**
+: - Invalid count argument. Count arguments must be non-negative; a count of zero is often valid.
+
+**MPI_ERR_TYPE**
+: - Invalid datatype argument. May be an uncommitted MPI_Datatype (see *MPI_Type_commit* ).
+
+**MPI_ERR_TAG**
+: - Invalid tag argument. Tags must be non-negative; tags in a receive ( *MPI_Recv* , *MPI_Irecv* , *MPI_Sendrecv* , etc.) may also be *MPI_ANY_TAG* . The largest tag value is available through the the attribute *MPI_TAG_UB* .
+
+**MPI_ERR_RANK**
+: - Invalid source or destination rank. Ranks must be between zero and the size of the communicator minus one; ranks in a receive ( *MPI_Recv* , *MPI_Irecv* , *MPI_Sendrecv* , etc.) may also be *MPI_ANY_SOURCE* .
+
+## Location
+
+sendrecv.c

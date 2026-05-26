@@ -1,0 +1,109 @@
+---
+title: spftri(l) - Linux man page
+source: "https://linux.die.net/man/l/spftri"
+---
+
+# spftri(l) - Linux man page
+
+## Name
+
+SPFTRI - computes the inverse of a real (symmetric) positive definite matrix A using the Cholesky factorization A = U**T*U or A = L*L**T computed by SPFTRF
+
+## Synopsis
+
+SUBROUTINE SPFTRI(
+
+TRANSR, UPLO, N, A, INFO )
+
+CHARACTER
+
+TRANSR, UPLO
+
+INTEGER
+
+INFO, N
+
+REAL
+
+A( 0: * )
+
+## Purpose
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNQRF8zczZLdHBRREZZV3NPZ1VkZ2ZjVDh3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAEShhEK9xBodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN0OHpRU0s3emUtYktsNzFydFEtcUptQmVOeW9EQ2xaMzJkOVZwS2dVdlJWMHZmSF9jOUVZdjVQTkVLcEtXSkl2S09xdnlXYXk4ZzRxTmFZVU1OaHd3dVdrVzloVS1YS3NkRzZrLURaV09aUjBjMjFSejJDNTZvU3hyYVZOZ05Hb241T1piXzFFdEozM0R0Wk9yYVhudXVBTjNhbDhUUXhvSHk0QnhOSWxBNmpnMkpXZDNiQ1JaQ3pFRzltRXRpQkJzaDR0QlRkNnpBSnhqSzhIWllUMTlqQldvMzgtQWVYY2UwU2RYdHV6c1ptVUNwdER4YjhvVmtOdm9GNDI5SE8xVnRxT3lVSDA1U3lCcXFQWDhOVzNUZUVHVVlXVTR3aWljbmUtdElJX2VEWmRuZ2w2Sm9fY3l6dk5wZjdGeUpCMzVuVGF0S0xmODdzaTNHQWpSTFc1LUlBZ0I4VTd5ZmhCdnBvbG12cWVELUM0WUVHa0xsLS1OVmdfaVVnSXpEYktiWExSRmo3TldqTXlBaXpJSmJqWDJOQUJnYWNCODVnSFBuZ0RTSzJuN0oxMXI1Y3EtaGk1S0x5Z2lQbmJHV3lfTzR6SmdNSGIzRUFSMTZQcnJ6VEMtci1kVURZVjh2Zkw5Skc2eWkzbzZ5VTRvYkpwWkpRSHMzeWNhUWxxZko2RS1EUjhDTXYyZjc4MlJtS09FbjRlaFpaUVZKdUsyeHlMS29xU0ZXTXlPZURTUXJfNzJrQnJrOTJNZ0o3YWltWi11WGxTdmpLNnZQcEh1V0FqaGdmWlU1cVNmQVdkY0FjX182bDVwQzI0WGh5QVJFTHA0VGhURTBJWVJnQnFjd0ZLUWxVNGkyVjNWbzNPZUtmY1B6SjdjRjRzZ0FkQm1vU0VhZi12VmZaejFxYVlyUUZ6U3ZBdTZJNS00eVNGVXpDdGYteEFOOVZISnB1ajBhV2d3bWREYld1NnhGSmJOSjQySlJMdHFTcVkzQjFYMUR4d0duZU1GOUZreWlwNUw2b0l0Tmx6WW8tNmRmSGV5TW1IOUxjbHNsRFo3elhTQTUwQWFBbTRYTW9GZWN6ZVFXVS1qM1ZyZTZ4R1V2cjRIQVVvRnFmTVJTeVB4UjRjUG9LZ1JTLUlZcVRPeHFlZldMMkhsYTBTUk9xWWM2bDE5dHQzT01GTllnRFJWQ2luaHdraHY2YVA2WE56M2pVbUkxNFNYQ01wSGs4dG1LN0w5OFRYMW5SMi1jMTdpZi00RnYzUGI5dUNkWE43V0tGRnRVS0hZZFY4U1E0MnVqTGZzQkNZaWM2czk1TkZ0MzVWU1FkeVpoUkJBTks0OG5IT2VNaE5LWlJKODZiUGJwQWtnREV5Sm5HdS1YU1ItQXhQeXJ3bUpXMWxJMlZ2QW1aa29CQjRZX3I4VzJZZDRtNXM0SHVJd0xjaG1DYU12bGxrbnlxUFhPNWdCUk9PVXFyQUx0RVFkcjdOZW9OQTBrUWZPWU9YWDIxeFJSWFprOUQ0NHJoVmR0MU1VMUxUQ3Z2NkZZZTlvS0J1NHVXSUhwQVN2U0VsWDY3OUZHYkhrNU40YTlrcTRXVEVWRnpmR0dCVzdqSlJfVjg3Ung0MFNtSHgtbHVpWWZ2NnRYZnBlUTcwYUI3blk0UlZUc3UwenJvWlV1X19ZallRVXRRUndCcmQ1SVVONHpqT0V6dGxsLU5CX2JxVkcxYVVKeExPaHktdXpHTzcyT3Fvck5mN1diODB0V3lVWElJbzdOUDdRSmZqUHJUY1BWNncwTE1qQUdiN050RVpsZEw0WnpQOGtYTE5TcnRRblpBUnotM01xUkFsWkZjNkExeC1vbnc2TW5menV1b2xvVVhXSktLSWJxZVNZeUN4UkJpV2lYXzE4MjZBMFhUMjRMaXcmc2FpPUFNZmwtWVFIN18yU0VDb0ctTERGME03N0pmRkJGUERCdkhNN2dxVDd3dS02Q1N0eDdWbTZCeTB4X1BBQ1JIZml1Z2xhTXNxaXEybFg3Q0dNa2FocG1FV0lXR3lqd09fYlp5eHRMN0ctSmF0M1dqZmlQWHpCTVBiOG1UZXU2dHl4b0JVODhfUzRkYWRtYmJZdUhObnlmLWl2TFJ0S20zM2lLWGZKNG8zdUdlblVscEYzdlFtbFJEcV9DUVMtaWFtNUk2VnRvODhqYWhJeDJsbXIwQkJPZTdsd1lIcjJ4OXhMVEdpdWRGQ19zaWd3b3UxaWZWMGxsYXZtX2VxczVIVGE1MmpMSGdFdExnaWNKMTNBTE9CMlpuVTc1N2hCeUo0M0hWLU01cFlMY0E3VkZ5WWkwanZ0dmZhUmdnMTNZTVpsM0R1dmFzMVFnNDZrNG1yd3g2SG9pd0w2M2dVZ1VnJnNpZz1DZzBBcktKU3pIVGhid0wtd0wycEVBRSZjaWQ9Q0FRUzBRRUFCYXVnZlNKX3lDVFJobjhtc0w1R3BORmxjd2dUVm1vMEdsSE9JRXk5cnVtZWU2SHhkLXVlYUVFWDVuclhRckFVcFdEcTVvUjFYVWhEVXg5dk9Ta3ptRFZicldrMGJjc1luNXdrdUhhZWhlbmVMVWNhZnFzZFNPbG9mOFZzd1V1aEczRlhDZEF3ZGFZSE96SS1JOWlBVmxnMU45UC1UUFd2RnpXTmlkUlItT0RuX0ZVN1A1MUF6YXB3SGItMVQ5MTJrcFRpMlczU0VWRzFnYUgwXy1wZjdyQmVwamd0V0s5R1RQSDZyQTJZSUxRMzZlTDFXc1hvZDV6VFBJUzh4Q2FPYUlvX2JqQm1NOGt0ZGVFTHd6OXpXeGdCEgAaACABKAAwBDgAGh4KGkNQRF8zczZLdHBRREZZV3NPZ1VkZ2ZjVDh3EAU" data-ifc="[[["10, 10, 10, 10",null,null,2]]]" id="square" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[上天翼云息壤,快速部署安全隔离版OpenClaw,独立  
+隔离运行环境,守住数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C4-a_CVYEarDXM4XZ6tkPge_PmA-e4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlVuRRm-woM-qAMByAPLBKoE8gFP0AWR5__aQQASLxWh3axNNfy6323wlgXMUsWUJK88VAeusdqT7TAyIKva2lzV8He7yj7Mom0ODOKh2nBeO6V5KrHDgF5OHkb_WJtpvDoSACvOIlpS4t7iDhRBK0-cfoi8o-O7kXtKZJxuSlSpmiKBx1TSE838uidZ72l3iShk-chz8yrmfZ03H5DF0ips4is3wlXfkE0dhxNyaHIkYVTg9Pt2tbe4fVYj620H43PuMK9PCvDqB3Oqe6GSffE2DMPWYE2eosfKklJX45vMCXvXrDTyps-jaWhB-Pq7BJpeenWd4zfjaEZNpvt_9ugYrIL5VMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WP3k3s6KtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCP-F386KtpQDFYWsOgUdgfcT8_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE&num=1&cid=CAQS0QEABaugfSJ_yCTRhn8msL5GpNFlcwgTVmo0GlHOIEy9rumee6Hxd-ueaEEX5nrXQrAUpWDq5oR1XUhDUx9vOSkzmDVbrWk0bcsYn5wkuHaeheneLUcafqsdSOlof8VswUuhG3FXCdAwdaYHOzI-I9iAVlg1N9P-TPWvFzWNidRR-ODn_FU7P51AzapwHb-1T912kpTi2W3SEVG1gaH0_-pf7rBepjgtWK9GTPH6rA2YILQ36eL1WsXod5zTPIS8xCaOaIo_bjBmM8ktdeELwz9zWxgB&sig=AOD64_15yUHguIfJma_B5cN2dQ99OX9u2A&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI8P_ezoq2lAMVhaw6BR2B9xPzEAEYASAAEgIla_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUDjmxrg40MBaQTZQ6A2D-x_iDwBxmHyzUnjIubfYONLck_9GYMyhwjSp1KdpilBB3bYquo-m58F6nvzQCe_63gNCBqfvwv-5k70r_6tkDHrMxouRxhx7VUy-wjJNbesIZux8hjzyOKaHr8E05ng7W6JpguRogltlHlGjoZ3l_GI1TD2BYArwScXQRSL-4XMR9zOg1V4IrXxRpfM_mms0XS2f45KNXtcloI7CJnZOb_uFAVknhdsQvybnTuPnpLuYhSeOkZx2_uWKsmBDbvNlZy0v4JZPB3uObkP5KqRaPZY4wvGGZKoPjWL1csvufKALthWe6IRfrFZya9hZQ-25SfHrHM-dNOElI6DvJjhhR_970-RbI_RAymxph8m68bV6y3n4ArDob_njj4yMBqo56mIKtY3N3lq6g2J_-Y6x6iMQB0raEXsdwTX_ehbFUE4ThZubQglAh3TOzA42AmumjjcQhWJ0-QiO_oNEpuEnoOd64Y4614UYNVr2k23BbvsyYO8YEDdubW58kUD1eStohgAHbwNQNT1wJa9BveF0URHlpoy7EUI5Y5-G-If7PREKMtWajM4Z2x3n1DRUyPj7gh52MuxTrv-fPqQ0uATA3ai-LqkxNKt4TAsWbWeCf-F6Cwy2PpWsxESwkQ2qqN-VI1w7cY9SFj_RUDfm5S5Gpkug5OQTtUPeBkEkVCvNeBeDG59CZe_PM4qOWoObuTNl5aIta0DPtZCLlpvOUyLTuI4bzmQniqUuZ0kuHFMuq4vdmwXa-7yVPXegRceS0gIaHDqHRKRlkpvPASnDbxjkJc9g3M4EHoLlxagv2cnV261eH2thZbM40dI-TcevoO924M0Q2Upl4q_RtWmgfXGAauiC4ZcrfBT-x-zjWQeBO_M_TuZz1t5VEAkR10fMPGip_Fz5klJxB8uX5Y50U8PVqS3KOdJxpu7VIyF4cRYPCvvdWRUuFbnprp219ylN2kk4hfDCi1Oc2Hcf4PXIR0ua4qwRFh68RRd4pNra9CYtzYxBqEAwsQuR4XTuV4bezJ83yyZIHNdEtxPHJ_9fObDk5yZW9VFXBOGCCbqHj3qgh4lPB1wKUjYxPCuqo_BV4uok1g-pD6vELDrR-ne5n-KV6gHeB6UYbrbRaQJ9GvKnxHm7CIXNoZ77Yctg4TZpjfUEgBjnL0-fgMjV3aj8LxgkhMGLAFJ2Bt1avjsU7UoM-4MzoBlHKrrpImr8g9HbYB5ihbSKUTRDKf_GkW_505NwU0ZmGPrHCITvzA8VGhPudFRfr_szlhosW_grNoUZCx1a8MdnJweifpHtIN6Rww655HG2cze2p-MuI27gVvYWS4yPq7pze0hXRGdr-iWjaq6_UDD8EJSmbpdA4UVFDP5aZI5NYkBJvKoLe2q8Af6pDpD3NX9U-rOODtgk-aNX8xlMlEHlIqtIeFqeqvzEmfq5d4upvYdQoj-NaDkinQsEqZp0MUjIhUWJ2oWj8MGL1rJDhZynlOxx1IYBWh2f4Vu-QiL1zjiQZ44SwkL352hotnp8KTw63Mreev9K6gfT4I5aCmgtTKb7MP6s7l1QnD6kmSwc_bIPHfmpOXBVJGDi9N5dcW03zmUCl-UUV2zsYbzGfYQRdWu3AhiBid2ngeoJpyTVCxZHt0cZcPTNDQz4UKAS_-RW6uBPSaXzJOYKkXbdn5Q-zUcfRb0u9YI92aW5e_XkeL2R8vzPEWTeO-qnilsXmr-MhBzYryVX0sY4PQvY3cyTrBapQ1GINmEeNLxdWIKy4BnOT24TDLkP3igs3FgJ8IyjkKmf9UahSZKTCAZFJLJHcf-kEQUEam852Ul7iQuRj2o-RqD_iOqfJrRGcUhjHtPmo9cxFTkcwOciWA6FTvHqTPL7Wyrnk3tIVK0J8rra7SUzXi-9epcAoLq1PuSuR_eSDaD0Pcj07Qq-N7W3jiJSh67JfI3l44rSH76nxhoSp4YNuEgluAsE4FLjC_hVh4E2T_6mxX9BcPOW7sLQQQbBVI6YRbBdb5i4Fow6nz7n2xBt78u9WgDJ8SLDFi6x4afe4yI3ZHZO0Muh4aQaxk51F-T65PB5Hj63KZDybMt_uyuOTk6F46IwyBxZvC1xoRNkjJMbuUqm6kyu86Axs5S8yKqK0gwg0qsFZU7aTvwSIbYQ_o6Ja9flNL2-aYVfzY1Y8AHKjbW4lv7VYz-jYsBwTmq8N_sddy0LilreYA4iuCf36n1tCProGMNLTgJOw5mjlM66EnG6bL1-MJJsVX-UIVwsRFJy5MvcyFhMFf50lUyI-G9vC7g_fpRLF0WwSgRQSyn3DsmBTMm9LqlsI9hv6Cix4ADQfy21sWPFTJ03mtAzj3BHCUUcKNBmSpqgHdOvEJHYSa9BFOj6tIu6eHZlzQB2S5mpjkPa2bZBxswuyDYsq9-QQTSf7mjhmI7LenGEcGMZFy1PHgJ9zRqACVtM8&opi=122715837)
+
+SPFTRI computes the inverse of a real (symmetric) positive definite matrix A using the Cholesky factorization A = U**T*U or A = L*L**T computed by SPFTRF.
+
+## Arguments
+
+TRANSR (input) CHARACTER
+
+: = 'N': The Normal TRANSR of RFP A is stored;  
+  = 'T': The Transpose TRANSR of RFP A is stored.
+
+UPLO (input) CHARACTER
+: = 'U': Upper triangle of A is stored;  
+  = 'L': Lower triangle of A is stored.
+
+N (input) INTEGER
+: The order of the matrix A. N >= 0.
+
+A (input/output) REAL array, dimension ( N*(N+1)/2 )
+: On entry, the symmetric matrix A in RFP format. RFP format is described by TRANSR, UPLO, and N as follows: If TRANSR = 'N'  
+  then RFP A is (0:N,0:k-1) when N is even; k=N/2. RFP A is  
+  (0:N-1,0:k) when N is odd; k=N/2. IF TRANSR = 'T' then RFP is the transpose of RFP A as defined when TRANSR = 'N'. The contents of RFP A are defined by UPLO as follows: If UPLO = 'U' the RFP A contains the nt elements of upper packed A. If UPLO = 'L' the RFP A contains the elements of lower packed A. The LDA of RFP A is (N+1)/2 when TRANSR = 'T'. When TRANSR is 'N' the LDA is N+1 when N is even and N is odd. See the Note below for more details. On exit, the symmetric inverse of the original matrix, in the same storage format.
+
+INFO (output) INTEGER
+: = 0: successful exit  
+  < 0: if INFO = -i, the i-th argument had an illegal value  
+  > 0: if INFO = i, the (i,i) element of the factor U or L is zero, and the inverse could not be computed.
+
+## Further Details
+
+We first consider Rectangular Full Packed (RFP) Format when N is even. We give an example where N = 6.  
+AP is Upper AP is Lower  
+00 01 02 03 04 05 00  
+11 12 13 14 15 10 11  
+22 23 24 25 20 21 22  
+33 34 35 30 31 32 33  
+44 45 40 41 42 43 44  
+55 50 51 52 53 54 55  
+Let TRANSR = 'N'. RFP holds AP as follows:  
+For UPLO = 'U' the upper trapezoid A(0:5,0:2) consists of the last three columns of AP upper. The lower triangle A(4:6,0:2) consists of the transpose of the first three columns of AP upper.  
+For UPLO = 'L' the lower trapezoid A(1:6,0:2) consists of the first three columns of AP lower. The upper triangle A(0:2,0:2) consists of the transpose of the last three columns of AP lower.  
+This covers the case N even and TRANSR = 'N'.  
+RFP A RFP A  
+03 04 05 33 43 53  
+13 14 15 00 44 54  
+23 24 25 10 11 55  
+33 34 35 20 21 22  
+00 44 45 30 31 32  
+01 11 55 40 41 42  
+02 12 22 50 51 52  
+Now let TRANSR = 'T'. RFP A in both UPLO cases is just the transpose of RFP A above. One therefore gets:  
+RFP A RFP A  
+03 13 23 33 00 01 02 33 00 10 20 30 40 50  
+04 14 24 34 44 11 12 43 44 11 21 31 41 51  
+05 15 25 35 45 55 22 53 54 55 22 32 42 52  
+We first consider Rectangular Full Packed (RFP) Format when N is odd. We give an example where N = 5.  
+AP is Upper AP is Lower  
+00 01 02 03 04 00  
+11 12 13 14 10 11  
+22 23 24 20 21 22  
+33 34 30 31 32 33  
+44 40 41 42 43 44  
+Let TRANSR = 'N'. RFP holds AP as follows:  
+For UPLO = 'U' the upper trapezoid A(0:4,0:2) consists of the last three columns of AP upper. The lower triangle A(3:4,0:1) consists of the transpose of the first two columns of AP upper.  
+For UPLO = 'L' the lower trapezoid A(0:4,0:2) consists of the first three columns of AP lower. The upper triangle A(0:1,1:2) consists of the transpose of the last two columns of AP lower.  
+This covers the case N odd and TRANSR = 'N'.  
+RFP A RFP A  
+02 03 04 00 33 43  
+12 13 14 10 11 44  
+22 23 24 20 21 22  
+00 33 34 30 31 32  
+01 11 44 40 41 42  
+Now let TRANSR = 'T'. RFP A in both UPLO cases is just the transpose of RFP A above. One therefore gets:  
+RFP A RFP A  
+02 12 22 00 01 00 10 20 30 40 50  
+03 13 23 33 11 33 11 21 31 41 51  
+04 14 24 34 44 43 44 22 32 42 52

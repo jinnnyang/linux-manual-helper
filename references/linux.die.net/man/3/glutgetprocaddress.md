@@ -1,0 +1,45 @@
+---
+title: glutgetprocaddress(3) - Linux man page
+source: "https://linux.die.net/man/3/glutgetprocaddress"
+---
+
+# glutgetprocaddress(3) - Linux man page
+
+## Name
+
+**glutGetProcAddress** - Determine if an OpenGLUT feature or extension is available.
+
+## Library
+
+OpenGLUT - openglut
+
+## Synopsis
+
+**#include <openglut.h>**
+
+*void*
+
+**glutGetProcAddress** ( *const char *procName* );
+
+: 
+  ## Parameters
+
+*procName* Procedure name.
+
+## Description
+
+Given a function name, searches for the function (or "procedure", hence "Proc") in internal tables. If the function is found, a pointer to the function is returned. If the function is not found, **NULL** is returned.
+
+In addition to an internal OpenGLUT table, this function will also consult glX (on X systems) or wgl (on WIN32 and WINCE), if the OpenGLUT tables do not have the requested function. It should return any OpenGL, glX, or wgl function if those functions are available.
+
+## Caveats
+
+The code makes no effort towards efficiency. It is advised that you cache the pointer retrieved from this function if you need a certain function repeatedly.
+
+## See Also
+
+**glXGetProcAddress** (3) **wglGetProcAddress** (3)
+
+BSD Epoch BSD
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskV33GYm9zd6jnvjO0ve_5FNcecyhQrnleiU4OFQf0TCQ9Ug3UtwDe3Gl_YQPPHF6QqveyxWfoiD45WfjmRnRocCNsw_eBta2DBDNBWNGG4V8mFjzY69-emXg8vDqC-EOMU3dO3uRnF8GzW3Xg5r4Chi1_omnQqOfqBY_soKMNJVrMOyAQRUa9R3nh9VkYVOjDim_DUZt6VIcHa8c0ST9Vz3vJ4RY-a-H9HLTqy-GLTSFYK60pCVnJTqWtvEZuRaDQWAZR97SEXVAlyaw4t3BKP3RC_IEIP_Q21KUQXA9gOt0IU0mVk2dFRmK--Pebnly0PKbOicbaD-2f-aEzl6vhceeALCeKhK_F3sRCRTuxmB7A3KJegXhQIK7tZyTXAQjWIsss5lifeIbyVSOsD4s4JAghiQnb3Pf7FeTiDMqqFHmX_m3jnJeVsHK_TPJ2l0bkOQWgnbMM0bE9jAcP6D3m-v4rDzyviLkXLEsg6vEri1wNDn1VEJBB75rBpd8SrV91Uzn8-K-V49VYc7mrHGkVPWas49edqq7BthcFObkSL0Mhf1ZlL5xnvMjKU3TCOSScWkfRJM9hjvKCruUMrsElUOGvRadmzG6G-_1eHpMrOuLwT-GYwH-8CtIJeu4IbrZD__fsJPBI7BPvCsHXCZg7qFuW5gk1tk67Yk1xyvecpn2fJyfXfD8a6Em56OZqEqZBy4jcJ8XdgEiA7egOz8xoOIDYd2XBGFi_KfIbHWRwlY08quV5BKFyPtrkX5TypqLwy0xfYvshk-KcsZtI_yFN7KAocyakW5CBhCG7Yn3sBsPexe5M2946Eu6ZcOQCZKTdJSE-ipkY9Dmgag0uo4nQ-0-WZl5D9AMXskd1mLbdLRwADntpuTMzLP_vzel6QUzOE9cZE-VvMcjS2mpCQJgLw_bYYvp3Gm-kcT04zaWHbZnZODnNP84p4rEdOZEKvUuEV6br_DsbxhLNHeAUQ43k5g7s25A4juiyh_9ydEwg8gPd3IdOaVoJly4vX906VjqLtER4yKBtC_X7x_sAOblvZ7lo-3cvg0WytskrSPQe7fkAo7zv_gUuMmRQCSGzJjFcVCEciO2h8CoYzDBzO_u_CoINboH0DzwafKWUK1chOphoyrhsFwmy8pB9i7FF-zlRPRKhWXicjDsvW782t-e6dM5SIFUybduhamYdlGWCQFBEzCAaS5YDkuRblW610-s-P60cqdxz2ogu2FzWkYpihRo399ozyE4Iz562uysA02fYK0hbhaDkpoCwlPiQA31t4M5eunR31eXTnC8ZkXM2lLkku3RYRyRP1RrUKkBESgYpuOR8Zv1y7cn19yYmZJt0964uMfKVE4hQUI4flU8h39Ye5Pe6nH1ykgHJn9J50dMgd04dcOVmtxnNAgrsWwZM3fYFI4SHagEzxciTQiRRdgwZ-pO-GL5fx5yUSWoFy8mfqo7IDQ7xMKtmYfvQehBf7aI16709ZoWmLs2v9ps3n94d_4xxJiJroGVRpHlkS4htg6-kiEcG4T-yrHuUAOo1BWlTyT2-JT1XKC2_aCslDPBBKZHju57MLTf9ZrLmcNXwGn_xd2wbL3td5PUiPY6w-dsS_NLXJuze6E7CFHVKynw64LfU2j3_rEO589CFLZVUdaeUn2IzEAbaWKtb7br-8_DTim54sTSNHbIPjGtlKF_w9VVnHgUPmICsbt7J0pVz_h9L0v6Yl68fqgJv7WcaKvDvGDbzOQ4C9CQQNVuApKtrGklhe_m-zwDguTpl6Ywnbb2PlIA-jdJRUYLxpgLuuP-H4Ye5U4AZBpI2V6KQwrVKeuKsteVitWFbJwYNQqNViSCyQedsSF0VckrHAzEaGkUxRk3x4HSe4ih7dExpc5SAr2b1W0b3cmqF-i_2Ynk7EBA5GP-lI2GGmi2_Jh8Q0lHRVE8TDcK8wLYeQJv5xqbaLoxwfg8XZdwzjG95CsjY4o-GMqQLkCKi6AmVc02wFGziwrY7uxHnBUyo4nrSK7PbYuRz8V8gzWA23MKsPolKjxdMy0BClRjifqKfj1yXiavfqx6yrCEhRsT1oprj5wg_GnCmTA3b67Hs6jlEoN1iU0ts6WqN1dXVCmENYEKQ0R6ALbCaUwSl_R5vujI_difyj_dwVHwq3Ziw4zfYL6aGz3OR1dPJWQNHdoaI4vZfLwS3l5OFHpGT21wIp-BNGVhgWm1lZSgpRQVJwpZT1vpd9SvbvG2GOVrSZ27eS_PfwmXfgiJY73GQpAxk7jTNEY9YOX-toxyPoFXV4VTe8cQAL6_WE8L-EYB3tpG2Mv9oAeFBXOh_o0AZfRZoqO6-SACXXI0AsXIO0SVavp3u4ptlYzay2G2Y0Yaq4z3N5ogLZTuJL8--FWE1tHR6kkCLdQ3J2rg5b3HwqxSbudAi60pJ3Kbrm27kw4kaCyX0QTAV1qsCghsJ4OV0-y7g6qJ24G9x2iMrPIdReCmg6ydK7Gejq-sf8PmNzLaLKRyKGWTGmDfRky&opi=122715837)Learn moreReplayLearn more

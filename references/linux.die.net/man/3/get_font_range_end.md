@@ -1,0 +1,38 @@
+---
+title: get_font_range_end(3) - Linux man page
+source: "https://linux.die.net/man/3/get_font_range_end"
+---
+
+# get_font_range_end(3) - Linux man page
+
+## Name
+
+get_font_range_end - Returns the last character of a character range in a font. Allegro game programming library.
+
+## Synopsis
+
+**#include <allegro.h>**
+
+**int get_font_range_end(FONT *f, int range)**
+
+## Description
+
+This function allows you to find out the index to the last character of a character range for a font. You can pass -1 for the range parameter if you want to know the start of the whole font range, or a number from 0 to (but not including) **get_font_ranges** (f) to get the start of a specific character range in the font. You should check the start and end of all font ranges to see if a specific character is actually available in the font. Not all characters in the range returned by get_font_range_begin(f, -1) and get_font_range_end(f, -1) need to be available! Example:
+
+```
+printf("The font has a character range of %d - %d\n",
+       get_font_range_begin(font, -1),
+       get_font_range_end(font, -1));
+```
+
+## Return Value
+
+Returns the last character in the font range, or -1 if that information is not available.
+
+## See Also
+
+***[get_font_ranges](https://linux.die.net/man/3/get_font_ranges)** (3)* , ***[get_font_range_begin](https://linux.die.net/man/3/get_font_range_begin)** (3)* , ***[transpose_font](https://linux.die.net/man/3/transpose_font)** (3)*
+
+## Referenced By
+
+**[extract_font_range](https://linux.die.net/man/3/extract_font_range)** (3) '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[Draper Average Guard Costs for a 1500 SqFt Home](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=e2b003e9183e3b1eb63e6f6e022afe8a&acid=21238&data=MsGYPkeGALGhflX8PGwY97WV-TIkh3xdWLnXQmZUWZg_22P1e9ZskEibuSTUbvKc07rXWIMtywcG67gXv3hcAZfFfBB09hvZRA5kOl4zhaATjNgzePhtfvr9XMzkGbbA8Bu7BHM0ouzUTrYeV2lq6urGGcL9-m5OkLHEGl6WnMHc7x_mrFIlgr9KBihofGq6W4Os3rTs3CGY5QJydPKKrsXKrnrxakaMdMtYrEm50HLSI6ggks4t3qbXgza9qZ3iiNc0VBWYPuyUHpVKbFKSLliBpbuPZ2yN1i_sDK4Rs_YQ1021a287JETzXjfy3kVEVqwaDw3IVFoTB-OUPkKwLABBwx6AzOO0HR-cYtmNT0E24BUegWBnVegRyXK7_caPoQ94-KtMqN-FRnu4eZDC0McU-6U9EmucS_Zo-EBvRjNEsl1VKePEmJghERxuCEBZXcMXqnpFY90E9IwkAGmOAa_qK3zOEFLwHGHkPHQr3DfIctdkXKgz9STxsCp_aKgbAeHFCR2ksIlDsRiFlAOF4DsxFpchaW-U3hxkyiefZjIsAHGVH52clnuDP6ttcAA0emF-VsUcL05engtZl6SayPo7nYUxYNhaWzstU5LKyDmW_c42Wgsfs9SbdOR_3IIfxHT6mjByr2IJ4H7FzFzLVxKIKMN3DoiXQkwSGOUni4Xx-yovTpYplb1wC-1-whnVcn4LchDKXTIB2rHXVJbg9udGxhtGEzBfLwaXS4XFz7Rb3j5EUV9styi-43MwzliUEnsnvthszpiBtF93S2m7Bb2KwTpUes1miuAH4juP9QprCWkEN0C6dvkggR8z-zhZejcZnc4eWbbXCWhOopnyansp7g5nm9jtH3JfC5ivqDrE2EG-v9hcv7boImht2eGFDut55YCeAMr4a3053cf8HC52scxuNzq9YJCl4iawVhc14Ic94i-qmlbDsmSOH8Jkmg19AySWNKNWTFnsUjxkV1QZ1sp4lSO1EPXPGo0MEJ15DrwIJWl58EvJmDRX1NTushi2lcdpvRMaFf8OdSzOrUjHB_gIi1myNcl6lHhG6s_6e_f4uJ_8rOYrHn_Ha6Zk6pMhUEK7M1QDyKq96gDtryq3tM-xWmoZkl1Y9u7oQ_r_p2po6GpIdtEdBUP5TLcWp61giZoelM2h_3pes69Dau02XM_6preAS9ujpZrWb8hQ9tgDQjVY2b-9C6MH-IHO3I97Bs6InyvpX3VlHr5jh3rrP5wfICbUKjtPtsFtrgc9R1mlVNS5xNATNOM6ij9l5uYBNjX2inL-PzQYVTzNXZTtqZjr9fc6rbIqy-tu_Qb7f3YrbReY5O5iG_PRwWiIP4TBbakSrDt-OZhwuDBvoX8Zh8nu_-AVIcDKxWuA31QdVbDJJKt1G7cuRUvBfnX3g9X4F3TdT1ahDyOGOFP_7eZ5lkN3mhWkvLm0O5lLyokCVJzVPJSDT81dzykuMDT94s_gQN29Ld3gdwwu6JSeVp3yAIC3_2HMn9SoF_NTzRZpelysZtSoKWYja-yS6huh_jUzrwTCvZG_y-9TgUnIFR8bygksJ9nfRqTszYjsDKweeLGb_XpQ8ENqzKEodHKZtj-EaG-RUjFayyxLvmNUDhRFh7NUV7TLiAFGDNT5QcTN2wC1cMfith13Nq24XzfV0yu9fhOwXpWVsBfS3KuGUQd5yvjfoJQtS2DQ1vyXkJQSm0mI4IkkV-zhwtBTMl7DWI1CSoH6Z6QIt6bE-7qhcsyjLvQpDut-o_cKmTcZKDC-81asqKKlImKM1eLJc5vBeX-UoJd1eoStgsTR3dQBf7wPdx9MuiMIUz_7vgX6S7Z4fC8kVIhUto2O-WpPvVmomNTH11z3TiED8j9U2bKVxJw96jxxR4jNhFIhgxsmIphlsMJIRzNl5A41qKFydLGR_qhQrgX5AgKfzijD0hji8QezAcPFhgAU39LIH3Gl0iZ98ooALWjZcQGTAMnUMpbtQPRKenYPSIpN2T3YxSyui24zxKCcf9C338fgCaxEE5X3_L34_a-eQ3CmgVNEQ5iXqY1_UNdwLaS8a061bBRfmiqNtF20brCJblBJ9KyZOFb8VvioI0HJSm2EC3YUYdgH&uid=mid_ec00a4ecb4765eafdc0ae7b411bcfa5f&mguid=&ap=0.245102&tid=102&gprice=EL5dCDz8hTcd_prumkcoHWomYvcYakmjgxtjkQoW4lE&campaignid=5079861&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DC4JjHy3kCat6xAuq4odAPkafFqAmltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgSJAk_QbrztvWz1w7UBHBVH716xDylz49eqmTBK77p7wWCPmHRDehq0rNoortjW87Iy8j6tDc_s_L347uUxVeWBz6E_nAK2KyK9crs1CdOv6M6WhHLOr4aFXyTW0rRKXTW8yD-I0oDvlVsntrRC3bWRBb1Hm2hKsRq9z7gf6RBVgpigduX7hQ0rvhu0GLP48B7ADpvRTRFIBD6N5yS3SROeytuTwJ_cslWcdxCt500WKUGt9o1U0rMuFZr_QaRF851rXZwKojycfLO-OQ-A4JyxuL_zOgXqqEpCPpFshA_peqf4THnOF3MdxCTTc-a_NuoLZvMpqTSGg-fp4hd8i0QLYycJVDj9aC7uqrCABvDErpqHrO3tQ6AGIagHk9ixAqgHlNixAqgHldixAqgHpr4bqAeW2BuoB6qbsQKoB_-esQKoB9-fsQKoB62-sQKoB7_TsQLYBwDSCC4IgGEQATIIioKAgICAgAg6D4BAgMCAgICAqIACqIOQEEi9_cE6WI6mqbfEspQD-gsCCAGADAGqDQJVU-oNEwiryqm3xLKUAxVqXAgEHZFTEZWIDgnQFQGAFwGyFxAYDCoKOTI0NjQ0NTY0NFABqhgXCRauR-EF7QdBEgo5MjQ2NDQ1NjQ0GAE%26num%3D1%26sig%3DAOD64_0RTui_-mnDM18s6Dcdc1rt1ygxmw%26client%3Dca-pub-5823754184406795%26adurl%3D "Draper Average Guard Costs for a 1500 SqFt Home")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=e2b003e9183e3b1eb63e6f6e022afe8a&acid=21238&data=zOEElXWmVLT91a52NRJ6lqYWpLA6vzcaBMXcW6JBodFuT0Eyn181yezlZdEXNYvFc0esEjryAFaXn0R7BZks-U5BLW2DfE5lypSjMAzwn73IvA8ZYXZ0OSA-AKgaGwp9WJRnOZ5UfEdw-iClkSwUpTnzjRDYeLeOqOTnF0rWYt7BV6Ya_7Gk-KfO_n1_Cl-j74mATnTwDaTpAKaVhD4gHA7lqM7hcxa05NU4s2xpS1KRad5dOKznbofQCQtfiPrZ0jR1sz_rkDTduZra3MAEim60fGqgjfGmn1iQXr6yRN9D-M5Sc4l4bjntntF3s88Yv86-XPWolNh15jQdRQu4TgLt6MOHYFao1sbgoX96SDCyb7TYorWMkmt458s5S1_Ce7m5ys26h36iT0-3GgcnrFF9nk74kAucNnSlxSietjHh36fRPtlUT-vBoa-jNIn7L6pAie8k733Ge4h7bObKb44AUBgs67JDqVqY54yXB_Bm55-EiR4TfTxYl7PUUZUD7Eknn0TlYtLykFWjLPNlcnW0o_8qplm8OiTVF1ZvG2jrl09p1T0wbgpTpKXGUqwmwrV3gi9W9CXTbJ-zbGgqFXd3WHfHsa6Bwwqvy1G_ABySYLlS70x1mlVt-_6MyH7ZMIn40BELrR9ffENPTXie_Hvt4wixcgJD1iUZiDiBbWMOj-kDw7175sq7c_78P6fIjGSU-RWnaabGkqxvpsddVLc_PLt-eLQzJe9t617gAoJ-Rst3g6FDp762UALv4MhUe3jTUL1uSIxRFnLf0emXwAfS5Usjams5YaUKQIi7izIyyryaLLechYl8tkOzM8dXnGo-ODSEGgicrQn4TQytw5hGO_KXyJ_h82NJ3oWtFThqj2bF1cL9jV8LUxA4PxsHI7OAd4PRn4_dAFJqzFe07TGkWxBFS_6Komt0o7wqZHFmUfFoYqJcD_vtDuwvWK8InrMAxJGLgxA7TlZSthTALRLnVQNfN7zOI5-YkW-q76xKbwaJ5TGzA8j8oFH7VKJSjT9GwEAmddeXcZ2xtaAba6P_9v8Ezh0KvP6LZIrRCkHXo2dR8HDvezAJW-CVr17YgfsVXO8pWEH217L_qUycb36k-iPAvU7I49ZlCxnxroXy-1CAib3PPkvgJxhgw0j27Yb-gJrgCJwvZ1ZxsIeVHNkSOFmCHIp-b_U43u7aRaQyvAr_6OhDuJ5imL3Gc1sFc_4VkOSMq1Nl7rU_Nt9RaYh1w4Cw9zZtKft0iTYaVu1W2SfA7bZxO3ybmu71j1AoVe1Kym4gF2ZelIzlZt77DW68wIWDjt7325JoSqW36JedrRBVteHis-QEaPaGAmms3cAb_jTsxNj2Gsx9sOfbky7XNiKeg5ytTtZG3DrQc-5R3yOR-u5A3EeatjiDbVL2dYJylxKMsK8gSz4BiMI-DteofmMps0vEeTMwlliFlC5QXKMlwB9gnTE51mUhFYgkp9Elpt7Bg8JcoRxBqN2m3ZDsoui7kGtzba11ocWdoioIjh0xcblBTcMDvl8ROCUwnQHLXLS6L0t_OREWEI2UrkF_vUeIzuRPHWAzeqT0cYHoT0RwFqaaOUcZ0rqcAzVHZAGKANe-AHW85E1qIhRsCJwnMly0dxC7iUBFTDXPahNdnqZf18HV50hAnREd_HIp3nldWWDwfj3OAGTXLBeOmx-Z9DJVtDeWbZvkSI9Ihxvxz9YH_j_U4BZXWgPcLhsrQmXgFZYQSgz4tWfPUqno2A&uid=mid_ec00a4ecb4765eafdc0ae7b411bcfa5f&mguid=&ap=0.245102&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTY1R8ww4rUWJTPTGzyB-fYdog399yqvZl8iotvOUXXzUa7BRr-4rhFzd1dN5TvVXiMP1lRs2ztY7cGyrQCeVLia1rnnw)

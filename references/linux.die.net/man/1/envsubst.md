@@ -1,0 +1,62 @@
+---
+title: envsubst(1) - Linux man page
+source: "https://linux.die.net/man/1/envsubst"
+---
+
+# envsubst(1) - Linux man page
+
+## Name
+
+envsubst - substitutes environment variables in shell format strings
+
+## Synopsis
+
+**envsubst** [ *OPTION* ] [ *SHELL-FORMAT* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-D7CdrtwZIsRliBKHzP9UkH6im-tG86XZTXkwnQa51IJUYAdIUsnjaY1rjBS_2cJv_pnWcgslX-yEUQ6pqB0lI_FgVrgh1sML2hwuLcq5MWBgcPPUA)[![Advertisement](https://s0.2mdn.net/simgad/13285209108647911715)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstlag_3CH63bQKCp2bjPAlSvNf97XVBp4jEVDxS0lG90s3isS83NvMiwDNH2rKLZH-Go3AiUQ7RDaG6GSzCYhiOL3UaaYS9zxjFq843nURtTMa9zKTBYCA0v3byAP_yhjruJkljE8agL5sBMgz7Rhlqsqz1zGzn8lzaEP1SDZOAIVuY8byyAjqYGQ5zrTgZoL0m8GZhp0wdegyXPF7JVei2Ny7H9JyHABOiPRmaPlONlVuUih4KBKAdIJ78KRzLXqN2BW_pSNgZOd1ZcYwtsxSr2N_tBIAvu8WXBm5-Fv6bc2fmHoWaUCSOwU2Ddd4sd4-kYvjNgmE6uM4GKUXpBUQqUS0fs2iDcELVn8lC4Ht0OiA-5NNoJIqETfCrPhhOV56_R4SZVk3T2mKRPeKUY7HSx2X5BssU3EX16YcbjRXh2NIqInp40tYZ3cIXvBPp35Xu50lssJimf5TgMFnnrxVhw0gcqedp6lNsdI2Q7-Fvm9oV6KZrrNxzVVYuqcih5zVZa9abaHb_3FZ3jYlWbdoYqf1SEZX0NNnrN8jdYxb92vIal6yfSJ2irnAlLMMF1poK8DZWdNYYL4Byw68rdn3HUGXoXtVv8uUidZo9eOh8Jq9WlLp_j5DqJha5si9ljMmwkGA_rT5rK_IucCK1rd91kK8Mjxdy_eGdXaBLBS1xvfq4mgGDWxpCER9pcaFukrUHLwOvYAW4TQmyqfYWPcv8JL3_4hh1LwZ2VEFr4lDhrfhSTJiNUOgypLl1uC87NxhozC_PIVlOvp6N2IAErjgILBSJOBp2Nq90iO7tySvvSY6glef95Oqud51IE0ZoiaouLu4ceMj7fsTPGo4XxYp81lfrbNqg-VLshl8nPYbKr1V9dfZGoVLNGj8gJIDkRhjyks8tDVpprtovS6SgkG-Fb_WBz2S8HePyRN1H553srOYUZpaSoazyC5zcUC9wvoOkr0ogbjEdgiyKId6Eu5IqSI6ctxfWuv6umW833Hx676i5P5aTMQbMWWqb4-4taRNYf3yWg7wxVjxKjtAA8HJSE1C26Tvvsj86vlnmogLCa1bqXzyf-EH1OyHo1w_0bn9cCGZ65HHvjblb3kRPp7swNJJ8eiZbRM0ZoWPKAFUaXYOdkbiD7XImZlMswvFmYoygkKquAv74CousTAQrAq-xIK37qXoV2JOX61W_zjoxRrZ_rMlqPu-j0xtUs4WHNootRQc3-t0HtxuRN2bWbgQmvZjrhCvNapgobrxNnMng_dT3eznkRZ5mEVuhR6mTv2r45aI8xJx9qkGCVgruqZZfzSPtxd-MpqtFDcR66EGbE0dea5OmRW1T6L4IAK5EC_WaB-In3EvHnoqrvjCexhsCkhQFmhG-EzOmH1_ZwTRj5A23UhPeTuvFG2N8NVJzMQPX97AG-D9PfJJNtNTHWhzGX3zAC8xi6TXMtgHniOVin6qn3R4FXxzFbWrTH4mKCdQd-Mnz84dD_EaTwhNvBodLEj08-rOvzsc7XlEvG3WaUsMtx1_4cADIX45zA4NhYlTiI7uRZr4FaJO1-KZu_lcJGOpVJYeXmxJmD3CPlf_D3F1f28RKSDitZscJ6xqZdzKQF5QVxmjXXLO4E0cvpW08dzVQnrOQgoNlQsPOV4xiGX49k4dvrpTssSpdF1XhSQxnCxP9vqOUYwV98aUUh3hP24q91LvuhdgDiwXEhuuNyfWEs2OESjzprcsD1J4sv7bcAQq1OpI4S3rEtnrBhpKSntaMRh5CzMAmuhWE3UACLyUThQ2Mxl7pB-eiGwjwXdWYV8fzimb3lJSuD2AFlNA3NKYQDfZt6qLdqf21da2qC_A-irhux0OO0v1qFWrrM1BP2aMe6uOpvw&sai=AMfl-YSfZPO58Vjh0GSqKZEXhHkyKrZsbwz0X8GO2eWT4cqo1jKQbZajhEPerW_rKrdHgFZiZIv5kHsyM_X0VQTn-aFk8wKJT3VbEiboSo2xfR3cikXh3xiXyZX-uYZPh8tq03W-XYwWRCoO2UBUvAkjFbPX8e259A3hV1rED5ThSS5kKy05nG8nrKbGAIeheCOXNHB4iG1KpYRN3xFfazBT55W8gWZmLVB5L-xKfK_rbPhmzN8_nTsFDfEi1WgS95D1aejS-q2rFmLXcmhSQFqp0HShFNkoXf0ZhyUqwqnE2ZeEpsib708asmCLjTEuCJZWI4iBOvQMU9Ar6iSjDQ2iajjMvPQtR8J72e3J8fLoYA-RbSFkJTjKU0tSYSgbXzhlv9ZCgbbJ4QVxSQYE-uaKt3jziWcsAHbkAQVTYL9ZpHy0WyDeeeHu3gt7sWsd0X8CqdpMkylZrkMkq_4sO4yWQDk61Koopc_wnvB8FDxhUYExzPqJQC7UEH6yfTcYjTRk9WZoGH-AvlHckcWe-h7dykY5mdV7a9u87c2vc7j3WkQWqSwQK3zvnf_kyHyodGJ9ImWEpLC7hceyn-pMTdGRauri3U3jOol_RH_4FdS0wqbmAx9RkmqJ1wD1fp-_blO3lAZdnwNSdG09Gr1c4wHGMF9ISVUfK8FSAx5XzUt1h-xY4U_rGgXXYtySS5KK9-ma0NpqD9TgQZ_FtMcAwpPd-j1idYoONogCPAxsTHcg1-J3hT5STDq78NOp4Ifm3IQ&sig=Cg0ArKJSzOuMb-kifBue&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9rb250YWt0LmF6&urlfix=1&adurl=https://kontakt.az/ru/telefoniya/smartfonlar%3Fkh_brend%255B0%255D%3DSamsung%26kh_seriya%3DSamsung%2BGalaxy%2BA57%3Futm_source%3Dgoogle%26utm_medium%3Ddv360%26utm_campaign%3Ddaily%2Boffer%26utm_term%3D336x280%26utm_content%3Dpd%252C%2BSamsung%2BGalaxy%2BA57%252C%2Bphoto%252C%2Bpm-15%252C%2BCOOP%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23805901833)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVdCAgrtKEyn1s0htUWcEmIJeadeQ2RQs16uLPLKwltLUGF47wChhkkP5ze0v1NPlXXwLOIUgKVIp9mbfV3_J0Mxg0jhbCSYNJhTt_ePrwBJYYy6UVClKYFYz1rDkZN69evAFmI1SPB-M6kdhlDc8tMyZl0mEmOLWIkT7sAwAK49JVnud4Bq-AM13TQLJHBO-U-1sNw4THG_wZrOmzUngrJxzGHLC30A43_tIXNwWpK0GgooAMDcyVaSKt65F8LRgIHwulJ0RUSNslla7uQ6Lx06N2XrgoIjhO1m9Pn2N4Y_vc8PavA0oCySusL_ChyBDpU9puDhcqFQg5qYx4UpN9oV1FivtuPeebYiFAWoalUW_DzCH-WmPD-onb6rUvBsb6yIbBjTbwu7AMcrq1I-q_fK7nZ5xIRJ4u0VWyYSW4Oy7hoxgined2G5aOwhq_NG-1XdrP6N5XtWJ8KUdid7mrW6fNqY1jrBsGURW6Wa02hLUFdtmLQz4stk9m4xRM64yHmzJ3nKsMI8mhSE3A_5LzWlHbsWmcv-2YQ60wP0_ADqimDdEGG4JPzCmn8QVpSI0s3yGJNyBHLsXvj-wCya8IQ5dty5ckmwkn1-ZBAhwxy2vkw4MpBK7hpLf6bVE310GdIcKI3w--7gKs-TQn9on8SrJLd57yfIx0fGKt8hFwqYQek1qmOMT_oPGK4pFiM-5LSvkmGXFMFfKu3B69ljVfmJxx7GurKm1UNnGpu78gdcBKiHFQkxICw6E2qnHSK3Qd8pI00LG7Swe2XxF14-fsfroxx6Q-74ZFLc7TuiEfJwwpAoxdt3XXr-Tb01F25XDY0EMMQ9vDJm9q2L1g0JYCW0_CN4gXmxA2PpSg5Lb4Fu_1z74hzRoQvkoioVCUrrYGSBCcL1Yy33l0xb62Be9oHl-R-tHb21AOLefqFftnZIPqhXUM9wnodI3FnfcU6_nfnFaoEPQuOJiTxl-RhVfw_SsR0HjAQRDCKx0gJswS2crZCG_iYJT3pTGLKi41LbcWq0ZE9BQ-cm2M6AkbWJIPMjF62mEP-bwTUML5jZl-JTaFwIWnT98Pc4hY0QGhOvjlCd6MijF0KP-2tonIMVeY5VCtx3h74V4nXGdbu60EtF3iJETpDiWnBWQiY7AU5QSbUVV4-WGxiCzVIevW1qTD6xA8MeY12hEAPefTFVivXDl5Jwru3HlteYZv9QCynhbK-CUiapkCg8bVq-RTkQ_XfPqAgjLzAGoPvtG7EsMbmDH5OlCt_grrVRH03Jd6GHhsfmDiXR-8bQ7AqPWU2Vk7I7uV-W8d8qWhzutCCToyuFeAF5RHz2bYRzs3uuk7SJI5sxYZxwU0kjkXBcLwLexkV53Uz9Oi-yp_pnymg-fUwiqzHokACTYnDgyYKM81FuW2cX1CyR-WbNq15wj23GrdJskV9-5xuX-fiJfRPb4XGZh8ekwbXi2Hysy1hyEs_zpunosUurCqTjvPQo6TM_SS8mxcEGV1BnwpAbX37qxaoVa_wVKmMN8qBYjnRRLKjXVV2jlCKsJJhb0ITTQCSO4ce_YLqGes3PBft31Q85uHrLTuz_y84neyb5ULas7A8ucMXWzSXumtguQPpc7j_3RuXOJgFIqtY2FT-HhisyTp5ZIoAl2FelWKRB5Z9iM_xf-gm4LPfjiU-C5L6AAFzIfJca8CuQ1iUMdRBsUcUZMD4j6QXnZ25_aeKQZgZwvbxLprSh_VPY_t14VkuV4g1Kt4en2jXkQGg0mIyVw2qjqLgcicJu8Bv5gxqTZhKFiWjWwGxvexvqJys54AJFdNlGmvVFqc1YTiBqv5Zspse8tQ4KX7YOSuja5a2ZWiTCv_lgun4y8LxPf23HlVe2Dk4oCwEq-XW1ysvYGHUFK2ThUCAgBkDUiASxWxUl3ieIX0Td11_my78bSurqYE2P3YmqcGu4LAqh3ycuhfYFCRb7uWK3UBpKRs-SO9__VihBZBtufJ68CerEUrdHgO4_6Lxj1_hB3ppLSuqdHpR6hyX-ggcAKRQszLfxElKNz3P7EeDgCyUdEEExhymEwxtd7v4MwujjBH5R17VlzkTaRD7fVlxJ3Q49hSoMqrenhtJ90vL0JZBe-m0szwJdWvXIHPCgZT9ZoxFQRB0ZzidsaXYRozJc3sK4i73y_0wnxOIk-ZlG7aOE8jA0rWXoKADuT-u-UIXvgMtEPsYBfrr7eaHBHwUBqQh4nP14uR-)
+
+Substitutes the values of environment variables.
+
+### Operation mode:
+
+**-v** , **--variables**
+: output the variables occurring in SHELL-FORMAT
+
+### Informative output:
+
+**-h** , **--help**
+: display this help and exit
+
+**-V** , **--version**
+: output version information and exit
+
+In normal operation mode, standard input is copied to standard output, with references to environment variables of the form $VARIABLE or ${VARIABLE} being replaced with the corresponding values. If a SHELL-FORMAT is given, only those environment variables that are referenced in SHELL-FORMAT are substituted; otherwise all environment variables references occurring in standard input are substituted.
+
+When **--variables** is used, standard input is ignored, and the output consists of the environment variables that are referenced in SHELL-FORMAT, one per line.
+
+## Author
+
+Written by Bruno Haible.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnu-gettext@gnu.org](mailto:bug-gnu-gettext@gnu.org)>.
+
+## Copyright
+
+Copyright © 2003-2007 Free Software Foundation, Inc. License GPLv3+: GNU GPL version 3 or later <[http://gnu.org/licenses/gpl.html](http://gnu.org/licenses/gpl.html)>  
+This is free software: you are free to change and redistribute it. There is NO WARRANTY, to the extent permitted by law.
+
+## See Also
+
+The full documentation for **envsubst** is maintained as a Texinfo manual. If the **info** and **envsubst** programs are properly installed at your site, the command
+
+**info envsubst**
+
+should give you access to the complete manual.
+
+## Referenced By
+
+**[git-sh-i18n--envsubst](https://linux.die.net/man/1/git-sh-i18n--envsubst)** (1)

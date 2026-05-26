@@ -1,0 +1,43 @@
+---
+title: "dpns_endsess(3): end session - Linux man page"
+source: "https://linux.die.net/man/3/dpns_endsess"
+---
+
+# dpns_endsess(3) - Linux man page
+
+## Name
+
+dpns_endsess - end session
+
+## Synopsis
+
+**#include <[sys/types.h](https://linux.die.net/include/sys/types.h)>**  
+**#include "dpns_api.h"**
+
+**int dpns_endsess (void)**
+
+## Description
+
+**dpns_endsess** ends session. The connection to the Name Server is closed.
+
+## Return Value
+
+This routine returns 0 if the operation was successful or -1 if the operation failed. In the latter case, **serrno** is set appropriately.
+
+## Errors
+
+**SENOSHOST**
+: Host unknown.
+
+**SENOSSERV**
+: Service unknown.
+
+**SECOMERR**
+: Communication error.
+
+**ENSNACT**
+: Name server is not running or is being shutdown.
+
+## See Also
+
+*****[dpns_startsess](https://linux.die.net/man/3/dpns_startsess)** (3)*** [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVKZ4hz9PmqtOA5ZyFC1geFA7oPuxgOohIOhmwakWl5MAL9dH78DCRW2jfFUH9SB9R2egAp7I-hv6dW65Xu0N_MzHK-FYkzivIsLP0njn24en2DVFdrRV2mYrXIMiI_Ukb_XenWhjUY77TGeK-55RZUkFPAVXaDChFIg1oJ3rNW3cyRofiUalXVh1GGZeRhIOsUsrHxCQZaMpBYSUora0MV_kC_iCV55El052FHjBeLk3y7Ol4ogqRxSmJU_Kuc_LaKNLMtjowmCaZsOofi4j8S8ME2Q75z1w7GmnMut_91ZydScDY_PCGwsn7mqK-uf8S8zzuSGyAA7SMke0i-xN-Arcnxi3gjGekajGz_Ko-9phadS4GBOrMHRo2t5OEN0sJdMSVPnmc3dTEndiEixDOv9cw9Dih5SbeZZRwEn5v0Y28Z9G85SeY3J73Jakd1d94qyy8jo1vFo6H90vF3gpRRRK2G4LaSO0sxwBs0NJpqUoRGfyo9V9-qlGYVZPyhFlgLrEJLSrxoHu6xDbpc5XzoKeodvBSeDOM8oob4M0hF8DPVy6Y776YRrZj8RjetTouqtndop5m231h6TQKEgg7Wo6RUNEZhdfRgm1cF_1Mac3ofRWx14qbJwxyqaGgAW2udN_GurIhuwlqmoiOvVuYpyjJq0Tpj3rzaBMphXYKcVnVO_SeyBD6ptwegwLAa-HPyz2oZcHuVyb5HWkGv0Kb3L3YbOuyNbj_y3G3_3oW9gah-UGz5tXd2rugl6qW9D8cemAtQ2zM4Sok2NyvH_9U4UX_yvVaCU_OduWZXPGWLGJfw4dmZDxJ0jAC9uhvQVroTn20-QNhotgme9J63Do4YrVWjHkED1MX3qhwzUEsgNt3Ni7p8ak2_ClphgwXcHHrfL3UhIQk0RLlHMzKqTkCtY6KoIfoUSydHSH-fxMGfhMEUMPCxwNP-jmQ4SoStb0D5U6W7_U2jsb3w8aGaUPgYwMyCsI9R1-mHgF_Rsu4vphB1syhGaGEjlrak5mxkpJKhS8DQYqPioFjwFMW52qCkyDwp0_JmFQlq-SZZZpMBQoP5aqpC2k_aYyV1K98LZQVVvSkTTgKEjQfYGAh1p2mxEvf8cULj8tKURPlCA7WyrHd3FKYPSo9fXKCokX_39ThVaQsSi2LQlU5p0Z1iArtx5k77mQMA3wz9Kp_wJ5QASO7MluRotHftp-OKaMlc6sYJBpEEQbMY8nu2vo05C2S8RUzCkyeophBjFDDeLWKeahy9XfotNCmplvQTvW6oIjfgl113wYD1s2_Cm6pmPDQg1614Taa6yjfPNgtL0gOjHpE56uvpnY0pko9T8P2qD4dwnYmiST7oPzbbpDQU3bu5lFKqDVOBJXTFX4nNyvKX1qmwfDi-K0dpi_EhVKIKp4gPxLNiWbcG8Kpj-g6K3k-AaQki8VNTQike39ul8B8zXzumOX5vkzHxIkp_jZYzUsZkeuL-S5mEn3UxLJATnzsYuF0r2op7SMh7gmcY_m52lkTxwOAut3o-hLdpDz5Wlee6J7nIJIQbT--gup63m_dU8F27Q45Fl8bNJ14XxhueExzHS_KtFqbaz9jBR725PkDjImEyYuyK0Te28cPzDjLq6wDHpSmDO7zTukMgJxcxV8xMLnmQme1g7xjBh6O3Z_ml9hbYEXIhXCrDJiuNcLd4ncHnPBtyrpDBVu6sLaUyRE8WBWe5VMy4wVpa8VnZTNz7ccNeeZletsoRzzpVZmoleUiIgpDOAf5L4ExHZzARcjWUM-4DT-MzGA42BejGzI7SqEVQ_sjclp65G7qgGECufiGX1v5wPhKPGbJyMca0YTei-xXZIwRW-XhS3PzSS9PcotKbBwMIR_WAFOzbHkDf7HwEro11FjMP2wkcR1oD15plTvD5J4nuTvq0WpOPvUd5BN0D9X0R4CAtkUrP17bI2JxAAP9h74ZTUj41LTmEu9KUC7rM2yd8W9t7kpo3LNwIRtbZqVdvnhfz9T5frGD8kCBu3Y5z5jQ65EeUWiQgqJQAOG04aTOOFpxdBr1-yEVijWM49DddIfP1z5dqfeN_jnQQgNrKQTzLK5LkPq_hpFOQInhxB9PLlOUOgBrwgUPzInmJzQs7e2HBEBfEgGqAFo-vRiyo8ca24sYEiT2Y_iLOHHOqSdQCjaAWpiHjES-oy-kimhx1ghwUzRx_MQJbp7oUXvMOX4AjR3rGfoddmRNt09VO1yibj3XYUX-TlysRcN0atuWerLjCGWUKD0-gIdBhtjmR2ZkUBQCaE69AN_xVt0F9x6AXlMcUKqg4EdSOz2cx5CAlrvqhV7Kqw4kNAU0Y_nNQXmcM8rQwwIyhG0nZOZoJeZ9SgTDJXgfiBOnte7hQtQ7m-GNEjhYQBMobroUoBhmT_BZ9T1b7gnwOjOxlf7_RYk2qiX-Qv1TjLt-JIPVh0sNTDTD_XdiEVHnjYa4h090vz-kDazCiVIy-4N6kuVUp6kAXyCsk6pZ161JLu_nrT5Yv4DnINmIEBH8Z3g&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTF4f4Vn1fU0VDYVf7B2cF8uXmPZ_GQROM1Hd_o3qZ0Pur5sdIcGMXSXUzfqz9Gk59p3Cdm-cyEnWXwaS0DBewMqmk4Lg)

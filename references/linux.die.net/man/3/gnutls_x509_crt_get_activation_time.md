@@ -1,0 +1,48 @@
+---
+title: gnutls_x509_crt_get_activation_time(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_crt_get_activation_time"
+---
+
+# gnutls_x509_crt_get_activation_time(3) - Linux man page
+
+## Name
+
+gnutls_x509_crt_get_activation_time - returns the Certificate's activation time
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**time_t gnutls_x509_crt_get_activation_time(gnutls_x509_crt_t** *cert* **);**
+
+## Arguments
+
+gnutls_x509_crt_t cert
+: should contain a **gnutls_x509_crt_t** structure
+
+## Description
+
+This function will return the time this Certificate was or will be activated.
+
+## Returns
+
+activation time, or (time_t)-1 on error.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUZkFu759aLHn9ZRqe9KM9BxR_EgZ5hXKGqw8FuLCHlO1DAEZf-chcuNqpZfV-DHSCAcP63_3oVubYudxu58NlTsi09saMv-Iw1UtKbN8VjUDcVtNviiV5Jkuv2acKKCehSZeJU2nLqSW4W1lR0c9EPlfN-_-1-IGntS_xtppe_y11s-U-4XWd1CdH0X2FLN-GNmcikXNwgC0Mc0qp787Djd5_jpAsO9fXDPr3BWhb_I35eLTbazfYNl8g0-SohhJb-AxcEDhvFuqfFr2jaTM8Vl1-a7d0iTRZMPpAly76EcV7TLsHYSdINAVF2uHQyYH93RHtPh6cxxEaE9ctz66BcXlktHlB12RvpWJfy_EYsSTq-OeP-8iQkLw9L59QSB1Ryt7EEE_HIU0J3uK4wSNCRIfscmqea9UGy_OtgX6gY0Kfbv5mYpXk28tfl_cfmxR0jlyMVcULBD6F4VUyOsCbTq5KcU5SPOaFZTY_t6sZXOAU1D4yqBGv3FNNFacjcl3g5Zv2HQ0TULK3qwNLyc8Z_9PpbbhXmdenCEUoXFBMjvxaTw4sRNPAVzyb1iHGDPEL91pmTXAMYmrc7WjONnzsZ6HBMsmlnbiFkgd-qFjCLuftgfTMdBHcRM35R6uKoO9ZztDNVWtQprgmvLHnI0MSWIZbLzel0j6P1LXpu2RcqZY3-IYzfL8Vm2yUXhypErAlLPfxT6im50yMDK1ldPUE3epQdf7MUyGlU1Fy_S3a_9pDv0-qPND_CrGx1N8AzyfwBisbqiuY0tCBL7WpBEFOocIxTnwJVUnIatGK3ZVdn3UOXLoISu-HSwVNQc82X8yBO-Ezd0hDX7ReZ_b4JCFOUfgmolPi4bCliWz8TJiVHSFuPSvSKmYcThskQfH9X4_CziqT2HcLbteFXllsFzER9n-fWL0hThx1ofzpKVbjchZfepT0Vz_sX-WMjr5gq2nHQogOFT6RzO6MqTZ0HpuSx6-fNHNUxFjo7D9j1mFLF9Cor4haC-uH2Awy10Sn-fgkrOiNFv0r3oGFoanpffqHSHxIbmfTFJtntgxYR4q6FKfMPG9m6cASVg0BY_XtTimeyvR74dWm4NO63fgP1Y37ml4Vh8-8aQNCkfts1al_Euvf382M00ZZuon5szyI6qygNb6zEOcVhCP5qf1dKJSSrph2JnsjUTVqZjZrVjgXqnbf3Erw6vjXhuibupmZL217mDEkzsXh4QR0QY5JSQ3gqvCNFmepX4hCQJ1h0dF0u7S4u6VwDR-nwZXbA7G1kgnE0wuRfEUOKocryPs9yQRlpSwBmLJ0oUASYu8PH251apwDWWwRORRI3XKH2hObHNQ3m0sSrEEkefeX2onUqLl5bdgkdV2F6FEMnbjtH3IcW6qdo5LfNlLUO_Uh1N8b9GLcQjbKwTfLdqLR86YyuTmL8lOi_o9rMkCjZdCS2OXrxlONpUzeQxuCWLP00QeiYy8B6PienfNmTZmgW7PCIzE3NTsYzHTaQAGMXiTdE24KdtCvUr7dY9bNO5rLSOXy9wgHYqCd5L280o8uTf6DwyyREZ0SFS2rAYgDaCV1nHvOIqhhA8Bw0RlLiiMbfSma5HOfZpphRs-uXtjRyd_SD6TjyQOtEnu4lOVguxoVpiIm4VGzIGQPmth0panew0k-xNGX1mJKYutGp-RlEgopTCnICP_WSqEDKbzOqZhgVhL3LVPlmLstkJH4SgPCDYex5Gkm_d0dFXk8LEdLHabm7MZVPnTQ-lsuE9FqsODBKtw_UTk5PLHVCsB-si_FnHtwEWEnlfVBJbyVXO-XGso4EOoR5kq_B0zwIxvLxArg7rOA7W9HiZOsK9uIHzr0GeG5bYkx7XWI0qQSTuiJgI3s9FtHd4B0jEg3w3cIulD2aZeAw4o1koWAtXmfKR86JBDIv0ZTomqT2rZKv6GwmGN2caSI2QpkqtFnRsjY98aAq8VGgWmBqsIF1zgBDMBqi9oe3jMyEpFaXK4pxRGS6Jy9ufDlcXpKMpJIumBJhVI0ysdhA2Cax58oLR7faxBXQiKoOaHDO6kDt_pEC4x-EL4QWvgFpQdyoC6qLBdA443Xo2w8TaYcTXSpMhfbysruN5JeiKp068jjtoJ4SLZENMA1jq-7PMIuiRsMsv4EHJYRBa95NswpV1rL7ISg63DWpGkKbBGlaojPmdeMi7wl4lAp_cLEeZMezgShG-hQFmiXjjQ6zje2BEQgtWri0QyLv7ed60D0SOwXtmNomxuq9YuoxSom7cMP1nbNAVBfkTP71xzh-wEiO0U0_-VSI1kv_sVc07wmG2mPjmv6JkC8l52Fa8rkDPrGCpnwdAHCgqkLBzNf1K5yX90ePLOR1hL2vxd26naX288A4c5c3mXHaB1O4cAeONX4iZOcT_vZQYzmj_QJL5p7hrzuYW83JBKMbwfQbjnSHqWv32MzEbFH4UV6Gll27STKFrGmd4P77SU31tol_APXENGzBWu4pSQWqyEnabD7I97Wjv4Ce1XLB0Q7rn_dKhQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaS9wf71USrTTRsmUMX_7nN_4jaqgMKhXpeBpviNu6YuOdNpNkG1Tk-Fu7-nRfMDtMy60hoR1I8uEiKqgAoejIyBn3PcMg)

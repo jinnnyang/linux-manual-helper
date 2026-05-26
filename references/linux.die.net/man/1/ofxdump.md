@@ -1,0 +1,61 @@
+---
+title: "ofxdump(1): manual page for libofx 0.9.4 - Linux man page"
+source: "https://linux.die.net/man/1/ofxdump"
+---
+
+# ofxdump(1) - Linux man page
+
+## Name
+
+libofx - manual page for libofx 0.9.4
+
+## Synopsis
+
+**libofx** [ *OPTIONS* ]... [ *FILES* ]...
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-B04AN31fenEXUjW3ndF7y2RoTjjcqwzgUmSMN_0k56CIQ-1_dYmLDf8A3w8fWgdIE0VCkOTaEB8uG2D_Hf-ZnYe10_Bqrux_PxrV-naTzLf0K26y8)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsvlwHfldTL8AR2YLGxzpnPvEYyCqj7AK9GZNKo7hN1Sf9I0evQ2AgGROJ1h2ewChSQ6zgGrOK23WovjUUKPI48Uo7P3mSZLUmfGu4jOdOrImygZPdq9uL1sI-5C5RZ76y4zPuDD5ttFyUoDAHUJFf1Evl4GCuuuawUAaS7-Rg31Yfl7OQm9UiV98W7MurETvS6sxBpHr3oWZaDGRaj08KZt1fNc03hrLsL0QKQaM0w4K-eDu-mwGo47WXMi1YvRazsU1waiIyAV89hl2u4NL2ym-BYeggMtzEMKkYwFTx4OumNthves9lI--rjZUTT947WXTM7TmZU3-ku1miliTB76Nu5OwQuEpwDXselDkkwGgvY-nb_fSvO6Aa9ggMSpT7VVW_EFFTY8c-bsy1eXUg9GsXjMo-4D8ID9q-yoU96EdW9ovANCLPrOHU1h_7AVd-20ltdvzU8vEpzklHTukyslzWK7zysCrxHjjR00b-SJbeWdmu0KiWyY0ung_u75pJfyuWyVNE6dwuElzgQHr5iyU_mNIH9jDPj5Kme4TLXqM0P50gsNLlDIVAk1uPhR2KZVhnR3HO4_scOtHA_LsWZ-gGSA0qs1-lSDbw_CggAXLNXhs0ZGc0Jt6R8RoKVKPu0DWSLHgJ3IsW53wThDpUF1pwDI9HqUEIVbhcVwpy0j0o4vMpg4yZGKBVoBcCjSvHj6EAs6dEO_ItPeUAV26EUhUaEaYaYK7FMp5ZdhSFwugaTdZUtcoL9_ownYJHJpPoGw34-aFJciITZtwLK9wDAFV0pCEM74AyvDK6bjmGHRQirKpW1Z8-TLUEYhD3LMSEk8GRpaCfvfhqf3UAmhxdyG0gaZZuZQi12DdqOj8mCFwniy_SLpzXL24iML75Zzg9qFB6psV10B-0M5VjWtaJqsIHvbjDilNSLRtrdjhZYiYGt4i1qmqlt0_L0s8otEmPh9iYfNpwcjJS55zG5Fe6w-YCRxyqUvMg9s3DbixXYJel649oEKi1hiMfnTdjE2xl1MC7F5yIDzgfBGs_31F13weRyJ0RszNRe5UCrEPPZ0lh35U0w-BV7-hHexPeL4_8H03YlVvc-sDIB3Fkboet6EZEsvuYi0HSdC6LD102CEnUSM_Wd_p1iP1Wx5yYDFClfq3p8D8Af9rNROvCqcm-Dh5e-4Hy-PI2tooK5TetpN_L84wfm6jnDWNYR6-D0cDqp4NsUwv6A26KhuaFPw3GpmDXDZhC-tWW6RL4PYD0S3btGtvScpLFse1UiImd6pp7xXfWNrNez32VafWygdRP_9feC8PbiplJqjrGJ_lEFVdxm-U_vCV_CePNyEGNAQVpgVKOhcbors8WalS09segjORRiN3Ml0yUFzChLrD9rMPBl73E4mVXjhT2K6-biAFNqcib339N_ChswLt0TjKmYswjf7mZPZQG1RTyV9iA--qDlvcuJn52f9p_CymRXIrEp_DiFracbMNYcp31YmtndlstNt_1D_YcQm_f1cOw6Igcg_d4dHHZ4FEgRD1lBVzlmMhSnQfvFDRWwYSXhK2qri22S8kDDZ6joDsSttplLnxE34imW71Jcpt1P5oAVnxx0bUWKdIzLjXohsO1K7FoKMMOUyq14UhwdtTo-IdxICigxfMipLkqxR_46QXmfbyYI6p0UQvGIKWAlrJmKoZlKiu_1m9UxqJr2td2VvntwhUAjelAWnpN-QXqSNqy8N&sai=AMfl-YSp92rjlOB6yueiWfT8pO3dhsIRUfXJbsVBBqQnVYmT_WkrrgLGLbgE-4K8iaL4_kZnkfEnrpA5YalxiaWCw7sjLRRcmKOFyukwzRlrrmKrcTkGgQPRHhXJBKizWt4eIKKrZfq_7O-Wbp386iEbXnoL9ITo9wK5Xd7aQUf5IagO48-8pLO29vEGlHpo4ZvspycDum71eWx-MYRJsnLdq2bG50gggfqbAFFgJFtYHgziaTHm-3KgDJDmjUR4nu6Zl8zMXlkDY8Wt4QG3ZieYFSzhnX2xUJxx6KYL-jhtUAa11aDEtGH7BOHm8jQk4rR1M836xFigwzFcE4KkCl662dZvo2obYMgUXp1kLKH_QK5MVUkd_8kMBbzizAhSP_OGQvhORIRke8PLwmsX5OUI1gEgNs02_yK53eeGApoNFXuUsVLQkkdPa8NBbiNvQ28gwDKpTwYKKRK4RT_7pgyITcE-O6JV_JZyUKVln1HIwN_073Rcf_RXq6H4v-s1Mj88pT2syW9Fj1W7CXms_tlFAmv2zBHSD9Qyliz-nszCaTiDHjHlAXh8yBouAGkXExixz70XV0BhuuKgbsldNXHNrXO1pHEjDLggV0YKYCD2ELwGHS_RhDUcJsbE_2JyY1tXLu2T-0oy3IPuTeoGBRRzOjch-ijxglzIA1U0pOtXUd_YWBbCcXJN3G8O5F-0lYTgIa5n8I5Z56QLpDLpiSP850Lv1gIP4IIUQazsshos8vF98d8GLc7MxdCrLSV9&sig=Cg0ArKJSzP-FS7vI5vYV&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVSvf8ZyAsspGv8_dxcT2P4vLwZQ9IRJgruz_36r9Hpe7DpatpCgBNiNtuN6Hs9n5RFajHoz3E4Oim8mvqHhoRZ58ELJdnaTNZvZYp_pmop25X7iPkjEe9B1xL5OM3gaiboPsMH-KrJop1ZF_eqIklMC1RF3cyPBJFyRikXhurXIkNYzQs6WTvxIqGf-e2EuJwog8gVbNhrGGZtVJvcNVQUDNzURlv-D_JrGgDkd-N0xK89LxfC2gcHwCA5b9RZo80iWzCSUij1r9r9-TQ5t6XRPErKfHkIO4ReZjTkr186uNOtjLvZjKNxOLEd6Akek6dSDSRtEMOYbLfHe1t1kvls4gDfkrgFWebDrzbUGGxVUlqrlNIix0G-dc_-D7AOZ5DervavrlN_qhkTjbPyNl7vL4ePfq8tyyGz2GG0k2HMDLoViL0tq4mssXD7Ki6HV33dGN_8wf_I0qVmsTX3-5vsUu-my1SMO1ZZjwLsXQL9SwGw9mLfHJoBhgAWI6GIp4aTj_78FBlRallmQLoceJUbol2PZrzXm29UeSNcQwK100XGStxxC11wqbe_IPAtWNi2vJCVdSWXcGxTTKJzyxZOSgIHYNxphk_6ojNucM_1avWdH4WkguMMZHyqLpwWSsPUtbyy5wdes8q0WO7ZSRMlN8fBX9Tm-Ie8d4LnsjIF-B6bxUuHpCHVccG_CrvN5nbOcGlUrNmcWanZFEME7EqhOaaSvblfj4AtzWLDLWrARKW4u5UHCAf5BajAphpALBoyW_ohOujV7dEHYJS0_Ss6AjUZGEsrYFPBCrUvmih83jVoJ7lhgqQnvkYp1tJSyPElLL5ruxuu4XCuYMIEZyYNfaPhPAv9LdnJRCcO34koB49hU5SESNcHJJUGjADJqJ_IPw6pmr28TkYD3i7z0k7GtMyKND_ebgg8ZU2lrpLkLU70S_n1neQA5im-VAfdsJ-ZxQkvKXy7M1Pc4i-abNqMavuYumxWJW3Xn6duDolL9r77Cw2US6prwL2ptp2NvOc7jOAN-pXFkdmVXwFzlSm2dv1UmozoyxiDSo1ep7mzTcRb5maKUhve6WEmCcZoVJ0pK5VTpFgudar-yturbgFYOwHIMdWtXS7Ut0tJF-KshiPOL_MGzuTzjaSNxt3gzW8cyn9nczFut3h3GedSo-wilhXu0mBfsEQpjASIGhk0ePLuOBACpeBqoWrE4v7v-jxpOjWX3xJjLrbn6N39BavwiFLkmZXZyqaR0htnV3Afi0bJLuFdBX0LTMf5G0A6hzYHl-V80uQkopvgVf_smCgneBKrdvPi02IwpXB4kSS26L-5qeUyYck2rScs8NjV7YZ6Ufr8eCaxemK5EZTHtTxCkJesYgkn7IDQ4ELbj2_63BmKtYwnnYQMADwoehMZxmvbq7eNdUoi5IitiudlP8gnVuYHJrI7Mp2PYAMpk6YjN520ELI3o7daUR4JL2s-7NAxbH1BUsK36ua5-dmEAQlgUwIsV5ZLq7JlAU3aC-eVwOIFSiG_wAKuKX6k0_orng2OdUqbDbnQbv-KxFk6TaIw-xCRcAB_DLbbgt8kpuhkiJHmTZV2CPIvsEHmj2nozeeixTVgtf7Oa4o02oVDx2__l2RPVGgG1IsNsa64a5VH8iVU-I14Gpi7XDkAUzJ8IkEE9Dn_CjG5DIfnoki3HqZQMiZZ-Ks_HVczCrgiupUhFaAVNit56cUsLf62XsMIUIIBNcsLwdtfYtrOwhGFhd7p_J0LBmUokeaqaWCHi6NXsXi3unqZeUrJb_QvMtpgbpIq7SVzETo0uJhxhCXumH62F-QOOMzPBHN83BejCAVng6tZ4MgPvwRvFObsoa6U3dBWVBKLTiAmyOp_4leN0cGlY3lhOy5R1lne1yMYfL53vZXAq6l01E-7k0jZ45rS2jIZSX6g6w7cMIAwEvY3Jf4PXyF0Xu4zn39md4_kYnwy7RNIKf1rKq0W0ZBFWngeWg5BIWPC50kjnQ6dq6CBSmWqKUjlk4Z7o6ZbB3OW474_NsDtcLh-LoMAaRElpqlsBe6FwwtYF5D4f6xhD0yAe4GdxuxOC9ulUBYGbFVKzAN1ZyC6ONHEf6UJTtPVzX38iLoBGfysn8crYUzQ92y0PXUBYWlGT7Rr-liefZkKa-hDJA28kDixLzacI5YhH1IuL_PwUqZQGpuihCtfy3fLILUBZOlgLDyFdCY2slgOYgyK72o3d8mRD_bNlj4jybJeDKE1pPoEKpCWKfg6hT_EPC-pXmfUfn9EysfYnFUo_aUBqL9qR7pkJBY7KkpC-oOPiouah_qqzhbwV42-jczg5f9UFYQn6GGVvJWNm8_WZu0XhPXUH-ZyfqvEdN44GtYg0zEWKIzv)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQLzZaWZUKI9MpX65lQckwqV6d6G-UbWRcCoUE3Tj5rJWiygB8ieNWXeq5Bb0uiUnHWe2YpktILsFUyxm2Vpbt4HyuSxA) libofx 0.9.4
+
+ofxdump prints to stdout, in human readable form, everything the library
+
+understands about a particular file or response, and sends errors to
+: stderr. To know exactly what the library understands about of a particular ofx response file, just call ofxdump on that file.
+
+**-h** , **--help**
+: Print help and exit
+
+**-V** , **--version**
+: Print version and exit
+
+**-f** , **--import-format** = *STRING*
+: Force the file format of the **file** (s) specified (default='AUTODETECT')
+
+**--list-import-formats**
+: List available import file formats 'import-format' command
+
+**--msg_parser**
+: Output file parsing messages (default=off)
+
+**--msg_debug**
+: Output messages meant for debuging (default=off)
+
+**--msg_warning**
+: Output warning messages about abnormal conditions and unknown constructs (default=on)
+
+**--msg_error**
+: Output error messages (default=on)
+
+**--msg_info**
+: Output informational messages about the progress of the library (default=on)
+
+**--msg_status**
+: Output status messages (default=on)
+
+## See Also
+
+The full documentation for **libofx** is maintained as a Texinfo manual. If the **info** and **libofx** programs are properly installed at your site, the command
+
+**info libofx**
+
+should give you access to the complete manual.

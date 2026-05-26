@@ -1,0 +1,42 @@
+---
+title: "dh_free(3): allocate/free DH objects - Linux man page"
+source: "https://linux.die.net/man/3/dh_free"
+---
+
+# dh_free(3) - Linux man page
+
+## Name
+
+DH_new, DH_free - allocate and free DH objects
+
+## Synopsis
+
+```
+#include <openssl/dh.h>
+
+DH* DH_new(void);
+
+void DH_free(DH *dh);
+```
+
+## Description
+
+*DH_new()* allocates and initializes a **DH** structure.
+
+*DH_free()* frees the **DH** structure and its components. The values are erased before the memory is returned to the system.
+
+## Return Values
+
+If the allocation fails, *DH_new()* returns **NULL** and sets an error code that can be obtained by **[err_get_error](https://linux.die.net/man/3/err_get_error)** (3). Otherwise it returns a pointer to the newly allocated structure.
+
+*DH_free()* returns no value.
+
+## See Also
+
+**[dh](https://linux.die.net/man/3/dh)** (3), **[err_get_error](https://linux.die.net/man/3/err_get_error)** (3), **[dh_generate_parameters](https://linux.die.net/man/3/dh_generate_parameters)** (3), **[dh_generate_key](https://linux.die.net/man/3/dh_generate_key)** (3)
+
+## History
+
+*DH_new()* and *DH_free()* are available in all versions of SSLeay and OpenSSL.
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[![](https://tpc.googlesyndication.com/daca_images/simgad/4583505671926504123)](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CW5dlu0gCatCoFePo7OsP84fC6Q3q-9uEhwHhx4j1qRWl1Y-XjQ4QASCHifUBYImLxIT0E6AB7LPywAHIAQKoAwHIA8kEqgThAU_QjHs6udd_NPLmVFhGLYw5qG1M82jEAygPgA7mXMYW5wyXWLXl-D_BtnHmhTWnLsOCYXk4QnbhwCTpY2FVpSjErU0CVmHYxqEEROQouZFu4FqAMU6jXluRzd-aCjd9f6Gyd8j6_mYLBhOaMGfiqknOmxCyiel5B1YPcI81uCsOBBDVpUuAkrejTTvj2GRxGLdR29uM5lrxAMhtSWOUFm4JJHuYKaNuIJSblvhpAeR1GNycNAX_321W3K_du08yMlb2nVCLpUaCtbRIXlY7B6HhtK77qPImFBDfivj3MCXr-8AEo9ac2cgFiAWag92TV6AGAoAH_MuNvwKoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJTUsdKVspQDsQlWqbjMGQa7mIAKAZgLAcgLAaIMA5ABAaoNAkpQyA0B6g0TCOP5stKVspQDFWM0ewcd84Mw3fANAogOCdgTDdAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjkyNDY0NDU2NDRQBroXAjgBqhgXCQAAAADgTvpAEgo5MjQ2NDQ1NjQ0GAGyGAkSAqpTGAIiAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIkPKy0pWylAMVYzR7Bx3zgzDdEAEYASAAEgLN2fD_BwE&num=1&cid=CAQS5QEABaugfWdLyW_3vXk1G9rZapdWOvu105f8573yX4jhKPmJa-P0zlswFbO8tGKi3wKhs6-E5tp2B1pZVAw5G41cN_-2mFLkSPrYHJiIy4TeQT4aC49w3i5iiTPMoNYikWqM4VQyEAv3cO6phZuh85ZYCtTq8LYpA_HSCF0Ymlk32bkmaO-NbbBdaIzx6ryNYwFYtxmu1IHA7nFUZCz8wpKXjmqthy2e2NhARVl48ZU_AOG5KOfunvRK5iF0QusKYFBSuU5dYeQuZdfyCtxl5c53KkoQMzp4Tj6CSIFrDO9TSU9qVjSvGAE&sig=AOD64_0oFe7ByEQKkX1msgSQbgKpuwFrKg&client=ca-pub-5823754184406795&rf=2&nb=2&adurl=https://madmuscles.com/funnel/taichi-v163-unsx/step-one%3Futm_source%3Dgoogle_display%26utm_medium%3D191313160995%26utm_campaign%3D23395254682%26utm_content%3D789432421671%26utm_term%3D%26camp_name%3D%26asn%3D%26utm_target%3Dv(martial_arts)_tm1(taichi)_tm2(general)%26utm_adname%3DDaiquiriCLV1_v1_cYM_dRA_pic_MM_tm1(taichi)_tm2(general)_len_p(google)_aMs_gM_970x250_22-10-25%26gad_source%3D5%26gad_campaignid%3D23395254682%26gclid%3DEAIaIQobChMIkPKy0pWylAMVYzR7Bx3zgzDdEAEYASAAEgLN2fD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUqupBkhf55vShT3B-Cwd7AMjgTsWZsLUEKlWEGxRM1aiWMCeSXxPCr8vJZGJj70D-lB9uFeOHPW_629HEZ7lbtGRhaESV60U7DUyVTY9pJi7u3dx_6Iv7_6Mkk6l4K14h0YqxfzngMgr1S-0L7-FO--MNapaOZwmROR8fa7233AGEE8IyhTOKgv1J1P5P4Ml0VvHbpJR2UGTyGZJUkRcAOkhomV6dkPF4ngqAYy_ppRqN-hyCL0018MBe0XdV_DzBCitxBVZuoez_iT3vP4uzdZVC7Yy4TQaLmG7ljYkh1KwgIrJ5cojYLbyylAPctO7GiuS-gJKX16fdwCoe5lOVEukt-vRRTMumRUE_NLrk9r_1Iv9FoCNGLDz_0iZcR5Q5z3MUYVVAIWBlbvYLe_BgacNjLQE7x9tZ5BvZ-Rvq-MQahXPV3-DhGinbh1NTyithcglwWkxtfwTeLccRpn48Qu3NhYNIQBTuOP8vai4ib-qO51FcqAEbZfEnkBSSwSeTdDMmEprVo3ybNiru6hA9VEmnKPErWN4FJMrdR9dVep_fN4S9wE-VM59T5H3TxBssUlEbPGryA9VQTmDnRZWXMi6h9qOtEmayEFP5oeKTO3YPBY6m3sggniCfV9ENbuf6853ctdqwjt5L5egn-3EfDCHP9Jn_6nxo6VmXTIcQJp4pLx7pUBaYGuHbW7zBhDgBXI_E592ZDbzBhaEgo3bAujjd11c7m-PYUPObU6QdUZvF8xSjuMf9-9LXpyrxrx6tbYsiGJK-hszYraV7wFGFDVfR3533_bwEDvdebDsfpHgo6PvoBEQJ7X70da4POdEFDdGLoCDa1MDKOMVsQCpqgGgNR9dZVEeihZK-UuvugUZ2WqYvpRJHlWHSdFcmjU8DZEPbFScKvTUMmvQsjxPzqgoH5LnqRjQfANNUslLvIX5Jo26FtqZpUnW2h0u5Nzt0mKsfZHoj_OrAB8JTGuddte_Wh31gBnYve2_X8cOzqc8JZeBg3UMreAeep4bhTgyvq1gnd6bJ1XCDeJu79KvYDsswvg90JOpFRMeGv6HLeMtj_BwCLB6aYCLKFH-H8Z_QqZ4sMU5lONdBae4rxrpxMKJH9UCy2gGXoY3oNuCZpHK5PcBVzvPwJGatiFge99OECZnrmVPiWqlbdErr5i13aN0lnPBeQ0E3-zZS2X6967S_2BlNc4SffUKljixqK0tfzHkMOvsZzSQO7k_7kBJvZaQc4jRdRLzlEcCl2ymyiBsTrDvQ4jJ3ZTRNGznI83tD-HQdlG-Gcxv5fk8TnRWD4i3iqNv7nxreazC-6BKqmpIy8dOLekgIY7PRWWosVJcp2nenXUw-n3RwKYziBy_BHH5s5wl-zgRcri72CWK3axsmYvxFWFoLVy3DAbMsaPoatbxZ-5JZcIcPWB1DItZckTP467fo34cNckZKV92xrsVrZEzlMcllmo53s_rnXPaHWB0ZuHxu8ImSbq6ojrs0_u9n_xl2vKO8mykpo4ud2b7Lrls-4iaXERVfBZMJvCgEGZeyD7EKuOT4f5vWuOxVtfpF9qn3LdYcKJmViNUbszsyWO-uq7GYvYUOCxpYtFx04iOGJfH7fEZ_IsD_n_Een3_qyDuYG7TQMcsiR-vM4UPQT9A23F2iAk0DEon1nmm74hy1LtIMxMlXWHB6gY5c3Iz2sYcnEO8wmjI-JE6lNzVMfc_giaUFNVsk3Venc5pKGxWueep-OOfLIze2GRwir3qxsnD8BYD_cLHFl0XNPn4-zvyWiI2Sysz-G-QNuq3anjhiYkgX_DyO6XUQVlI38l6FeRhbp_4ujfYZB77LwbPJB_chZvT3inUDt1X6BFwSP-qbq1fZuzLO5rrXCz8RhQ05c8W6Ja64KQNiErOr1fmPUnz7nnbzZ5afose_j0fv3bEIKiRyzPvFjY_f-fCb9Jq97yw1EQSkG-wWMEYLVHwpbzAWktse124yd9Uf6-Dn3xw4mws4IXrzYhUIch2ssreeXT5ydmu6rZofd1NX-8Oa2Pr4LOVvQtgqaP7uhaQz0xINmpjL5WyqWSTH0aLhR4IJDedvbS3QtIy5H0aroRBS1drnYpuG9lJFDFiK0e-KU3FkAIMy_4KZ3pAoHzutxFHBV5dvP0wCpeS2GMa-E3yDMV-fuDKxX_wGY6a31vIjExYa1urf6wKJBGYidDd5olUIiDYqhaL6RBq7LCX-odNDUuP2roKf1BNb8grQu79FUtO0X2udfWFRY0nPb5j2LG9B9i7-XXflSYDPVgYaslY-q4AgmFsF_taPpBRjmi7om6XS_DQJMLwRa9DV7db8xYzfmhto5Y8c-dARYsbaqoqF8O9xZSJHWQPyb2KD6HuzWxFQhM9UvQ_WREIV6ezIf41Teqz3_ax7FF8ptzdGbXA1F0scLwABEfcFWB9xCLjpnS6is9_AyJzPk_G8TA56iWMHMdHGl8dOjBuf__2Gz9W0qlAeowDpez6PIWkywi5ny6gmfewOSaplJrJgZkbXXjUeuqK7gRtcapmySwxi9zpV-NVfOm4sBFwtjlBShUFeGPfVYPZY5go-RjQ4IygO3-TICPobCp5vUDX43rZ05TkF4MW52cthEBwQB-5XmXcowfUVWttj7DWIDEFoa0I_d_xw_EOLamzl8DuBRX0bbkbUBTEvUru_UUi50V4R2jzUx_JiOZk_4MTTfDrNzGKyc11HLI73rNqF94fINec8fNSeigneE8c-jW5y6PzQ3Zg&opi=122715837)

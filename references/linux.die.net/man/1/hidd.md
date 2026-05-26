@@ -1,0 +1,54 @@
+---
+title: "hidd(1): Bluetooth HID daemon - Linux man page"
+source: "https://linux.die.net/man/1/hidd"
+---
+
+# hidd(1) - Linux man page
+
+## Name
+
+hidd - Bluetooth HID daemon
+
+## Description
+
+hidd - Bluetooth HID daemon
+
+### Usage:
+
+hidd [options] [commands]
+
+## Options
+
+**-i** <hciX|bdaddr>
+: Local HCI device or BD Address
+
+**-t** <timeout>
+: Set idle timeout (in minutes)
+
+**-n** , **--nodaemon**
+: Don't fork daemon to background
+
+**-h** , **--help**
+: Display help
+
+### Commands:
+
+**--server**
+: Start HID server
+
+**--search**
+: Search for HID devices
+
+**--connect** <bdaddr>
+: Connect remote HID device
+
+**--kill** <bdaddr>
+: Terminate HID connection
+
+**--killall**
+: Terminate all connections
+
+**--show**
+: List current HID connections
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUsYiM3cnJm1SVXBJhP3OW-0U8kpei4dGvdrVDC1ffGmSRXaXeFGdKuXT5_cEBUu3GnoCwYCXHzJhNk5IPm6Q2LLbXskDjahJGfJwsU1QTnyje8GTQM3OcVsOfVHyh6qEmg2Sox69bu_sp9BaRlwNDNwm-biGCtXVTN1qZIe1ElOTs69s_-birkb53egjnPHHArVGbOAhJ1247lg7J0gu2An4TtNGOFoRRFJAz1DL53JfwGnUWXKiAWscxrbRGyJBirDZhy9Q0uaSVT1I5Bx5AorzlDs4dVsmrrdyrHu2JR8CFRFWbtEq1O69ORxIEB8JjLZpH5LXM5Wy8GFrV9mqW4-fp8njPatfXKdGg5d2EkGVtgDAev25pd5lgTzoubVtdUijJxzElro3yvOo50gDZvPAVIClqMb4ihkJDOGxopUdMKBItMGO1iNfTEFjP-X8TXpZO1c2NuXJSopIYFukuW6GbVW5jM71YFrU6U_4rz8SVuuLErE9oCH0JXrqXgFIPyBoAnK-JW0fioIiTJ3YuZc_zD3rl1j53kDDjbabhrCQ58bEiKVYhcQ6_tn8FyhDEpC0cr00ojk4uXWueRlouyxhMJtFZl6psHTxFV8obV8h19hdChrflIaBeKOiYpjAiTvhPyA5S9lsR0PG_Ntqqnui_B0FbOXtCFNaBYXK_KS4uQux3u9JaJINqgN1mMsCqii5QBdPQViMo9dvvrw8advCbboTwoGyStzm9Va4YGAeadLJtEumX2PvYjBRQcE6__1bMrmD0o8uvyMAR6dxoaX8nve9EXuUX_1QOs-tyY_nMemwDRY3DVF_kZqSqVvqyNQw_z24YdiYGMtllPOg3IFnbqZN1dltPgcNFDKpmtw58xo96tKeOrsxdYJu0jP77iNB8Iji1UHRtXIeuydfdpSxfuDK0EE3QJ7QfyBzvYqMcvgBSbsfNx5Ff_L8YJ3b7JoWn6LUSLMmqZj1UUiSy83quoZKy0YnrS3qQKmflnKWCcDjb6FwJ2CuRftyIwcpc2oRGTuk6OkX1UPiVel3N2DYjt3tGBMN0jCbFJ2_U6uz4Vu-h0EdVqk-Uhj-TQpfiFnjqpntfm6UyVDAGoIvp1igv7sxd_9e8L-_0kPUB21dCBjRX8_-d6de_9yxkvU-7JSU8z17TiAPPrph86H0pa9q3EoytKNZPsW0xrQ_41-QvhvbF11nbgjVwFm0CAIZnZ06nS733xdhWwFdGVl_sBaTv12JkqLglVVZxu-HZIYQQC4wUZjFLm-ThvXk4LxqE336T3XQreyN5eRAMesNu0AGcO5DOTLD_H9hvTLU1-zWlZ7VkuKKgLI0KviVdj8T0kK7JI-oWbqTanpvE2Q8Y6oUBIKS-5k5pmPJhZUzSchk07hkdYeKfprzJ5LXWNzOjPv1FWhrlPlX9PDbUkN_jBRyLwQrox-ijldf9dbETROlaMyridn19BjJ-Fsz8Fb0GsHQ9OzlQxRZ8nuvn9SDqIaSW9qW-Gp5I2o7aJtIAhFImTFamW0OdVbOT7Z27yeh0Yrp9_k1NRWK36Um1j87Xk6q3ocS7gVCmxTlt-7ywLxjRJBUUr9KlDurVRQ-2baaQjOaU64Qgzy-unY4Qby6eLiMMwfXwqOQWuUD7vfRAdirf8PyputxSX_SHGv9ojFLksCF9GkbTkjtXz7dOHrYzPn8_UhAGHN31RbQqyGYxAbf0tdqJ2LcroDcIlAorkW9YJR57vy9_cSoLz_Notb1qbD4yoz0Zot5FS0RMlIPY_OGNIjl4QL5pavhPgIifYl0w0CKI37t3O9UgnhY6PwWFhO4JX4FDSy_oje-3Jam-UiRfSv3OgjjsodqiI2xzMJaBEFndd5O0r8YhGQuGQpWhcBL9M2E0V3zrq3LL6bL25Y1MCIoNZDcJ2Gu5UCrCn4JjhCxGtwOLoE4fYlj0G7pmcnuArj7RjJtE6m8biCFSGgGe1MSMdGslg6qV9OCFbp5W-RbIbsVXEeSf51wTAkX-K1bibetWx5ARl4B-RdvshV8dqZ5novbRqIAbRtlED0Wz_2CrBGaEo6fSjV8ji_TkSdnFY80DwNI9Cm6vJSqiGvMGKyiaV95EkPvGX31OZL-DrTxZ0Ru8FCtrcijZhCLu3oxOCCxMigzOPEf_a6K0WB3ugVYX_A0vOvzHrcqwZol_HEFRFy-lK5pGzkOXRwkzulf0fql3dCDGgMUHetJfDp97zsBMpTIG1WU2Zd7Mnp-VYZFdeMGirZxh2eAJOgq_TyLu_rcP-ithJbNahbjrcXyEBO_S4eUl8gBD0BRwQQOE1w77v9xU_E_D5_uVCABmcMr28bjxCu93XS5hN_M2Le_maXrpC1F_NzRHnCQiZg8vPRuYyzOk53uvLLcx33Pcj74mlcrS54glCeYxwOMJJEjT-CSKmdu5A_x-HeknK4QTVjkEd9s54RvyoyAEYkQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQYFJ3OGHY-HQCpWC_FY25c1AfGy6cDeJLMJZ9r5GeaZr2N48J1V2WtBRkBqJjnxZ2a_8Bi_d6SUj7_f8R35EbDKwmMsQ)

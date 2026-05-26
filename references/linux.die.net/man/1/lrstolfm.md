@@ -1,0 +1,33 @@
+---
+title: "lrstolfm(1): Lazarus resource Translator - Linux man page"
+source: "https://linux.die.net/man/1/lrstolfm"
+---
+
+# lrstolfm(1) - Linux man page
+
+## Name
+
+lrstolfm - The Lazarus resource Translator.
+
+## Synopsis
+
+**lrstolfm** *resourcefilename* [resourcename]
+
+## Description
+
+**lrstolfm** Creates an LFM file from resources for a Lazarus project or package (LRS).
+
+## Options
+
+No option. If called without any argument it gives a short help message.
+
+## See Also
+
+***[lazarus-ide](https://linux.die.net/man/1/lazarus-ide)** (1)*
+: ***[startlazarus](https://linux.die.net/man/1/startlazarus)** (1) **[lazbuild](https://linux.die.net/man/1/lazbuild)** (1) **[fpc](https://linux.die.net/man/1/fpc)** (1) **[ld](https://linux.die.net/man/1/ld)** (1) **[fpcmake](https://linux.die.net/man/1/fpcmake)** (1) **[make](https://linux.die.net/man/1/make)** (1)*
+
+## Websites
+
+***[http://www.lazarus.freepascal.org](http://www.lazarus.freepascal.org/)***
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVZMZ_0ye9Zfq_EF-CLS2Ev9vwx96GZYKzhSgIqO4LQEZ0up_Fwejes6l6dPN2kCn093kCqMMecsoe6GISVoT53lbkKZ4GcEWvrc3HS11A8HjaLfVaC3HwPnaUF7Qoe0PIGrJjOBWj4xYu-zWXzU1eMeTeTIR64Xyvr6e8h4jOj-WL7TGnbbjgaiXdWgTpuhQkbTyBVxIZsuDLsTqH6-QRVWFgF2SqCpXKs4Oigj3g54lnC-zkEC_WDUDAr64h_vyAVDknFmS8a1ZPR6mn-q5aECODXTzqzKIz4OxbpEKtUCXxI_WlB1Jt-bsnCRcsvojZD5FIxajZotK_O9E_my56bblqfQINssYBRTmE2vBK54_iarRMn0SbHbGDAWp7rtIANPnu8ZcylVBDadkxScipQVzeh8BcULTQVoQV44hxXE9WDwxrriErRxxO3eWwTnyCqZJEhC8qWjGnRK9dsbN8sigVqQbA1NFcmZqppeRtm1S_qAnNJIHQBnVx2OrQejvkmMDxPjCV1Nf0NyQlvnCXNzfUdP3hMrMUGsDFXg8EbUvc5V6qP1bUMg-TwEAWgaYt0Y9XAkxNwkeqsAYEkjk3G6KWzeWMJlu6u92SE-HQMbeMpZCNsWukpq8Rp3bEyjcuNMKDWojBhyEnZBItxtfx1o3NE-xhbdkp4mf1yDRvy2F5eIfl24AsnVwkSHPdaI5QjhSJoCMdmoNzxf0PKW68Y5mZMlgHu2nFBAFhaK59mhDqqvTVbtrjbZ9D1obOY9L1737o3YN9tlb3ds0wciq6y8JGG_nqrbSPPdAeCMj5jALQQkGKvvPI3rLlfqWxy64Wem9ArKSTXKEGi-P3xbNgZYspn7ANIOlLVeZ_c061-OhQh2mybgdkJqMhz8dp1ZIcKB15DxjE41N3_dijzLA_1MONGpI1Yvi1QvSFFZTrit0m5MY0nRWyZjxtM6-etMJEX2Yh1hTFkp8P40vAnNu7fbtShAh4Vdw5qBvBl2lOapELB2wUwRFVslbsZk0Depka_kOscpNFE1GxFLcmxDVsWvEDxRdhDLQACbd1PO3rl6cY0HBWtMaOGRLdCMzJkAzfobyvVxW_jhxwxpDNMIkI5226ntA0lQYvFCaInIR3xvEiYvM6rr_UD78_jO3_opn_PEmwFfCyVOJQgrlSypS7E7yn5IMclj-hx7o-hMpFw8Jn8-7dfQeXfnh8lCFaV7edu-BjpJcxtkqBLtEpiWkWQCySyxae0ubtcG8ZKeM9kz4mVUfzV_yfaGxgJxKVTxL_yqhuKdAxDcoEwDeVSmFRFwNQk0B1d0zF3i5DXK1t1sUoFBgoSJNXVbkt5MPNjexEskf94Wv1ycoBT6cXEcoEFyvufcu5f9K7U5znTqKfWSWfNkOG6n2g03bDochez88hDJ_ADg3tvQNAukVYeEaTnTbTdGywCmGWkOI5ukOQ5SVzqjF2JOFpq9ApFjMvwdMaETqnipW_H4GRdY3DHE4CTpI4JeWfejayqqLdvHKw8vbOWjSxB2Cq-ugt3HV_IsSpfXvMFqyavZ8Cw8X3dFaRwYs2EpNISRfX8Im4HfRJVBT1EAK6Q801Z4VYOWjF9TnQMYaXmMD0ZIU4cSyk5VOSl0xE2BLZvxDk7MhWTXsGhIg8HDHD2gXOsHvTI3HtWHfqwCSd9EnMcy_srBWMvCMgvFK627lLVvwoIVN0lhptpFNH1TDkNfqKl8ernKDhNUn0tycpAzDXrmnD2qV8QA8BNKvTzoMfEdSY319zxxeJzdgPcLRq6qLlXAq6mzdqKg-74HYQElUp_u5SVyaOXhGD_WiZmDoFlNhgljtg5BJ2_bBxZKvEFpWaKYl2Z9kxstNUAfbw5uGz6X85VmzFRo2fZS4kZSRl2YiJegof2acu-LK5dTobLoC2hGmJC5CXgE3CWtN7ktkG_wrbAXInCpsIvsi4my7H4zt-7r45w1fXz-4HiTSzhNe3XprirVUKQB8X609D0QOM8jzmcesVTbnLYtSlTeHK_CpVHybBsdn_EnvWUIsIFx_-PEjJnzwcDSewwXGZpkx1WLw23yERe28usZ-_fPYv_DwO_iSsBWSIujwM2s2ugJPLsh_yQ229iUYgaXFHosF8xUjMGaTEZjL17-Fp3YnJ3GOm72c5PXTH5CnUCkuqeOMWf3Y3GHMSciXABSOMc8oKmPFkJOXRQftCRwzC5xmrmqaBpcHNNOmY2VYGZipTnsVhzdsh-iStQ7SFdzTIJ6JZXHtYp-cHMADwKWnHF-dEyC9C3g_zMjaVwljSwDmUFcqiA9v9WIvHXYHdauPtkMAijtT7ExcjtpHQN3YZhvAIRQbeF4P7zMMmbPFvaf6DBCvI87TvvsuwxOv8CUZWUZW08h2Yv1YRHbmYQ3lLnm8yEcgPVvEna6gnkx1_WpvhBMJhJ2w9f9YKnHOgrveDEAW8ERZgQ03qrNa5RUbKGJFUrWwbNAF6Ormxse2Ia00nJliaNVkdGmWzI6-j_8xAsaRQHFg50Rvk91glv9on1P4ofxlz7sr8kugE&opi=122715837)Learn moreReplayLearn more

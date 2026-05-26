@@ -1,0 +1,94 @@
+---
+title: thumbpdf(1) - Linux man page
+source: "https://linux.die.net/man/1/thumbpdf"
+---
+
+# thumbpdf(1) - Linux man page
+
+## Name
+
+thumbpdf - generate thumbnail images for a PDF file created with **pdftex**
+
+## Synopsis
+
+**thumbpdf** [ *OPTION* ... ] *PDF_FILE*
+
+## Description
+
+**thumbpdf** is used to create thumbnail images of individual pages within a PDF (Portable Document Format) document.
+
+## Usage
+
+First run **[pdftex](https://linux.die.net/man/1/pdftex)** (1) on your document to create a PDF file. Then run **thumbpdf** to generate the thumbnails, a PDF file containing the thumbnails, and a pdfTeX file to include the thumbnails in the PDF file. Finally, run **[pdftex](https://linux.die.net/man/1/pdftex)** (1) on your file again to create the final PDF file.
+
+**thumbpdf** calls **[gs](https://linux.die.net/man/1/gs)** (1) to generate PNG images of the pages within *PDF_FILE* , and **[pdftex](https://linux.die.net/man/1/pdftex)** (1) to create a PDF file containing the thumbnail images.
+
+## Options
+
+**--help**
+
+print usage
+**--(no)makepng**
+: make PNG thumbnail images (default: true)
+
+**--(no)makepdf**
+: generate new PDF file containing the thumbnails (default: true)
+
+**--(no)makedef**
+: create a TeX file for **[pdftex](https://linux.die.net/man/1/pdftex)** (1) to read in (default: true)
+
+**--(no)quiet**
+: suppress messages (default: false)
+
+**--(no)verbose**
+: verbose messages (default: false)
+
+**--(no)debug**
+: print debugging information while parsing (default: false)
+
+**--resolution** *res*
+: resolution for GhostScript step (default: 9)
+
+**--compress** *n*
+: \pdfcompresslevel for **thumbpdf.pdf** (0-9; default: 9)
+
+**--device** | **png** *dev*
+: GhostScript PNG device; *dev* = 'mono', 'gray', '16', '256', '16m' (default: 'png16m')
+
+## Files
+
+*thumb* nn *.png*
+
+: PNG thumbnail images
+
+*thumbpdf.pdf*
+: PDF file containing thumbnail images
+
+*thumbpdf.tex*
+: A pdfTeX program to include the thumbnails file
+
+*thumbpdf.log*
+: pdfTeX log file
+
+*thumbpdf.sty*
+: a LaTeX package to be included in files for which a user wants to generate thumbnails
+
+## See Also
+
+**[gs](https://linux.die.net/man/1/gs)** (1), **[pdftex](https://linux.die.net/man/1/pdftex)** (1).
+
+Web page: <[http://tug.org/texlive/](http://tug.org/texlive/)>
+
+## Bugs
+
+None known, but report any bugs found to the author.
+
+## Copyright
+
+Copyright © 1999. **thumbpdf** is distributed under version 1, or (at your option) a later version of the LaTeX Project Public License.
+
+## Author
+
+**thumbpdf** was written by Heiko Oberdiek <[oberdiek@ruf.uni-freiburg.de](mailto:oberdiek@ruf.uni-freiburg.de)>.
+
+This manual page was written by C.M. Connelly <[c@eskimo.com](mailto:c@eskimo.com)>, for the Debian GNU/Linux system. It may be used by other distributions without contacting the author. Any mistakes or omissions in the manual page are my fault; inquiries about or corrections to this manual page should be directed to me (and not to the primary author).

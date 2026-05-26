@@ -1,0 +1,88 @@
+---
+title: qrencode(1) - Linux man page
+source: "https://linux.die.net/man/1/qrencode"
+---
+
+# qrencode(1) - Linux man page
+
+## Name
+
+qrencode - Encode input data in a QR Code and save as a PNG image.
+
+## Synopsis
+
+**qrencode** [OPTION]... [STRING]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Bk9kWSVQ30iOG_PfQInqe1WKINt28yTLB9FfwFnNTCAtZElqIUpzIWy67AH9SgOw7TYrExNiUIldwf_DND3bShfpLhp5MDrmi2NlLQEcIl76av05U)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsvknGM9ZBCXFz0Z9xcXSqbd37ymdiyn5FR6E7LZtfzhPKZS6iX6FcNJQC6cPWn6eo2VTBo6zd3bptOIrFUZKjPdA226qkZnetITTfnYYPbWfZb6UToE4sTuU_UYrukpT3t1QcAnr6-MSwnNQxZdN9BxLqBGC_qaKAFh8xM0y_BoYouq1Nvhqs9XW3MC65L4InkfteeF88VzXiczJ9RqoCUOioyVGZo2_NglsV2z-ZXHnNpIv_2CMY-XOZdSVdannqxewngMSQQmQ-t0cGhBqkj8oLUMIavLeXac3uPOMIKUV2NKBeWI3lFakW0QjdpvU2P4tL6A1BEcUGvwVEIiPTRdJuIbVd34T007sM_aKTBKIsFRptpdwiJBJoJUSgDdAuC3uNEcoQBzLvpjDfFbcfjTh9rQWb5avk7ksz3NhgHgUe69k7vXfwZxdqHh_F32ZOeFip0irhQo37-qmGzBSEap-1pQPEAOdmmhHfFXlWHY9MFnUtXodeglQyF_oXvuKkXF_9qc3roSvHjBz8ot1-8D0bfVjKNYNT-tt75kYZNRxjBcrTZS4FuDFSjk6vpETH24CZUsMRtghGogLoxJACdI-m4-e4qViP8H00EK6jIHC2fWYIsHavfQViQU_FZoxsYtTUvTm3ZsE_Nx8iLYuIgi2QhT9NVBa_jOuj9_eInrekrJXX9LG8UxhmYsbq4LV7biQg7YbbEImDoUIBigBOGny5vi1G2VFseMD_ECydkvXfJp-UDSuCFwm1OlIcDXvZj9-xSnrWjnLBX2MaTIFznjb86sjUFzwkiaE8MWEaZ6gMR_KCpUR3GbZJeSjV3qJMRwEqyHL_LI7uzkHiLvtLxrRSwEtKVrDPo2bCzrjEgvlWk7dYUNYVGw9DMDpiPZjv8TKeKDm-lVrmXBERvFZjfyzsvdG6gTYoU4zJfSAFieKqaKvSf2CuTL3hdf8cFWzxYYgLY8Vb2rLRiXvTJIcWjFv3CicOGw2-rn0dFIc9dG0LEOAdbmPvFfH5tZI8xfxWeOloiZPwHF93ztaGpgdKL_VKPksqRJgrTFsg043YP-gApEY662JmsfupAZEBa7QPPK4pj7rQtIgr_p38Cdy8V6CsoHoYRone0tiOCOGFFqB3osmA-UcgYUbdywRS4nPosw8gPPgx9tL7Q9CfNBSLsvGmdVYUm_TrBYltHHMuSZqJ1KC6rWZ2Le2SjqTakL4afXEO76-OfwzgwwgqTZrL_MXFi1H5aPWofEdXuyODFyRIA97wentU8ynvrjoHRih9iuNUWdArLkY0-3cEJvhJfJe25W6xqVN_qsl_nmSZ_E2EcWWKDHKzUa-fZWUo82edBYJk7sT0JzagXct4ZYo9HLLwIqNh31ndEEIcOkiyskEHIuM229L0iKrja4N2MfT1x-Ll1021mTeRKrV61ECIiq-89QeEpgJtfGLw1RlO-cGlf-yQcdV984TnLDaIGj-FGlqzxpEv9ayLlWvn_6wcT42rk6cVvX2lkoejxZEJcdEHLLW_C0H8IUDd2f9XZe7eTAiUx2x71l9RaJStu9eNG9F_2tga1hYm3iooZubZNap--howvbQnzq9GhGrGQSrEyo4h3WbVf9k9yUJubAA0XjULwzHWljAx3DXvK2hXWL_vs7-ExliBpwIA&sai=AMfl-YROTtV41kPNgMVVUjkrXxetw2y3gsCBOPESztNoGDs_ztX8SY6c3MRpKsCxJBgAwr69px9P2IiJOsYscEIDHNhEQ7rVr7DuqOKahsLCS2UJL6Sp20SG9AtdfWXyAVBJ-Wrfae2163yiwbieHbpSzEutxmYhLPdVJwGticyzXWkanOaeB1hhzqmCRvagr-VnqaW3gZ8QO1GMUVJ3OXkqPWC4yZGZK0q1B0TjVk1qiaya8m4gumVjPex5tqGzmIQUAftrMGXR6L_Ziz72aul0QotIn717QiFc0Den9F1tLhkphOoibtjzzULqRoFHfHqYo7AKn_Nk8PyjOcViN2gsyorcaFTm-u6arfVbUayCtydnHEogCnh_zWJyA-MbbIXcIJSUkAagfXqyKJ5yC482w_F0OdBHkB16pQc2iuNsirKFXaC39zGboApkHbtV611nk1LPM9mIjYhDMdHah1IjKvd3tk0ACWA_SaMma1VO12-yNDIZE6fpZKrcnfStGaKRrSqP7yPgpWmT-gBnoW7L_9JRZGRnA780xxe9ww6fsSiihFmOW9OaHlCi5vTM6HUdBU4cniz0chlB8X69w9NQecJZBTktKtDA1JmOwA1y748z13f2yLZCdMsD6NOnnsxX0RNwaxcFcQ88maLZAU5nGjYkiZsQARVzwRNSZKFpg4z1zSbdc9Q9sBztdcXZAOSVnV9nqg49vH7yQr10tSKRkQDZ4JbrlUZHsc-RIlQX5DRKJSZhnvrvx8m4BKPnOXB0v7e7-zg4XxMP744C___59kGzHJDrtJHhMzy2gITyQXyt7fv_1WJM8n6wDS8s64dhQ4GZhOgBicFJuA&sig=Cg0ArKJSzOcAGwTmM3Oh&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWvUFsEC8SamjEM2xJMJLxYg9R6phyqN891tWcxUKYAB0In_IZ1aGH_V7iAnw7vSWPi9NLMPXVvwia0w3V61CAffNAZbxE4kM5Ju4zgnrdcpkj2MKtJj41nESG1WbD9s6z_grZ1_GwlwnI583PkgvqTTOajEKXPS9GcGvCh44H9hBgbSVV7IUTX-zkSxJ-NAdVBFrzaTmoP6JBGTxPIQ7bUBlq1IGpnjf31esM5jTAzfCRB3ERZgMh3jqHa8YS8emP2CvBnCPYgk47GHHXziiTiQUFUfowtIxbnARgpZYweo-fshvWAdsTPM84kk9mSPjBSBTRUtE1R2ieCYeSAj97HrfjdT93tH3Wkv6vVpHxxfG91HAq8v8Nmdfz4bdjAGLYXtNBl5XXStvxLoJtMNzi8tgoDmH8PvR3Lq7TMcs7UmFoq8lJ8Xm-gUPtyItD2L70Tc7Kj5UlIa3LJheb7ZAB0tyoDRB0zPwBObbT0zrUa6BEusumNjoYSvLHPCJqe3Z34YxFC9VsIM4mL7_OKlpiIG_m2FeGZNlN9tV_rFPkFDGUTQHiEmB35JzkZGL-fZCyhxenHXap8avH5_y1G1iePSc0FW3wl5Lio31xd1bRMtLx6n-Czw-5S7qMp6ioabBZeB1V1jiJePOQbCHOhzcQjQpFSbyt0DO1HWL43Y1nniF_sUZBR5eAMz55XJD8xdDshpBXocCaZrGeXkdHmscMn_1KRaAtfEly1K0HoQWutgCopSWaFMgK2AbqPoFqsTumfnlfZ-M3n2hj_cBIPg8GaXscoljdehbT-baBbqadGw63gTWnKSpYMAa7gI-i2_R9_TkjqoKtivOuoE-9DDATGkRUX2pdT74M6O7SeJ6LZ_4K3n3MB9zE1vzBfKzaSWGCzgzHk0A9jSXYsEJd6BbkOCss7ZVUFYCbk4Eft42p2-M6f34U5xECt-SgTj053XP6l4CXi_g4t5ucQXI3EqwVQJAkXpYDcCOYdqcWFyD1ao22z9EgT9hlfISWHOL7cIh1bPdnr3hRh_I-9YjT6q2BjUAh6cLcbO3JTUYD3Wa6TjBByJe2cwQ8mJZkkktNLXGbFdlqKIo_WobFQdyrZtbd3-zkXVsf6hjvN3V8rOxJESWjhTmHckVI1so_YFvEt0ggmtlX-wYD3hoxI00kjhXMmlC83VE6EYVnVxdCFKU4cF4eC8J_Hv2hxlTZyLnUPK7p5T1QzwXqaNBcpB3lP-yZZMwG0BjQ5I8Vi5Xaa1IVU-OmzNxVsg623hsFR-0DxTKKFqerTT8yYI3I_-sA3oFuS1rw9zsJPJU4RdB_dO3krPZ2VzVw2rx8cHpVEUqYWoU8shoEHzXl48TvNqtfBReTz9ayz2AmiZmT5e05_bIizonO8aye-T2xyU5fAvjYg-25QfuZlfzhaiL4A_z5CT1NnwzBE2H-etYYNsbsdMi9y3lKOq1kLCcdWoXa8yksXS_1g0lhOU0CVZKdy8Xee4GPNJsupTxE_A0b4jSdHbhoAvGK_3YUa-hgOEHod6B3PIg2OFQfwTqpQySFiAcqAvQ9MNjHKa7MpFoJskOgI8bNR3JeM7Sdon3lJ0WuE5tYoqIj9Szq65btV4E-ZYXARuD01k-cVjdGo6drnljpJ_YVBSf9-Qv3DGfv2OLBZ8LZSo6wTQl1_5bTWhKwpkIRlgwnSJDsNhe2i7X9DSybfguCyBc7I8aJX0_KKfkuKXJ0DPiGD_BCL9MBVBPgf-ez1aBKWFHScD-ur-7z97BYtARL-xiv2O5yk8p1R5nD6x1BsehP1CBRyLzPJmNdUVsD6Zj4YLBSLCzhi5ww2AT6uIle6-mHcUDs3wbId6l8kZNUQujf5HQAXUvESok6eCUlx_QEZTZmPuXDRRRBScprSDB5upgI5R6HSzSpPMfXLX-wVtAMVi27QDhS5FmJVDiRX-NzwzCi9sG5n_x3THMRJvrR_oViMshtsMfU6xzWROPVqL9MLPK9SE7GMzY9v9FaEXQhYGBjLbuNGPXqPYE5zv_gNNYVIVwSgI_fVLZSPV0APlCIs4lQFW5M8lg6JWgavEqaPyYxWLG04hFMYzmBPe6jvVy9220FhzhLoTnnCBnHiN4UkJmdaLyDASDBc6AKFx-IfxJQN8gMDuDifc-rVhrh5L10ibPlgo1dG6VMO0knk5CLyv1KJDF2bS7I5jYq2tWU6Zdzsh_QqSzKYKlyDyQm5Bj8_TC1KqfTy9xYTKED8dG4i2qzMFvShtsxQqTeSVOdjB0L7UfipZNRC_vZmh2bOq0dZbLE6paTJ65fVp6vNJBDU9WQB0O_rlkqyNtkujw_zm6gngaCH-Y_qg7f8M6BUYL1RXvCfb7Yjv2B-31iV)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSQjeTenJdEd-Pyyfl-No40vKKi0x7l7UrWxSeInBHLynuu1HURo5Hf6aSDFa6Wmoh99LT5_lSbzWFd-5I09H6klqCM5Q) Libqrencode is a library for encoding data in a QR Code symbol, a kind of 2D symbology that can be scanned by handy terminals such as a mobile phone with CCD. The capacity of QR Code is up to 7000 digits or 4000 characters, and has high robustness.
+
+Qrencode is a utility software using libqrencode to encode string data in a QR Code and save as a PNG image.
+
+## Options
+
+**-h, --help**
+: display help message.
+
+**-o FILENAME, --output=FILENAME**
+: write PNG image to FILENAME. If '-' is specified, the result will be output to standard output.
+
+**-s NUMBER, --size=NUMBER**
+: specify the size of dot (pixel). (default=3)
+
+**-l {LMQH}, --level={LMQH}**
+: specify error collectin level from L (lowest) to H (highest). (default=L)
+
+**-v NUMBER, --symversion=NUMBER**
+: specify the version of the symbol. (default=auto)
+
+**-m NUMBER, --margin=NUMBER**
+: specify the width of margin. (default=4)
+
+**-d NUMBER, --dpi=NUMBER**
+: specify the DPI of the generated PNG. (default=72)
+
+**-S, --structured**
+: make structured symbols. Version must be specified.
+
+**-k, --kanji**
+: assume that the input text contains kanji (shift-jis).
+
+**-c, --casesensitive**
+: encode lower-case alphabet characters in 8-bit mode. (default)
+
+**-i, --ignorecase**
+: ignore case distinctions and use only upper-case characters.
+
+**-8, --8bit**
+: encode entire data in 8-bit mode. -k, -c and -i will be ignored.
+
+**-M, --micro**
+: encode in a Micro QR Code. (experimental)
+
+**-V, --version**
+: display the version number and copyrights of the qrencode.
+
+**[STRING]**
+: input data. If it is not specified, data will be taken from standard input.
+
+## Examples
+
+**qrencode -l L -v 1 -o output.png 'Hello, world!'**
+: encode into a symbol version 1, level L.
+
+**qrencode -iSv 1 --output=output.png**
+: read standard input and encode it into a structured-appended symbols in case-insensitive mode.
+
+## Author
+
+Written by Kentaro Fukuchi.
+
+## Resources
+
+Main Web Site: [http://fukuchi.org/works/qrencode/](http://fukuchi.org/works/qrencode/)
+Source code repository: [https://github.com/fukuchi/libqrencode/](https://github.com/fukuchi/libqrencode/)
+
+## Copyright
+
+Copyright © 2006-2011 Kentaro Fukuchi. [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXqBvovbcxaUU-YkF8NgUm8-Kx-eC-mPQsD-iKNI83ZdR16ccSDzo7AYS5eCajYbXsQv-gr_sguyWjG3p0O-2IwM3iI4bU-YDJ4upI5WFW6H2cgkym3ZGWtlP5WpmgwhAEAQ2TuzfdeDCUJ5j3niK7WKhaYLKeHwx3hocyTkjjSjPQ1KfJEn2ORPZet_89B1Q8V7-t-HaPKhh1oMxU1hoSifNtMl4RVXB6JtsqdhFDNu0i4q330IPmvOXE4Q_oCXLrgoGNS_cJgrcI7MrNyxZSbCIWi7qTQDlLxH8bDzIobj0Ik71M7VA8uPU3nMi1V5V2U1ayEhCihg_chhGbPVGiBIAjoCnnoH0-_jnNvpmWvB48IY5W0qBzNAYslU3kjCyZRNHv8Amz3jq00T3iR4OxrdK0pP_J7u6pa5jmMJA-E-1KvJAPdqeC3DRNecrFgDC30OOBwSi3umBORuZmrgfSdi_Z8dnnhn_LXNRGGFAakusQILkzlVUOekd8txa-Lth1SzboI7NFjEvH8MzlcO8I6lPf6lOom--tj68zPLLNrhgmOL-Gq5Uxl_CJZuPMO-hT2ksU81zdOx0c02rC5MAjZnDtaJ0Pmtgm0785ma6vF1J3WEZFIokUFetNoBmamgwRdrBOsC7Xe1-lSDYTCW90gQwgZQZGQpE3FwG9DfuNCN1ozDs9N3KsyIiM0zZX-HmJy48heTTy2QpnYyA3L-x2OtFOWgaPEGPmMNmz7fVZKe632xh6dTpYf_mz6EF0WH_DEzz1lgJ5DsqxDrCasdMHIR0cFAHVsiIOoBG3ouHeUeqc079S1nU0FCk4mztE3LexLf2Wr_nYO-I21IaDJGaXDzZzJCs6_oT0Ly7p5_F64OiAkLErkc2qkI68BdlZpjkGSQuUb6JXSjqOwP5EXMCe__51-62GuOVAxv-7Rnz_j1-GLBgSm7QHvKIMrW8YK1NWhNd35Jyc84cZHwz1z5GXDL0ZI7oaOMSXGW633fBB08Go3f24wb2FVdszGLgq1osQdFHQq7GLCAsv_QGjINu-45VdjMuiE6loD1AVsR7Tfs6klHa-6rOkTVYO-O9DSefMaVnGmPbwsJkzB3i73ThX9zV-U7vjDIFwyr1aKjydveiNXz06DvlArEUI0b-DedpRVPuoYuTqB9wqYmdqqzArcEriskj9JPVxSkuP0a2wvaeH5htermVA8CLV7XdlllGolF0O-W8hbHfxEGnbW7xW_sfjPwtxiFuyDnU5qDy8pbCroUC_OKWxt5mgvpPotULifPkJ8XyRYqDcI_BeErnvnguZDetlaZrfBDDZnCW6opZLQfAQsHH4b06XZhn5dMbHk2-fWjfHkeLOkEP3HAxbLkGI-xgAOSHWIMFHPk6B1bWRALm6wrrzHla_29pWUTZmu1b2mO9BgoBVUJmJ4xrDqc0hZ2h3Kuwec3F7ZVFEcok1BWv8lDTljIy5quCXuyy3oYZdC4_vHsw2N1wxakfMTtC9ECFimu0eHtIAokdxJHbXPdV9F_YBrPwqDbMLP0Grp_NHLxDU1keRpn_M2-KEM3H3THC6dSfkqO52pSEdFcORIEAOSI8O2s5mbl_lVJlY_FtbybUS8FVXcmQ8d7WTOYxKbRkZvHCTXQSni3oiCDCwKgDihaA9e-2Dwdi7Z1g6HZCF-0rRfXbaOqkbK-6Zp3dMlg_P9kRR-lldxggZHidjuJcwHgtpayf1WEADTJ_TXQo2nLeQamrKMn-GA_8Iz85Rcr8A0qwnuWnRB3QfW94BcgyY3mdc0MDCVu345GXE9KzW0v9EKOq2-NH44_da6TO1N_Z3ToAK5hY3MbyCUFxqK1Q48Jo6yHPGTHQLXYsMQ8ko_4fo-lEUFBabXDuQiH-wa8T38Z3xLzPIz96gf3kvb5z_quk-2PrcngkteOP_zRi-f0zUSADfD6MreGs9gF3kVF8FQOI57PJKsv9UwzWEpE9ZOhBtrx86sRHR0bEFg_aIGN5lIPSnpb9zst7Q6BSSdyZE9BTXP2Y6pOhYd0Nv1sKJBINi8nLey26gJX0rwANJghCTKhqLcfd0RW5P2WaRODDonaQr7D9GpE-PB4g4obV3eTPey5JQ3_22_gHNn8J5nDNf9vljEp0d69Q-OJUFtYXXTVDFpndcplhA1-lJe4QUuxXhiSBk3O5W7GXBUj4pkPkgcqAwSOdAxB4MiqQlnMgePPSvm2nopjpr-RHgrnbE5wBYy7ooqWwMwm4f2k_Wm0hZUJFca93xyXIitweQbUGwyeWhIDvjUroluSxv7v4MVJlQ5wMEKPUjTJkFXKeV3Z97igLBTQ1sT7fTRI59kfdkcYdtClByL-1felyOToHDNfhhgAWBdAb3JxAmsNEcyVYy4xOFRQ4tcsPRj8g975M7URqEALwbOm61XJ86hPmV2DC6gnlM3Lmjah0Z-GdXmoKrTc6a05BC7Loli-8QorecGdhV0ef6RiMVyJun2rjCmDXBl6a4&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSF3i8VoTD0omfA9ag_97ccuXnFU3cMotUZ5BlIADJdaKBsIgUJ4YZ4IZbQhDpMlK9nue8qVZmvCPOiCIpg4erfYRjntw)

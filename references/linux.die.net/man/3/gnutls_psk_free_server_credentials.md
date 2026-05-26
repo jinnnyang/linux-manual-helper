@@ -1,0 +1,44 @@
+---
+title: gnutls_psk_free_server_credentials(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_psk_free_server_credentials"
+---
+
+# gnutls_psk_free_server_credentials(3) - Linux man page
+
+## Name
+
+gnutls_psk_free_server_credentials - Used to free an allocated gnutls_psk_server_credentials_t structure
+
+## Synopsis
+
+**#include <gnutls/gnutls.h>**
+
+**void gnutls_psk_free_server_credentials(gnutls_psk_server_credentials_t** *sc* **);**
+
+## Arguments
+
+gnutls_psk_server_credentials_t sc
+: is a **gnutls_psk_server_credentials_t** structure.
+
+## Description
+
+This structure is complex enough to manipulate directly thus this helper function is provided in order to free (deallocate) it.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWfEm7X7pY0Ml4blX2DPa-OB03nbGJYvbuHDIBCrhor2T0AP8Z_BJEDCBmOUzrKkSItYw4iU-pc4_-BDYj5JEX37grP-JUSEeMZCyWVtChn3WMwgHwaaD04oa3gnY9m4_5UmzLLVWzd1-NGEzKPrvLLk7vFydlHXny2YOBL3G0Ft7E3Uq4o-_yIOC5edJE0tXhwGKzVFdlOdJw_sW9QjPh3JDkeGYMbwBBGzNxydxSVhJzhClJSOPxXV4v25kVEYm9g_lv_1xlcYuYy0B_g-BSHgqO1iaAKxM06ykTlLpppSwwSqS-a8eqNxbF-N-telXj4VVAvpimNLG65K_hKTQbVXTB-her83yEW96W-q3oDdhdqn5kcw34CAFHSi9vOmItAXFTXMTegeAgLB8mQIUpJ8IVNWnZJYjVoelMEgyJllJggcMCafP15inunvBKFZKXdU1r3ejMUD6PYS5LkpUlRRvQEQ9htMH6K92YUl7aPxSHRCsZeFftQUqo5UYBC9MbawJ58i9RFv2eFixrKqEAgsQSU4yoZe0KrfwU1A5KhAVlnC1ztIruhSJS3CDsiEGkeDY2ekRKB7KGVJfygKhGiYzdPFk1QD56fXghEa6PD4X5VnGexE-VwXTx8bPJoVuLDZS1BgopwJUmXxKNjg45CmdG_XhAfSGNoz8EriylRMXgWrCHWSsB6FZuTOiSninZMT6jK-5w07i4tV7f5j3VPte9X4R_-XnGtOLS78YO4E9WFAt-UPzhj6NixWomJLxs5tVbOMw7fGxLD_FkJqCYhL6NVrmPf9hTSaYHaJlukFC1kU8ACCvnG7dI6fsYyW_p9yHGD7hgd-rpnbj3B3dFpR7lJ7G_uImwP2Xl0NKkVBvZk_TLZxg8xW5ZqNQdkFwOg-ZCV5HvXwqq8WRa7PBHOn1-vY5zZ2HRjx-ISwAAUXf5nEp9Ag37Nd2Wh8HhZ1HEsjVCO-UWlQMkkYcaNIaAqWBDXcZTv1O42Emazb2E4O0-I34O9cIgDe6pwqHJGFl4WE3wcnD5KQAEpbfwnvkGjPjhW-LXw9gsa8qc63RUMCRTqMTaBELTPMKmZ1v7_ks08TqqoYG9FX9Giq5bu7b12kwEEsm8XJPMCrpoYSeLcPR9Y4evw1uU0XS_LmMrsGGxBjPEWKKXNNdmOFmcePacmi4U548Xq2t2uEcfoH43m7RRi7Auh4Exsgxpuog0aveydbfWydaD6gWy0nsrdSh_xVeHrV7R0XA6qL1_9pJtKVoFuf8dT2oCQ9RjiRn9pB-sdzLQUKdFTahNNqd0ljW3mYE8GzLiv6hl58EFYO10wVcIJKLtQ236sMYH-XHnB6jCBTvgxVBJFcx0pirCgKEa2h4OCoI8bcN8GIoEGz0-OH2KoDdlIOEnANXYIKTP_ISAVdcLNeaV3SVjn6vjoSxJsU8hp1PeWWbWzddLD0-HcqBJRYJIyVM4vhTVh_o39ICqt9Lb9s5a09uENbpjGPPCWpSGqQzME0CqVzHDJaDzawwDZIIsHEiIYoYFtejwvQ-P49UjDHJB5yT96EJLCw6qLiCKGk_P9GAtJvOIFAlv-yweRZCHLE2KmMFUDRfPrkU0leAj-FCs_j711qtk7NqCjQtNqU4dApCRjHWUuUWkBA3g4nsBUwqxbZk4XtJMtsMK-bw1pmqUlnw63rtOBYYFNilDATq5Q4b4ed_a5AN7oXppTZmSf44RjqYh-Ye_cQGI0PBgp_thrQWxwGk5YOBLLAJIechLCD94efXc-cPFOIyHle6-JysDBZ7dZBg2vlEKExeDBGuVu8NunY0UstYTwIgIdejA9HPVhIvreushUjHZ9xQbLAfXCbkIRYPOnvDpvcwLr2r0QLEZYGTazSyu6ltwel5Y9pYUKeEOwlauJf3ClS9pnmQy3o1DaGGTR9aBb9wl467dBmHHP9HvD0hW4zLVeux2vckDWfTqf59v1Z64yZnbjb4RyK4Evo9s2wFwYO47Ut3LHpPUDQvmqisP2fRVGAWbUdPACvBcdJ4mqMer3wSQEy5xCjR7LsHH3an6kU_jBAMcIa_mvvl-W9rHGM_3NM3SjgD9Ae0bh5Ndlr-sEvjTYyre_Qk7keUaAz24slnzYXP9P5isUJNDxGtQEvPM4GZB3Rhv0cu2dm-1IZCxu6LKlGzd1vcGjt7kzVvPOkvkGfHZctHL8Utk1N1rCgwCsscm-F2sCnxLzDx1YvqaBdLPbqpG9ExPFSElgYenY130ioBpaQKnReSNUDdWEfqiFBPuGhkovplMTTgDM3zsQMUzrbiMCvS4AfDCZz5fitBP2qpow8Bwlv0XYNbndFGNbNLxaf_M7BNDaMOtY0piTpG5yLIGU_EdiyY4qg4qeh0JDOqeh_RMpx-c4aF4CNMfcLO0RAXankuXWzlCYojx38cq6WAiftjqvXgJ6T-7zwgtViapw5ltP43i117pyph3bnST8RuwrFG-IDGjjChLJWMS-tVY65j73elblmNdmzIS9&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRVNn1MeFvIb-QE9ODVGItltpMnsxTfD1sjLx-Cw0XJxOZZ4CIqj6WxbQo1VuRRqodmtG5insF8dEvx1eH_ITl4EtU-cA)

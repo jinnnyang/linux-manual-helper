@@ -1,0 +1,109 @@
+---
+title: config_network(1) - Linux man page
+source: "https://linux.die.net/man/1/config_network"
+---
+
+# config_network(1) - Linux man page
+
+## Name
+
+config:network - Configures system network settings.
+
+## Synopsis
+
+config:network [options]
+
+## Description
+
+The config:network command enables you to configure network settings such as hostname, defaultrouter, search-domain, dns, and interface settings. You must use one of the options described below.
+
+## Options
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVDsasmSDPmEnPbf9pceVGHBjbijjeGSmmb_AcUw42mS3qQcgL9zq2CuJHM6hpdakpStZr5HDMudaRSw-5Xh2-NTWJeAsyp6WKUrQD0R6FMS9kTSuvIbUvT0ggFb98By_HPYBHK7-wFyMxeO6rA9THNk29KL2ey0DylMzNes_tsXE8ZyvJ4iPi9P-kadqZYWZBMx0wYVzeskGcxy_vMsD1Av6zImFJDYtdT5SeMs2gBmn15vmSCUQ_9oWy7bzs_Opn2GMuFTvSnIZ4D0i-zbO9OGkzw3b5pzlbq49o52w-HABqPGDen0PQQvxcAAlf30UcncjC9o46tIQm1wZm7Gzijy6tCJjmzWYeXykee_nJSg_DoF0chOWBdQoGEzAJidzodMgZ8J5MHeB1r_fjii7O2QwNtixqksF-qZKmOaK3qe48TRFoyOKzx5P0PNg4Ogt33WUTff3aM6DF-UrgVpyO2oDS3Zy9NO2vv_u3pkCMBonVNVPlLd0X_02ik6qzBY8cna8ucK0708xDzNLWHvKaTO9Tqd0xVWi1Jh3-ytSMhzhaGw8DqHjCvIspEdFa7lTNE2WFOhwewI14JmXsrLaGSkOjsAOVZM0Ec7Iafsn3uGvJeYvbEW4BaRwCvXtU8dlKNi3LEEEHRiNgvwsD6WRUe4rrCiLMrvdivQEUbaP6Hr5cVOO26h1cjXCXm5WpLsPPoiXlfLYYdELos_8Nu4OK0z56W4LSGrachkDbtkMJKQ-bxF5_Af4gvmagOgrbNs-7fC7jTaAI_nfKSX1EAL88AkslmY0vxjfkybVgfTN61s9yDR2lwS04VZlhTLvemhba6nbRMiAfSvGqeY23ywjuGqAj1epue3D5j2oxMmEu1q4GReIQqF4Cw81VtgALIlgskriTlrTqF8GuEAx3Q0-PFTWXBfsfuk9vumoPqjqc3CnkeI6zzARctjxxB-unniRabxABes8H-Oc34aYmOdc0wCQRQnw1kOgqv1PncwyVXxOszVWRY4GzE3tohLPj_zBqz8fSNpISsyVwj88vtjikQ6vi1aV-_OffHZsZ5XJNGQcETmpRWfGURpBUA6TSkOS6hWKpnUZQsQYg2agnHOQ5TUAIyVJ2wQOj4HdmnuFBvlbZp-MrVbGs5ppdiB1HjX6u-55QBml5H088e4Cb59CNGwsK-GjcO0wtLE76FQmUV8P28N2AbvDXqDpr8vreV74EMZ_oxNc18il4NW5JVfnUDZVA-jSvcQYboKDLKN2hxMYSgMecgDgviWyMB4pGHDmsuRd0SfssH7ILPRqSMnzmMKCadktpOgSglr--D5RUL3fXD2y2zAE5NSCkJgusnygIzXbYhrwpouVD2ma6B08ZH4W1TGEOwaBwqbM7madpFbVLnsdDd2JGhYSLB-U9hTvVutSA3jPeLrHKpgnQ1L7jXy_sfhrYS3qoBvfttCySz8lNnLFWAXZ7U3c6KVmcoSlY3KGavVt7KCnaeiQ7MKeOYEYm36hPKZx9o_Xwf4NMLU6QONTFLIegGE4nKHmWsf7g4sNTkAtrZcU2qG59vqffRmJyIpOfhA-PT0EQpShsBUJBphIEgsJoIu4XsLFEfweKrWdu9EgPekktFZ2Z6F9oGIpTXnqleJBDXqbT0v6ZcHvwR2tOH3c8V03ET0H8WlXhYAYfrLi6e33olZC6n1FKh2O5O8TRgNFY3Iv8lInTqJndG7kA4SlNuevty0KNRuCrlVUhV8pFn5_qDvJ1KbetrLpo3uWTXIod2oxMwtK2xGR76j-YTqPKSpq6IhDjegr_QWXAs9ENz7eppuOtywqACMwJNF23RXDbRnxeDgo0_bDi8ouCZMjDtbVW-e3YcjQ2WLb0oGbT4QR5mlsV_ahIxIWcGsIOaEO91sOcsdWLxlPc8F_jIcTGwQ_S2a5UW2X2L_KAuZdtKlKJkVa6QweiKxCvKpTJ3e5xNKBca2QJD9s0_uro5J3TecXqBnYYF23otRI5t0K55NcrSGymg7IYWTrzkTbPaeRd0tm0AoPXTHWF2oEfHsyrFZLk0qoQzDUfkVmQbyz7-z_4m5t5EvaCOWsOXBzOuQg2YN1dD8rz9HlzP7fgeWFxu0T61Io6ub3mP6uxV8xQ_Om7BeHNM0bMLCfQNEOp3teWZDfRRTPXcnddGbmcTSu7MhiFDrT_XjbZ02KPg_LjxygipRSf1XcRwW6bvA4pDVUH5FSgWUTVbb6sUw2XEPJZA3-aKSC_d7T42GHD_IzKv3kQQ_vAdi4y6BB429ZBKoIpmtWvnVMKtUi34pnM5_fmtT6L_y4fXTj2YehBjyNMd2v2blPJtDSRgDuF1C9-AZtqZxEzKD9IUqtPYKOivK4TyFo4o5q89qNliiA3i2C4wpNDUvNQgMzyhedndIKwfsol0z5-5aqCn_MKnQoUuy3ZOSUB3W0lMUQnIZ24Isxh6HHkznfOesJYRM0EdgAxalXDHb8iQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQOOQDI-Wm0zz2Txsjh_aSn9XWp8Uu4KA5TaueOCFNd9WZ5Ee0yEGiOAYXuhUtkKf_vO245ebDylRYz6ULuFzKrupnjsw)
+
+The following options are supported for the config:network command:
+
+**hostname <string>**
+
+Specifies the fully qualified hostname.
+
+**defaultrouter <x.x.x.x>**
+
+Specifies the IP address of the default router.
+
+**search-domain <string>**
+
+Specifies the search domain.
+
+**dns <a.a.a.a b.b.b.b c.c.c.c>**
+
+Specifies the IP addresses of one or more DNS servers.
+
+**int**
+
+Displays the Network Interfaces.
+
+**int <interface>**
+
+Displays information pertaining to a Network Interface.
+
+**int <interface> down**
+
+Bring down a Network Interface.
+
+**int <interface> up <onboot | not-onboot> <static | dhcp> <ip> <netmask> <gateway>**
+
+Bring up a Network Interface with the specified settings: boot status, static IP versus DHCP, IP address, netmask, and gateway IP (or default).
+
+**int <interface> <onboot | not-onboot>**
+
+Specify the boot status of a Network Interface. NIC must already be up.
+
+**int <interface> <static | dhcp>**
+
+Specify static IP or DHCP for a Network Interface. NIC must already be up.
+
+**int <interface> ip <x.x.x.x>**
+
+Specify the IP address of a network interface. NIC must already be up.
+
+**int <interface> netmask <x.x.x.x>**
+
+Specify the netmask of a network interface. NIC must already be up.
+
+**int <interface> gateway <x.x.x.x | default>**
+
+Specify the gateway IP address, or default to use the defaultrouter.
+
+## Examples
+
+**Example 1. Specifying the hostname**
+
+```
+traffic_shell> config:network hostname host.example.com
+traffic_shell>
+```
+
+**Example 2. Specifying multiple DNS servers**
+
+```
+traffic_shell> config:network dns "x.x.x.x y.y.y.y z.z.z.z"
+traffic_shell>
+```
+
+**Example 3. Listing the Network Interfaces**
+
+traffic_shell> config:network int eth0 eth1 traffic_shell>
+
+**Example 4. Bringing up a Network Interface with IP address x.x.x.x and netmask y.y.y.y**
+
+```
+traffic_shell> config:network int eth0 onboot static x.x.x.x y.y.y.y default
+traffic_shell>
+```
+
+## See Also
+
+show:network
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVyZhHOsWBaZztjOcykoR5uAvF0kG0wa3cjLEMkzDQf0akczGz1xaiVj1vs_ydy3SrmPRHYuCw9TG03Vyr5cta1IOfdI597R0_y37dWpp0U_2p78u2hlB75uZ3rfZNT7LBk1rwrVLdgIbgydg50eHy54nirBIAJQLZVp_AYAxkix_y0O1u2o7pdqSlor-xUiTAFrZKw4j6LVhQ1XcvJcak130S6dDPW6_aKM9u0rTE2B2cUuufB_az65_f0SkZQ_D4fdCmQgb3lOoxYRuL8xZM5T6mWOO1cIOm2dKvQxGORdQ5hvLH4cHpitGPSINIdEmUXZx-Z9XU1WFdBzFmoPIHnv32O19ZMjoLfkPYxRgCd7n63BKpL5cctEcny3eSol_Kbw8SUgdQQ8BONNromqF40VXjtgWDSTOb147lAT1w6R94usrvzeESBgPRnQwoEX9_JLL8pOb3vUXArPfQN-bJgVfQSgOlUqB9cvcm6t7tPRsJNnauyJdNP2oEpFz0vIdHaqTK5vvzNi4Bap16Bm-yOQpK03Fj_3nDQot19VkXMqRPXP23Dcrv9rQZvL8R0flcls8mzTeXLVyZVzc1MPXxuo3tGju74tBI1jEHkeuYeQecI5yaCqPWA_krDuqea0q1hmbX0NfW4Dl3DQVZ6cYQaqRyD1Lkz4NccLmosTg2MW90jcB8PhIvtpPiYFsPjwHLRE2uBHz7hB61dmqafk5EnWrOPHOuSTKdnrNQ-ULFCLpt9db4m9PsDlNvFx7-nzJRAqoWP0NxfIwUgA8qKvli9WxXIWb5Up4eCHuL4NQ5VppE4YvqYlSB4hMGQdjQMGbEsf7lq3cRk-fKYfwlg1tPLNndLLyL6KeEi2tv6-rr5dzpMmi5vxeXsjbeHKbxuaqOC9iJgLCi7XUwzuLkiGbMC9-VUBO9Nzngl5ImuG9XRZwrotm0x2tpcj5Xg82ZDlHyy4zUJ6bKP5_fZTo2TYM0aFjebDijCVJnhl-rqd65fffQsiwkTKLosPLHpIMLvXIWoo0mukdKAHMPI_osgGHM4p-hRD2ZPJTGCwZoWZHmdXx2BQGQf-4lMu6hXS0LAK8RnrVlpCoFy6GruYO2bfUbq3jRcEA_TS8E7i2rHHZlWI7uZ8_jKs0tO6UsuDIHgaHR0BjjvFoZVktnFYMZ2DkHJROZ4def4G6d93q5QXQvlDhYxlYMXvjcJo9ZF67xT02hbherHRVKf_N3DMJOjX0XPZTLW-iIivSRyxLjpigz2thQhQkiqstJrPXalidEKAQ4ASIiD5mqpitI5hy4olTA_gLLkFZUIPY6WQw_uvZ0Rk0C-IwZCvZKONXisqYhmMeqpnR49xxh8628QgWUkuZRD6Ijdh-dcpEAOfEucJpoxo2fiY782YbRQTciSQ2jk2qi6YWYlZfdlZPnbPKWhdsdiHHGj4GnwHiVVhMkeWqDfSs19VHPhxssfaXQFIP8Z94ZP5fNmW53LYbruMWv07DLJfy-fnh_3zGyvFow9w-bcGLgZfX4YC9tVIdlkIu8Jvx3Qeuocog2BLmF6p8F-LF8pXw354bUpiVcCtmvybp5NgSo49aUbnfy4uTmQIQeb8hBlAJJ_8MPjTPs1i8JD_LpppTnlMLr6gdBe58w3quWs_4_sWR_bCtkSA0dLdJe9q0DlZXuyC9yS5j7qCIUPNJVi1MySK-ee1IXpZv0yII4qj5Xpz5vylvTp5i_og75AEq0JhMEs8r2EQhiUUvAA4Zeai1Lt4EFW-DyaUq7a-OwEBHXxwG98ndg5vUKWGNdP21YVFl0p9wEEP5sEydrqLyOcV9H3Gmj1NVo04B4GLg7NuQJcVHgVkCXgsPHcSsMZymEu7LIODH7TKKuzQoYISjz1ZsSoDhoJZUyXeOsoYsgqg5C83j_uebwD-wtHGLBUxB6MzAtpBexrlrWuHaicBtkSpkM_Jfg4u4Xue42HDTiOGvChJvVMk6GdADaqweHRJqEc-649ovApZ84XM4gSdUEw38sZ4oqCcz9VBqoprVVLVA_yDgepOnzZ-kquuJ7-IskdB-SRV2kU-q_tmMPAYBENE3-qD7MapofyKrOI3qgPBAMypvYmfjdDUPn7uU-g4s6VT0_6lR4y4u5jEj4LTY-UwCV6rRxHUEIs4DXl0nhfzk0jcf6LF15MtPWBGXMvXSQtqxLRwQpuIG4VnPSn4PKrF45Gcm_BQZiAyiCy9tHPWM0EcOOGIyHLnCJ_8UHpqzv7AsZczbLfQGpEwF-2547N1nfSVBqX-Kv6rrPzrQ-hix8vnxh2LuegXolcERvwZN3N2RN17xtEXcWZuPm9mNZ8WkQ2r22xzMg6rp6Epc53j2hWJURSafd_mlWqpLwU31SCOciD5cjI2WEwfdU1LlLIEdybCdWROwNWwMtOBUPUl2g4pFUq6jLR1HwkhadSyFxkRbpUUAIVNFfNm53gma9alefFeY37GoAUohW586BPALdk5RDkNgzedwm9t5ixWVH5BteLWJ6dnDatCovfxZEZ_-p7tMsZPYvPTccU&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSg5oP4p1jntaGSI28uPe21J4WTAXkxcubh87cRN-4hIjElQyDQJbY7TXtY9LKCcCXnxRnN2IN4uyKaXJ1MrFK2sFBBYA)

@@ -1,0 +1,136 @@
+---
+title: "gluster(8): Gluster Console Manager - Linux man page"
+source: "https://linux.die.net/man/8/gluster"
+---
+
+# gluster(8) - Linux man page
+
+## Name
+
+gluster - Gluster Console Manager (command line utility)
+
+## Synopsis
+
+**gluster**
+
+To run the program and display gluster prompt:
+
+**gluster**
+
+(or)
+
+To specify a command directly:
+
+**gluster** *[commands] [options]*
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNJSGxtX0tQdHBRREZiSkxDQVFkX0NzZm93GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAES7hAK3xBodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN0VkhpTWNjV2s4ay1zYjdXS0oxZXBDOVEzdEtxSTJoZU1zM25iemZLNXhNNW5IdFF4MlVkaWZ4OWcxMlY0Z2JjTGdDZWJnUjhRR25Xek92VkhyR1p2Ym1kX1hpUXJGMWZOODNoa0xGb0IxWmdJVlQwTmdJYTBwUVpFbEl5NUFYWFVNNGNsdHB1ZUNxRnpCRDdnVmZqMVpDenp4T09OZlN3RkdZbGppcHpySnNlT0padVhCRHVjTnRQX3BtaVZVa0tMcmtnTEk4UEpOTEh4TkdvWnUyTDd0ZVNOZVQtRmpZSUhUcDV4cFcycXNTWEdjNmhiR0tDVWphVlpCUWNybXlHazhDT0dxZGZMZHFxVV8zbFRLLVB1cHFhX0hVaDNzWkIyWGx5QjQwbmRGcGFnMzNybk0weXJNVU5zc0wzYXIxcTI5RjRfVkhaMkxVQnQ3MWl1Wm96SThuSkEtR05ORWszeE9tZVk2U1lrS1BQZDZLQjgtamtqZGxLeFgzU0VVWmtxVEpZWDRSWjJ2ZkVIWDhweDFWdndTRHR3dFU0YW9melhHRV9DajVVTzNpT2trZjBZTmh0ci1IdFlISmR5bXhycUJZRklfck1KbWFyUldxLW1aWXFEX0ZtSk9Cb29TVF83YnVtTk5MOUVRaDBYbEJoRHdkeGtkWUVmdnF3WVktX3F0NkxPalAxZFQ0LXNBVThMYmFQMGM4UTNhQU1kZVlwazlSQkN3MEVKSmU4XzMtQmRqTXlodWNHMXhBVEFuNU5uS1Ziemk0OFF2dmNqWGI4X05RMUZJVFlMRE9hQmlFaTQwTEpQV2s1TVgxUWM5RWtWazl2WE9xdXgwSlJnWVgzLWpROS1jcHdNMklWRmtWcUFMRy0yaU9paUpjSDJuZUtmT29LaVFrVElUUFBIOGUtTnlSaUVMWnItRXdJU21WV0xTTWpCc1daV1otZXhZeHdGcWV0QndFQXJlNkhaZkRJNjBuOVJUWDJMaDhad2ItS3JrVWplM2xpMTdRb3FzZUFKaWQ0OUllcGp3aGZ5bDNadHVOZzNCU3k3YkMtQzBjTU5qeUdMeDViSWxmWWpJUmxib1ctZTc1WWZqSWxPX2JBM2RPWU4tT0lhdkZSZ3NCV3hjUlJwMjJNUE1aYVRxZi1OVHd5VjZUaVh1QkhBeFVJWmFMeXoxTTg3YTNFeDhwclFYSk1EbFM0RzdINEo5ZWtrTHZKclhwYVdsZHBlUjdfdjhMN2FKaktFX0pCdHZaVTVoSXB5em5HcVp6YXJhNWxuazBiZ2RSSVFoUnE0Y25PLUE3QlJlTlIwR2ZySEtvZkxENWp5M2xQaTBxYklmZTd6SWxCM2dZTmZkeXJoV3hiQ2dFM1pTZHJabUNfTVFiSHpreHhMRkU5NURHbk40YU9oQkhEOVNUXzhNY1BrX2pOZUo1Q1FTWEFjM2hMZEFHdmI2NTduQ0dTVHZwLWd4T1lOYWY0MjRIbWgza1ZESDJQQ1VzQVFPTjlzaENpdjl6eGRrT29BYldaMXFla3lyNXNDbkluTkR5UkxWR0NLMHZ1ZDlKU2FSeDU2bGNrekdwb3J6ZGpmTFowZmtxTUZxdTM2RkNDLWpia29OWVQ1V3hZZV9PeTU2Y3pibHNFX1ZvSkNtQjVrbm9kMHZPcGJPNlRoZmxibUloelBqVWN0Rk9kQ2E4dVVfOUhvNWVGZjl0MHp0NTBndDNJZHd4QktRQUZFRWVGYjBsSG93V0ExNW9pd0ppeGNlVk9MSHVYMmFIbnYwclpKb0Nkc2RkV2JESWIwaFlhYXIzNmM5X29oS1BTcmF6MmVNVGZaWjVUX1lpQkNDR2MxTTlXYkxwLTh0WW93RFdtYmxpbTFXMncmc2FpPUFNZmwtWVQtdW1jZEotaFNlTncyRVVvbGhXeXZBejRpeVdJOFlBbFF4QmV6ekd3WjhaWUlpZ2xrYWVNWmE4NWFfYUFKWlQwLXNfTktmaHpubUtJbjV3SUh2TUZKNzYzUkVJOHRXUmNuZkRVajNyQ2duSUtPRXZZM0c0ZGtET2RrRTgzSUxFZVhxSHpzSENJWjA0ZG9DNXc2UUVWVEtxWVhXeVp0d0k3MXo0N2JVZ0pWblVuWDdqUllqQldUMmYtQk9PdE5uVmFRY19PWWhiRUR6MXVuNE9FeWNZSlJZTjBLY2VLWlBHOHd1aVpXM2lpNEp1Tl9uYXhQMXdZazEwVW44eHhXRExwLURBMzM4RGdPMHNHOXA0bEFYTHpyNXp0ZEV0U0ZId3JHMG9KelBMa1VvUXpNYUpzTUJEME5iRmhhbURqa0ZfaGZhVnpNRXdWdDRZOUMwa1U0N1hOVk53JnNpZz1DZzBBcktKU3pDVllXRmp6YzFUS0VBRSZjaWQ9Q0FRUzBRRUFCYXVnZlZKRHp3NnZWU1dZTVNfZVZ2eHQwVzhBSHdIVXVibXlmN2F3bUhuTkUycDRJbmtEVEs2dVNfSEpZeVR5Umo2eFNFckVOb3A3X2tmc2pneE9XRlpUV1JiY091Ynk3U25CcWpkMlRLUnJrZ1Ztb196NEQtdEJCTFpDTEl5RzJMdnJoV1RGd0RDWV9TUThBMDRhOFVnVUNqcGkycUZsaUpyLWhBZ1lNbWtVa3Yzc1FOdTd5YzVWb3JWLWtiYmktczRtazN1NVZPNW9sSmg3MXQ3aW5BSnZhYmk1Y19WM3l5SnB5WEh5dWwyVk5ibHd3aEc4c29YeEJNbFRyMTZ0WjlaWUhtdjVESHFsV1VlWnNFTWpUeGdCEgAaACABKAAwBDgAGh4KGkNJSGxtX0tQdHBRREZiSkxDQVFkX0NzZm93EAU" data-ifc="[[["10,10,10,10",null,null,2]]]" id="square191" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=ChbHLklsEaoHUGbKXodAP_Nf8mAqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE4AFP0FOK1HeXOM5_Ded1Ya4GzulsrHTUsHfL1wdAt01izqcVn_mDlXUestkU6YomubK_p6zMb8AN6li-3PzEWMAvjvCS1SbMWP1Qb9vsPjXfpLfaBfZvnRKU9BISdry2hN7uUJ8GGxOynm4nxQbsDxUNqIthxTODXrOTiTGEOgPeMnvNvUe2STI0hOjiTwwrVAOV_EsgQtmYEFhIWCGEKUZa98QCLVSCjiiVQRCmX8rcX5aSnu3tfBUMDNxuGuNdMyV77Zs-qDD92wdNOPZvX_S5lLXvhjqjGOEOv0ucqJrfV8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WPjGm_KPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCN3rm_KPtpQDFbJLCAQd_Csfo_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE&num=1&cid=CAQS0QEABaugfVJDzw6vVSWYMS_eVvxt0W8AHwHUubmyf7awmHnNE2p4InkDTK6uS_HJYyTyRj6xSErENop7_kfsjgxOWFZTWRbcOuby7SnBqjd2TKRrkgVmo_z4D-tBBLZCLIyG2LvrhWTFwDCY_SQ8A04a8UgUCjpi2qFliJr-hAgYMmkUkv3sQNu7yc5VorV-kbbi-s4mk3u5VO5olJh71t7inAJvabi5c_V3yyJpyXHyul2VNblwwhG8soXxBMlTr16tZ9ZYHmv5DHqlWUeZsEMjTxgB&sig=AOD64_0FGTFTvj2KQojhUM3fvDE1mhUgUw&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=ChbHLklsEaoHUGbKXodAP_Nf8mAqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE4AFP0FOK1HeXOM5_Ded1Ya4GzulsrHTUsHfL1wdAt01izqcVn_mDlXUestkU6YomubK_p6zMb8AN6li-3PzEWMAvjvCS1SbMWP1Qb9vsPjXfpLfaBfZvnRKU9BISdry2hN7uUJ8GGxOynm4nxQbsDxUNqIthxTODXrOTiTGEOgPeMnvNvUe2STI0hOjiTwwrVAOV_EsgQtmYEFhIWCGEKUZa98QCLVSCjiiVQRCmX8rcX5aSnu3tfBUMDNxuGuNdMyV77Zs-qDD92wdNOPZvX_S5lLXvhjqjGOEOv0ucqJrfV8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WPjGm_KPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCN3rm_KPtpQDFbJLCAQd_Csfo_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE&num=1&cid=CAQS0QEABaugfVJDzw6vVSWYMS_eVvxt0W8AHwHUubmyf7awmHnNE2p4InkDTK6uS_HJYyTyRj6xSErENop7_kfsjgxOWFZTWRbcOuby7SnBqjd2TKRrkgVmo_z4D-tBBLZCLIyG2LvrhWTFwDCY_SQ8A04a8UgUCjpi2qFliJr-hAgYMmkUkv3sQNu7yc5VorV-kbbi-s4mk3u5VO5olJh71t7inAJvabi5c_V3yyJpyXHyul2VNblwwhG8soXxBMlTr16tZ9ZYHmv5DHqlWUeZsEMjTxgB&sig=AOD64_0FGTFTvj2KQojhUM3fvDE1mhUgUw&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=ChbHLklsEaoHUGbKXodAP_Nf8mAqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE4AFP0FOK1HeXOM5_Ded1Ya4GzulsrHTUsHfL1wdAt01izqcVn_mDlXUestkU6YomubK_p6zMb8AN6li-3PzEWMAvjvCS1SbMWP1Qb9vsPjXfpLfaBfZvnRKU9BISdry2hN7uUJ8GGxOynm4nxQbsDxUNqIthxTODXrOTiTGEOgPeMnvNvUe2STI0hOjiTwwrVAOV_EsgQtmYEFhIWCGEKUZa98QCLVSCjiiVQRCmX8rcX5aSnu3tfBUMDNxuGuNdMyV77Zs-qDD92wdNOPZvX_S5lLXvhjqjGOEOv0ucqJrfV8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WPjGm_KPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCN3rm_KPtpQDFbJLCAQd_Csfo_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE&num=1&cid=CAQS0QEABaugfVJDzw6vVSWYMS_eVvxt0W8AHwHUubmyf7awmHnNE2p4InkDTK6uS_HJYyTyRj6xSErENop7_kfsjgxOWFZTWRbcOuby7SnBqjd2TKRrkgVmo_z4D-tBBLZCLIyG2LvrhWTFwDCY_SQ8A04a8UgUCjpi2qFliJr-hAgYMmkUkv3sQNu7yc5VorV-kbbi-s4mk3u5VO5olJh71t7inAJvabi5c_V3yyJpyXHyul2VNblwwhG8soXxBMlTr16tZ9ZYHmv5DHqlWUeZsEMjTxgB&sig=AOD64_0FGTFTvj2KQojhUM3fvDE1mhUgUw&client=ca-pub-5823754184406795&rf=1&nb=19&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住  
+数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=ChbHLklsEaoHUGbKXodAP_Nf8mAqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE4AFP0FOK1HeXOM5_Ded1Ya4GzulsrHTUsHfL1wdAt01izqcVn_mDlXUestkU6YomubK_p6zMb8AN6li-3PzEWMAvjvCS1SbMWP1Qb9vsPjXfpLfaBfZvnRKU9BISdry2hN7uUJ8GGxOynm4nxQbsDxUNqIthxTODXrOTiTGEOgPeMnvNvUe2STI0hOjiTwwrVAOV_EsgQtmYEFhIWCGEKUZa98QCLVSCjiiVQRCmX8rcX5aSnu3tfBUMDNxuGuNdMyV77Zs-qDD92wdNOPZvX_S5lLXvhjqjGOEOv0ucqJrfV8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WPjGm_KPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCN3rm_KPtpQDFbJLCAQd_Csfo_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE&num=1&cid=CAQS0QEABaugfVJDzw6vVSWYMS_eVvxt0W8AHwHUubmyf7awmHnNE2p4InkDTK6uS_HJYyTyRj6xSErENop7_kfsjgxOWFZTWRbcOuby7SnBqjd2TKRrkgVmo_z4D-tBBLZCLIyG2LvrhWTFwDCY_SQ8A04a8UgUCjpi2qFliJr-hAgYMmkUkv3sQNu7yc5VorV-kbbi-s4mk3u5VO5olJh71t7inAJvabi5c_V3yyJpyXHyul2VNblwwhG8soXxBMlTr16tZ9ZYHmv5DHqlWUeZsEMjTxgB&sig=AOD64_0FGTFTvj2KQojhUM3fvDE1mhUgUw&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=ChbHLklsEaoHUGbKXodAP_Nf8mAqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE4AFP0FOK1HeXOM5_Ded1Ya4GzulsrHTUsHfL1wdAt01izqcVn_mDlXUestkU6YomubK_p6zMb8AN6li-3PzEWMAvjvCS1SbMWP1Qb9vsPjXfpLfaBfZvnRKU9BISdry2hN7uUJ8GGxOynm4nxQbsDxUNqIthxTODXrOTiTGEOgPeMnvNvUe2STI0hOjiTwwrVAOV_EsgQtmYEFhIWCGEKUZa98QCLVSCjiiVQRCmX8rcX5aSnu3tfBUMDNxuGuNdMyV77Zs-qDD92wdNOPZvX_S5lLXvhjqjGOEOv0ucqJrfV8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WPjGm_KPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCN3rm_KPtpQDFbJLCAQd_Csfo_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE&num=1&cid=CAQS0QEABaugfVJDzw6vVSWYMS_eVvxt0W8AHwHUubmyf7awmHnNE2p4InkDTK6uS_HJYyTyRj6xSErENop7_kfsjgxOWFZTWRbcOuby7SnBqjd2TKRrkgVmo_z4D-tBBLZCLIyG2LvrhWTFwDCY_SQ8A04a8UgUCjpi2qFliJr-hAgYMmkUkv3sQNu7yc5VorV-kbbi-s4mk3u5VO5olJh71t7inAJvabi5c_V3yyJpyXHyul2VNblwwhG8soXxBMlTr16tZ9ZYHmv5DHqlWUeZsEMjTxgB&sig=AOD64_0FGTFTvj2KQojhUM3fvDE1mhUgUw&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIgeWb8o-2lAMVsksIBB38Kx-jEAEYASAAEgIHNPD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUAhyxcLttiEIdnZwehHrXwBkCDhLttjX1Trd_EdD7xS4Jem1myjng5JtsyE9bRZeMepWVd6-zEKWy_Qwc_b5SCv5aRSOVO4anL41Z0FjeC8AQUkYlT8tFMwruCU8ExOp73NdCS-JQAbkLvw9kQ2n6q7swYToULALJ45aTHmkr_9UBAlZ0DeZorKwU902h8NHZQjzgQJtif4r1yqNEANodai-TLxR-YyMvVjokJ8M7Rr4twEl0b8zwK3Nb4zEMUsf9P6MgtZVkLYVMUmmZ5Ch2oIVHdzGElf8X_gEmv_tWqYS6OtMWsWnLIXjHYDP06mDCVHqFVduS0TXA_6kdvT7qOv9STzaDPF2s922Nhy0tdfmckHMSt5QQljqcnriAJy1XagEChvEwk528-i84zV3pwKzHmp9JU3nCw3hdlb3QOWtNGNOKwmLGbN1HRW-cEbXZxGa3s1ut_6c4j15EMVbvHT0pKw-sbuRUlLNZD9vf3KrzyjaWAP7r39TfobthlBpaC62U93UoaQ9eGojHrt9yK0TcUw2MFDQkdq9KtnZJ7qI-S7qXp3ns3RApsF4bQxewg8_9LBajc3aot8ul1gugJgNKHlfvalKYtKT7MxWOc4DgakFHD8Pire7yiyd8syTsCLsPDToK5RyDtjWa_Sil1Q4q1o7uzNI5NQh7Ce4uSwu5ICgNSnypC-LFDNNrnSniFHuUD3HkpT02vlg8ZWP2JZY7NVsiKDUDAojorYmxCNWKI3VvNwULfvTu65UKIt2VxV9bvr--9jK735aLsTgzC3QLl_GwVOJI0gJmVwTUiYDmFuY0z5Ukh67dPklL42r2rvlML4E6hhUn0Uz1BO7vNnXqzzWBG_dGiKNrxIfee1ECNcpU5Nm0rB2opzZAjEcF3RE81XsUKtxcFBgursJW5jYSKAXi6w5wXKGtgNOp5bXdtiIKTU-QGDYUrKyny_1cLMnYIdT1sxWTUCK3ikN2oaMJygUk8ed2GkNrRNcO-8bWAqRjp3ZMUHD977f2tnxaLJ7NKdj2dUp9S511WpUuG4N_YoqYMvN_BzkGjCpcyncF315-WsxBXpnC3whVmwtVKkI9r5ZnJuebI-RjbcxWxfGO-5n6BDpwUNiVOi59V2D3TdIFRpBOt3kEmZ04QA-RyMcaj3I-UO6Eik2YNQ8XSTh0oynQa3KeP4E2S4LTfO75Rx7lEuow9HBu2qGKwSW42tCwAA_akp9feddhU5olwewkaMO6J-eYfqXZAsH4RFKoIbAt0Ltc_WegzM-v5kSeHk3RCQsYwqzXsmGqo6MiAcnLlpZxfP3iej97MLflEdaFh8WA6DyUeXv84R_ZkXxoPX5o74znqj27leXDoQzk_7g84Plw--HaNgrN2fQkd8N2cWB9fV0uv_C1hJAoeYx83V3npu1BvVhOo6G_KSqLHbLbim3-91uVUlD636SM8hpZoVhd3UIL8Qvm79ErfAdPDIrKCB2LZYz61Ozv-ceXUxXNVQD5q7QjkdOCwsvrCd-5PTWL4iAlm2pr42gUBfR7W-Mfj5p5L16fIf7gTLx4u6r45UCe4BGRMi-2Bum4Aw7Nf35Y9xWVcgtPAKUQaAjemcxvyAAem3U8rnuu979fQMXCR21kws8VJEvCNCppXaqaY03cTgP7Rb1aqlgv6E5SrYPnqkRT-LZb2i6pgJnAndwfJFMmcNUaUfCjmluXZiafnJK3YDE8PymOjjXHS4aNe1KhLjTsWSTX9rVLwkYXWO31gPZe2agGrc0urF3kF3qOCWUpqnM7n1pa5r2euEHYW2V0-l4DRk8fEuEBcWv69BR5FaB3iH4ForLZGDf5lHrFQrPA81z9BQIxH_FNgxt5lTC8r0FQ2wfS8Lzdyy04Xdcn1aGl9OccPa_mNuuiGf1zTM8ee1VPOiR7YNxVC7ulU8xUPSlFVAZNnEwssBwHXS4gcubQc1iauGVEZcMWcSHcX1vu_V2FzYo4hSJ2rgen0iSw9TA6AfeY_DnE75HusnaczcfRgfM114L-rIPsDkdR-l0j6_GGWvyUzJFcBzv8057cYHo3cuDiFZ-05Xpo8ufHFgCvK9n317Em9tdk57eOUBCbafruFIqLpqyOMNkgT29FCyMvfuAKWEgL5t4PebmBfbihUOW9PaaZ3L7mGFiYT6-UYFwuWhRuofo_yOMKeBcvJ7SgRcmj1YiozqX4A8H2OEHidDYebeWgFQks_Ayc2AvbeJMcyhjw8VdmBxaRCCEUZlLsaVUiVFWul9FIYleDdi93ePbUZPFSmdk5iTTn3ZRbInsswEg7Nl-rpvNMAobfdgOCi7Vty_nnTm1Rhe8GeuoYfXd8iT4ZmqSKIhlb0VLyFLT0bPgxTwWcPPfb9zjg8SprvbZxyPBcRlqMjHuzSP-OxDedOKE0H6nQmp2w-rURb1XLbvkj_RPPRdQ&opi=122715837)
+
+The Gluster Console Manager is a command line utility for elastic volume management. You can run the gluster command on any export server. The command enables administrators to perform cloud operations, such as creating, expanding, shrinking, rebalancing, and migrating volumes without needing to schedule server downtime.
+
+## Commands
+
+**Volume Commands**
+
+**volume info [all|<VOLNAME>]**
+: Display information about all volumes, or the specified volume.
+
+**volume create <NEW-VOLNAME> [stripe <COUNT>] [replica <COUNT>] [transport <tcp|rdma|tcp,rdma>] <NEW-BRICK> ...**
+: Create a new volume of the specified type using the specified bricks and transport type (the default transport type is tcp). To create a volume with both transports (tcp and rdma), give 'transport tcp,rdma' as an option.
+
+**volume delete <VOLNAME>**
+: Delete the specified volume.
+
+**volume start <VOLNAME>**
+: Start the specified volume.
+
+**volume stop <VOLNAME> [force]**
+: Stop the specified volume.
+
+**volume rename <VOLNAME> <NEW-VOLNAME>**
+: Rename the specified volume.
+
+**volume set <VOLNAME> <OPTION> <PARAMETER> [<OPTION> <PARAMETER>] ...**
+: Set the volume options.
+
+**volume help**
+: Display help for the volume command.
+
+**Brick Commands**
+
+**volume add-brick <VOLNAME> <NEW-BRICK> ...**
+: Add the specified brick to the specified volume.
+
+**volume remove-brick <VOLNAME> <BRICK> ...**
+: Remove the specified brick from the specified volume.
+: **Note:** If you remove the brick, the data stored in that brick will not be available. You can migrate data from one brick to another using **replace-brick** option.
+
+**volume rebalance-brick <VOLNAME>(<BRICK> <NEW-BRICK>) start**
+: Start rebalancing the specified volume.
+
+**volume rebalance <VOLNAME> stop**
+: Stop rebalancing the specified volume.
+
+**volume rebalance <VOLNAME> status**
+: Display the rebalance status of the specified volume.
+
+**volume replace-brick <VOLNAME> (<BRICK> <NEW-BRICK>) start|pause|abort|status|commit**
+: Replace the specified brick.
+
+**Log Commands**
+
+**volume log filename <VOLNAME> [BRICK] <DIRECTORY>**
+: Set the log directory for the corresponding volume/brick.
+
+**ume log locate <VOLNAME> [BRICK]**
+: Locate the log file for corresponding volume/brick.
+
+**volume log rotate <VOLNAME> [BRICK]**
+: Rotate the log file for corresponding volume/brick.
+
+**Peer Commands**
+
+**peer probe <HOSTNAME>**
+: Probe the specified peer.
+
+**peer detach <HOSTNAME>**
+: Detach the specified peer.
+
+**peer status**
+: Display the status of peers.
+
+**peer help**
+: Display help for the peer command.
+
+**Other Commands**
+
+**help**
+
+Display the command options.
+
+**quit**
+
+Exit the gluster command line interface.
+
+## Files
+
+/etc/glusterd/*
+
+## See Also
+
+```
+fusermount (1),  mount.glusterfs (8),  glusterfs (8),  glusterd (8)
+```
+
+## Copyright
+
+```
+Copyright (c) 2006-2011  Gluster, Inc.  <http://www.gluster.com>
+```
+
+## Referenced By
+
+**[glusterfsd](https://linux.die.net/man/8/glusterfsd)** (8), **[hekafs](https://linux.die.net/man/8/hekafs)** (8), **[hfs_add_directory](https://linux.die.net/man/8/hfs_add_directory)** (8), **[hfs_add_node](https://linux.die.net/man/8/hfs_add_node)** (8), **[hfs_add_tenant](https://linux.die.net/man/8/hfs_add_tenant)** (8), **[hfs_add_volume](https://linux.die.net/man/8/hfs_add_volume)** (8), **[hfs_delete_tenant](https://linux.die.net/man/8/hfs_delete_tenant)** (8), **[hfs_delete_volume](https://linux.die.net/man/8/hfs_delete_volume)** (8), **[hfs_enable_tenant](https://linux.die.net/man/8/hfs_enable_tenant)** (8), **[hfs_list_tenants](https://linux.die.net/man/8/hfs_list_tenants)** (8), **[hfs_list_volumes](https://linux.die.net/man/8/hfs_list_volumes)** (8), **[hfs_mount](https://linux.die.net/man/8/hfs_mount)** (8), **[hfs_start_volume](https://linux.die.net/man/8/hfs_start_volume)** (8), **[hfs_stop_volume](https://linux.die.net/man/8/hfs_stop_volume)** (8), **[hfs_update_cert](https://linux.die.net/man/8/hfs_update_cert)** (8)

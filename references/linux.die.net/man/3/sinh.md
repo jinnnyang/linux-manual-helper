@@ -1,0 +1,65 @@
+---
+title: "sinh(3): hyperbolic sine function - Linux man page"
+source: "https://linux.die.net/man/3/sinh"
+---
+
+# sinh(3) - Linux man page
+
+## Name
+
+sinh, sinhf, sinhl - hyperbolic sine function
+
+## Synopsis
+
+```
+#include <math.h>
+
+double sinh(double   x  );
+float sinhf(float   x  );
+long double sinhl(long double   x  );
+```
+
+Link with *-lm* .
+
+Feature Test Macro Requirements for glibc (see **[feature_test_macros](https://linux.die.net/man/7/feature_test_macros)** (7)):
+
+**sinhf** (), **sinhl** ():
+: _BSD_SOURCE || _SVID_SOURCE || _XOPEN_SOURCE >= 600 || _ISOC99_SOURCE || _POSIX_C_SOURCE >= 200112L;  
+  or *cc -std=c99*
+
+## Description
+
+The **sinh** () function returns the hyperbolic sine of *x* , which is defined mathematically as:
+
+```
+sinh (x) = ( exp (x) - exp(-x)) / 2
+```
+
+## Return Value
+
+On success, these functions return the hyperbolic sine of *x* .
+
+If *x* is a NaN, a NaN is returned.
+
+If *x* is +0 (-0), +0 (-0) is returned.
+
+If *x* is positive infinity (negative infinity), positive infinity (negative infinity) is returned.
+
+If the result overflows, a range error occurs, and the functions return **HUGE_VAL** , **HUGE_VALF** , or **HUGE_VALL** , respectively, with the same sign as *x* .
+
+## Errors
+
+See **[math_error](https://linux.die.net/man/7/math_error)** (7) for information on how to determine whether an error has occurred when calling these functions.
+
+The following errors can occur:
+
+Range error: result overflow
+: *errno* is set to **ERANGE** . An overflow floating-point exception ( **FE_OVERFLOW** ) is raised.
+
+## Conforming To
+
+C99, POSIX.1-2001. The variant returning *double* also conforms to SVr4, 4.3BSD, C89.
+
+## See Also
+
+**[acosh](https://linux.die.net/man/3/acosh)** (3), **[asinh](https://linux.die.net/man/3/asinh)** (3), **[atanh](https://linux.die.net/man/3/atanh)** (3), **[cosh](https://linux.die.net/man/3/cosh)** (3), **[csinh](https://linux.die.net/man/3/csinh)** (3), **[tanh](https://linux.die.net/man/3/tanh)** (3)

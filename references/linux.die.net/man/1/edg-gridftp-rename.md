@@ -1,0 +1,65 @@
+---
+title: edg-gridftp-rename(1) - Linux man page
+source: "https://linux.die.net/man/1/edg-gridftp-rename"
+---
+
+# edg-gridftp-rename(1) - Linux man page
+
+## Name
+
+edg-gridftp-rename - Rename a file or directory on a GridFTP server.
+
+## Synopsis
+
+edg-gridftp-rename [ **--proxy** = *proxy* ] [ **--timeout** = *timeout* ] *SourceURL DestinationURL*
+
+edg-gridftp-rename **--usage**
+
+edg-gridftp-rename **--help**
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[Now Withdraw  
+Without Waiting](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CyK3ZhJcBav23JPCdjeYPsZngyAeSs-f6hgHo27LC7BWhpvjz0B0QASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTlAU_QDM0sWtc-P6Dbd85soW3HZiTsAhUONt17tkRwp29xWvXKF3ZiLA_HRujZ8CA1lwdzI8a2zjnsMbJoNlq9KTqow1FSd0SLE18jtCvHayt2-Mv-t3Hr5X9Xzh2aqaC1OS5jl9ULf1OKkpD5pTyDZEtVs3al4CsCtL4_wn5RGKKVx984FakLQcjGhth8O-MFb9LvqQ3Wl-mVbTGSnc5g3a59uRiRUq2HNjBvx8Jwc7wf8YnzLpCdzfJskj1Z4t70IWvgBN56p59RLhrSdeeLnp3Go7zoJWHVLqjbXCeaaiRnPDKMU8nABNzfo4nVBYgFwqGDkleAB_a5kpUDqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljM8urR7LCUA7EJVnQPPrnWOieACgGYCwHICwGqDQJKUMgNAeoNEwj7jezR7LCUAxXwTsMGHbEMGHnwDQKIDgmwDsePgPMY2BML0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAECq-kASCjE4NjI3Nzk2NDIYAbIYCRIC704YASIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE&num=1&cid=CAQS0QEABaugfYZnZ2NwQdkgjWBp0O00PHo4wYCPSOc6fxAeJKW_QXYQH4C80Bd8t3vQb_wny_qXs5q-LuKRActX2c_o_GaWCjD2sWOjhwbaPEV1MoLKOGICNzkXrX3pOAhW_X2vou3I8W4lPiQykhgid4YA1H0jc5nxz3mUd8XzuuHkbPfJLRWkxKyXgEppvCcyl3hhODUtflnmCBbfgVpVqS6neCP5Baoj8vcWOHbuiWGaMkQ-AykCAu8uTh-1lQZQa1cDMsVfKOPOUmCNqDG0UDVvUBgB&sig=AOD64_2IrA4Gh8sE7X6q2uooGoE2ek9aIg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE)[Try our 40% off challenge. End of day  
+drawdown, use a trade copier, & no  
+activation fee.](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CyK3ZhJcBav23JPCdjeYPsZngyAeSs-f6hgHo27LC7BWhpvjz0B0QASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTlAU_QDM0sWtc-P6Dbd85soW3HZiTsAhUONt17tkRwp29xWvXKF3ZiLA_HRujZ8CA1lwdzI8a2zjnsMbJoNlq9KTqow1FSd0SLE18jtCvHayt2-Mv-t3Hr5X9Xzh2aqaC1OS5jl9ULf1OKkpD5pTyDZEtVs3al4CsCtL4_wn5RGKKVx984FakLQcjGhth8O-MFb9LvqQ3Wl-mVbTGSnc5g3a59uRiRUq2HNjBvx8Jwc7wf8YnzLpCdzfJskj1Z4t70IWvgBN56p59RLhrSdeeLnp3Go7zoJWHVLqjbXCeaaiRnPDKMU8nABNzfo4nVBYgFwqGDkleAB_a5kpUDqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljM8urR7LCUA7EJVnQPPrnWOieACgGYCwHICwGqDQJKUMgNAeoNEwj7jezR7LCUAxXwTsMGHbEMGHnwDQKIDgmwDsePgPMY2BML0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAECq-kASCjE4NjI3Nzk2NDIYAbIYCRIC704YASIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE&num=1&cid=CAQS0QEABaugfYZnZ2NwQdkgjWBp0O00PHo4wYCPSOc6fxAeJKW_QXYQH4C80Bd8t3vQb_wny_qXs5q-LuKRActX2c_o_GaWCjD2sWOjhwbaPEV1MoLKOGICNzkXrX3pOAhW_X2vou3I8W4lPiQykhgid4YA1H0jc5nxz3mUd8XzuuHkbPfJLRWkxKyXgEppvCcyl3hhODUtflnmCBbfgVpVqS6neCP5Baoj8vcWOHbuiWGaMkQ-AykCAu8uTh-1lQZQa1cDMsVfKOPOUmCNqDG0UDVvUBgB&sig=AOD64_2IrA4Gh8sE7X6q2uooGoE2ek9aIg&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CyK3ZhJcBav23JPCdjeYPsZngyAeSs-f6hgHo27LC7BWhpvjz0B0QASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTlAU_QDM0sWtc-P6Dbd85soW3HZiTsAhUONt17tkRwp29xWvXKF3ZiLA_HRujZ8CA1lwdzI8a2zjnsMbJoNlq9KTqow1FSd0SLE18jtCvHayt2-Mv-t3Hr5X9Xzh2aqaC1OS5jl9ULf1OKkpD5pTyDZEtVs3al4CsCtL4_wn5RGKKVx984FakLQcjGhth8O-MFb9LvqQ3Wl-mVbTGSnc5g3a59uRiRUq2HNjBvx8Jwc7wf8YnzLpCdzfJskj1Z4t70IWvgBN56p59RLhrSdeeLnp3Go7zoJWHVLqjbXCeaaiRnPDKMU8nABNzfo4nVBYgFwqGDkleAB_a5kpUDqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljM8urR7LCUA7EJVnQPPrnWOieACgGYCwHICwGqDQJKUMgNAeoNEwj7jezR7LCUAxXwTsMGHbEMGHnwDQKIDgmwDsePgPMY2BML0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAECq-kASCjE4NjI3Nzk2NDIYAbIYCRIC704YASIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE&num=1&cid=CAQS0QEABaugfYZnZ2NwQdkgjWBp0O00PHo4wYCPSOc6fxAeJKW_QXYQH4C80Bd8t3vQb_wny_qXs5q-LuKRActX2c_o_GaWCjD2sWOjhwbaPEV1MoLKOGICNzkXrX3pOAhW_X2vou3I8W4lPiQykhgid4YA1H0jc5nxz3mUd8XzuuHkbPfJLRWkxKyXgEppvCcyl3hhODUtflnmCBbfgVpVqS6neCP5Baoj8vcWOHbuiWGaMkQ-AykCAu8uTh-1lQZQa1cDMsVfKOPOUmCNqDG0UDVvUBgB&sig=AOD64_2IrA4Gh8sE7X6q2uooGoE2ek9aIg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE)[Take Profit Trader](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CyK3ZhJcBav23JPCdjeYPsZngyAeSs-f6hgHo27LC7BWhpvjz0B0QASCHifUBYImLxIT0E6AB9oHCtSjIAQGoAwHIA8sEqgTlAU_QDM0sWtc-P6Dbd85soW3HZiTsAhUONt17tkRwp29xWvXKF3ZiLA_HRujZ8CA1lwdzI8a2zjnsMbJoNlq9KTqow1FSd0SLE18jtCvHayt2-Mv-t3Hr5X9Xzh2aqaC1OS5jl9ULf1OKkpD5pTyDZEtVs3al4CsCtL4_wn5RGKKVx984FakLQcjGhth8O-MFb9LvqQ3Wl-mVbTGSnc5g3a59uRiRUq2HNjBvx8Jwc7wf8YnzLpCdzfJskj1Z4t70IWvgBN56p59RLhrSdeeLnp3Go7zoJWHVLqjbXCeaaiRnPDKMU8nABNzfo4nVBYgFwqGDkleAB_a5kpUDqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljM8urR7LCUA7EJVnQPPrnWOieACgGYCwHICwGqDQJKUMgNAeoNEwj7jezR7LCUAxXwTsMGHbEMGHnwDQKIDgmwDsePgPMY2BML0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAECq-kASCjE4NjI3Nzk2NDIYAbIYCRIC704YASIBANAYAegYAcIZAggB&ae=1&gclid=EAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE&num=1&cid=CAQS0QEABaugfYZnZ2NwQdkgjWBp0O00PHo4wYCPSOc6fxAeJKW_QXYQH4C80Bd8t3vQb_wny_qXs5q-LuKRActX2c_o_GaWCjD2sWOjhwbaPEV1MoLKOGICNzkXrX3pOAhW_X2vou3I8W4lPiQykhgid4YA1H0jc5nxz3mUd8XzuuHkbPfJLRWkxKyXgEppvCcyl3hhODUtflnmCBbfgVpVqS6neCP5Baoj8vcWOHbuiWGaMkQ-AykCAu8uTh-1lQZQa1cDMsVfKOPOUmCNqDG0UDVvUBgB&sig=AOD64_2IrA4Gh8sE7X6q2uooGoE2ek9aIg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://try.takeprofittrader.com/funded-trader-TPT-7-reasons-nf40-4-0725%3Fgc_id%3D23400954925%26h_ad_id%3D%26gad_source%3D5%26gad_campaignid%3D23391686850%26gclid%3DEAIaIQobChMI_Yns0eywlAMV8E7DBh2xDBh5EAEYASAAEgI5KvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUmg9s1jOHu4GVLFgnrSPSzn3hF3B83B2jqwLE4oM_Aov5CgWViqkcV81wRJ5W6ItSV9yyctAD6qNVSbLfSYuIW_yr203zTaTepiGmGO2snj583xcTu33JD-q7CojafKnCXlC8LfobMYJUeJR8w5-2UQOI26sD_LziQfdGDFLY8NyojIQcDu1HhMa36TsV6EUchP2Jpi-sOliZUGU4Y4OTMWmCL75gNbyIpoCFduFiru2opUhjVn1QhCz2xVG8S1qY-MsytK59Sr9sA3Dy7eKHFK4hxG8_I4QZVX0LTY2zQAOZkWCHNrTEl6scp720HuuWVbYULM0mJMESanw-SFxtA2e24nyLe223mToptcIk6Z6NjINiPbDW2CjaI08Y_UWVR-eAiVeIpeRPFlVGNgIodH5j4cNgAH5zmeqyOKAYXDNkiSOjuXIT7Df7sB9KQO5qxBlTT9-G-UiYQRqQy_FXOHrltpzjmfNv0e2VaReDSD7X0n4pBUaCc2XhErfCZvwadcy1tmXz2sAJqdq5mnw30jDcsgBNnE9A21m5rhqkRZF8vBVfsjGMWZBnwqRHhs7EVcUgBdpfb9rbATowm2DOZq3sGGgurDVpAqTOVnVuXuvVkZ0CdbWt8D2pGtbkw7vVGs7uNPjoj553_nn9CUjihqp8nVwlG5Qvl7zxK3jv2-iXUFCB4ozQqNWgheELf-DTnMs5ZVEGP3zvrsIZQybsSUuhg68uClbTvZ1sfMp8Pq0mGZME9uaiAWW7DGrn7rJgXExDLRYjJbSuRkuqqtHB8UbwjSTD5ewUcYKetHdZkzkn56aXyvZBAjSeKwxVU1QXsbNpNI7-0LN5llS5G81WUM_Zb-Go2A2jR13A2k1f1eJ2sqy7cYNUqFsRJE-Aoe7MRZiKAdSNdjs5d6_V833CokdY-B_oUAoiqEolD93-EgCfmEnsVbv6ekTe6OIETN6tVnKhtyfh1RtRaX4gV_ZnBNSXDovRTI_G9lmLHx0XfrH8EchO9YhHYzm4GgpAE0ivb6I0JjFrKl6kq0A4rnP4nGKSb45tLVCfxT-zw8c2ZXpCyNO2Y_cCuB2bPjb9OrsJuUdRVVb0H0KLxYvYV9YrS0ndO9YYwUiZeOaNSEuR45vwvmUV7MedTELXM15TsGjv99nI3hxFwEoG_bIJPEQSNbnPGRoJeKVqeJo1ieAPdvVuIsBhqQOEhgRr6s-q9AosBeScxBpNXqpNvoqxDF0i2gH7-WDKKB-t2j3ALxQu_rAGZPgwdh5B3p5K383gzDYadLlZZ5Z3ngMG4TU8P0tn3exAFky3x4TndWbKtQUtvkGf_wJ9RxOn1aRx4_vwinSqV9s9RjvxtZt_hiJn33iJ_7LQDFQa5rD9D9YmCOhlbqc3ke06zcXVssYDqAw7JKXgafLp_mJc9N7uuT2uOJjd2EkHzzK2PemERCsbPNn9lDaJ2u2uAeVERkScRtegYGbvIynzl1XocROexNH0FQbvBlPmLtjpli_Di8fsCsa56NDHHzv0kUPfXfxBLty3TSLEXMKG4GTx4Und6GIx6Iny1PzOo6zGLAWxXfxDaiOJCY3ZykGEQoHdUi2xzWWc2gpTExOkfgMcnYVUBiGfd_FNAcCxZOgMoIlVQnTcouykzCghOnV6wjLG_iF7eGdnNy7520ZvJrm2WKVU_S64-f_U1sKi-8AlwEXGUbHkFPpR6ZHETugVC2Wg0rNqXlx9mU38jjHFf0RPbeuGLooN6Pk4Yf52EyVFqZniSN1JdjfpLoWJNDn9bPwA4LBKx2UiW9S8oKKtTSEnCy97LJ_6lemePQiOsUjvqKOqeVip5sRUQLaOgj7c17SnM6mUVz_eUD94fd7RfxwWYu1MPjQ40Fai_Y-QLYF_FGCqcAnIM9GYCMgcKT3zQtNTNlWmGFzOqh4gO0U-x7BxUaRX2rPdBznjRsAr8J1LYEK05CJ4KabD-pmlBW_ioprUN1dv-vxqJRT_SN-_j6UzkEY9mRrZivuFly2wWC5E8w3ll_atmd3lsKVQlv8Hw2IvOeCzq-Qf8ehoVggBJDibjw1MRXbTeULyEI0xj1s4PGqvsMAVQ7yLxf02mwkEihVB5rhi5tC9sI7FYiwMk3t3rcCkcB47wKslx4Vn7LR_jTkZQ6f6HhnzaizW0DlQDpb1DbPyywqqXhaHYYGyoyAUF8TMWU0VuIPFfgftP56L_eVI9jtp2rFqtQZx_glPDe1P_QkFDqshmleZJ6qpmVOj6QEl2IgBTpNveqiver4uWdqL9QNYqClIz8iKUPZQIAEKhR3acjV7zE27gCEwICPt_9B0u9jC_TtkXn3Xzx8JTzVdqJZei53WJjUsBpv4U18s3dLO5jzZkSK75pTysIxxLzUPuXrJYaP6iYxEE_y6uiqXCgRB8TuMZ7l297lbdfFBdWhNYn13Fw1jSCVbrjiOlQArXQ2fNRWoP4d65dZxX&opi=122715837)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaS21NltAA6zvBl9h44GMuHtMgWsAnBXWQJpnHjzSWKhVxd4R9TYDCcF4pODuZCjH85iNFV6Qo42IRqEe5m1uMhJOpDFZQ)
+
+**edg-gridftp-rename** renames a file or directory on a GridFTP server. Everything but the filename is ignored on the destination URL meaning that files will not be moved between servers. This command will return a status of 0 if the file or directory was renamed. In all other cases, it will return a non-zero value and print an error message to the standard error.
+
+## Options
+
+**--proxy** = *proxy*
+
+: Set the proxy to use for the GridFTP operation. If this is unset, then the underlying GridFTP library will try to find the proxy in the usual locations. This is useful if the proxy is in a non-standard location, or the caller is a daemon which must act on the behalf of a user.
+
+**--timeout** = *timeout*
+: Set the time (in seconds) within which the rename must complete. If no timeout is specified a default 120 second timeout will be used. A negative or zero timeout will report a timeout error before attempting to contact the FTP server.
+
+**--usage**
+: Short description of the usage of this command is given.
+
+**--help**
+: A description of the usage of this command and information on all of the options is given.
+
+*SourceURL*
+*DestinationURL*
+: 
+  URLs of the following formats are accepted:
+  
+  ftp://ftp.server.org//absolute/file/name gsiftp://gridftp.server.org/~/home/relative/name.txt gridftp://gridftp.server.org/home/relative/name.txt
+  
+  Note: for the URLs without a tilde, the server configuration determines whether the filename is absolute or relative. On servers which do not restrict users to their home areas, the tilde notation will not work.
+  
+  Note: As above, everything but the filename is ignored in the destination URL . This routine will not move files between servers.
+
+## Author
+
+Charles Loomis ([charles.loomis@cern.ch](mailto:charles.loomis@cern.ch)). Later modifications by CERN IT-DM/SMD .
+
+## License
+
+Copyright © 2002 by Charles A. Loomis, Jr. and Le Centre National de la Recherche Scientifique ( CNRS ). All rights reserved.
+
+The software was distributed with and is covered by the European DataGrid License. A copy of this license can be found in the included LICENSE file. This license can also be obtained from [http://www.eu-datagrid.org/license](http://www.eu-datagrid.org/license).
+
+The underlying GridFTP library is part of the Globus Toolkit ( TM ) and is covered by the Globus Toolkit Public License. See [http://www.globus.org](http://www.globus.org/) for more information.

@@ -1,0 +1,117 @@
+---
+title: ocf_heartbeat_pgsql(7) - Linux man page
+source: "https://linux.die.net/man/7/ocf_heartbeat_pgsql"
+---
+
+# ocf_heartbeat_pgsql(7) - Linux man page
+
+## Name
+
+ocf_heartbeat_pgsql - Manages a PostgreSQL database instance
+
+## Synopsis
+
+**pgsql** [start | stop | status | monitor | meta-data | validate-all]
+
+## Description
+
+Resource script for PostgreSQL. It manages a PostgreSQL as an HA resource.
+
+## Supported Parameters
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CI4gBKbECap6wFvKp9cYPvdS-wQGf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE6QFP0HxzfdfttT1KaoNESIbgmfhsOyGZuf-tsytf40VxAtEP0slgfy1mGYT9f4eCkbhC887jaK4WktLiQj6T-_CBC1wLjB61taAtKbrkRwtMGlV95CVsHY1sMi4M4Gb5liT2IZkOroBfv-mpvQPgMX6UfFs2prMFDoWbL4ZKJEy0DqYRwTKTtObtGQxcDJL1183ralLBWEWSq8vYJ_KhpTo4rJAecg7xJ31UOj_E86YroNPxmbSH3wnO2f-YE-l6u2rEGOVtAzZ1S35FAvBzmmPsWjIfZytrpGsYR5urhDJy_ZhQRT0qw-fnpsAEwfSlx-UFiAW6zMvhWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WI-Zkp75spQDsQkLBSAkFXOj_4AKAZgLAcgLAaoNAkNOyA0B6g0TCK7slZ75spQDFfJU3QIdPaovGPANAogOCdgTA9AVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE&num=1&cid=CAQS0gEABaugfXgdGyd3L_3pIQ6zPB5KGF2TXHB6ypR4M0zsJFayJ8GsBRJ6KSPodDVN_FZQI_qnIP7GjokFx7pmIKvy-rw79THpr1MGHILLuy_STFPHVpD4GtUF-Zo1fD4Or3I7ZN85gX8kZXjkfWiSZt4zBEZt9_QIePdZMwjm9pj-r1qKhqerzbND5sAYEV2MHGqX9f7lh9pqeiPkKit6sEEoDpkkoU07ptg0TEmMnbp2E3nbgB4PXCJELFBMluxY3PwFAYMULyHRZ2-IRRfuFgHxwD0YAQ&sig=AOD64_082BKoygZh-2AWXhbeeQ-xDgRKGg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE)[Token Plan  
+套餐,限时低至  
+9.9元起](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CI4gBKbECap6wFvKp9cYPvdS-wQGf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE6QFP0HxzfdfttT1KaoNESIbgmfhsOyGZuf-tsytf40VxAtEP0slgfy1mGYT9f4eCkbhC887jaK4WktLiQj6T-_CBC1wLjB61taAtKbrkRwtMGlV95CVsHY1sMi4M4Gb5liT2IZkOroBfv-mpvQPgMX6UfFs2prMFDoWbL4ZKJEy0DqYRwTKTtObtGQxcDJL1183ralLBWEWSq8vYJ_KhpTo4rJAecg7xJ31UOj_E86YroNPxmbSH3wnO2f-YE-l6u2rEGOVtAzZ1S35FAvBzmmPsWjIfZytrpGsYR5urhDJy_ZhQRT0qw-fnpsAEwfSlx-UFiAW6zMvhWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WI-Zkp75spQDsQkLBSAkFXOj_4AKAZgLAcgLAaoNAkNOyA0B6g0TCK7slZ75spQDFfJU3QIdPaovGPANAogOCdgTA9AVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE&num=1&cid=CAQS0gEABaugfXgdGyd3L_3pIQ6zPB5KGF2TXHB6ypR4M0zsJFayJ8GsBRJ6KSPodDVN_FZQI_qnIP7GjokFx7pmIKvy-rw79THpr1MGHILLuy_STFPHVpD4GtUF-Zo1fD4Or3I7ZN85gX8kZXjkfWiSZt4zBEZt9_QIePdZMwjm9pj-r1qKhqerzbND5sAYEV2MHGqX9f7lh9pqeiPkKit6sEEoDpkkoU07ptg0TEmMnbp2E3nbgB4PXCJELFBMluxY3PwFAYMULyHRZ2-IRRfuFgHxwD0YAQ&sig=AOD64_082BKoygZh-2AWXhbeeQ-xDgRKGg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE)[打开](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CI4gBKbECap6wFvKp9cYPvdS-wQGf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE6QFP0HxzfdfttT1KaoNESIbgmfhsOyGZuf-tsytf40VxAtEP0slgfy1mGYT9f4eCkbhC887jaK4WktLiQj6T-_CBC1wLjB61taAtKbrkRwtMGlV95CVsHY1sMi4M4Gb5liT2IZkOroBfv-mpvQPgMX6UfFs2prMFDoWbL4ZKJEy0DqYRwTKTtObtGQxcDJL1183ralLBWEWSq8vYJ_KhpTo4rJAecg7xJ31UOj_E86YroNPxmbSH3wnO2f-YE-l6u2rEGOVtAzZ1S35FAvBzmmPsWjIfZytrpGsYR5urhDJy_ZhQRT0qw-fnpsAEwfSlx-UFiAW6zMvhWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WI-Zkp75spQDsQkLBSAkFXOj_4AKAZgLAcgLAaoNAkNOyA0B6g0TCK7slZ75spQDFfJU3QIdPaovGPANAogOCdgTA9AVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE&num=1&cid=CAQS0gEABaugfXgdGyd3L_3pIQ6zPB5KGF2TXHB6ypR4M0zsJFayJ8GsBRJ6KSPodDVN_FZQI_qnIP7GjokFx7pmIKvy-rw79THpr1MGHILLuy_STFPHVpD4GtUF-Zo1fD4Or3I7ZN85gX8kZXjkfWiSZt4zBEZt9_QIePdZMwjm9pj-r1qKhqerzbND5sAYEV2MHGqX9f7lh9pqeiPkKit6sEEoDpkkoU07ptg0TEmMnbp2E3nbgB4PXCJELFBMluxY3PwFAYMULyHRZ2-IRRfuFgHxwD0YAQ&sig=AOD64_082BKoygZh-2AWXhbeeQ-xDgRKGg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CI4gBKbECap6wFvKp9cYPvdS-wQGf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE6QFP0HxzfdfttT1KaoNESIbgmfhsOyGZuf-tsytf40VxAtEP0slgfy1mGYT9f4eCkbhC887jaK4WktLiQj6T-_CBC1wLjB61taAtKbrkRwtMGlV95CVsHY1sMi4M4Gb5liT2IZkOroBfv-mpvQPgMX6UfFs2prMFDoWbL4ZKJEy0DqYRwTKTtObtGQxcDJL1183ralLBWEWSq8vYJ_KhpTo4rJAecg7xJ31UOj_E86YroNPxmbSH3wnO2f-YE-l6u2rEGOVtAzZ1S35FAvBzmmPsWjIfZytrpGsYR5urhDJy_ZhQRT0qw-fnpsAEwfSlx-UFiAW6zMvhWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WI-Zkp75spQDsQkLBSAkFXOj_4AKAZgLAcgLAaoNAkNOyA0B6g0TCK7slZ75spQDFfJU3QIdPaovGPANAogOCdgTA9AVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE&num=1&cid=CAQS0gEABaugfXgdGyd3L_3pIQ6zPB5KGF2TXHB6ypR4M0zsJFayJ8GsBRJ6KSPodDVN_FZQI_qnIP7GjokFx7pmIKvy-rw79THpr1MGHILLuy_STFPHVpD4GtUF-Zo1fD4Or3I7ZN85gX8kZXjkfWiSZt4zBEZt9_QIePdZMwjm9pj-r1qKhqerzbND5sAYEV2MHGqX9f7lh9pqeiPkKit6sEEoDpkkoU07ptg0TEmMnbp2E3nbgB4PXCJELFBMluxY3PwFAYMULyHRZ2-IRRfuFgHxwD0YAQ&sig=AOD64_082BKoygZh-2AWXhbeeQ-xDgRKGg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CI4gBKbECap6wFvKp9cYPvdS-wQGf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE6QFP0HxzfdfttT1KaoNESIbgmfhsOyGZuf-tsytf40VxAtEP0slgfy1mGYT9f4eCkbhC887jaK4WktLiQj6T-_CBC1wLjB61taAtKbrkRwtMGlV95CVsHY1sMi4M4Gb5liT2IZkOroBfv-mpvQPgMX6UfFs2prMFDoWbL4ZKJEy0DqYRwTKTtObtGQxcDJL1183ralLBWEWSq8vYJ_KhpTo4rJAecg7xJ31UOj_E86YroNPxmbSH3wnO2f-YE-l6u2rEGOVtAzZ1S35FAvBzmmPsWjIfZytrpGsYR5urhDJy_ZhQRT0qw-fnpsAEwfSlx-UFiAW6zMvhWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WI-Zkp75spQDsQkLBSAkFXOj_4AKAZgLAcgLAaoNAkNOyA0B6g0TCK7slZ75spQDFfJU3QIdPaovGPANAogOCdgTA9AVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE&num=1&cid=CAQS0gEABaugfXgdGyd3L_3pIQ6zPB5KGF2TXHB6ypR4M0zsJFayJ8GsBRJ6KSPodDVN_FZQI_qnIP7GjokFx7pmIKvy-rw79THpr1MGHILLuy_STFPHVpD4GtUF-Zo1fD4Or3I7ZN85gX8kZXjkfWiSZt4zBEZt9_QIePdZMwjm9pj-r1qKhqerzbND5sAYEV2MHGqX9f7lh9pqeiPkKit6sEEoDpkkoU07ptg0TEmMnbp2E3nbgB4PXCJELFBMluxY3PwFAYMULyHRZ2-IRRfuFgHxwD0YAQ&sig=AOD64_082BKoygZh-2AWXhbeeQ-xDgRKGg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI3uiVnvmylAMV8lTdAh09qi8YEAEYASAAEgKJ4fD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXC9iQJolKTCW4YcCkMZNmqLMUvm73lqD1W6E-EgaBGyeN60XzNoenvNzLok2SEgn4viDO31XdQmRAggBsP-fTdpR4xX5NAadutR9xeuf9WCiVvPh_1q1I7YR5GbiyZo_TFwpY36lVp7ozxAdeUv6BhZRYubvTCPxv4PUSaQWP-M9oUt230WSeBlPvB_nj2kBP1P-ZbhgtxZPu2LhvSzvm35X71WTcC64GnXvKqWBAfxKNEwtigzDtAyJicyYJ4WH9ueRZIXuC63jZTacU6wkfA0XE8qO5J9mhGq8a8PhZTpKtCeE5F3WRQ0w4SxMBvmCG2l4BMpcsZTwwzR-bwBL_nBOcJgdQXa3ebQK90UMjJXE3N1h1tA--ND6mTimTozSSZ4_PjJ1lPk-qmn4Mkc_tGSzLrIVnWL-fdwltYUqVdb1OTAZ2yvMyjo46ZewwkHF8r461jf9rYxej8ELfeZdKv85I-1wLuNcqPVNxyty_vh-CDCIGENTladNdN2QaSzo8h_nowntpOquA-y_7Mdm9UC4K_W8AAuPk_jGMALRCj09vGoDGfTLD6aZL9h3hkDOYj5y9e_MSjXlz_lAH6VZGYepJLmSov4dWRRLZTBGEcVGgrg82iCLqXJObeT662gie_esL-AU-EHHe9yn-Yed9GPsthTh7_h4TE8XiIRJIVb0HjRE40Lo6NicQq0CM4PY8Bec47XzbBSKPN66sNkYeT7_vBivfnGCbo5cPbBRqx5JPEmbYRlKLxVv_5ww4vw61r3Jztlh7lJ2KmEckjkUS7M_jePpanr7PbH2tUl3TbLcY6LkgooOrhKKdR_kZ8N-rNvxbNAFI9naFDgtwfl74imErC9E-KQNvQcf8b9k34-Hm6nMMxaso4Hgz7v4-sGl1LpEQzuWo4dGj9wQR_SbkZZfnyaHfVFn2Fn9kPWk3l_oUs8hrBaH8SBlmvj2T7zMndCn1CtGnzYNQFa1BZ3pddhPkrivFux7g62-l69d-SW7go47Zw_QCngO0BtXDHDxblLXHme_mZEKOcEz2ipw0Eii8nvk4v0_FyywVEZwm9aj2dY-GLDW8O2xmbDotyVruyHZAciLHMCm23GZmJKS3hFpeJ65_wz9Vtmg7C6zsGFTOdXfZdcC8HVrIqTS5joWVtsxRgc7Inj4IrtV5RpVs5PPwtYzxfRb8pGsMwBxgSolJ16cH5Shw0aWkcOkPwuHDUw2Ph_HtQjlHSguKtgmJyVsKpzde98gAJsxA4JpPtPvLZPbMpXZDL3oscR4o9nx8lqu00kgQd5UJUE-GE-ep5OXWHgyiIq_yJ1rekC1T9JdyFEVJSHoqA6NYLkQxhVHeQka757r0U0J8NFUiiMy_owQG0SZrn4OrxVzQ5-qwIq9I56u7iKB4mWlaDCzRpPH5uK-jMojrdp9EUjLij9FdzXu9ng0uC57a8zZp_mDPp-yiBP08NsCISyJKQkUeqTQ_4bld6wDQP0Q5mSeP4ZI4Qn9hRXSe6YnqGaSkG7HWnxjZ6Yjgs5-9-zsxRqrFumsxJq2G7zVLD9UWBavteUHgU_jQFEm4iD0fhk17DE0PK_qOGwTPBV1KeXPlm447UQEOFFDiWH7c9kF2kROYZvchJixQ9fS7jmrh_5moejl1rPB7yV0aJyiy7hTpea948h1Low88_elnUJQOysdFl-W_JduCiIxD2GIBjwSKCFV_Iyy5xniWGjPosDtpC9aP1vt8wFDx5hNj9z70gcSCdzhv9-o_t9qUA-q61gdqohO86chNA-iaNekgFexp4CH5KNzhpScfyYXYo80MVjnVD1eDfev8bk2bW7nzCnC3-LAbllKPhuN7B-_GyNv7c8BYL3r97g9FE67YMqiXtHcph3lCzUkYjFVQ-hhYHX3UOwaLsgp9S5n83scZV03_awfbHoLlCM38dhQ5hGHROUBrpQhtCfoeeq8tARfmOre4ZCOoX4G7O-eziQc2MvIfluFs2mJ2WRGUvH6OVqAbQA_WYF0Ywse-rBff-R40Vl6vS4OYaJMWyoFKhsQF2v4AgWFjM-7O-Bs6gPXymZ8hSK_yqptfa2bjoTBSj4Qw1guDFTWkjI1JeQnfHyS5vi9ky7qWlf3Q6qmGQiyvHxNoKj0-dgKMAEeNAzZjr_ds9unE9PApCJIhcZ2mFJDCkRSZSy4H0I1vdA4LZvt-Zl1auUyoUN1amzMMPqOK7GfX34un_ZKCqd8wB12oTVlKwrXaNYFW219a99CVTU-p6MzAWS-BjAjqMVB43JF3KufPssIKRj2lJ3hAxfZ-mjnTNBkZBnGkuyHFWGzunIu_Xs0FqTobrSg3UT4SFaFX00cPGD_ga-k7pWKOQa0k0vwO7gLQDUutwp6FvQmODHS_5kaHz7rWPoCXERTKIuFseZvVb-mbYtMLwp8vXQt4nuclFbnhp&opi=122715837)
+
+**pgctl**
+
+: Path to pg_ctl command. (optional, string, default /usr/bin/pg_ctl)
+
+**start_opt**
+: Start options (-o start_opt in pg_ctl). "-i -p 5432" for example. (optional, string, no default)
+
+**ctl_opt**
+: Additional pg_ctl options (-w, -W etc..). (optional, string, no default)
+
+**psql**
+: Path to psql command. (optional, string, default /usr/bin/psql)
+
+**pgdata**
+: Path to PostgreSQL data directory. (optional, string, default /var/lib/pgsql/data)
+
+**pgdba**
+: User that owns PostgreSQL. (optional, string, default postgres)
+
+**pghost**
+: Hostname/IP address where PostgreSQL is listening (optional, string, no default)
+
+**pgport**
+: Port where PostgreSQL is listening (optional, integer, default 5432)
+
+**monitor_user**
+: PostgreSQL user that pgsql RA will user for monitor operations. If it's not set pgdba user will be used. (optional, string, no default)
+
+**monitor_password**
+: Password for monitor user. (optional, string, no default)
+
+**monitor_sql**
+: SQL script that will be used for monitor operations. (optional, string, default select now();)
+
+**config**
+: Path to the PostgreSQL configuration file for the instance (optional, integer, no default)
+
+**pgdb**
+: Database that will be used for monitoring. (optional, string, default template1)
+
+**logfile**
+: Path to PostgreSQL server log output file. (optional, string, default /dev/null)
+
+**socketdir**
+: Unix socket directory for PostgeSQL (optional, string, no default)
+
+**stop_escalate**
+: Number of shutdown retries (using -m fast) before resorting to -m immediate (optional, integer, no default)
+
+## Supported Actions
+
+This resource agent supports the following actions (operations):
+
+**start**
+
+: Starts the resource. Suggested minimum timeout: 120.
+
+**stop**
+: Stops the resource. Suggested minimum timeout: 120.
+
+**status**
+: Performs a status check. Suggested minimum timeout: 60.
+
+**monitor**
+: Performs a detailed status check. Suggested minimum timeout: 30. Suggested interval: 30.
+
+**meta-data**
+: Retrieves resource agent metadata (internal use only). Suggested minimum timeout: 5.
+
+**validate-all**
+: Performs a validation of the resource configuration. Suggested minimum timeout: 5.
+
+**methods**
+: Suggested minimum timeout: 5.
+
+## Example
+
+The following is an example configuration for a pgsql resource using the **crm** (8) shell:
+
+: 
+  ```
+  primitive p_pgsql ocf:heartbeat:pgsql \
+    op monitor depth="0" timeout="30" interval="30"
+  ```
+
+## See Also
+
+**[http://www.linux-ha.org/wiki/pgsql](http://www.linux-ha.org/wiki/pgsql)_(resource_agent)**
+
+## Author
+
+**Linux-HA contributors (see the resource agent source for information about individual authors)**

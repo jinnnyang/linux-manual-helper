@@ -1,0 +1,52 @@
+---
+title: ssl_ctx_set_client_cert_cb(3) - Linux man page
+source: "https://linux.die.net/man/3/ssl_ctx_set_client_cert_cb"
+---
+
+# ssl_ctx_set_client_cert_cb(3) - Linux man page
+
+## Name
+
+SSL_CTX_set_client_cert_cb, SSL_CTX_get_client_cert_cb - handle client certificate callback function
+
+## Synopsis
+
+```
+#include <openssl/ssl.h>
+
+void SSL_CTX_set_client_cert_cb(SSL_CTX *ctx, int (*client_cert_cb)(SSL *ssl, X509 **x509, EVP_PKEY **pkey));
+int (*SSL_CTX_get_client_cert_cb(SSL_CTX *ctx))(SSL *ssl, X509 **x509, EVP_PKEY **pkey);
+int (*client_cert_cb)(SSL *ssl, X509 **x509, EVP_PKEY **pkey);
+```
+
+## Description
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX7AKj8oCwyy0HJAgaFX1--9KidlH-BWnxF0xMiJYKrOdh2E0OmOwmevwKJkzER5Ka15stE46BS0skGDWahq61LzXXDuMfkUsTYUhqglV2NflBs0AqFmnicXjQwV5IMAbHdcb5M6VykRBolBxQTvT-q8fnk-kc64AJAytjoQ-bbNAeNiqsJ7rCoeXuITGSPJyUOjXodouhIjL3Sdr_k_WRkUdjOAlRXrQFfPXSZ-GXTzoFvl2PYBHoCdPyGb9kUlyyeb-xXXOWwAoxraumizb_k6QqzpuxoWJNmrYEaGumXKSs7dY58SMkX2UpeDO4l1-xgJtet1rtqTCkn4bxYEiI7H-GApcWHP0vEYQHyx4NbcYsZI7nhLonuCQELTBjUr_4PpiJ2xYTVCc2Nexaj5ng_McypWtnr53BCb4O_2cdqb0b0vmK5mnw5PoHGBzxh454cQJnRSpyy478r3dhVyTc9vlkSM6tEPy338_Oj6FL5mDzDLuZG4swMkswGjxCfdOUrcMiIoUQsj54WWpyzhh5ZsofCdLPciEri1enWSqEQXtJdkm1vBlU215mTHuht-RJXe_-fOQM2tBevrDyebOISSjiJ46h7b3fFNl7aJCuMwjtMbgS07d3EJxFgbNPeDidg3_OvYXfnoy3jb_asELm2YRvaHWQJYezAB6Upl2jpmTc1Tby8RKWMn6XDrQi8ip3wGQX0d86JMco_GcGiBDW2TuBbgat7AVHFOlJ-wRnrAhhq65Vgw-QsORG4cFNhAi-VkazbASnthRpYrpB49De0pC8-f8g26kyGrdCjzgZb3zWiMJU5eAQNcbtApO8i6OU73ofps79hzZ23wlaw6Uy4H1hsB7y79Jilo3gs7-VF7xLQ2TGsd5eMASqLge7ldNAXEv7gXE-qDycFpVMOzLarNmaxTjZYclCK1-57MJBvwrIbJLGS_eEBIdqUkf16AuhSeRtT1VLl4nkeSdaZQG__V7f9WU3-0lnSkjbByp9opt5LJfheUVfMoAkcs6PaiPrIuaaqGnDTAKkM-nArL88ai32U4xz2LEl7QNbvFZjavedIazlnr4UHCa8Hmykv33gAcSMCvTCtPSsVXqypi0nbf5EJIdsFJQKW1teng2eq5yhB5y6dEB2KPC3KVvDP_vgy_mC6mEfsui5QvsbWdLhYG5PmVROJDPt9i0SQCJG7Zx97lhPjTISdqAuuQ2-gEeK8nwol3ty0Ilwz4ldgeFX5iecU2djCh8PlnOuy7aMv8DSCUqbc3miUC0DZ9X8VIGtd2FIDi3oK7DdXQILqp0Vb3bNmuktPIQn77Qr1URYNvUtGY5-m9652rOCj7DkTwC8rx7W9UPZ5O0cZKfHiv-NeXaDuJWFR1h4SliTsLlyrmhxh_JRihhk27jGsRQisxn0FPasRL2o7HKzw9x0t-moiX6gI0UaGgi709DbBo3CkgpbvNiVMOfYb_wc5oCjc-DlbWvMJgzM-2Xu8fG0TL2pG5uED0FmxC3rrrHBt6SlZszzS-W2SPIQ4VueQYA7mYRoW6SGmzYGqy9yNHvNR5AXHhiyOSud-mZb9lvHZzd86aercxijktFZD3x43P_1zTcQc9XizgxgxF80BF0II1mLrpkIdCXu3sTX3FogtSTxc_Xs0a2Y1YW88o856Q5zCmlf-U1I1jqnofoamMiI4lfFtlAen6XReAdHendwD3oFBN6VR3vrojJG39Bo4h4ndsuVeHJBw2RI9-9LVj-48DMc-mKhNzZRTObPb9cSv_w6jfk89k-XDTVfNhvZcpS8aqCqvzDy69GHDEOYSNL1XcelM9D-5T8FK7nnUtcoxv7_bEK5MJ9OhZAZdl3uxX87BFrdt8ZAszo40uW8qV1RrvsQzlgTkeefdU-R9K0q9zJitg2FCVHIzytd3lB8kjLv6c8PVym8euWlwb7RDadCiwtFkg5Y86DngxjFH0zgcMLl3Z4a3-3mWntED1vPCyheaPMq3XFhhZRRJ0f7tolnI5y8F7GL0uYx7eCn9QrMi85etd_V8wBruasRdOTzjYXlyGTQAMxyLX8-qyF4aGEcCbZtLnf6jryqwRE23U5Ygk5XJUZGM7xbXgefpHqoVHwV2_M3NHbOqs4BFVQPhCra3fBNn7g9OJtOYF3F9oel8cO2P_aB7ba-oK2ZxVA6rCcZwoUcPSrxRS5rbubcKaJge2xHxYkuieMHJr8PK2V4tY3L0mAiLeRHTDJ8GSpewGwwqv14rVDwj62JvapEAcWWxCn-UWTOwOefxUiYH5KZChY8S0Z3lD-KHA9qQpOtxhkFspf5BbRTk0m1QvyjskNzjMswL6k5qs-5S3h5N0X5OjZoXloxHjBrMz7njTBjCtpxPfOIuA_NwWDPa76KkOuYdgjbglwq48erz3sAX8EwujcKSb_lZCYRJc1T0g1LSFsidKEVB9Gbxq77_9aEdwVw3gQ99Abn8_9_khK5dhHdYl8KO9MkonihV7zitDJcgj51Os29xpxKic5q0nP--7dSIXgojFKQSQ1NCYmyK3jeRGmSJaqpnxIPT4YCpAj5R1ecV2ehIS2NrfFSlRwwTKEBJe1z-Jn8GLeU&opi=122715837)Learn moreReplayLearn more
+
+*SSL_CTX_set_client_cert_cb()* sets the ***client_cert_cb()*** callback, that is called when a client certificate is requested by a server and no certificate was yet set for the SSL object.
+
+When ***client_cert_cb()*** is NULL , no callback function is used.
+
+*SSL_CTX_get_client_cert_cb()* returns a pointer to the currently set callback function.
+
+*client_cert_cb()* is the application defined callback. If it wants to set a certificate, a certificate/private key combination must be set using the **x509** and **pkey** arguments and "1" must be returned. The certificate will be installed into **ssl** , see the NOTES and BUGS sections. If no certificate should be set, "0" has to be returned and no certificate will be sent. A negative return value will suspend the handshake and the handshake function will return immediatly. **[ssl_get_error](https://linux.die.net/man/3/ssl_get_error)** (3) will return SSL_ERROR_WANT_X509_LOOKUP to indicate, that the handshake was suspended. The next call to the handshake function will again lead to the call of *client_cert_cb()* . It is the job of the *client_cert_cb()* to store information about the state of the last call, if required to continue.
+
+## Notes
+
+During a handshake (or renegotiation) a server may request a certificate from the client. A client certificate must only be sent, when the server did send the request.
+
+When a certificate was set using the **[ssl_ctx_use_certificate](https://linux.die.net/man/3/ssl_ctx_use_certificate)** (3) family of functions, it will be sent to the server. The TLS standard requires that only a certificate is sent, if it matches the list of acceptable CAs sent by the server. This constraint is violated by the default behavior of the OpenSSL library. Using the callback function it is possible to implement a proper selection routine or to allow a user interaction to choose the certificate to be sent.
+
+If a callback function is defined and no certificate was yet defined for the SSL object, the callback function will be called. If the callback function returns a certificate, the OpenSSL library will try to load the private key and certificate data into the SSL object using the *SSL_use_certificate()* and *SSL_use_private_key()* functions. Thus it will permanently install the certificate and key for this SSL object. It will not be reset by calling **[ssl_clear](https://linux.die.net/man/3/ssl_clear)** (3). If the callback returns no certificate, the OpenSSL library will not send a certificate.
+
+## Bugs
+
+The *client_cert_cb()* cannot return a complete certificate chain, it can only return one client certificate. If the chain only has a length of 2, the root CA certificate may be omitted according to the TLS standard and thus a standard conforming answer can be sent to the server. For a longer chain, the client must send the complete chain (with the option to leave out the root CA certificate). This can only be accomplished by either adding the intermediate CA certificates into the trusted certificate store for the SSL_CTX object (resulting in having to add CA certificates that otherwise maybe would not be trusted), or by adding the chain certificates using the **[ssl_ctx_add_extra_chain_cert](https://linux.die.net/man/3/ssl_ctx_add_extra_chain_cert)** (3) function, which is only available for the SSL_CTX object as a whole and that therefore probably can only apply for one client certificate, making the concept of the callback function (to allow the choice from several certificates) questionable.
+
+Once the SSL object has been used in conjunction with the callback function, the certificate will be set for the SSL object and will not be cleared even when **[ssl_clear](https://linux.die.net/man/3/ssl_clear)** (3) is being called. It is therefore mandatory to destroy the SSL object using **[ssl_free](https://linux.die.net/man/3/ssl_free)** (3) and create a new one to return to the previous state.
+
+## See Also
+
+**[ssl](https://linux.die.net/man/3/ssl)** (3), **[ssl_ctx_use_certificate](https://linux.die.net/man/3/ssl_ctx_use_certificate)** (3), **[ssl_ctx_add_extra_chain_cert](https://linux.die.net/man/3/ssl_ctx_add_extra_chain_cert)** (3), **[ssl_get_client_ca_list](https://linux.die.net/man/3/ssl_get_client_ca_list)** (3), **[ssl_clear](https://linux.die.net/man/3/ssl_clear)** (3), **[ssl_free](https://linux.die.net/man/3/ssl_free)** (3)
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUvf-DdljrYTUquYF45bf1ETnhD7AqtChTFB-f7POXYLdyWiDhsQShLBruwPnW4uY3fGxtlmgwrm-4Xvg6mSoGbcC_GRlGRxboTodkGVypyroYjZjMRgnmZCROFnPdgOnK4L0XPqR_mNbzJc-RzJ-fkdKTX_Z-O0KMCc1fs2tMFopgtyRvFUhPK2jJV3uT8r2oHQOsBDaIlTpxsMlZjqTUMVhejZdhf5xL_aZzyUJFDPWRzgxnWbwmtelLWXPFRM2aagj2yv4lBUbdv5CsIyIsVyq5cM5JO5GonQFtEunoZnrzoIql99ummlnUpxWwVETJ1WqW58nRVLGGSI-0EtKWNnMQEPqZy3dSY6UY-Ue5c69s85CeP9b5aoaM6wOu7bU2xXi0My-0f2Rvq7x9ojYWyps-0K9pkJ7mAHQxDyQ_dEFmfn3z8FJIUaagaWp5tpTkzkCNZN32Ixo4oHNuKP8M-i9PJ5a7hf2MRu0jn8IpLsFm9tYVEh-4-n4U1yyl3FQ4U64wBRghNN1rwquwsWTMdsZvWk2MO2lHcPyQikuEml_rSt_eWM3BgWvghUzZ-o2uOwS-uCWDOwJqVPaXFakcPyyO4NMg-yPHJERFN5Qa6u8kArldbWoo-jTYExYCFfnANf4yK53AdUX-D__lNlZ9vMMo9DqhXsuZvgZ0K7FgSrsi_lexIkDTaBmM5Z-rvbz5lYIRT5MStHz8JJ9crtH2rHJiDRRRzW_0O-M_9dltPdaGpaoOKGslAsdZt7hVo8jaKFE_tJU04b-y1KvrAcU7ldnP4pnJ7KbJj2jnfcNlGDVSbng3bxAuOuPuLeks6vBWATAvEVkM11HG2KrvT_fgKP9kKlMnc6JOH7rg70KbPvuVwIrBUJDaWFtVepVQrfcBtjKaHIN3uBcPJQAuSB1AwB0zvBTd07lVxxAe20TOTZsYJp8AmRZ46HiwXcIcBnz6OhEr7JS12qKoFDQf7r76ZxBYo-0zZ2k7_2fJbcDzpzKlUX7vB0_RIx9Urj_nMhPFoIFjYY4QHuJm4Px52BWISxf0tAYgNeIdtPF8czTY5Q1eMtuOEsCrYosNJN-SHU4SM3r5db-gqGiyd8XHIMhG-slEgIRlRrSptgk-1kSTJgYZfFiuECj4O68sqYCCporfg_jb0nst_fNQFBfl9iqOBaMBugZEKvGTwcYtkyQWNfq74XKN0d9oxdsvQveKIYT6yUP5VOyjyxFC9i6T_MF_7ayXG9-4iXDCjgI8XrHKL9-n9rmiFJqf0GY09myQvEALG6UNb8_MzfdgSULrJv8jd-av9lRU4PVIJAppEQh3JzNVJcPzTT4vJaLZJw1WJphp8yTZKw_D7SvPBmu_8o3h6IHzpcns9RxqPF5AfOB4D98xGigW5IICZNGK0h7LGfDPNZ6VQvOlZIaeZEG31T7Gpw0nofNvtqKbMcFUxDiSlSoTHYlDU3V2tjKXc2EeQiivuQdvdJDQzw_XNYLXky-vmpLtjoCl4nkIXhBNOoHel5sa4EwPLYDGN_V6jCKHB7qJRqdy5LVJbBQrC9R1dBFSElY9Lk6jbG2x84kTsuWONdG5mOqsjiPFycSlzNZ3-V5Kjv5JUbvLhrxAx-gUySuRGRiLRoIa4toUwKvdcK--Vcf940-t1bafkaurrO5SMwQCYX4_ngv28TF4vZ-qV_WZhwy-y8uD1PEy4_a8q-2Tq3friyqcjWOsPMkhUwRlldUrx0HdqODx8fBRp_YbJjtImKqTppWjVUR6FIem-gBKSceEKLSV2-u8IimD3huFgQhgwkIwe0af02QN8-0fhQa8eh89CLjbXwjteDgX0HJOEKQuQ1CYI-lkTNHG-C5Vxo89boCMScpDiBwVmmeGXE8Ou5uSRXll-PUd88_DUY662mgYFX8vfd1ubHR6JqE8XMgYJq0RFBsaiPrZQYSVp37CkCyhgohN3vilvr2ox9pTgw3T_ecwS3nYmdogHbh-y7kAu5o1RBFKIiehM-hqmQFdp-GF2XnYVbIIqEr0TPx3TsBaeGBENaAA-zTVy61PSvvPQkLg58CEb5FeVnF3VRk4xhBNsacXUysvpcLEAoV50XSNd_euASFScTlIGYdgI4b8Rg85ykP351Q7xwOcK-bvUD5E4ZvcLcz-wkM_qkpotKE_cwsttQlruxp1YwVz23RI2Pap4vObBuNdeRawpeLgENnIBehfq2b1pHIHSkcTdcHoZWSXlNOQM3Pta00eDTZxyMw1g4377cHZqmorvI59YFCqKrHsRa9BoVbZ9EFk2CnI63zNN4Lm8YprvMxZm212GUCnnzL6YMIoxQDAL6Admf4HHJuiV4owiSkYwphJ8vOsKouc3V7OyNzkb5AygqhWPBkQiFgaBwt65MqHsVR3gmSfa8Blg7xQBKud4ukTVG5ZB_wiFPuvLOTlVf-00WJBcgIEiFdpFmao9bvJY5cCMTL_2UxVwNwqiIrfLgvJqDiIMSo3kr1YxUTgqAsIyodgXNNETADo-hgTcHi3oxaHf7N7QYpx-jQ&opi=122715837)Learn moreReplayLearn more

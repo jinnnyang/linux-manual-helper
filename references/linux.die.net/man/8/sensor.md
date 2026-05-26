@@ -1,0 +1,111 @@
+---
+title: "sensor(8): Sensor Data Records - Linux man page"
+source: "https://linux.die.net/man/8/sensor"
+---
+
+# sensor(8) - Linux man page
+
+## Name
+
+sensor - show Sensor Data Records
+
+## Synopsis
+
+**sensor [-acmpstwx -i id -n snum -h tval -l tval -NUPRETVF]**
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpoBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNQTHZwYXo4c3BRREZlSUNSQWdkT0NjVld3GAEiJgjsEBDVnQEYs6A9IPiOtAQoAjACOAFdzcxMPeoBCAhkGB4gCigFKLfy8fX7_____wEwt_Lx9QM4AUABSABQARK7EQqsEWh0dHBzOi8vcGFnZWFkMi5nb29nbGVzeW5kaWNhdGlvbi5jb20vcGNzL2FjdGl2ZXZpZXc_eGFpPUFLQU9qc3RzM0lLLU1rcmgtQzBnY3BIemkwNGxMNE5qZVJBUmE2djBvSzBwYW41V0FyLUlodW9WTjZMUXdSV3NRVVdRWkRveHVzNWlELTdQMHhwMnY3WWZ2X2tjczMyR1lRYU1ERk5jTDJuR1g5eFhPZ0o1eDNaSzNiZ3VKczFyaEpnRmZ1ZHRxdlhCTFJkRXhkeXFEemwzVVlubkh6WUxBWmlxUWtiX0RJNlBqVWlYOTBudWd5VUcyRk9rbHNoZmZiT2hEVXZQWDhibGdhZHdMZW5ZUnpialFNSlVUVm1BdUFrRGJCVUJFNEdRRWdPQjFEazE3RTE1dlpsMldhd0RUREhIQmtYUzZMNm1jZWxEOWxScEswNHNCSFpKNU42UENHQTM5bE9GVzF5Q0FQTUM2RE9QUVZwV2JqYzVFdWpUakNSakpKN2taRWxEUUY4d2p5Mmc3ZzNrZXRSa2Z2QU9EZ09NU2NOZEFiQzl3NHExOXhFYWFoUEJ3dVlrSkNxLVBVUl9GOWFrS2V1azFKaTJoR05Tb3oxQXFwU1ZJaFpJNTVjMEh5QUgzVll5R1JraE1VQ1BESk1yUTVUeWF2WG82akwyX3R3YVJhZkg5TXZsMk1IZUVXT1RpUkFkQW4ydDVvTndMNlVsd0I5T3pGMFNGRV9sV1RXZWRfdXViWlFDS2lReXJMdlh6YjRKbGgyc1NwVjlxeUU4dzUxMk1XV2tMemdLOGljRGpQdm9tUGpsc01rd21BWWhxX2YzXzRpNW1QYzBPbGZGNVozN2tUMFZPbTdkUzJzRWlIanpKT0FrMG9ZbHJzazlsTmMtMGFMcmgwa2JYaldoRjFoZVVLOHktbkN2R1FqenJwcVBOS1BfNHo4WkluV3VGVXpqeUtycHZ2Ym5iamtUZ1h1OFk2MDRqRzlnSjJlM2lJZzllVFRzYm9kSjJZUW5mdHNjYWd5WHlkUDV6a19OeDNIck5oU1Y1Ul9QaFZJSHMwWHprcG1FaDIxYVpZZUlMUG5mZ29YN0J2ZUF6VWo3Y0lQeEROajJuenRWWWRPZnZ6MHN5VnR4NldINF9Sc1lWOEd4eXN1RDBJYTBMZnl0eFZseUx3US11Nk1xcUFyaFdycy1PUWtxNndlU21jTUF5ZVdSczBYbmZ1MjZoZFZHX1BwS0RPSUowN3dseDhVbHU4RFpKZ0dRX0hlNTJUOU0xMHctWjZaTGhBUlNEaTJFU25mTU45dE10bmZhR1Z3TkZSQXBHc19HRHdPWHNMRTZpRVJkTWliWDNla0JXQkNZMExhcTBnS21wZVZCbjc5T0gtM1hNSFkwRVVDV2NtN1hyZDlOdWU5U04yUFBLZ3BHc2JNVzRmSXpBa2pZNFlibnFoM2dLWHJvMnJrQmY4TUYzZDF5LXZaZzFDUXN0TzV0VUx4cUtTcmhEUGdXdVhlekcxUkVEZ0NMS09iTG4teEo2ZkZFS20wZFVCdGExUmVYUVRoem11eDlXZTFZajJKZlp5ajZ6Z3VhdWUwb0F1NlI2a3JLajhnYmVPMDNTSE5MTnI1SGJRdlIwcG50dXdvaS1XYzFfVGhZSk1nMVdBeEhIM2RnOWsxYUdpZFdCdTE4Z3BXMWdjRkVtWkNkRlpHOGZTRGVuS0VVdkhaRDJReHpjc0lBOWVNRzRTbWtwZHBnS01RQ0lRTDhObjcyMWF4ejdDQm9uYldReTFNcktUNnBtSW1hX1g2TzhqUnk5TGNkQzcyTGd4a3lEcEJ1VUFheDItVVRCR0FjU3pfbE1YSnhiWjJWSGhSaHJaeDhRaTdxQkw2amZpdm1RWFVrZGd0V3U3dG1BZTlCelppaTBpTzRuekVuNVR4ZVJ3JnNhaT1BTWZsLVlUVTl1V2xjclFDSktBNTVoenUzdDhZZEJaSVVzYjg3S3pEdFhnZDVydlpJQVpSUUNHR1p2eENYcGVNdEV3WGtRSmpLNk12YWxfNUNsUWhyTDZ0ejI5c2pHRDlkdmJKOGl3dUl6eHJkNjNHTFExVHpteXJNWGQxTUFwNFgyclcwS2YtQU15MlNxWmxDUTBVNWlNTDZ1UVd5c3hqVEtxUDF2SWNsTTVBOUdUZmpmS2VwVnJSdEttLXFFTXZobjBBcnBkdmdIVS1LQWw3TVgtN2pmRmF0bXJxeW1vcXlodkRaX3JkMnI5Q0Rza2kwMzVSSHQ5Ty1temIzSnphVWVWM2VIZ3luZEFtZ3pMYk9uU0lFQUVmbzJHMFpDbnZNRHZ3cHZPT0l4SllRN0hZbldBU1VSZ3VHTjJlUXhYY0M4LXFlSE0xRXl0UGZZelowTlpFOVBNQmVWVURsYTVoSGdMZEJta1R2ZlVaNGY1dG1oUWl6dTJKYXJLUGE3LXFxem1TcjFGMVlaMmYmc2lnPUNnMEFyS0pTekRnNGVsaklqSGFERUFFJmNpZD1DQVFTOUFFQUJhdWdmYlZQajJJeVBMdWo4S1VxTk1qZE5jRzNIQUFQTEZRcXVhbVQyZHc1ZVBDR2V3YVNNeUtVUTRmaW1lUnRuSEc5ZGJLQ1N0QU5SaktmMzhpS281WlRfMEpLSm5PT0VPMkpUVGVwN0Exc1ZvUGluaDY4cG9zYVBrMDM4THlmUmpQX2JsaUZ2eGxPMzNpWVEwMTFrN3NhVHJJLXBFX21ZZmhFVHZyRkY2ZFUyYUVqSms3OGxrOUo3a3FpelBDdFd0dWtxQ1RHMnI0SmJIc3VqYWdkbEhCVm1EdHl5RWFMelNVRFIzc21YZ3ZWVEl5VlFCS2cxNkJEUl9KR0M0RkdvUU5kVW9HZ29HUWt3V1FoczY3UVphQmlYbHdScEs1UEw1cEJwcFBNeFNTTkcyVXpoRmkzT0J6bW5CNnpmWHBXZTRaOUdBRRIAGgAgASgAMAQ4ABoeChpDUEx2cGF6OHNwUURGZUlDUkFnZE9DY1ZXdxAF" data-ifc="[[["10,10,10,10",null,null,2]]]" id="square" lang="zh-cn" data-creative-load-listener="">[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=Cny09bLQCavKJEuKFkPIPuM7U2AWf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQmpAnVGdlCnv4M-qAMByAPLBKoE3gFP0JzVAo0a3Alzu1yYVJgBfBjZFj2RKSBsr06ouZ30qeOySQUcPnSX5Wf1Ijo5ALxTKfgHPgJtEAXlwNtuTAsBxsQFGW5A5zIM_MCuVF6wCvBllPO2wiz4LXeUBdC7aivr12x_sbeJ96kk4c80knixFju8QYoBwU6gZUKDAN9h2yGb0Vl24MS1e-Psl5Gsd__CxTm6WX5SyI2V0mpwSliuveC8qShhKxLH2gBDho7A3TZkWK6BRXEtPehg02zxFOfir5sl6qWouItWqhekZRuScMNP8UN-b4Zu8mFtMxbABMH0pcflBYgFuszL4VigBi6AB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljZ1qWs_LKUA7EJCwUgJBVzo_-ACgGYCwHICwGADAGqDQJDTsgNAeoNEwjt9aWs_LKUAxXiAkQIHTgnFVvwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAD73QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE&num=1&cid=CAQS9AEABaugfbVPj2IyPLuj8KUqNMjdNcG3HAAPLFQquamT2dw5ePCGewaSMyKUQ4fimeRtnHG9dbKCStANRjKf38iKo5ZT_0JKJnOOEO2JTTep7A1sVoPinh68posaPk038LyfRjP_bliFvxlO33iYQ011k7saTrI-pE_mYfhETvrFF6dU2aEjJk78lk9J7kqizPCtWtukqCTG2r4JbHsujagdlHBVmDtyyEaLzSUDR3smXgvVTIyVQBKg16BDR_JGC4FGoQNdUoGgoGQkwWQhs67QZaBiXlwRpK5PL5pBppPMxSSNG2UzhFi3OBzmnB6zfXpWe4Z9GAE&sig=AOD64_1rD-C66vH-nX8vHB0gzLVf--8eEg&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE)[9.9元囤算力，Token一站式调用](https://adclick.g.doubleclick.net/aclk?sa=l&ai=Cny09bLQCavKJEuKFkPIPuM7U2AWf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQmpAnVGdlCnv4M-qAMByAPLBKoE3gFP0JzVAo0a3Alzu1yYVJgBfBjZFj2RKSBsr06ouZ30qeOySQUcPnSX5Wf1Ijo5ALxTKfgHPgJtEAXlwNtuTAsBxsQFGW5A5zIM_MCuVF6wCvBllPO2wiz4LXeUBdC7aivr12x_sbeJ96kk4c80knixFju8QYoBwU6gZUKDAN9h2yGb0Vl24MS1e-Psl5Gsd__CxTm6WX5SyI2V0mpwSliuveC8qShhKxLH2gBDho7A3TZkWK6BRXEtPehg02zxFOfir5sl6qWouItWqhekZRuScMNP8UN-b4Zu8mFtMxbABMH0pcflBYgFuszL4VigBi6AB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljZ1qWs_LKUA7EJCwUgJBVzo_-ACgGYCwHICwGADAGqDQJDTsgNAeoNEwjt9aWs_LKUAxXiAkQIHTgnFVvwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAD73QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE&num=1&cid=CAQS9AEABaugfbVPj2IyPLuj8KUqNMjdNcG3HAAPLFQquamT2dw5ePCGewaSMyKUQ4fimeRtnHG9dbKCStANRjKf38iKo5ZT_0JKJnOOEO2JTTep7A1sVoPinh68posaPk038LyfRjP_bliFvxlO33iYQ011k7saTrI-pE_mYfhETvrFF6dU2aEjJk78lk9J7kqizPCtWtukqCTG2r4JbHsujagdlHBVmDtyyEaLzSUDR3smXgvVTIyVQBKg16BDR_JGC4FGoQNdUoGgoGQkwWQhs67QZaBiXlwRpK5PL5pBppPMxSSNG2UzhFi3OBzmnB6zfXpWe4Z9GAE&sig=AOD64_1rD-C66vH-nX8vHB0gzLVf--8eEg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE)[天翼云](https://adclick.g.doubleclick.net/aclk?sa=l&ai=Cny09bLQCavKJEuKFkPIPuM7U2AWf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQmpAnVGdlCnv4M-qAMByAPLBKoE3gFP0JzVAo0a3Alzu1yYVJgBfBjZFj2RKSBsr06ouZ30qeOySQUcPnSX5Wf1Ijo5ALxTKfgHPgJtEAXlwNtuTAsBxsQFGW5A5zIM_MCuVF6wCvBllPO2wiz4LXeUBdC7aivr12x_sbeJ96kk4c80knixFju8QYoBwU6gZUKDAN9h2yGb0Vl24MS1e-Psl5Gsd__CxTm6WX5SyI2V0mpwSliuveC8qShhKxLH2gBDho7A3TZkWK6BRXEtPehg02zxFOfir5sl6qWouItWqhekZRuScMNP8UN-b4Zu8mFtMxbABMH0pcflBYgFuszL4VigBi6AB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljZ1qWs_LKUA7EJCwUgJBVzo_-ACgGYCwHICwGADAGqDQJDTsgNAeoNEwjt9aWs_LKUAxXiAkQIHTgnFVvwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAD73QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE&num=1&cid=CAQS9AEABaugfbVPj2IyPLuj8KUqNMjdNcG3HAAPLFQquamT2dw5ePCGewaSMyKUQ4fimeRtnHG9dbKCStANRjKf38iKo5ZT_0JKJnOOEO2JTTep7A1sVoPinh68posaPk038LyfRjP_bliFvxlO33iYQ011k7saTrI-pE_mYfhETvrFF6dU2aEjJk78lk9J7kqizPCtWtukqCTG2r4JbHsujagdlHBVmDtyyEaLzSUDR3smXgvVTIyVQBKg16BDR_JGC4FGoQNdUoGgoGQkwWQhs67QZaBiXlwRpK5PL5pBppPMxSSNG2UzhFi3OBzmnB6zfXpWe4Z9GAE&sig=AOD64_1rD-C66vH-nX8vHB0gzLVf--8eEg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE)[打开](https://adclick.g.doubleclick.net/aclk?sa=l&ai=Cny09bLQCavKJEuKFkPIPuM7U2AWf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQmpAnVGdlCnv4M-qAMByAPLBKoE3gFP0JzVAo0a3Alzu1yYVJgBfBjZFj2RKSBsr06ouZ30qeOySQUcPnSX5Wf1Ijo5ALxTKfgHPgJtEAXlwNtuTAsBxsQFGW5A5zIM_MCuVF6wCvBllPO2wiz4LXeUBdC7aivr12x_sbeJ96kk4c80knixFju8QYoBwU6gZUKDAN9h2yGb0Vl24MS1e-Psl5Gsd__CxTm6WX5SyI2V0mpwSliuveC8qShhKxLH2gBDho7A3TZkWK6BRXEtPehg02zxFOfir5sl6qWouItWqhekZRuScMNP8UN-b4Zu8mFtMxbABMH0pcflBYgFuszL4VigBi6AB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljZ1qWs_LKUA7EJCwUgJBVzo_-ACgGYCwHICwGADAGqDQJDTsgNAeoNEwjt9aWs_LKUAxXiAkQIHTgnFVvwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAD73QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE&num=1&cid=CAQS9AEABaugfbVPj2IyPLuj8KUqNMjdNcG3HAAPLFQquamT2dw5ePCGewaSMyKUQ4fimeRtnHG9dbKCStANRjKf38iKo5ZT_0JKJnOOEO2JTTep7A1sVoPinh68posaPk038LyfRjP_bliFvxlO33iYQ011k7saTrI-pE_mYfhETvrFF6dU2aEjJk78lk9J7kqizPCtWtukqCTG2r4JbHsujagdlHBVmDtyyEaLzSUDR3smXgvVTIyVQBKg16BDR_JGC4FGoQNdUoGgoGQkwWQhs67QZaBiXlwRpK5PL5pBppPMxSSNG2UzhFi3OBzmnB6zfXpWe4Z9GAE&sig=AOD64_1rD-C66vH-nX8vHB0gzLVf--8eEg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE)[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=Cny09bLQCavKJEuKFkPIPuM7U2AWf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQmpAnVGdlCnv4M-qAMByAPLBKoE3gFP0JzVAo0a3Alzu1yYVJgBfBjZFj2RKSBsr06ouZ30qeOySQUcPnSX5Wf1Ijo5ALxTKfgHPgJtEAXlwNtuTAsBxsQFGW5A5zIM_MCuVF6wCvBllPO2wiz4LXeUBdC7aivr12x_sbeJ96kk4c80knixFju8QYoBwU6gZUKDAN9h2yGb0Vl24MS1e-Psl5Gsd__CxTm6WX5SyI2V0mpwSliuveC8qShhKxLH2gBDho7A3TZkWK6BRXEtPehg02zxFOfir5sl6qWouItWqhekZRuScMNP8UN-b4Zu8mFtMxbABMH0pcflBYgFuszL4VigBi6AB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljZ1qWs_LKUA7EJCwUgJBVzo_-ACgGYCwHICwGADAGqDQJDTsgNAeoNEwjt9aWs_LKUAxXiAkQIHTgnFVvwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAD73QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE&num=1&cid=CAQS9AEABaugfbVPj2IyPLuj8KUqNMjdNcG3HAAPLFQquamT2dw5ePCGewaSMyKUQ4fimeRtnHG9dbKCStANRjKf38iKo5ZT_0JKJnOOEO2JTTep7A1sVoPinh68posaPk038LyfRjP_bliFvxlO33iYQ011k7saTrI-pE_mYfhETvrFF6dU2aEjJk78lk9J7kqizPCtWtukqCTG2r4JbHsujagdlHBVmDtyyEaLzSUDR3smXgvVTIyVQBKg16BDR_JGC4FGoQNdUoGgoGQkwWQhs67QZaBiXlwRpK5PL5pBppPMxSSNG2UzhFi3OBzmnB6zfXpWe4Z9GAE&sig=AOD64_1rD-C66vH-nX8vHB0gzLVf--8eEg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI8u-lrPyylAMV4gJECB04JxVbEAEYASAAEgIFs_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWDW_xUFupVGB4pdOqVYkMSaciEcDkcBu_sbqQ43Zbk-NRMqoPE7M4OlYS3wVNe4fwekdcR_50jPGDw8N2q1NaaYiMCfIkRpzJ-wZVgzE34_VztlP2NqrecKJArUvG9GR6nJ-_gIhBfD12h8f41GIkN4xdS2o_znRfqCwj-i8a7-8tvbjfhnnchtkNeEvBErYnaOhzyHiLka6n5N7bWjqEhN5VWkvXyQC7U_N8WOnltZuEycfKsm8izN56HLlwZoL0XYYnViVWokl5VYvsiJHLCLkfdAIzhXrKi9SwpZawBXFuZxjpEwT6xvGbjXHoxqGnnfEHgpTyjGOHCOEHeQFuW4ltMy70Co6-icWdX6WB3JKJ_jLEpX5I5D5dgdKvHVMpoAWR_6lTHeVqBNcmruymdZyZbD2CRgve1jMKrSkD1bhZxKdYn7xFtTtzKloacGZ7o9maQVyhbWYaBKo_3MpQJF1Hd6bJxNuGoQb4g7rkGg1hsPkzbjTUWr1poFzUH6f6JIOwv29l3KxVZPitDD4du4dnZK5BSW0MvsDkWobkYPV0sZgsdlZyHoSTfrn2HtK44gYVWcekiCxfxUdRDhbwqk0d_ay595NWLcgF1nWOWt5tPqmBb2M_B_LG_IIv7-A6_Y-K20W_x97HusF755u-CEuEpoEmXQgxpl-5iLU53sHM7Dpq80G1xrQtT5FJtPlBYTsqeK9VQQu55BaAMrNk6XMUj-bVxa9JmOcbgnrcAavmFVhxXvEdCM3z6ZI2rkf-roQYhadNp3WgtFIBemhHafPjAAQtn48IOyLftmcM7XxstNL515mXOWGWYyHa4bjH4Z1w5dUZt-IvrSdDrGND850imZ9sNMh0rsKL7LcvSPqF54glGOuLo2aWaAjlNlvDfk_UfBGbgcvJQ4YfQ68nwyU9PHg5m4abBZTNRIdrBNeSpT8AdCyrbJSjvnTYJNLRjSlvHvSywIQsUyPlvn82hWHgU4CjPFSRIBEHI1USyvSH8RrLQ3G3S87rrmH-hP4S_Uctb-ICKL-BVNG37LJxsKz0X9Wi4okDwRebO7LK2bQtxB-r77_MGVDap0Iauk10-5njkv5Kec6m68eGsoLvgGHWl1BVhN_4G3b4lguPZ2xGf0hVocIRj0AlS0U7XH4wkSZfR45KyOiw3VnWQxT9dqbcEXllh2F35gcX0qfPcqwA7Tr6xJ9250gVmYUhI6xgh7v86lmMdVmncRkNQXHGqpngRlWEjpWG_GN_u7j5n1qGOkR1v6G__Lt48wLA5jztsXJaRr3f6wlNDjl1VmK6Q1IultHDC0qUH9R1xDpMynhEYa9uehVcIIoJ3DD97Gw2KPNYHixnTFkX5lhw2goT4WHZ8J1h5pbJXLwTOlgLo1NjkjgNmlmehYQQi_Y9ofc1Bgjdu9zmTYxvFK8dUx1g4RUO9zIp1x7qw7t5e5an62SofCIPAs9Kpm1iPhgiCFapT8ueg45EA8i_xvSIBspskG5B7hGq_0Q9WfQk3gnN9N3ZFAH4zHqma52hf_Fv4QDlYAIt2dueZloEpSlc0ECNMqigf9nBXnT64TKy2KKiq0Aaou7KZfflChzXIRk0IGAVjvlW0bSozhQrTuHW0cJASTq73NBKx0JE006YbbAVIPI4_0jfV2kweTNvwUksDLFw1-Hy9uO0Xvg2EehwcYBimv15xrXbxnQ_ZFPInJ0Rz__3_9AQu6Si1AMG2baAVbnY3Mg5dWs4emb5NsbugEUtW5B0FXSFzskCVbE54J3vnHX2XqlZUI_s1fJrGUpb0c6XcGGknujhZ7a06vzam5gXlc5eEiMzn3M7WS6umylPWCZKSbMLB8N2RZlsBRYZ8oEfxweI3-GPCEoO8vdmtXOY3nFkfz2e7nGBgaJ3P4WpdYiOtBuT00QP9rslAmZ_ofZ8rnlbzAV-2OjF_x_I_88OxFQ2IS3oXf47D8nkRhj-53-Q6gjM2njovM0nuBCuNzjf4t0PmDQv_GwRkwnO9BGWBRbHGZyAEB9l7z4Mp00axzAbGNcDPXGL2CmIlH8kqLX2vRiq5_Nax0-06j1s6HhXpjp3Wbwa_V9O7wAEkbC3Yf53QlodJROZXWsfKoYpcJX68EiBP6ajzoKBxN4VfEvpLFATKgOwUrMNqd44dX8BLUkGcQkJUMNDUPv05--eb19ywg7LY6nsqyKMqdH-jU7MpLr1n85e3GCqvdd7BXDSp3NQWBJNVzUcLnM45EAhm1XhIasjigAgfv9q56uJ6yRFtNGgNVYCpQuydY1GD7XMoL47EcegUGztAuMVNy8v8Vu0FOulYa4LkEPFWyxECcQIcugN9efLk8ljidbuAcsWTWaNIhcHf6FeAbnTVfsE0nNGO2ITvZ-EBmDd0WOZlSs-4D5RkBOszNZ2H6LaAtC4vr26JDPQ0yydzuumj95Lcg1Qr73G2p4C-DKK61ZPfeM3RZwU1Edv6WrXcYk5FjbU3kBo&opi=122715837) *sensor* is a program that uses IPMI commands to show and decode Sensor Data Records and current sensor readings for all sensors in the system. The readings are only retrieved for Full SDR records. This utility can use either the /dev/ipmi0 driver from OpenIPMI, the /dev/imb driver from Intel, the /dev/ipmikcs driver from valinux, direct user-space IOs, or the IPMI LAN interface if -N.
+
+Note that this utility currently only displays Sensor Data Records reported by from the BMC chipset. Some systems may have other devices with sensors that are also available via IPMI.
+
+## Options
+
+Command line options are described below.
+
+-a snum
+: ReArms the sensor number for events
+
+-c
+: Shows SDRs for the Child MCs on a PICMG or ATCA system.
+
+-h tval
+: Highest threshold value to set for the specified sensor. This tval can be in decimal, or of the form 0x1a, to match the raw reading value shown by sensor following the " = ". The value passed is set as the highest threshold value, with the less critical ones set by the utility as incrementally lower. This simplifies the interface and ensures that the threshold values do not get out of order. This requires specifying the sensor number via -n.
+
+-i id
+: Show or set only the sensor Index corresponding to id, where id is the hex ID of the SDR as shown in the sensor output under "_ID_". This is useful to repeatedly view just one sensor reading for changes, or to set just one sensor quickly without reading all of the SDRs.
+
+-l tval
+: Lowest threshold value to set for the specified sensor. This tval can be in decimal, or of the form 0x1a, to match the raw reading value shown by sensor following the " = ". The value passed is set as the lowest threshold value, with the less critical ones set by the utility as incrementally higher. This simplifies the interface and ensures that the threshold values do not get out of order. This requires specifying the sensor number via -n.
+
+-m 002000
+: Show SDRs for a specific MC (e.g. bus 00, sa 20, lun 00). This would be used for PICMG or ATCA blade systems.
+
+-n snum
+: Number of the sensor to set. This num can be in decimal, or of the form 0x1a, to match the value shown by sensor following the "snum" tag. This is required if setting hi/lo thresholds via -h/-l.
+
+-p
+: Persist the threshold being set (as specified via -l or -h). This writes a "sensor -i" script line to the file /usr/share/ipmiutil/thresholds.sh, which can then be executed at each reboot by including it in /etc/init.d for the desired runlevel. For Windows, the filename is thresholds.cmd.
+
+-r
+: Show Raw SDR bytes also.
+
+-s
+: Show sensor list in a simpler format without uninterpreted binary values. Only the user-friendly interpreted sensor information is shown.
+
+-t
+: Show any Thresholds for each sensor also.
+
+-w
+: Wrap the threshold data onto the same line as the sensor. This may be convenient for scripting.
+
+-x
+: Causes eXtra debug messages to be displayed.
+
+-N nodename
+: Nodename or IP address of the remote target system. If a nodename is specified, IPMI LAN interface is used. Otherwise the local system management interface is used.
+
+-P/-R rmt_pswd
+: Remote password for the nodename given. The default is a null password.
+
+-U rmt_user
+: Remote username for the nodename given. The default is a null username.
+
+-E
+: Use the remote password from Environment variable IPMI_PASSWORD.
+
+-F drv_t
+: Force the driver type to one of the followng: imb, va, open, gnu, landesk, lan2, lan, kcs, smb. The default is to detect any available driver type and use it.
+
+-T
+: Use a specified IPMI LAN Authentication Type: 0=None, 1=MD2, 2=MD5, 4=Straight Password, 5=OEM.
+
+-V
+: Use a specified IPMI LAN privilege level. 1=Callback level, 2=User level, 3=Operator level, 4=Administrator level (default), 5=OEM level.
+
+-Y
+: Yes, do prompt the user for the IPMI LAN remote password. Alternatives for the password are -E or -P.
+
+## See Also
+
+***[alarms](https://linux.die.net/man/8/alarms)** (8) **[bmchealth](https://linux.die.net/man/8/bmchealth)** (8) **[fruconfig](https://linux.die.net/man/8/fruconfig)** (8) **[getevent](https://linux.die.net/man/8/getevent)** (8) **[hwreset](https://linux.die.net/man/8/hwreset)** (8) **[icmd](https://linux.die.net/man/8/icmd)** (8) **[pefconfig](https://linux.die.net/man/8/pefconfig)** (8) **[showsel](https://linux.die.net/man/8/showsel)** (8) **[tmconfig](https://linux.die.net/man/8/tmconfig)** (8) **[wdt](https://linux.die.net/man/8/wdt)** (8)*
+
+## Warnings
+
+See [http://ipmiutil.sourceforge.net/](http://ipmiutil.sourceforge.net/) for the latest version of sensor and any bug fix list.
+
+## Copyright
+
+Copyright © 2001-2003 Intel Corp.
+
+See the file COPYING in the distribution for more details regarding redistribution.
+
+This utility is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY.
+
+## Author
+
+Andy Cress <[arcress@users.sourceforge.net](mailto:arcress@users.sourceforge.net)>
+
+## Referenced By
+
+**[isolconsole](https://linux.die.net/man/8/isolconsole)** (8)

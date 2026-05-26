@@ -1,0 +1,38 @@
+---
+title: "gnu_dev_makedev(3): manage device number - Linux man page"
+source: "https://linux.die.net/man/3/gnu_dev_makedev"
+---
+
+# gnu_dev_makedev(3) - Linux man page
+
+## Name
+
+makedev, major, minor - manage a device number
+
+## Synopsis
+
+```
+#define _BSD_SOURCE             /* See  feature_test_macros (7) */#include
+<sys/types.h>dev_t makedev(int maj, int min);unsigned int major(dev_t dev);unsigned
+int minor(dev_t dev);
+```
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DAbRplVYGSaEH5Wx36NP4wRVJfG_Tz07Q68MEGjHO_ueu1u4jsrcUCtGtjj1KZvTF3XfGjKwHe1wglw6Mq2qRo83ZV0utfv7wldPlA4j2yZ2n31Fs)[![Advertisement](https://s0.2mdn.net/simgad/12156120555578796090)](https://ad.doubleclick.net/pcs/click?xai=AKAOjst6mmINlarHz6iBMgy9oeDaCF99xXiJvZXpyIZBY8NOmn9__n-YdSf2xFd6y_Rj9hlybolS7npeSqYcTIEQWHWbjp6BLvq5y6E1XGf0WZatiITEeCzAcEXPN1vTr-rd01zAi9szaGns-4TDabJ-MK70sBioi508rRMMPPGw6BgJu7CNviGv8TTwKFjmUUyzUn4Ds-igraqhUjX4QZEcLUSmVLyYaugRH0aRhb32OTx4S-cRveQBzAnGnGxufUJglkW_yTk9vy9Nd6uiUmadzq023lSDNxC0ipysG80K5P6COj5wGwAH3-Ku9so6BMe2BjEnMlnrLnKqNQ_vWZLKggT0_Cs2QJJzpSzCb8qCIKtTajOchfbuP-dMG5ZA-Ib9UB4FSvCkX_ZsJDb3C3M4zFGdHmDEY1hU7DuBmvcOZE5kdPh3CrIJBuY0cQ1mQ8fUsLeZ1YdfoMvifQgdc_7vaeREH5MWQrtSuaLybBjTXbVcaHu4ZW1wzZto3n3r4fGmkaG33Vpa5Rr_46rEK9JBX5JZBYoyvCAt1HXBzLa9_MLyKXSH8M1L2PX0e4fjL4iVCEIn0ABU1zGe8j1y9Xh0cQfrKdnZdBHb8y2SLFYM4Y5C2xq5FJmzICSM2dVMk8-og1mOuggTUioZN9GpBMT3uN8HKF7NxhjCuH8TKA35_b2p1sk3_PPfmJWSNMKF_kcXbfXzwJ5khtN3tvbdRkRyeYshQBpFBtR9W1_ddadY_LlRhWKVBKpF3sJWoSQ-xl3G6kLA4ENufLISFyLgrWi7cCZvUyBdT9znbA5-8egMUgc9NOQZmzgSLewxCHEDeHcd0_GsdfWRlegpK5U9yyD2MNdgsLRqUurnjgCGOJwX4x6HZd_Ff8mHsc80JznNJyGHa0IOFJVfeDpx39ZhEwGWMTowL9h6Q_uPtGttkXNTF2SmHyh-M8luW2lKzzJiHwX_62SGz3G_dOt9su-i9PdvhJdkpR0sHhNvydfG2ka7-3zF4h3ctgX10_uFCRiaFPiJwS_hm90brVCFMnGhP9RCKmXlCesoeyi5esbXFLWQJdFF5VSDvsxJdoJpN6T_JJw5_3gEGckm9lP37Etz3p-YyvLLMRNZdBUi3cdYgzFsq42xZSaZKyBSSrnKoUuAKkQx_Ysz-hKZZatg68uEnRw1gTQx01T9_uQlxkcAELArAUUtqSaxvyVZqJ9O9sRg5JxJ040pR821n43UoYCrilKN3SF88xyLDl0HI_UmeeFRQwme6Tiqsb5p0TGIsBZlMGdbjxw2l4W6XgkzHGxdAPHT179vqrIyIi2af6dQSWpL9KdQ_UVmr4OLZrkf8bqOvQbVy7FJu5XHLA0U5aIRtA3CndYFeE_iTnuMHpu_Rv5GwlW0enIQfEIkIuUlgkDH9EPW3x9FF4u7_T8l34m7Hoh5adLvw8PZ3pv_g0bQmuCDa5QJh764V-JrUGf_HG-LG9lnPctVYL4ChK_9KMifQ1ivk3qmWpZ6saPsalnJPOwQVglZCETWHfa_wim-jk1Rp-rGP2EEPys7WrmD-WArYXIyDWRq2hzzRVrpYEPLicEHYUqP6iuxDP3w82APAastA4HMFa6SCorhbLgpr7Cj6VQ2vSra&sai=AMfl-YQcN66_y4wrbL5F6OVuzOZCSE1kQskFZWH0v1eGRq4fzA_L0e9jWWJOpCCISBUPE6X94eMYB78JISEHlhYc4YRylftTYtCaIRmyM432htrcq4qMuSpQkUdSDRbXo_uXTHaq2MYpN7TfnlBtLJ-HWx8dvSqPYHct81TSCVMPzeIVZ0vBUDUOx51KFuA9fBkbUPtktHWws5qDTzjMQYMk6Hu-DhvHR5bNva6E0Cwgp4tsTnVCqAGKbqSI-elhmOa_6m4MyBAvEdpuVwyW9arAgwg67j_zkktmH7DwbD1ZgSUWyy66AvEj-T37eswMs-vyrrBmTY0YTveosyegg2VA0YUEo9Pc347WUg4p5m4mgn9MOR2KJL0G84L0jmvMndAsmDQOgbvmgWiGnVjCKXFfSEPfozKcX-UbCbxLqBlTc44m8_ZzRONlVY3GDiNCsTP7Dv8IuBbBpM7-HweXzJHfet9B_uZENLZLb9yJ9In5gPTAwHGC3CH2F4__n93KqpLxbRBCWKNFOVEoLa3QKe-5CcoAZ74001ccZzEWMoNR5RF2ImQ2ELhBeK20ZAP2r9ZJN51rKCNpTqV0YveHFs6EvFFzGXM_2B_PtCzm-tm5dUCKL75zhXeCv26sTA_rqC2mleHcGbHtPAW0D2_L8zR5cj4jTkeSvWrP3Xo18xoNZrcz_GdxNFXJdD3uz0ujKd4hcVzwLNGkTIFJqYx4sb3p47nAIhPSuwVn9bW7ZIS8GopyEDm3E6LgxuZjNYKRB3QGHMlv9n4gGgbuDU_ZwrrX7_6StZXO0fIjWIdyW1sTOLoxaO2qZem0ipuxCb19n8KQMiSrjZJwtlTg2JkXiGo0deuToeefaJkc1DBgZw&sig=Cg0ArKJSzNgRXnIt3odT&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX350jpyvBKCd4GsKKX-YU5FPaUwTX_viHEcjjR48ldCZ-Jg-ccGEjjefsuTL3m_cw2TAChEdBkoBBdk1A-nb3N3DuXjLjiihYw3aaGvZ00dp2a1QZspxwnliW7vy2u4NE4racTLdpd6K9BwQqZ62uIjJA9UEiH9eFTwpCJlyRKMKZK1ax5bd2v2typouy6NA0vDgs_PFb-YC-jxlrzfqAREeYxCcK0bHmlSRsvVqunafe1XGns3cCW9GKCGDbtJbuUIviCvwnua5nR4yfO3tCmUVgF3GP9BQe5M8sVp4V5AL6n1td9QDzmD3ZceG2EUsw_lZtcBcjxkOw_KdgBjOWib-nrO-Bv5aPNppR4oHH_iPEzshtSBy42qRcX0fdAqiibWJqYCAyjUoOqVq9XFhA15tLIFtEzQWJ7Ln2LtcOSOWBiufHiiDbmfGUEUPltMxocF0nM9xp6FhjeMn6vOGFKbB3Cc5HtW_AG__sJ2FU3odZp8bYolxBeBOm-Qy5oD0Clua3djrMD1XXkvxYa_9RtCKSuTMZp-80MhgE0h0DWt7ysEWXU46S2kS55jLJjHivwolLaNNfIF6Zk0kugZCnSbdQK_BrcG7X9oEHV7Jk6oBUEHrq_6OqCoY6qernK-szi0n3iya5ygt0DdLBQI3OsVlwsoBOxyRo6TAvYCKNxWp4vCwUDaTuKDmaUF4UeMejCFaQlk0OyL9wt1b5Urmlj-jzw9qkJXrUbvKXOi31Db3hkpdz_7fUIA4zWEHQ8wjW7L6FioZi2An9XM8WT6bvgQQ-lVU6zUxLwWW1etW2DpNrlzcXL-X8-YydBD2j4FtF42G5sI19EuTVvBeAs9_KD9mb22hJgeB78Zm5HMPipHIQSBoH4UoptzEhNbmrI97ZdowSa2TzP0PNtmodz06bim2Deph73sIW3DBndkDtL_G-g4IWer1KZwNI7g4n_gwD439eHLM5eTTboZGdWkBa6YLWgVfRhP9XFEZ38DZ3Dgo4aHy5Pu2UYTasWk6z_qEasGT4EFgnwsN1tY5ZLa6fmXbqPt8Tdv3ACXlNiByn0QlKwlYg22c3EoeVIsG9WGiagJinYuKO14knmfW2QjLL4DJEWBHtek7Dbs75HPURx__jrFZH3A0DVSezaMA6Q3lb56MHST9DcbA5ToYVdQqa7mdgDg_MiHdN0s6HQ2aWmIWcrNYYur0xO0llEwcQNyr4gffUhLBbeVbqTH2bbLCY93JHOFo5pWeFdLK64C0-IHPbJ0hR_uw7tvutQtN6LN-J3jmnp_kh2GXkPvr07SydOqy7FxyDECQU-u2IGTQsGHmjLtgRqun8jU2r3biFxGX896E_JXcsAdlVyiVNyUKMCaIiONCsWfwYPFxwFh7nDqlo6ugfdAwey0BC5LmiKiNTrjtuupCaGpzSXRdVmbB2FOcQIKTg-2Iog8IEkm0Rd_rDtx9A919lsy3jC9yQBTeNQ8SFT5ikzmoNQyEwFzkK1SsWakS1RluqZPRToxJfA9oVfsqYzqOF7QIGHXi9TzrYY51wPzF_yYAcNoNZNxa5Gw-oNSY8elSrXaDo7Nc1R3y-8qCOBqX9Gdhb-t5Vx3_3wfvfzq0eAKSdbaqEMB5N01LIdPEN9ZsBoFfhYkZMwjx1BXUKonNUanZmb64aH7ZnL7aV1_Nc-Cp8OSKDQ6Psm3JLDd43t00rAiWQ6Bh-rd2oLG8ls1JcVRzpGQZR6DZdHOPZRuP70Wjaui5Xw9wlhFCbYvliBOrYchYEvfJG5TweztIm0NfwlxqAElW8maJV8jajhjktrqT2TqXy3r6jW5g5E6pQQJPwTX5SfTldPpMygw0ijHydQhtASDcu7a3baVqPJkW2AC6N-JPedxGjDwzIZwQmOzH3qQFSVJpcByq3PQ9Qhc5urx2MEsugqixOyksdEpb13HnYBYNQEUnbSO3xcxVLu4vDeRJLDmX2vA1hOcee3_bhVr9Ir6ngSxRRre80CdgTLLZ3K-x_hAFCNoNnrovsLzNf9oV-WhjYZ7fpZSXuYUEalDMwRwl6HyXscxwAxiiAQMterYpCGEbn4PJ6W1aKTQy7aRuyGNjtbGWkCXil0I_5XBOckSkJ0pjFGtDXlOzyommtTEUeXNfUZIVLiUKwEy20N_jU5Yv7k-hlbVVweJN4zDmX7RItqSVN1GuGUg7-P-XDc6Ru7emirn5pZCBu4Vn6IMC6-0SfwrCp4sZ8wJJq9FiVNNpYwlPzIsitTPdCfnRDrc6sB9IWdicl7YuyjP-P-Ajw-7NcUfFL9CJofQLfASE94nTLkH598x5nU3kJBdQfr2ZoUgccBdS4y) A device ID consists of two parts: a major ID, identifying the class of the device, and a minor ID, identifying a specific instance of a device in that class. A device ID is represented using the type *dev_t* .
+
+Given major and minor device IDs, **makedev** () combines these to produce a device ID, returned as the function result. This device ID can be given to ***[mknod](https://linux.die.net/man/2/mknod)** (2)* , for example.
+
+The **major** () and **minor** () functions perform the converse task: given a device ID, they return, respectively, the major and minor components. These macros can be useful to, for example, decompose the device IDs in the structure returned by ***[stat](https://linux.die.net/man/2/stat)** (2)* .
+
+## Conforming to
+
+The **makedev** (), **major** (), and **minor** () functions are not specified in POSIX.1, but are present on many other systems.
+
+## Notes
+
+These interfaces are defined as macros. Since glibc 2.3.3, they have been aliases for three GNU-specific functions: **gnu_dev_makedev** (), **gnu_dev_major** (), and **gnu_dev_minor** (). The latter names are exported, but the traditional names are more portable.
+
+## See Also
+
+***[mknod](https://linux.die.net/man/2/mknod)** (2)* , ***[stat](https://linux.die.net/man/2/stat)** (2)*

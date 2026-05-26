@@ -1,0 +1,65 @@
+---
+title: "mysql_zap(1): kill processes that match pattern - Linux man page"
+source: "https://linux.die.net/man/1/mysql_zap"
+---
+
+# mysql_zap(1) - Linux man page
+
+## Name
+
+mysql_zap - kill processes that match a pattern
+
+## Synopsis
+
+**mysql_zap [-** *signal* **] [-?Ift]** *pattern*
+
+## Description
+
+**mysql_zap** kills processes that match a pattern. It uses the **ps** command and Unix signals, so it runs on Unix and Unix-like systems.
+
+Invoke **mysql_zap** like this:
+
+: 
+  ```
+  shell>  mysql_zap [-  signal  ] [-?Ift]   pattern
+  ```
+
+A process matches if its output line from the **ps** command contains the pattern. By default, **mysql_zap** asks for confirmation for each process. Respond y to kill the process, or q to exit **mysql_zap** . For any other response, **mysql_zap** does not attempt to kill the process.
+
+If the **-** *signal* option is given, it specifies the name or number of the signal to send to each process. Otherwise, **mysql_zap** tries first with TERM (signal 15) and then with KILL (signal 9).
+
+**mysql_zap** supports the following additional options:
+: 
+  • **--help** , **-?** , **-I**
+  
+  Display a help message and exit.
+: 
+  • **-f**
+  
+  Force mode. **mysql_zap** attempts to kill each process without confirmation.
+: 
+  • **-t**
+  
+  Test mode. Display information about each process but do not kill it.
+
+## Copyright
+
+Copyright © 1997, 2012, Oracle and/or its affiliates. All rights reserved.
+
+This documentation is free software; you can redistribute it and/or modify it only under the terms of the GNU General Public License as published by the Free Software Foundation; version 2 of the License.
+
+This documentation is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with the program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA or see [http://www.gnu.org/licenses/](http://www.gnu.org/licenses/).
+
+## See Also
+
+For more information, please refer to the MySQL Reference Manual, which may already be installed locally and which is also available online at [http://dev.mysql.com/doc/](http://dev.mysql.com/doc/).
+
+## Author
+
+Oracle Corporation ([http://dev.mysql.com/](http://dev.mysql.com/)).
+
+## Referenced By
+
+**[mysqld](https://linux.die.net/man/1/mysqld)** (1)

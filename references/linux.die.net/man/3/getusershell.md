@@ -1,0 +1,57 @@
+---
+title: "getusershell(3): permitted user shells - Linux man page"
+source: "https://linux.die.net/man/3/getusershell"
+---
+
+# getusershell(3) - Linux man page
+
+## Name
+
+getusershell, setusershell, endusershell - get permitted user shells
+
+## Synopsis
+
+```
+#include <unistd.h>
+
+char *getusershell(void);
+
+void setusershell(void);
+
+void endusershell(void);
+```
+
+Feature Test Macro Requirements for glibc (see **[feature_test_macros](https://linux.die.net/man/7/feature_test_macros)** (7)):
+
+**getusershell** (), **setusershell** (), **endusershell** ():
+: _BSD_SOURCE || (_XOPEN_SOURCE && _XOPEN_SOURCE < 500)
+
+## Description
+
+The **getusershell** () function returns the next line from the file */etc/shells* , opening the file if necessary. The line should contain the pathname of a valid user shell. If */etc/shells* does not exist or is unreadable, **getusershell** () behaves as if */bin/sh* and */bin/csh* were listed in the file.
+
+The **setusershell** () function rewinds */etc/shells* .
+
+The **endusershell** () function closes */etc/shells* .
+
+## Return Value
+
+The **getusershell** () function returns a NULL pointer on end-of-file.
+
+## Files
+
+```
+/etc/shells
+```
+
+## Conforming To
+
+4.3BSD.
+
+## See Also
+
+**[shells](https://linux.die.net/man/5/shells)** (5)
+
+## Referenced By
+
+**[ftpd](https://linux.die.net/man/8/ftpd)** (8), **[ksu](https://linux.die.net/man/1/ksu)** (1) '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[This 12-Minute “Trick” Relieves Shoulder Pain For Good](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=32620dc408c94cce21541a6e5f174526&acid=35131&data=MfSq77LnPRH_ek3B5BaXBSB0Jka5e6SETw7Gwy2MhMBEdc0ClUi5VVGj5TKhoyXtve09ROpkGgIech5ZH2WHix4rpXnwlFxyp5ocabXoNr5cGdPuDNqhFih98hv_B5NYU-dlgDickouTx1JXqR719-m6yIzlVyZN2VpD6me30KXtDftReNqARf1IhOzgBBFcdbZrZRMQ3JHufruuUpyDDtwWNvdkcP4BhIDnBYOetXXiFcrAKZljHa_PhhXqwtDkehYW0dAy-zdSn4JpaX7QNlVUa6dTq9oDUZmmq6LqVUBxQrw1Hss64Ofe476PuYsvj9I60UawJB88-03TYQjG1xjYGjjwD6c1vPGp6HIenYsCC8IMXLGv_-kTnq7cvYpXRvgJkItOz8MVqmuvCkEwJKZA2hoG_h0exLsHI9ZlD6-MWqCIChgZRB6cINGaA0Y3XIkzDbuxpOXImMI0l31sxB8foZWj-EmM2IzwOR3eWjKpeNLr7jZypkIsydsR8HUUBd37MVMeyBvoUjqtnPw1IwHJDTk8Z4JR_BRb1LzZGOkrnIrOyavx0VpkWJxxjH-AvkRWNsJxl8Bs3X1ZFOWVM6UoKXCfGZ2FHGsjZKcQ00C3jK9ZJ-a44LpdYttpDOvR47TV3XzM3KNsgUEbeSTWwMyasir_P4u_8Tl1unzY3MKhXGix_KrcfZ0vcHNosu2mlF6L-3pevKleTthpqWR2OsxBHCHuvPpUvF9l62mWi8XXytVW2I-AWqn-FqWRu06hfdCVgRN2iT30KMlaceJxQ0x4QRavdAvADtf-sZxBeMb-C5V5N84QoPJ1yvubsfAeclMQtQc3q2HIKh2i21iCz0Qj0KFyQd0EdEdGDgZb9giqUUH5nrckI3M7up0szKXjdlUw2c0RsvYsTH5ogbdvTC0seTno-G0gM_u_X2u-5i20j2_ThEyEyRjuYECCONnRxVqwlNLNShrfs1anrRA8Hv4mXxgLvJKAc6hpAAz0XtNL1uiyK6Cd4mkeJoc5D6Jsx7gpdBgU-ma2bj2oWD6ACTbKL0BROukBwgJLG4ytUBTb9CS6U5jMmsNklBt3o4uXApbl6rPLaTsGArI6Kiw1SUA903QioXeu8K-dYtvD6LYA7fgus9bBi_WzuRoIYAH8eUpTVTpb0zWGfyvZg-luRqVu7oq4nB2XsXjjNXmWvX5BxFhkSt5wPApb8wAtgB8nPYD8EfTOHf1XhUuAwfWGbcN2kCOw566d0aQXxdPWQ9-rlYePjZSgyuo8Z0Vpymvft8znMg2V6C6McUxG_lFHt_GfJrIJnJdGx4pO8iopz3DjfGAN0SeD1XIs6wdrrJcwUmld-7zMK_8IzxsCNR8EBLH30tvzbw3DyzJyR6-IhxrdsdMHTsN7MhfwQlSkhDlKT1-WiJxzseSp7i6qTXtIx5p3tNUfMBRxtGeT5hfZDM8IuIpIf9jSKDkkhrzzkx7ef0rakLf2lhH-SZCc4sdDyyARjbtHkh56mJUw-aCodNibqHGYXgLk7OOonOsQpdbMGGoDH820V5lnUqIePsS60OeINNlmbP7PuA_JDwM4Rby9X9wcMxbHHn1xDPIpb9-m7gUWl2VIyevqB5uNXN22Gz6DeKqvyYLaL5HO6FMj_Pu-I3FS2wzAKAdp8N8qoC3ETfHZEj-XSpxjeuqCPhhwgEBL_olM_HU_pLc3eleC7yTayNzXLQ8YbTuIEmRd0hZGXUzdB2AmnmCkTB3DgNzcxHic5Os7o32qwtMK081HdFVyRLylm2JS6ky2fX04ixdqv9CwxVmXfnMYWpzNpR9iTv2L8yQetL_tC1V-yCJRLPbWvxJMoWibbqDR4BYHpux6S_5RdAP-tj6LKlA_ZFrKuCcgV-CTKflln_SswWY0KpXgR_ESbUL-VQUXHZhkEqQ--myQdlJVlG6QOmSD7aBucPJ8SV46T6FCF_M3klMexOQ73xMUgzU6z1JflzXe6IntWSs99nipF49is5CbW1Scrw971Ix2gqifgXdvlm5JMnYtmytC9IDouzofQwqHy3ntHPVlXiwoiFzbJzz5rC_6x36SgnTh0E2GehZVmDbdKm5uZzNBMOjiZZrOVTe_-b47WPgMWcg0kPi_4Z-xVSrAtHWWpaqJvqO1ijGULZLrQY6BIDrryb4K-6BnV3gkJuhwE0EsnVh34WWP7PkUkeYQlCMy71TtrMM3PpVbZjGLvAXcO4fLG_7WEyb35vqDgpFsONPkQPxOL9Q_djLanW91YQ&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.016694&tid=102&gprice=hCqDY29PxgKCwEH9v2Ct_xRNEJ8SMbW04f5FQHwp9RI&campaignid=4849826&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCw6rdnX4Cav6_D5SL6tkP-ZmYuQ2ltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgSIAk_QRKABXCt4o7i5u2mi7v33R4MeIfA_POdJyBfJkctjHAZgx5sEXh29KqIep8LSmT7DC8sqqftJLPdeDfX34zgPZuYWVrYPHOBfbQImgIWP2QWY2KD8bzMebPV4RxKU2JRjaN6IB2ZANqsGChEPm_w4Vtt37jwet-rqYAlff3FEW-k5uIR3V7FaT31BIkpGnIoaQY1wLb3HD0IBtRjCrAcq8LO9e1v8zNeLC8Oa-ULOVm1kakUr3-9APRZ3NfFsjP8K82QLnJPkORSpLKZMQ3MS39A3Og7Hloj47gaD927gmHRMM62iZ-ZMNSP2BsGp0DS_1EYwau-sHAbP-YUPLtsbp9YsKGK_E4AG1OqakpDN7ZndAaAGIagHk9ixAqgHlNixAqgHldixAqgHpr4bqAeW2BuoB6qbsQKoB_-esQKoB9-fsQKoB62-sQKoB7_TsQLYBwDSCC4IgGEQATIIioKAgICAgAg6D4BAgMCAgICAqIACqIOQEEi9_cE6WIjj64PJspQD-gsCCAGADAGqDQJVU-oNEwiKi-yDybKUAxWUhToFHfkMJteIDgnQFQGAFwGyFxAYDCoKOTI0NjQ0NTY0NFABqhgXCRwv3SQGAMlAEgo5MjQ2NDQ1NjQ0GAE%26num%3D1%26sig%3DAOD64_1yCI-miB9VWi7tGOfqsVYQFy_SAA%26client%3Dca-pub-5823754184406795%26adurl%3D "This 12-Minute “Trick” Relieves Shoulder Pain For Good")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=32620dc408c94cce21541a6e5f174526&acid=35131&data=zFiJ4fVRQMl55c0FWjafF2iFKcFksYv9xQMfP9qcosViDB2-CI_YHzE_Byq3O6vfgmX2-siJ6Ae5qZQ8hHyBUBeAjZGsCy6_qKhqXXSdtuK9qOKOxNsIQUOpqJB-p3e10VqIm7oaPwiUFN6c43KCWXn5p3xVSDWYeEwfNZLRRyRHuwGoMP0BFh5JM3VDcZCNe1uIjjRAB46dhZA8UvwuiAyUbOTrtmYvNUlJAl1ZqxAEb6_A1ZpiMDr5XcT-RquRWwM9yvitvabsZF2SE6f6ZOdvBIzXSl2TMAQf8mM6z7DFBZt8tLnw2zuE1OKDyZD9IWOZSxLZI0DqJEZiYWvaM_UgWvUFzDk5OXDsFZik1Y-kOC_DgE2B7T3U_lU1esOdO_c3q9KfpPaYsbVnjMmjnn4Vn-PJlbTUiN4DQRZIGE6Y53xG0R9eTgGbbpjoUm0-sBtmUuDVWbF3sdkzLF5HwT314m_sjD3o2akGukoOGx57z7498xmr6ubPAApwXmubS2tBy_dofq6oIxLdsP-nxgCrf8-Dln3XQxlPxTsMMBhOdL4bdbi1dKJeug_EBbVAlfHbiRxCePMjbIHk0xgNYDrvuA9TNrjb5_o2MKutQ6UG_hBhK5Ygz5UzNwke3lXiExC3S18IzDAXeVS32ko-AaWgLRnvEtt4VYF0-R3x3uHK7HqaY5Mtuk6X-4aIm_4cpVI2h6thDW0L9VMSkd2AGZ2mXjZmpbVtTXtWeRfEoCywY127vNkSjw8kDXyoOt7ZDO3RVemhNFsXGjC8z04pwcW0CKdughO1y6UltM99fNVINSLiP9uxNMyG9agJN4v9W0EezOc_8EubQ2Hb84pq9UQd51eQNeBB714ZzHQiq8aknDdcAseYlN5Z6han5VVdlNAl6TvXB-PJeJIpmpBt5Pos-J3WYN1RJJsL_ibsIWdg8PkjTLRHg3jfKIZuD50HsIcUrNTXArzNW-ZYsQclMgOGZ0U0G8OdLuVMa-Im8ENlW55X7EJXm_ZU_ppY8CQNNb8V-Zt8WUwqG_HoyyfcUlpJsmXxPmQJ2Kv-EXSlmZh2qHXLpHGyRwqB7KhOm1eh7VuhprYO9ufZk5a2kJ5DzaUFu1hCTdJMpA6IDUXj05qBuFXsknk-mUYcZB9vFTc_1luNC3jPMhk7uT_igTBg-v1CLbHRNQ8JhYcQZlrRSJyZvToDvpFl9cY1njKmcF4f_KNbaEOSAy9U2gAxFnHAqkiFf6nZbzu2R2PCZoaDlnIRjT9DjqQamQETXHoh0PZH5hGRayFHRNU2jnZIgsGICFmHwY6FNko88neEXYXyRdycZGANmJMxPfOnaqv9skQSjWzZO9HGYEEeD9UC-pfM0f6TYkWz1wuWdfnd8iHyuIatpCJzZ-W2hHKbJKUKGROEQKHEXPXNwghFawSDSzhqm6lHN0vh2TJ0VOrGQ2ZvWiYDEsBlzBM3QNV1Bsbk2BrkGxueBDHbrg2qRKCWY4wXVCAPM07Fmj0riaMTbb6udsBd-v191B36eY8QVTgID0vugfVFKTvX4TH3xh42dwTNuz4DgkeYRrevPl92ipOSgD1rsNeh_-LM0SWrkn1vtB9CJo6AfWBt6lK44GdbTVAcI2URaC1P0rzyF2QGShbX36MdPLwcFpU278w9uiTk7nQka3ADG_e-UzCCkDw7v4HRVEGeCwi9lkHfL0GDGMHfIbanWaMNVRO-jpaa3i8Wqf7j4Bk-zxPQmNrp-I8QevwXgA&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.016694&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQVpZqDSpR2ztl-6Q0DCETa_9iZlfYveG1pXESc5_qP6AkIInW3UHf6Nls7BCY7v7l_DoEoAzEOn9qjSzxZvcgj8uA9ww)

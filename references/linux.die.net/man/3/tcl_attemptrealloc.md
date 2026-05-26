@@ -1,0 +1,80 @@
+---
+title: tcl_attemptrealloc(3) - Linux man page
+source: "https://linux.die.net/man/3/tcl_attemptrealloc"
+---
+
+# tcl_attemptrealloc(3) - Linux man page
+
+## Name
+
+Tcl_Alloc, Tcl_Free, Tcl_Realloc, Tcl_AttemptAlloc, Tcl_AttemptRealloc, ckalloc, ckfree, ckrealloc, attemptckalloc, attemptckrealloc - allocate or free heap memory
+
+## Synopsis
+
+```
+#include <tcl.h>
+
+ char *
+ Tcl_Alloc ( size )
+
+void
+ Tcl_Free ( ptr )
+
+char *
+ Tcl_Realloc ( ptr, size )
+
+char *
+ Tcl_AttemptAlloc ( size )
+
+char *
+ Tcl_AttemptRealloc ( ptr, size )
+
+char *
+ ckalloc ( size )
+
+void
+ ckfree ( ptr )
+
+char *
+ ckrealloc ( ptr, size )
+
+char *
+ attemptckalloc ( size )
+
+char *
+ attemptckrealloc ( ptr, size )
+```
+
+## Arguments
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU7LunRncfCsRsv48ClZyn6GwgOQJWFj0zxbOvNWTo_b0DQj_QQMGFWSem85MQXCH8hWLB8UlHuHmT8F0Rdsp_KV_ezbhJFHKqYVTwdpl7i8gjNLGpqLXSDNjwwPCSvq3eHfUmjCNoZBKF2R0XaejARVbI9Uqu7GQl0GtcoDZw3kPrJEGC5wS74ZthEsPFle2tzw_8svaXzN-AQvY01Ebz1BxgH9aNMNeK8Ld7S9UfadfnpK-7cBHdhu5NV3UrURLuMOiiCpeARAmFm3gbf9TklcLPmAa-AruLNEFP6D7iXVT0YumxEd7rKp6QHzkFg9fVXthyPQmcn1rMyieci5X_Y7DURlcYf9T0LlbHrr-4FFaJK6xQnqrRvOJcmHVDovzKM-5CwWUl5sb3rM7N59qXo8MDb9LEvp8rhCxWSgyiKB4jcPFYIpYwfUtq-BEsONq4fP0oq92at79osiXCa_ssA6F6nIQ9pxnr6L6dpB4Z3TZCCeP-NUoqoNXnjLP2REIghAB0vugdsZnZWALgPkBowf4dg0Frg63EeJCy1omHaNKSpQYB_5vUzriezqJ8ZfdjE00Bxntm-0awXMwT7nCGLqg5r_jnmOJ9YYH5PWz2ziSL0hJ-DFuHeG8NfoHxScq_iHgO7Do54xn5vDm3J0kQ-DMtoZBJz_ZTnKfUy8GtXshsBvrPU9F2KJ1rRNpw4W2DnL3QX7IDAf6VY_lmetLdlMhSCq-m1gDCK4lTpmd5VQP4cnR5DcjhG9F7rC4eAlso4nASDP3dvxNMtKf9E51QvBiOntrDY6Sc8TZuwzDbVrbpWBkJ1p1mSIoZhqKXRHzXylmhaZXBzpRq_gY8ICg0Ss_AEza1l8yhCTt9ECrP9J_00Tk4TUtSFhePGXIz67PtGIJDjK4h-hB34Dxgwv9ioNajtgWKg49W1ZwOsKAisnTM74bpPOOyKq16nd_3DMuv1EpNMDDfqx5A_Uh4MEYVVgcZVsKc-5iY9DBShJo6M3gDsV_eDZsOjFGCLej6dpefiagi-WwZZyis1USYRGX9OiriNEmy1VYD0bWQzElAKAb1HxeQyBKiAJCif1jDd3FU0hjOj7lQYqb2itzmiwFlabgFuJ6SEayPdLoOSzWuQRN1AxAqHHK9CwPZ2B7irO0IeL3uViQOEOOP-EnX1HVCn_sHG3UjqIgGB8XrfzfNjAzBs90z1JtLZBsdJwfDaw8nYaOI6LSSJkGhO5nFMgXgWuFEIZGXDEH5TnlQuN7AmoKguLzw0ynuCN5zJly-xWE1D_CtrgF-2xndUcb9x0SmU9rmCFdwREJT6XQs3jH1ysWkAvwC2MyB0K3LDTvRTIxwBbn4uW5GpFQehA8nNO6DMJyG2XeAmkHKIRkRNP4L0qw5oHjEq-WgNCSeFv4RroTqtGDp6BtveuyrlHBHUH3ZmXY1nfG7XM69752Xx_pjj-Pju0sFtB3Mbj_6AT8IIvDMjU_In3wbSGD3ef8E36sblCW8RMOlujQ9l0R5szbrcSaYQqgGCA0dxIWgFVZTAG-Hzp-eTiOh6XHJBAOPE9cmPhovUjUDPdU7rwRD4n9Y3p8oSjkTR2ZUjMvfhkvUz5ULPQdZe73XkxZSJOo5_lK-P0VsdXSIVvU7YuzwdQuDRLa6mcOumvqH1jB3OBlNgAXB_HH0OsjlniN8no-inI5YLNmp1CTWYZCx17X15FUOLmKROSdx5qqDC5eLR4xxwzVFDPwDJDfbI8IO3CEGXI0qBsyyqxo1gKPSUO1xUfnblJNiGy10wQcfe76NbQ7IB9slFww6Y3RpZVQ3VMBAepFWPdxMpoJc48vMCtbuMDt1d_LPWQ0IosX2T2Arm1-_TC4t44V_05xIHPRvP3U8IBktehfb8aetYANBZyrAxKJh5SaDZdbroODqrDE0N6kVep9NbplYBP4R8z0_Kd4wcAcV8jUKIKSTpzok3U4AOkyfZwvT205CgLKHcXHftqDFa8SYiK8b7Q8jzKtuwoM7Cdthr21qM_mU16q5vH90lgNdzsAtThJCedqlxx6mSB3r4HjJXbm2rPGL87KTuc_ikYgYNKHinXKCold9ZyFqGC-PSf3BnBWoBCsRwR9iVwTIeOX8kKIIIM3-YFcMncH2XHwd425pvxiDexPhpLq9-xoUV27UNUD4YlMCWSjG8hc0lyRWizJj02soWMOHKDzFcm01u7jEu5H_g5bZL0yRduN1JSTjT5yJ3DFG3uwoCruzFVnTENgWS-5_P0OpwOX9X9yfqpaVni3zVG2d1UHCJbBhvRBVfNulJcyM1zv6wpUvHNjVfFTImlNDh_Hbb22f7wF6nsGrgvD-DFol_LHVSI_AF7_9S0aubd-kBbpFN7dU-AKa_O4kq3Cy6UitVn2FPDwOhwKhMUwWevMJ2zmh7OZyOWbj6x_ECMYk0PGtOLO0S486TH9yJUb-eQqEDDxfQhKgwoYxcq_JgZTOSZrin1675zmQ_4EmSVAMvCXUWRoE32sL7Q9MGvCu6z4zfRJLLgfIT&opi=122715837)Learn moreReplayLearn more
+
+unsigned int *size* (in)
+
+Size in bytes of the memory block to allocate.
+
+char **ptr* (in)
+
+Pointer to memory block to free or realloc.
+
+_________________________________________________________________
+
+## Description
+
+These procedures provide a platform and compiler independent interface for memory allocation. Programs that need to transfer ownership of memory blocks between Tcl and other modules should use these routines rather than the native **malloc()** and **free()** routines provided by the C run-time library.
+
+**Tcl_Alloc** returns a pointer to a block of at least *size* bytes suitably aligned for any use.
+
+**Tcl_Free** makes the space referred to by *ptr* available for further allocation.
+
+**Tcl_Realloc** changes the size of the block pointed to by *ptr* to *size* bytes and returns a pointer to the new block. The contents will be unchanged up to the lesser of the new and old sizes. The returned location may be different from *ptr* . If *ptr* is NULL, this is equivalent to calling **Tcl_Alloc** with just the *size* argument.
+
+**Tcl_AttemptAlloc** and **Tcl_AttemptRealloc** are identical in function to **Tcl_Alloc** and **Tcl_Realloc** , except that **Tcl_AttemptAlloc** and **Tcl_AttemptRealloc** will not cause the Tcl interpreter to **panic** if the memory allocation fails. If the allocation fails, these functions will return NULL. Note that on some platforms, but not all, attempting to allocate a zero-sized block of memory will also cause these functions to return NULL.
+
+The procedures **ckalloc** , **ckfree** , **ckrealloc** , **attemptckalloc** , and **attemptckrealloc** are implemented as macros. Normally, they are synonyms for the corresponding procedures documented on this page. When Tcl and all modules calling Tcl are compiled with **TCL_MEM_DEBUG** defined, however, these macros are redefined to be special debugging versions of these procedures. To support Tcl's memory debugging within a module, use the macros rather than direct calls to **Tcl_Alloc** , etc.
+
+## Keywords
+
+alloc, allocation, free, malloc, memory, realloc, TCL_MEM_DEBUG
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWm08jnbrQblXuG1JUOolGA9LIk0KyxqTqZPeoMAnLw6513gFEzkknDdaxIx2pyti5CtGsyagfM6IufE7_n8E9kVSK3XdTc82bK7ZoSCDtw5uE7hwbqxPjiAczHxYmDNpSrNvIc9WguPhXj3xflnLbfU6VWuhFA--O05gt2GzQQtH-F3btGjjb3YJIq7rGf3xETYoqqGsVkP3Meh-rYCDmfsrSg2OiNdinKQUDfSv94gH5PAE-cZe7K9uQ57hI2oIqgX8R3xP7BH1Qsb4TLsXnbKGpFMV2Wxnc6qmasfYaNe3jyYbpTILqlmwCTuXK91bLTd_EY_1OWGO7176qb1A7PvcpGiPiNQjhYbc8DQE52Tp99ovxsxKC84INRhFc8l6gsD2hWqjUcfG2H5jS6W_WOVyx7JVc2eaPd9ZxDCUwQNPzkmxhp4zoj60Z82nuzCozCN-db5DbSWI_Mgjn03uSxLQxFY-PVDO955RzBKUHRA6_L96zqmKEC26yi0Q8QS3worw0ciy9R_j6UXU27DFIzjGeCaGh-xTf9dVD2rfSqYv2imWg8C9kae4DTOD-qXJTJhgNCzuGgzPth7TLbFikIM1unZaLSRTfk8_Y2xVVRsdUhFWOAlfER1netV00jBmk2y5GOoy2Rdcn-A-teCKXKbxoTjWAu_AKYNWO9ichvuQ-K_ZxuzTyMOXKMu_kdBJ4e3u2u9yw-usCCn--WaQNiTaH3cquH_wJR6md4ERIDVJgPfJkTFa6PLHklBvjzoQyNQSewdiFbZRiPEu0bE5SXTSEkaMTujfLyZstiGKFgVQZbzpX292R6LZdM67eq4OY1hSvXkVhIQmGMT4ijf2Qgus59B_FiBV04m5OfUDfDRxdw7kTNHI51IlU3DDreQkelgS251nNfOgnJv9a7tC4m5xmTQcHjc3IlYeuPJSyujEd93mBDeP4lNTppowPHsjX-cFePfQy78N8S53dxwuOVjRR3LoVN2Xp7eM1Gt-nn5BeBv14xP85qql_wk04hDyEM-wxYZ1j0Zw6HRV4OXHZY6FhZ_OGiDb4c__hIxsih740Yy5-4AVULtFfmhXQL7WyuvY-APay7qGYkGno3UcTkd2Q3YIk1aXJpwH_6V4IJDZ8h_29tFed8T1NNGjckijdZNT1UeSdejyvP35K4O4ABIwzoE1FPO_-JqXwo2JN0BMJcGPhuQAkEqvRDFgGBd_mcqT9Zo5zGs6aQeHy1tzmH68B3igBZhUBjrdz1je3UHPCyQPhn_UKvS9pDVUNBS0iL9LnvR83t7Kc6ZkqTjfjJ8JhfTyutjp1NKtwN6kpA5N0NXExKYAM5NEL3lGQjIz-J0uY1UIBhooghojKucJWLBPLaZWrFtK8d_wGxq4efOq3sgwgAmJ0bNk7LQNP6ABac-p7SMYiaEcc4LuE1Gm_SYFtBnFr88GUHKR_Y9UqPh9DMj9ni3e-nXIRtrq9rxaQ-_3JseSAYTJ9Lina_xijw0zi99BTJQIgQopTxWcv5XEiUSV-VJMyrnjxp265a5eUA5vp28lW9WqY4CMi-eaEU2tg9B68-RuTQqWlIPzZhNQKWQNN-EY_TXCrV5LtrdBhRHr7g-OZbnnkpsBjFY0RTTqgaDRqKD5LfNY_NUIXyuVrciglL-dH5P6taES0F47gD7p76o8U5u5l37Sww03dzS0u8ZN1vmTef3NEK6sprNBBKhzqu0sXlWs2JiTtSQWN2I0kf0kbFWrtHfUomsolJWFSuiTy8gp4-vAb7WDIMQErximcOnDb7uGoRVd4xuuSYkojgOn4GRhgRrGCwfCpNuUkPobyHiJv9q6QX2OtmHZQ6RBNjmnzUcxJZALvdfkgrSorOVs7hGVczg5yNqY7Rk8YVnFU4soTZXjsJq2JxBl-FAea4axU0Bb_QXZXetjEQD1mYEs0hXj80ylSFVePosGdokZQ4JsBi0H1QcrtmAqRjjJQJ7U19bVgogW4IXxb74FaFWmlEtL4B12S3o9O9fAKydQTOd0_kLV42LVuY40oBoSWHtDzuuyWOMyo8r5i23LkpIYMzph3q6frC7BP9NO39LCTDqFGGoerhekufby-iL8BzRt3cqrdPVAd0TkW8Ae6mGEszo2lrgrIQNy4jhfMbSCgsYmKLzNAIoJeZvIZYsMoTdU0VoQns2fIjFlxNKN0Dl35jq84ktzb4vHAOe08aGPHYQAL69LN-CzbNpffnlPLVdAuM_DdPCF6X7V7Jc6Mwaht41sMUi8rLCqfiqL0WJzE_U7QxqF_QefbNFuVZ2Vz_QzAcc1Gp4AhDCfXlKHu6dsVbfZsTCQ7dO95XuC7mbc6iOGy1DkB4dCFr8MAdvm3d8q4CYK7cW0Ox-nq5mN7WQWZ6HponL5I2xogc0NfxdxLmUU7jyIzKCdcNhRc-VhrWQaHxk1b8IqBumL9IZg25PLzDCYfBZFzoUJipqbgmWZWntO9onBSdhUnpj2U5GbMgfka5b0E03tRTTJVJ1aWGq9ujY2EpPXcO9hfu&opi=122715837)Learn moreReplayLearn more

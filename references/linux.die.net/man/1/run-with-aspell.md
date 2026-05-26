@@ -1,0 +1,39 @@
+---
+title: run-with-aspell(1) - Linux man page
+source: "https://linux.die.net/man/1/run-with-aspell"
+---
+
+# run-with-aspell(1) - Linux man page
+
+## Name
+
+run-with-aspell - script to help use GNU Aspell as an ispell replacement
+
+## Synopsis
+
+**run-with-aspell** *<command>*
+
+## Description
+
+The recommended way to use **Aspell** as a replacement for **Ispell** is to change the **Ispell** command from within the program being used. If that is not possible, the **run-with-aspell** script may be used instead.
+
+## Options
+
+**<command>**
+: is the name of the program with any optional arguments.
+
+The old method of mapping ispell to Aspell is discouraged because it can create compatibility problems with programs that actually require ispell such as ispell's own scripts.
+
+## See Also
+
+***[aspell](https://linux.die.net/man/1/aspell)** (1)* , ***[aspell-import](https://linux.die.net/man/1/aspell-import)** (1)* , ***[word-list-compress](https://linux.die.net/man/1/word-list-compress)** (1)*
+
+Aspell is fully documented in its Texinfo manual. See the ' **aspell** ' entry in **info** for more complete documentation.
+
+## Author
+
+This manual page was written by Sudhakar Chandrasekharan <[thaths@netscape.com](mailto:thaths@netscape.com)> and Brian Nelson <[pyro@debian.org](mailto:pyro@debian.org)>.
+
+## Referenced By
+
+**[prezip-bin](https://linux.die.net/man/1/prezip-bin)** (1)

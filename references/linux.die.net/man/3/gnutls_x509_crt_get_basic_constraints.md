@@ -1,0 +1,57 @@
+---
+title: gnutls_x509_crt_get_basic_constraints(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_crt_get_basic_constraints"
+---
+
+# gnutls_x509_crt_get_basic_constraints(3) - Linux man page
+
+## Name
+
+gnutls_x509_crt_get_basic_constraints - This function returns the certificate basic constraints
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**int gnutls_x509_crt_get_basic_constraints(gnutls_x509_crt_t** *cert* **, unsigned int *** *critical* **, int *** *ca* **, int *** *pathlen* **);**
+
+## Arguments
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Ap5N5B4kASWWibNag8H6zg-AUYDsNsACL2iq18PbY8VgxARYFuN3cg_hFBQMHy1zyQeffNJSLuvYW6Xy01E8tBHPdwZlMlOhur6qbbV1jTVXYGYes)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssttkW4wCa6LJt5tQQdQ9PG_ryuY8N_9ebCg-1-IVrsOU8eScCNOfy767joMP3fAOqSqfPUciqWPCSRjQcHjUjQJ9xqVnc0QwFrdxfA-GznNU-7grCCGKBrv1A1uSySBE6CPOmZUs1m44IKno6MO4VITnKoiKJiDS39zLMzEMkKDiae8lLTOdHPVBWDz6sS5DsD2_G0ws_9MoDoieDPQLGMDRwCwUjZzKYneiK9ebdoKaQyJcGRYl3UAxyZByWASARSse9ITX2E4RrMzHU1TkW3WY9FQ3oQosXH9jjSAQ7wzxOExLDVJ04v7-FY1ATmFyYCMkneE7ZzA_QFh2PHuZk_fWhOyM-LAQ-c_7sRwiLUcZLtCN8Pzwy3WluCZsT-U-zbVaPKEnVN3lkVm0AlrBqbD2Pnh4gA3iPIiiNLv-Rb1vIEQcvEPzOD8l0XPVe3IXXCzaHzKSqZcvjaaHnpfGt4NLHsFrG50GXOZcbui0v7_GixDlmb8EvFx2UoBl440uX9hM2TZJcO7feZmzLvFgFIeb9_01T8lOcmptisIvJ-Y_CZBvLQrscN4P8KEYiA1ZLjiRuDdpAm8O4gBA5WyUhqNuk7RLWOd1UUexpUsHlE1usr-9SCC9QTazUK9gsYFVh_8XLsrxS-H6OqhEOeSNHjKB3M9C0x1ZhDTRDucTs-Bt21n84VWR3CWcFJ1YYMV8THkBTbhWGA94ujlW_Zv5c0_bVLPfYAnZ2oraccHwfCxMcmcUwuEE1tg1AnkcI568B7AhT8gkEy4XMJcgumqUHW9LeK0NxHjyWnndMYxBN4s4sFSoDaijW4iX88z_aplcWtS_YIn5Lz4VSCWRaUuJ8vlT9ae2rf9DwBTiweuGYOtnCiSkb-bjKrIibrwZeaVBdh_LSvCORrEBX2dIXD1LQJw4VUHpeaHk3wl8uz9iDX9HpCo8BLLZkFRsvQNOhCnPVP6DPEkaqQIF_K95qdWck8sp87h-3yjX7gROd7eOK3f5pLoGrxtxA7Rdm8gO8dxG23PXfsMnUWsXJeZlehEnkk1-NtzwDCTViY4y6bkr9h-E1UZbUXYdMnrtdMDjLPz2H2q4O4ftH_flRcMATdKda8aCJOJIYel4Alil5TA6TD9xfC_KSNytr1G6QGCq2PT8gWLMMKE7lbAIA9Oj8zXbYIdhmzm1_heOaTz2eOIJ7ZDcnuyL5BqdOnQXedORdnnt-lfdnVb-zcTe-Gr-gr5e5hU3vkJna4KjYuQAjCBBhrxx1yxUUt8T2EZX1-Z1D7MpU9MKXMwl-944jq-pwpgg823QfqmqGoVJMUooOSF2AubOBViWh6osOin1lIILApV1IIBooThdHSufCLmOt1DrUD4buxqHfNbvMBdiWN1q49hqF9KBQFGpCK-jjENggJRmhC13M-sLs5fPjkexT-1Anvh5l8uj3id7T0AcRebdFnsg1osdwuju969d_l-5di_GCszXcjOutXK-4UvYfXb0ispM0vZ9_ekjtIJD2diqth4N1lH2TonsnrRATNBu6uDTujm764EWKpwXtAERPZf1n5A33_o9snBOyH4CG-Llot7h2SQhuc2jzz8Q271F9_6qcD6YI351OquuRAB-XmVa7tU8hWCmzkNtflwZncMlBFiTyW1rJ1WviqM5Kkv8iksWAlDMNkRuPhDxyA6506HrCl0_dAiEjlcSn_Hqn07rVovGAuOsNIZ2yT&sai=AMfl-YTEzRyDdyRApqrZsQui7rLoKZnQP2c8siGTnXInMIzVEHH33tyLeaKlsTtCIr0nKUJq4CCuFL_WJUIs6xFyE2vreO5n4XkIbcbwPrIe-BsCyNGVO1drjOyr1yImUTDMwownSh5fAhAzLKLQ3WXWYJR7IIhFy8e8SBgsv4lU7-ndCrkCpUyNkO_Wt2iV_K83vvD4UwlhbPxkfc9FYqDXSoeKIiqWAH7CIa1wxpyc26vIp5O0AnJRuFk-jJhQItjhqRgpfubqj0WLtReXy5qbvYXKULRg2B1dX16O0QFW-rynd5EEMIdMudATvjD20NjkMB-AD-nkT68ellGrSK_TVsvQQ2wpJOeE33a_uqZFkjWQ-tZMPDmCN0gXaBCoUGScnZNOeu1eL9HZ3aorH8mklkzTyNR0C0a-dlzjANCBuOtF8NV9lnW6IJbCXWDwg_NzOHbPBSQK8afyT9LCfToQxrI4NRLDpWoM3UUuG11bEoj9F9X8gzekouyWtbi78aAdiWivPc88Yq1n4toWG2lo79aRGGoOgGbtL4KtncUa1NY-Zyqxx7kNsxWAsSJjRDUZ9tTffxrrA5bpUOIMOcVVMXYokjLKuVv5-i4ajdjT6-kCbembo-aqlj05JDupPI31RfHHtpfdGH1JMONJLMGWA-nmQ4MGOjy7ebgD2037_X_AiLypSaLpM1JbbNP0BpLikmY_5HpxsAMtQ1oeSgO6QyEPKkWJozOT5Grt3oZKdPPUCh1dfcgYr6JzczGXeJXGrBVc97Ow8lSbUdtFYLBNuLtJjqVNJxUW8kePdqVpPXbQTrW7dQelNbFCtsUPhfMsJvwDn-PgfQEvwf6Nic1b2mxcBh2SU42nMwWJh7zHQrc9qTU&sig=Cg0ArKJSzFwMMaJ8HWA_&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVg2ZShB9Qf-N-2jhEkNlANbdQPClO7wYE6kh9VjEHFTKuBa3IxUETVlZB4IvxY54wUXu9E-rYBSErh2qm1Zv26QWDJ6GMKrz80jsFCgE5KLtz4QcXdY4Cic7ECUWLaLl88WD3wfByPYoIe-mcp69-MoArK8adZfzVzJvCn64J1v-KOTFyMvQB4sxgpvuY6aLcnXUp8NE3CtwgtyFdePPSwmJMS0676y6jhCSLSgtd2EOH_xyfhBuElj0w1xtqwVm8auj86EwSSXmxeu3noSkaKCSeOtP5-BBjc3TOPTJiL_4WYu07jVmEUS0rA6UJBDKLENhBG2v515U7X6V0Lk_0pA1AcXicuyvZqtws8JSik1RewcAKXrUOOCkNpzDZ3pb8vPKD43s5lzxYCPOMvuSDQKBUpA6YzQJzXTwpV98KgzYTfUnbDYtx5PHbe0LIddT0Ur4Qv_PLyfp5LtSLzsjYCAVB9hnLT6TS3BkzmJugzPJ8rsr7DZgYMn4qWDFQwYe43T3mBiqRUVPxwNvxOJiIpRNnYQmy9l8nDwwQl2HBt3fNTpriPBscwLPXmBuVOLEi3EdMYCMaEZ_5fpo7R-iGUP-bOjuLO0GENnMkofztuu3WOdalvNGQ3orDIaknoMx33gb7tlIJWPb-0KgCnGJJp_8FZgSHryXz8IcOD4VboZC7z_suP8eQK15c9IicJOsJLZn9WXFNmuwjr9GtZZpKTbTa_70Pt-KJEDx9toegZhFF0LHci0A07WnuoCpKWR2yXwBZQvtKvszQj-CoGTgsvqT7mFFtl0hkLPxawd6HGsa5V4h-jH-fK_cfeVJl-HyzWGRdxcmecwKojOwOUHWq5dsiM3aYwvitAUXLEr5dQDgquKcTBeLt4BMC3LYSR00Y_U8_IfrFkW2w6lpKyxiV_h2UsiJRLqQoXSu98vOEicf2iE6CjWpBCRepfh6bAEWYBNwlPfaAeDOiONygdlAYVVAQZpOHM2rcHcofoaBW551guY35JpGu8zTgS-Ip1dW7M769kklEnI92Y9i4GZ9DnjkuxAOvldawLkKpg0SmFauHSLMxleNtfWzdU6dxcVkenb9UdfCDUasOsMqOdnYW6N3-ALSgZPMByNzu9ecwQkk55vGXDrqgwA3ZWVTFrLGxTYN9vAGpL7nV358gNUYtU7hss4gAwF_EYt5H732I0AjQplPb532UoLuinlhPurv0nxSd3MWxu6LAKKa2pL_Oti5mpX5YZFWx67ZeNhxhNfnko7twpI2GKfXiXMGFG_EN0bqjM_JvIqZgrMPuydtmObm42tHKAn-3_XnHtwQ9sBQm9bxoXcvdLruCn_GbQD6hc3LFuePPYAg7Pn8x6sojASELUk4sd6vPaYAXHD1pmCZIkEAUuZJf4Z01ssQ3Yp1xT0LO5sKhr95RF-JK8PtZZ4NCnvMvpg6MmrO4my6xiMlBF2DNjGq31soDerPdj7AY9vZxL7iFY1jw8DhiVaBdM9uflo2vWIbgRzLGmsIpXaQDkVRx7a30AZwu4EzwCeh7M5X-1uKPlYNDGxcA0gXRIiFJqbCxADk8nh9LqJqoOp8J0o8qZWOpRV2JikcDFzc_5FiHfYXP5SZbkdT7i-wySd1RzRXw7sjSqKTXyRnCzfmae1_N3BRsLTyvTCtRFtsSM2ARfC9X_lUVp7Kk-IJrogz29W4EPfNixSau6YxZ3XGhprdc3nV4mS1IzEovsODZUNTXJgrhQhPsiMbQHSsW9dw2oQPrRaoQ6ZR4MPEH1ErFXyxjW29fl0LjqEt1iFzJYdcntPAewT9n0nxK6MEuW5q0jmsS0mP9KTZmg4W0Yj2AfzVUOKKKQRPsIyu2y4ATkju3UY6heTWqHfu_qqMrWApXlMk0aKNj0KjiQu5d3gmJPJThIsvGCqxZ0vlNZ2bhG4k6nRPUEMFr_Cnna59a6sOxyB7YsH_AuKFULooHHytTrL-jXaZ2J610eC6hghQ5APk-GReiX0f3akUf2NoqTfiGWbIC5ZSULYeIOcb64eXckdEsESCNGGxcAFvQzy-Gg3Fq70D_ONUlhcaHijuXOhZCR4haquszAmPxx_fbxZCtCiGuMJle_m0j6qTKIS3bi9Kn8hcZ7-3crM51bcG-BNSl9SOjajkug42H9pnZKfq_PFkh8FexaY-lHD4HFqf0JK5Ku77n9ryUgYYrlynvvm-D2RSLcTEK4pFX6wA7AV2KzKT12EzMIhXgupBWrzVIluAxdRKZBMmg-2buw09mIalcYALyDMFLDTJ9EyV8G_iFhaHg2yQlOrQjCN9fTCZCkKdxy6k8Xt4u8l1QMqbPasLeUjDwV4tSiTxKojZBm9otI_aFWubMUhrjihDr6ng-WHe0s-FnQwTaIrJVnrempgiH0E8j_9_6e4ghRU_tmQoH3pRhEo58vy1N7kXoFOKoQi1kuhoRZJlnic8kE)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTJHmzsUGvLlv5nQJN6O_LBq0YooG1lDZRKcz1y6AndV5HipDT5mKhtumRujsZ5uPH-dACsv_5s--10UtLTWraSL73aMQ)
+
+gnutls_x509_crt_t cert
+: should contain a **gnutls_x509_crt_t** structure
+
+unsigned int * critical
+: will be non zero if the extension is marked as critical
+
+int * ca
+: pointer to output integer indicating CA status, may be NULL, value is 1 if the certificate CA flag is set, 0 otherwise.
+
+int * pathlen
+: pointer to output integer indicating path length (may be NULL), non-negative values indicate a present pathLenConstraint field and the actual value, -1 indicate that the field is absent.
+
+## Description
+
+This function will read the certificate's basic constraints, and return the certificates CA status. It reads the basicConstraints X.509 extension (2.5.29.19).
+
+## Return Value
+
+If the certificate is a CA a positive value will be returned, or zero if the certificate does not have CA flag set. A negative value may be returned in case of errors. If the certificate does not contain the basicConstraints extension GNUTLS_E_REQUESTED_DATA_NOT_AVAILABLE will be returned.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.

@@ -1,0 +1,52 @@
+---
+title: "config_ssl(1): Configures SSL protocol settings - Linux man page"
+source: "https://linux.die.net/man/1/config_ssl"
+---
+
+# config_ssl(1) - Linux man page
+
+## Name
+
+config:ssl - Configures SSL protocol settings.
+
+## Synopsis
+
+config:ssl [options]
+
+## Description
+
+The config:ssl command enables you to configure SSL protocol settings through a variety of options. You must use one of the options described below.
+
+## Options
+
+The following options are supported for the config:ssl command:
+
+**status <on | off>**
+
+Enables (on) or disables (off) SSL connections.
+
+**ports <portno>**
+
+Specifies the port number for SSL.
+
+## Examples
+
+**Example 1. Enabling SSL**
+
+```
+traffic_shell> config:ssl status on
+traffic_shell>
+```
+
+**Example 2. Specifying the SSL port number**
+
+```
+traffic_shell> config:ssl port 4443
+traffic_shell>
+```
+
+## See Also
+
+show:ssl
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUsPJMMiwZHhBUvz-3B_kEJqAavh1MQ5h4ZdayOcsmJ9MF92fMJ6FQmsIivIfplgB8oe1gIgkuS6YyJg7IhHjuUKjsMIfXNDGHrH9l9OPebc-06vxni2AqDYG4Jo91Jx4jpYHek-DpQia1lqtQAVE2xt0VsDCh5_4mGyOjh-CFln6lXUn7jnKDGSOF1wg3mtAoimwOpPeoMa9sbqZC6ZVorKujOg7xgAY9xuoj_xuW3m6M6-6zGFMQSH36Ea0hFTDFAR97Gso-g0r94I7tkrrNKVKIA2CkymPeQfv4Gvj1kUAUmLBTns1ymxmDajPnse_zz7GGleN0lidu-7RjBJSfSrD3FbTWW2xgW-eYHgjPblNdYz7MUNyDAXw4266N1ssV_kgpnPJSGQAAEqzR0xnCAFgp1tkOYpA9M6quBoTeN2CD-NR8guakpHtCda70yK0gb0xA1MjDxIWfnmIgudeybDbmNEukEy6cXHjyXeLZGvPXQdg6-0Bste_mE4gwQk1ThxnGfbchPucbyA3NCQpq5ImkHb6laxqU-f5SDoOimOumH7yz-tYSl7VMo3og4n2VRMqanTZvjpN3r9TVifOEWp6-BxFSHcLSXWgo99Y0BHgN9QtNWaDv6SniH_l748Gab3jdvbgDZFiT3CIQ_q0BMy3j2SRrG93M7fInjqJvY2kvsu2njq8wrUh6SIxJmIiieTataVlhCme8ABa_4DpAHHBRwghL0fjEMfoyCmpb01N1ozqP7RcpsqjVZzAmAWBj0wREQtrhXqAr09lMY4LaIiX3jsmM7WZP4G-mHi0e4WwMyPC1omTtTaq-cHDsAQi5FRkELkXomxd8eRpQTTgCZJjItCx5XAtu0DABz18a5kEgQSOih0cmMAitTzczQAQcTMnIO5mNiZGRIGw4tP5K891iEnHfd9jasrzFsrjOKjkW3I_NVWBG8vTYzqy9S-ZefjLJ90d23V5Y3yVSHFbZF4b1CGngy1pR1Y-p-2xJlShUfftWCSZIknU-VBtn3IG06fmvEfjrTjk7KhXxISKdWwl34sKMvI69m8uEbCybrlBLlpuKBfnjIjCPBZaRlPVRpj9SLukj5GJ1U9-uBUa2rzMWsSo3QI4_ctLgcMc2bDF3A05W-tuVrAdCr0tO_cX6avkmjVgeP1IFFNtj0Zaxeg7oRVNrcKBHKBK2f_b7yqRfDHXI3weLmSyZ4JINFOKU1tecx7tqdVrrWDAmlDbNLvXcPdBPk8lDrvWyxxKmmSxMBYBaEFhD4ibxo75bTag5OkTNhZRkT0QFPvdQj7JxUh0STV_2CCckOX0L2VFkun96dkA-hi8Q2AUEPfBMxL54QabUIBvJh_62GH6MCEpt0iocfYBPQpUzn26gBVIDmG1qzQa1Ofcd4cMWB_3sBhlXtndQ2-5ZRkeioGeR6QX2mb5WsuxYVxkaobW1imnI-mkDWPFsO3WvDQ0fU_p8EPo-rkbfeCjc11yL185g3kXSAJeVugjRNhce3S2yEDJiOmEhZKeT3F8nK0dnzOY7RkWWo0--kgGkE20O3IED_htWGW1unmLRcCJPzr2237J6LXM1n6hGa9Sj4IOd4O4xq2q03xB20m2StaoyNYbXeRXDbhi0qbFRkINMqfi8Lbz21TEJk8OBr3z6Unuc3APjH-dHdfOXpgyMlzTsy6urwKB7moZdVo-iQOntyXFzB5gUJUGx3sjxRVW9IeGtuvjYWp1XJbN32vubYe7zEvy5YU8_58PU1PglcLTtiXXwlSuseijI9-qiEVwkEfwtVskvP2dQsCC4JrSmssq_34pd_WA0D9j4y4BuCSOqedtBGz5Ecek81SYgTtwMN2ZNDHy79zYNte9_uOXMp-pUKwzOyyccgKgTsfWfK1L1jRRNURUFVnc8ogVzIpT94E-KnTpa-F7Ip6rSrnn_gszKh_TWufScnQDL1kCMUOHkKh8toJhwMp-mO0MKE5pcb9hA5yWjzJ5VaaYPSyhqqB4ydC2uMZjxicoT6VaJOHJ7cPVqDYH9L8pwRWLaFsQi78k4clr58_kKKRihjhKmAlwHhVEem-RBWCUr8SlNYemcBOut-w-h2c6IHqZ0rzRIt3ELE6S7ToeWrbt9V1ETzwiGdaWkyvMCFQMWpQB8SGWsJgdaeSHTRjDK6M3GZF8IzaQC1NmJDTEaMI3IcS0O_NKh3PBMF0kS9LRpBVyB4NZOK3TKtsGzmNIIkmTYD0XMCx5zfwjABaEtPzhIpuvC6JD191QqoO4_nN9S2K2bVdeBKhLNlTjW3bSfvBTCquFcTyD1q8TQo5GkqoSKJd15W2P5VeD_rP1k_Zd0ETVOVy_Mp4tB4NYGXJ3yBIF23trVQAFU5SiCJSuopcI_BROW_sQEbvDwA74eyZmNrka2ptgMXWGF8NGq5Or2QlQJERr0j945NlIkyY-ebnEpcdjfr4iHBCaqiyUsPS5SMvziFbShxad5t_gMGhisqhJnHfUZ6O_8iyk949xZ__WZeRQFi5vpyQCgUQccM4OEa1GqYIoN2Rwjl&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQsGt1MoIJ-2uzYep_ThyJF_HkvvptE3ewB1wUbkf9DMRfkT9cJ_uLvzkkhrb9JcQsCVHNboQwQ1n_rpWu-nfGgibDefw)

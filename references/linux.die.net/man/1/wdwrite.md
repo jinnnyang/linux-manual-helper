@@ -1,0 +1,47 @@
+---
+title: wdwrite(1) - Linux man page
+source: "https://linux.die.net/man/1/wdwrite"
+---
+
+# wdwrite(1) - Linux man page
+
+## Name
+
+wdwrite - writes keys and values to the defaults database
+
+## Synopsis
+
+**wdwrite** *domain option value*
+
+## Description
+
+**wdwrite** writes *option* and *value* to the specified *domain.*
+
+## Options
+
+**--help**
+: print a help message
+
+**--version**
+: print version number
+
+## Environment
+
+GNUSTEP_USER_ROOT
+: specifies the initial path for the Defaults directory. "Defaults/" is appended to this variable to determine the actual location of the databases. If the varialbe is not set, it defaults to "~/GNUstep"
+
+## Files
+
+The domains reside in GNUSTEP_USER_ROOT/Defaults/
+
+## See Also
+
+***wmaker** (1x)*
+
+## Author
+
+This man page was written by Marcelo Magallon <[mmagallo@debian.org](mailto:mmagallo@debian.org)>.
+
+Window Maker was written by Alfredo K. Kojima <[kojima@windowmaker.org](mailto:kojima@windowmaker.org)>.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWzrh3klX9aodaGPkIiSUokVker_Vrdsu2cbr3-8I6zDWicWp2VWlXC-JxdGZMTCScbNaASx2L-geh6xdbElVqygYcEOUFW4BhqzSNWG-cTPtObIdqrMQ1R3DOUoyeQHNC5TET_mUxWLpNPmL7XQoFYHBEAKvS2ua8LvGjuwCikr18mW_Frv8mBwz-PJAaVlveQQe6ZLQrgF0NukW1gOcmBSgwq832drBlTDjoSG6kaf5szlhGDV-7bwgUlhAgijiU-j4qVF--iAAG2lwP1bYAzpr3DVfNp-ooKUevfxeNnVw1MkNsyKlMgCjiQl0ZxNJoz3uJE4enHTxBvwguAQ74RPEDPGci0bXDj8KYlDfqgxEM4sDurb0fH76Zrukjfv9L5M6SEbMI6pmmcJDI8daOEHknYBnOnvjMDmu3NbbuN4ws0IiOMce76AgXsU2gMxc9ad0Oelm8loCuY3AkXZ-lHh96IV4eYr9RfrA3WOS4kRwxBtIfsDYG0ND8fADOGYV8f11tNmRwVaXZ7kel0zNH9AIT6j0_KpQCEbOEeL6h5velZz3mqfH0ZpKidl3UinUDCfHMtZMNdfiwXmnMnDbpdAvMXL6jhm7umZCKPeHC7h3mvRypxcN8KF5VtddrvL0l_ivWydrM7kzxgb58iAx4WkbQLs5I0HM1av5mido4zoKxl7vVrUZbCT1GZrpJbJ5AzOc5sLp1zTiIDE1IhkmJTOmvW5MjQ2TbBnfs2whwC5CwCkw2kPyOwA4kVILM7cWw5uAEy9x6XttNk3gu-muUbHAn1HmzIX8kdJtmMdLzvo1JDV6m9ZDj7JTXm0m6V8lrF8muNzzoDJH_GktMeuNQkNdqhozB0FXzlZ_rkeDgxw6MnJpg36Bic3y1M_iiJ52cv6sHmuqLn48wb17_8LxxolO7SfdbCpbFa0G5Uspor2qDg3YEN4G_ft7l0cp-FoWu97ktD69aSAaUhZK-ZGx76fU-eBJAMz3aKZowhfLQVTpOt3ytuymONBRrM3c2zParr1sSqXvPf1OqqmTOJfIeYahtLBOMo33Y2v9KQSZpSyHHyNXb8T_pZMyX3FKOnDB9otmTrdcmXMZOnRmB7An7KBxYXUOWgTaThq9o240Z4f2XIbj_oqdyA9cXeMCpar9Vri_D6ifkSNCGxd_TE_ztAAkSKsp9SJeR5JiP1RWjCJ1tHnrZiz3JfUzheAFpI1iFhuMg6mCOuwlfU3-oz5hmeOZlaEs0l25S4jVxXKydik1RzRixChAJQyphHI734e_yfRD0kSDefGHxWRbXwP0JamdWdNK4nOi9eEVKoUpw5wpMSQX02sjZayQOrJ3ioHJpip9x-8O9t6FvH9ugzwbGyhcR1hUaguA7RaWuiZFrtxwqNN3jL7q9FsHE1_tYvmB-wgmBnvdH77dAoV9FF5cXOaJi9frw7qz0x87gwm5XEcTzQT1cUEEI3L0sI5nNdIdXqV38oWxMQSBy648K-a8JGCXIXzBTT-q7AFXqIcx1LPav1VDVHDpZWABwa_LorB7K5eqi54D3JH4Eg4IWOwat0isjMF7dt_aHnGOBhdGXZZHwDzJVBrrI025KPJq4P6VXMpVFYg9FP_U1yLUz4ki0aCMVAtL4hE0yDdf_sY_VuGt4OrVjZ422DsyVNtaUgPeeP7Xt-fmYOS1PK8oEOOZPx_0Nn_B9crjgxejsOd21fEXv1LwvyhbqMkdL6f498SCe_EuErnWw8ahUv78K4PjwEEB9D2Diib25K5HEkOvCo4QPVB9IJtN1oWjescCdYQfmtAt18vb5pbmq0uYzCw-rslS-oarUxf093h5hcDxKBNc2Wkedy1VdBi1Xczh7WBj9SlHE9fRsQ1qARek6tPM2gxNtWr9t8yuHkoFbAxUAtWax8GWo56f90ytM3IPNk0AKLF52CM0BY9HQABp4AbQaeBTC6-_rWmXzXJahzUbeKtxCV7K68SabsQvNlqEylCA6DNOLyUlHXk4la_FN4NWeucRzGIb9CmM3JEP6x1IL17xYKRlyWJ-3QgoZ0ndOroAgOoEDB4UNnHv6Rs4R6KeK3sqJjppyx6VpbEl0WDSPGekg_U15u_zI8FhHtWaWOZOSjI9BYbZtuI45-50DAiXXZJ94pXtyDniAUaUy2hyKPKAEXSkuG37RJ1jb4GLzq-EZMxn5I7JzV43HDyCaD-93Co4R0R59grB9bgfop2jyAPbr_2iIbzOQlu4e5SsCqYCehs53IPyYoaXPTgYwJVv7a3zphBl1ouYPGX6b1LKSqN2iv_JPLJcUpb4SzznzRbSCX0YY-mpHvTfCT2MSo6869G1mODivqVGQNHA4meMKORc8cp5VPTnYDJWomYeEfGsktwNqyym5NY8doWsZCGf1qlejtcH21bL6Ef9xE8ExROO0QvKeTFYia7YzMVpvpsYdwkdZE5woYaJGbFDA2Hvnse-nu1ksEwuD7gm4dre7lybb7kpG7m3_dR7fI70rWmTjsTthSMeMZ9iU7Die7T8xkpDXUPaq_pWFh&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTl5HxC1i1kzUKYpkf_OdhjF_f3sgfNj0YmaIgs45m6U1uh-RtQW0wHa87vj5dyUHnrLnPgBJzAkeQfa6zUoA5bHdwhyg)

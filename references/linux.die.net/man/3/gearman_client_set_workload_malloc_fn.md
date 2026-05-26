@@ -1,0 +1,34 @@
+---
+title: gearman_client_set_workload_malloc_fn(3) - Linux man page
+source: "https://linux.die.net/man/3/gearman_client_set_workload_malloc_fn"
+---
+
+# gearman_client_set_workload_malloc_fn(3) - Linux man page
+
+## Name
+
+gearman_client_set_workload_malloc_fn - Client Declarations
+
+## Synopsis
+
+**#include <libgearman/gearman.h>**
+
+**void gearman_client_set_workload_malloc_fn(gearman_client_st** **client* **, gearman_malloc_fn** **function* **, void *context);**
+
+## Description
+
+See gearman_set_workload_malloc_fn() for details.
+
+## See Also
+
+The Gearman homepage: [http://www.gearman.org/](http://www.gearman.org/)
+
+## Bugs
+
+Bugs should be reported at [https://bugs.launchpad.net/gearmand](https://bugs.launchpad.net/gearmand)
+
+## Copying
+
+Copyright © 2008 Brian Aker, Eric Day. All rights reserved.
+
+Use and distribution licensed under the BSD license. See the COPYING file in the original source for full text.

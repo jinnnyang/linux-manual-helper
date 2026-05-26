@@ -1,0 +1,50 @@
+---
+title: proxy-init.pl(1) - Linux man page
+source: "https://linux.die.net/man/1/proxy-init.pl"
+---
+
+# proxy-init.pl(1) - Linux man page
+
+## Name
+
+```
+proxy-init.pl
+```
+
+## Synopsis
+
+```
+proxy-init [ -cert /path/to/cert.pem ] \
+           [ -key /path/to/cert's/key.pem ] \
+           [ -out /path/to/save/proxy ] \
+           [ -vomsAC /path/to/VOMS/AC ] \.
+           [ -lifetime N (hours, default 12 hours) ] \
+           [ -pl N  ] \
+           [ -(old|new|rfc|limited)]
+```
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DVgdyYAMwSFIFDpV3xTA5VG9VxRZBU1p4zMbXIzLZ_yAkfRAE3DhWT639it-edJnU8H2FY-NQTjf_CoAMblJkSR0cV-X5xjGrEFW7KJ_7h4F0y4lg)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssIJcHdpYYG4l3BXa2SfzVV-S3gT2GxPRtV-S86ciX1KIA6UkHSfYXrEMgxmQ09b2pvrNtdfe_wtBL2M8ia2OYeTBvlGFbxHgSOWuuvwD15wa_Axg8dTcHHhwutne7FDME1jGRHu1j4BsdCuj5VumJwYbQWVGBLHTnaAYP9nhPqN8UTC3wHoDTL82yrdaOwyXPpicLp2nC1PJfateISetIQezbgYNdZRg1AJphma-r5_iUBOqzZBwXAUWhV_4vJt85H8zrGh7O0EqE0z4HVB3vHdBNlBPqBs0w0-dIa_0r62XJa13CWluvJ6SNMu_hnTXW3gVloJtFsgTD8in9nVb05gUDv8VSPzbS--7mHZzoHIdV5DHvHRCI2YyXI5C-1U1vq_pMqgixY19t5XjmOXt1h2ziktiqe81ZHrQTOeZXlGVHEACZyjIkXPS79PyXF04YclJ2gi02SLvSK_29omWeZITkMykp32IgiGX_xbOIT9A8eXEalXntWlcFlU_CMNs8Vjc8lQd5IRf__cagYS70PFfv6FBFjQBB-oaE8OftdfAugBIpf_sgzM_Ax5M8bfWidloISYvt2ZaI0ZVVlqfTsff49CEudgpnF1BxlqawntOvkItjWcquJoT7eS2BS5CCkp0XM1OWEYMORzNKyi1rpd9pExsHjEf-V11geHWkYgg9PGSmIfimgbo6VPKAIJ0ifB7ZEBs4eY5m35EZ3MzKDY1Mdaie1y8zbgImpVhUMmiimmMB9_zNEyo1A84ByoNbYenr4hSL2qCXVCylSbhZRa4XplZf6v4EIMf0CIV4VYofiob8Hg_Js1xxFblv4pfXBD_YzQI7UYgmrDnmA9Znu0Y0_2VEoBTHrpqGxpT-QTQJbg77EeU4VJ0VwrZQyv9CJeJRcArTXqPjkdBA1gyU82SMuxHCYInS8RHukUxvX7AqtSyIxQJkMow7qCrF7YXHwtmUJlXc5EFubT7X5W9RIip5236J1WbMH4eKKmHHLRktQOQ6cHlz08gJaT4uiDOrJRrIYvm3jPOvH4yZJ9DzoT70UkNB8JdWJzF__h50rmay6E5o-znMSmxNkJhyP7oz9iP9zYtsjvk33Wiy2wPYwALAPp3ZXV47jxZKXY3QEy4NlPZOLBA2_M4MVegSJw1koPxWM1Mh3tZzH2zCQYy_XwkOer062hg_q6bTSV5Tk85Z7CIsl5sRWo9tmM9JAM-c1Xe2c0JM8hUvvakhzT0doxUSPRd8XltzWo-zHdOkkiR08xeIPqBe-5PFI6kZDdww8bglbktxTsAb0O_gy3Cp0zE97TPl3FvClqKPSiV6JkPh5s5l_teSaicppYbQXqfssFuf7swoAUjxwWKcGIf820GQDXMKXSS_fIBMCPJhzAwDWUgisb_TpXAfoWU5q3QvrwnBTtmA01-bsZdv-e0lQHYuKU0Cs9l-j-hoQaNxJYghEt_Zap9v_gTBb4UK0JAByGCQ7Ka26AWGJV-JLHYiBxg692D5g45KeRWrcsxaVpOkk5L1h9i7RR12ItaSWr_F9P4LmWqNz-VZdFfmIlcESQSKlR6NrhXznQWsxV35GUq3YMpEoPCITEDe61THGAabRwLC2tdbUHe1cUU7iJhPWqs8kmJRPWbiwI6nkK9IRD2W4aEs6mMWmFHHfq-d23_XjajD4ABaozTzKtHufNNLpuv73sjwUX_jRvqnGVW92zBM&sai=AMfl-YRSAwkK4tf8XOhXkOboDdr1-SGshUKFBT3lVAgKlrsoguFoNgn8icrtLU9_6xTw-CdlbOkfz3Tmv8HUuQolfIKPgf5k760XE8SG2t0GRPK2EgWptVdV1tZPeUrHw4UwkS5ws4WdZ2O3kr_5FZlFW-bRJH1UTL6r99iWno-oqTrCYLgKdFGw3IjZKj5gmA9xUeeVGb2ZFJ3GgpHGnM9QEiq3kguGLwA8qnfAGyCcJkIQzVyeUpbZmOrFtUobLp2frHx6w-IoYUMv3VdgdcKprzSLfv-duoWajQkBJSgyljC1gvqKtDCzUCG19w0Hjn1X4BiY97ZU3u2jlQlskVrIKOpxPvacb9M0XldL3sn7dyA6xtbEu0Ywqegdd7JxdhUupYScdZUgNit3BxQTfHe9PyXH0vDPx6MbbOJHDPUzOYEI20yloC4-fZ-19AuLIYZhk4qLwXH0ldgFcAwUmCtz8phyb9kNKFJe0hVrtbb4OvUfURwOQ0zfnYV9OtaViXMfxVWDqokTL93D94qYSN0l7JA_x_M95eHfBrdq1JnDpVNOTWWU4qX3lrlMAch-mGG-Dm1Ns0o_GVMqVshJ197RjpqMEdUBbiiHaTASJKyPIYGF4v0XcyRaYeagloLjgp4RNfgkb-RKYQ-4Bgg9eAuIia4Kd6opCZUC829JEVHDSjpdWQEDQnMQCvorrtIg_JVPn1UX2JI2bAiZTC9n-Jv17MrIQheXDO7UdAHpESllaz2PEwKxbp2B73jEtWgu_9A&sig=Cg0ArKJSzM6N08djwqqP&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX0khbeb6w5FgnDAZTAxxVM8LLWOzzJ5fQhFbMjT-wcNNVyg-DVxvfnqEklBqO-2W1AXkax4w2Xx27Pg_3RZ0KlxK3gkI9-oAABb4YYyTjgOWB5KTFGkMOmoCkty1isy5pBoLQBPfK5LmvPgvV70DruHeUxQtiuZiJC9vzsBvdsqbdNc8Y9PvXNG8bwWBmWlSci_9DoDWBFYsPrDrg8J7GAh6jw6XBp7lUIyAULpU3wkoipbJqiMdzM79x4gfkoEEBedQnUTHjGTv-hXPzdNFggsQ5bVBh4UKRLrGyFX9LuMxmWTeZjTfpEYo3NCWDogu-c1hZOPpOVbNAPx7LXCzQZ5izwdaY_YWqngzhRhx9l0uj7_C9Ad4WhAUUsr3EWrQMT_nvdMUqQYzHS9TfS-6xm-i10OrhFQ7tyzCss-jGtF7wxcvPvY4su-oSXk8Zw9WSRWRdCnpFJjiyMUykesMhyLHqnbmOzrcoTPWvRC1L3xTC_xLgwFp7DWnApE_e9NugrK9dTgBJma2HN2BM5dPF9SuouYSrAcn-kATpm6dcIjoPpAW2kEsKgLdGNU6zB4KAm3_poHRiJE1FPc2pMGQW53nbQ-s90Oy-D2-zSATKaNbQd7gD3-61zNupRt2v-Ef5dz0FTce1QS2d6hxJrfjWsx62aFNSXSreFTvBOUdpe0szDUvXPtpR1_Cdhz2ESiT3YAza6kTnJWT6jCz8uJEMhtFbxt-oDvCSevogQ22fsfI7woDHxT9GJFsZBC0vtUsin0T2We4uHRhmDjiewxtVVC_0BKV7m29kKP2F8_7MCYDCLDtaQbD0oy9AJkjEUB96jGpvZ50eXwo6YxJ6fNx21H8pcpbyfsY5-o0dUMNZzElGCiHmc7HbNKLwzjrEf1Medl0bXD6BeB8Gi5Rh0FR6RFtX6-LlnnGD4qETGwFAKL2ex8eXLuECYsB4W-NNQ0yDr1qUp21tDr6cRC5nA_t1pLX0FYf_0AGQvdn6W-kRJ2hI6Qko3VFCB3CUWtd_p-8X7EHSvgzH8PEW4COuyl0_dLzmsNtbDkGMHmS5i7tCSuTadoSu0lqwh6j-PdRSB8D5JoGmkf75fDV79c2wgWSGKviYEmBsE-avlsboQQemW57SP63_-bX_xfVno3CoUYif4gCGpSRbVlK_k1PwMnnxaViNo_oxFR-wDaUb33me3ZauvjW1h-e3n3qCRCv2efNowSl4P1mvWZ3QsdEDVNhOqWElbAfyeSaRm-Qh7-7fDPeF41Vk5kxU_tb0qOsqYBq7aaf6fXBVBVq1qw7iNoHwgxwRQxf3RxMtXzM45cL-gS9Au4dipae1rQ4Xk4q0g5OKBhW5-fIe3teiv7UYebfqemqd4B6LN4ONf35vsTBoPGtRLndPLLHvC6PO89_L17sDf1D3ufiRrHhRxddcxm1uEZnYXpTcuMqOVHEinIg_2852wKU_xo5V24JhMt8nU_5K_9LZ1Qdz1QHybSbIWIONRalyNk7IXq1i4mNkgzHSbntMggKtzoThhcQF1BWD1xNvepQPdCYDRKEXZi2-zCbt7aMFTp73Cc-L8oLl5jr2lG_qc8p193tRNN9AGcH67D2t2dXpNY2FM5xzBdJU7Dg5s3AoZA8SnX5A8v91vsedMwRrTT49Q2oUNh49SwEYreUfOaGDhGcGaKJr6yJVNTo7AhHxXr7Ju8w412285y0PiR7d3m-zJLGE14p7WHotDWtXy_2T6R5YqUx4e9xcmCyaz1DSwedcNKT6HkKX8I9cZERpdpHdLzXFx0rdnBg6INuc1mBEPzBlE1EY8gVET9gI996SiinR0G3VtrUjJQIb9yt8162cBJ-lhMgy8ZB632yKOpD0nJ0phLDTVTd3TPA6kfw2XhRw6TZRxwA_suzpPCR9UKrunNTxafJm6PrldwxbLwvc-J1ixvTjFjZlVyClfY0VwN4-cuNFBl624ToyUJ7-jqfVwCF83Ef0cYciydB86G7CI-07pRW_g2i8SqArowfONxqEETU4wUgvduhbM8dF7FK6oLFvkCBdc-zIZ0Gry75OXzAaxar0agrQ9l2hYFcXFpT9C8_wDqRFsEajYfainuTIfQE2vV2JtvU2xEPWD0uZzvUeXPOsSy68WgwWWdVwyhEi5xIsc2kGeWXzSQ90ZdNGKWWcNdw7GWfVedaCOWv1OvsSQYUgd2j7KMKamk9nbKs3UlvxTlVOMhRWEuBSjE1WPGp4LhYnKHdAnDxXonkIyDK_qphRevKzLjlU0NuuCStEsgmagxj3ZIQvFr3f5OmagL1zzEe-ImZQeC0kKsMTlHFahBdZWzylLCSam_CWAEUpbAlX8gW_JdWmQEO1dOuwY887ZfH-yHeLydxNnAlek)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTHFIstvnTNCQI-rr_dedM1YOwJu3JLsH3nWUe7UlLXmQF_otjW4Wc6vvm-1m81JIx_G3_RY0nyMfGyR2zUjPn-92yDJw)
+
+Creates a 512 bit proxy certificate optionally including a VOMS attribute certificate.
+
+## See Also
+
+This module was originally designed for SHEBANGS , a JISC funded project at The University of Manchester. [http://www.mc.manchester.ac.uk/projects/shebangs/](http://www.mc.manchester.ac.uk/projects/shebangs/)
+
+now [http://www.rcs.manchester.ac.uk/projects/shebangs/](http://www.rcs.manchester.ac.uk/projects/shebangs/)
+
+Mailing list, [shebangs@listserv.manchester.ac.uk](mailto:shebangs@listserv.manchester.ac.uk)
+
+Mailing list, [voms-lite@listserv.manchester.ac.uk](mailto:voms-lite@listserv.manchester.ac.uk)
+
+## Author
+
+Mike Jones <[mike.jones@manchester.ac.uk](mailto:mike.jones@manchester.ac.uk)>
+
+## Copyright And License
+
+Copyright © 2006 by Mike Jones
+
+This library is free software; you can redistribute it and/or modify it under the same terms as Perl itself, either Perl version 5.8.3 or, at your option, any later version of Perl 5 you may have available.

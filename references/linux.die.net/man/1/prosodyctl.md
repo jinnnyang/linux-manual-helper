@@ -1,0 +1,78 @@
+---
+title: "prosodyctl(1): Manage Prosody XMPP server - Linux man page"
+source: "https://linux.die.net/man/1/prosodyctl"
+---
+
+# prosodyctl(1) - Linux man page
+
+## Name
+
+prosodyctl - Manage a Prosody XMPP server
+
+## Synopsis
+
+**prosodyctl** *command* [ *--help* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DRHniaws2ZGCm6CPp6V0z21YR9_pcWU8eJX68d0ARPn0-CD2VnktM3tufcoYTUW7WzzDj7ft62HgP0yGyaycxWYGqVSlMOuRt10bPlrRSaDddLJU8)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstPGQ5Z_apZgn6DQij6QYCt9lO-iNVy_BiD6_JGG-sCnjINUGh_rdH80F75octFK9lVtsTwhOSsz5j8GfzC8Qt3Ye-IjWTKmOSqsZM8Fqq3DWqTptjhGh81sFz_cGLyJm65PM-CIVKDfXLTyG_MyP1moqSk78G3z-CXK9XxYEXtALY9ibWf2-XSx0d03e40pM7fweG0Z7K9u7RQ5l8IglkV1MHRIBenacp9--_g_ucuqc4Cv-PxcW_ITBOLrGVNfDRCgBnFIEJmBr2cXATQo35VDQcTBAqRw__X6-to7lsS2bDfKlud6Iqd4aKI0rfylEl8DoqUDUUnw5gYOjPXEHqFcUbAmY_WaI1MupVB8gPmKkmVVKRdGsDB8Cc5pI8nB2R2tjgMgtLPuo7c_avpNvRZFrsdobv7nNis3MVO0YgjBO_-drHkNjj-vcUrR-LWnerjzonVpZfpFvat8d1ldGXVNCc19Cbr2KOM_mkJowLB35DQd12Ax58-fxO_PPUencb25zbllYBEZz0gnCKQGBJ4Jks7PYNmaxhBY3dzjOTrOe9K9cExJrgXHa8Eybpz3ACkgWnNvJR8QtGVDLQ_g8IWDuN05K3hAWld2Vx285SrjKBkKwNjCPJ_6V92k4y27p6K0ptLHscGOj6g7uHQB_ObQlMQoD1dMKvFNTRyl0ICV9UOF8vTqnVNNgnY5-iUnB48VUR47uznCjfqPl8WBt4thyFx7VHqEztsIvucZXQP4B1tfpQ47YBV2kTEkGf2PiPxLUxt4FdTZpOZ5f8EfWtowSNFzKOiXLLUcljb3sQP-gy5o_ms3hvnTEig70B-7rKi2kNOiDMc7ZHf9aixiIIZs9L0vO25v5XToxbHSCH39V-mCwD8KdRmzygTHc-IXpWcYeRlWhwpGVog9aJiEiDgvr86VcK1_0d410H1kQoS1TG12S2QZGN1vV65YKg_hgoulxEXqsXYmJq2dMSiKxpv-xlMOcm3TgTf3ZVVwobQIYqRIV7r_ipziLeV6tqwsrhekWN_0kIIo_ghKc_shT2EsYokvoh3uu7qGBfs-cUj-RBJFGIvtPYVfgpq7M1pFo4jmNiMiRjXtCMXFDpIodi7j9G1JhdOs83fG_TsKjhN5sGhGuqBJqb7yv3ahwFMT8nHhGDZ3A8Iq1JF68sK54LTeMViG424xkh8UTch_4C3DGmLoDN69XBv4PNwB5KooH5CZOW1AfoI6HTZUiSEJxzWTVMjPs3PB_wz7XY3THnjhgylB_p0H7OQJSpp1SNG7CoDrBMHddw9rPp4mVkHruLvwpix65C37sFIbZ-9Y3E3B-1pBIYcreMZMQuEL6ClgQfVWK5JmLlzHqI0Kd5WxKmX8mX32bi4iBkcmmgWtns2BSzH-7BqUqQdH_fg0UjOU6kukZYxMWupfvdwnEJuWzkcaWDNmn1d28xIXLOEsUL9doh5rC72MenFajhTmT2znfnDlVcLbZMw19zcDKvWF-TOlQFYZev5lbZBvsWXahKqkDWUwa2sMV3FnekJ4RyaJ_I_KMiB2VTEhif0g-5Ppi6pEqZK_RHEsEAbuHSQudI2sowJQtKUgllWbnzOglWKWs2Zv--fCvBuUDzNFpai8AwaPZ87Abc&sai=AMfl-YTAz5YxZHoPsyd4UNagHWhhFYB1turSxQQ_0YILyXa0VcALagF5tmlVa-Mwt5g8rka2v4KgQyeQI5NKLBHwjCo-A4kgbImhXIIAhoDzUB2B4sQ6EiJw-Mo6sVHMOKEtFDxE6zS_Xs0t_-YYGaAhSKnKQujyfnsCNgCnRohOZjWz_IPF5x0rPMwixcoh6r4vHpAGgDBwP47E_stnwGd67OVus3fQksSBWZlAb_Yb24qJEmwIVM5rJHfWWvjOolLjIIn813rx-v2YolWr9b9zFnWci0kmL-LqIfzkrUBRzHsUSkJbFZL-Hpjv-A-AcPyQZBMBq0BU5TVtL0wKLU5r85_mwQWn3W5Y-gTZNwq3JlDP0p9das99qxLEVzJsG5THEm-UiofmfqrrWJlex6P_YaO1wsxD-26NklJB_6yE5jBJ7d3VTUs_udZZpXO4n-iaxVrZ7vdmxtJqdREBeoeT7jKDcG6VPROra2gqtHbxeuynEypSy9BA13cwDx21b2wCYwLEkexp7GawL5KGYJHfSRfdT4-vA8hC1GGbwB3IWPlnW3mdej0areHy3RxL-j7kk95FXQSETbIeMMqS0QIK2Z9E4CiWMbMeg2rZSA_286dB0RkRIwfLFqaA6sAnBkZnjScp9ndVALE2b6O2BrGB8fUF3vWAbv2DUxUEcFPub4zoKAn7y_J37T3K0_LC-XUeJX5wbvTmq7FzBiaE_UnzKIfQV0Eumgw8iYV5F9W0cDb0_YdTPDSYCmRmk9SNKrY&sig=Cg0ArKJSzCpSqPkP8olo&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVj_zfyzCHlnvrJ8wrws3tlRxcuYBhQmCrYnwt6UWgjFJJLm5SgCAals1DWUh4qYT4ZBYhxG_xtuqaFUyXW4NavlV_SiN5xUjP2j1D8YY0Q64pT8v3d8PeUVXKbllU0tthXDAKEuJkA0Fmdtbcpq-PeQAu0RPzla0fkGWWuygZR1KfZpdON-w8YVhxRU1VX2gcZFmx8aHcTef9zDMuuq6NMbgRx0OJyeTYFxKasEAN6fDhFnfBTgFIS1haCivqAGx4o3IAvsUhl9WauZj4v9p7k27C_ipoB6rZ6TC3mcTYvqIWKCdmQiH3KBVRTU9tkPUmTvs6V7mOSt-v5rTfFdLbZyOG-9Z1C_wwDCiL5vaGpLw8qbFq_mR3Aa7JTKxm5u4p1qt6u1PTTN9rYzMEiqRKS_z5kmpfUb6oAQAS45PZzXRvjNVCiyRNaUb604BtgsJycScemyqp8p97KS3sQPwIj20n3Epc1XYtULY64gkFoysyfGiIVeu9ooRLuMXUfGCxyjE_LPpSCJsdCQtiwz_NzJiARJKYr9XD4oHlhofRbaN3hdJJHVP60n2cW0-xe6Cuo3oWfb_x39x3_U2AFuredXA-N7wD3QJg1fohA1tyoFhcjYXRW_E37EwPkCb510zMFBYDwxq3ftoXT2lX75GVbAvIBql3tii2_Ay2gAuPIIUEEPPcRMwbil7Pt7wtgnipbpC-exugkjTrvxLSKCzHSvDq_CxqJ6dkDwyCofiaWpUTxKFiAlW_7N_bjLvdcfusKsuSwvMUdRouUomLamisbaVNvAqNsv6IPQabqTqQ2vExndnDJYkASmM2OK4VCiYckq_XZm_JfV4dz3P6HQ_D1WbB4L9bpTKnCFv8S58xWPY-0a5_ptvZpjDqnn3ZBj8hu8FYPwnG3xtzustlEF_pbZSjJLRuUv-lgui1MXhOUGsmzim85wDzuz4VbnINZ1gdPwWfR1MYmoihNYzCTXRLSeYhUCKXEEQCf0ZmT7Zuvu31vmyQ9QUwJEwAEli3pmyz6OK7__PHlL6zVE7qU2_AY-T4b8kvS_IaF9zihIhLzHU-VDOCLQrCjaY8KwnsOUsUggad_MGl9mQYqRxhS5UGPE9BFZucvSGsz4JnNtHpTyQb54nFPGCX24DjMEFvymYrohO2n_u3v_vGmCmjYKa47YxYmquWiHAPjKW6_c74Q01rZcU1P6SvTjBEjHI3MeqSelF_zcRlKoXmXM46vTp9C_NKXlfMJq4IHVWCT2IaGgNzhc5RXsTAWL0JeYFJFqHUWuf1LewpIvBPpP5obz0KkVXXVAq2Ick9mVJDH_BJckgq_YGHJ4s1OPwkm1OAqkJKgOojAczrBSB1nnX70NYqoCfcsEf6wxowJeEj5DUvW8a-dLZHywobhQ_XAoGTDhJqApsVpozjPcFiygw4lKswVD9GeY5upSqgFFFnrJUW9vJPhDZiwzKLw4tQkZ13BiXeayKSNU_1iFstDG4OBueDjzMwtcoORX5Xckfz5DdGvOFVY5HgFa4GUBTmWa3PBKRm-ZM2d01Ja7T4lQB66vNPgWNlltOwulgM0c7D0wfmCQ84Q1ejj5WXfPLNvF6_9TxcVfJgKdFISU9-1HCHw0BtwLS0GyU1e5gqHowGwJVuj1RuZzDMPfKmMfIUn09iP8yin_W8nwoaVueoq-9xbAsV2Xx3ISy7oF31qC33rR6wwU7GUPAkc6Q15avJsLv-zdS0pMJ-427F430brPOviV5PuOe2uhmcj7-IAJ6wLzJbP-qjDD-32V7n3T1dhsKUgu0XtkQPfv-6MLw2Wqd7MzErCBE7m7Ooedb25ZxM6PwVcTai3jkeHFFJ9RIz_1JXgqZoCBTtFh1tUG2QXQEPgBDG8yCsWHlmSn4LOPC4U4rtHjY35YlRxCzIflwgGIZCEcWquOLY7sT0wOS4xzc_ok5j2MzC0p4PzOFLDGpQH6ccfhv6ncqvCWW9o-hirz1LOBMh6cHFaF1jitMThWhuc-yVMgA-hsUg98LPu0ohqb0YFhNXml3inpP8ubTKWcAn75sS6irMi0h08pA-IyWty1AcnVtRiaAJeEqUMdavJqGnPUtETHJwbtW9XYT3cxvEh-agOxmKQNzQjWoOtmo8_qHMml53SWOutHTSyQPfIvYgLBAqLWpTH37E_Kajxo1PKfZ3IGsrfFQwa9UIhzSHewaExwsAdb3XT0RhYo6DlP-fC3hCHe1hMv4viYHfL4wtEb6gXkNcb2z1Brs1tqzQqahSOJUwl23fw41d4jbILvwsEi5fNZUmKNsg_)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSZAvJuAfUVKZ9YKb3Z-D6i0V634QXuTQK52MOtf8YaPFdjs9TbjP89c3C78uk7BCI49CZ10lkEsSDmIP-xfMXHSw4vGA) **prosodyctl** is the control tool for the Prosody XMPP server. It may be used to control the server daemon and manage users.
+
+**prosodyctl** needs to be executed with sufficient privileges to perform its commands. This typically means executing **prosodyctl** as the root user. If a user named "prosody" is found then **prosodyctl** will change to that user before executing its commands.
+
+## Commands
+
+### User Management
+
+In the following commands users are identified by a Jabber ID, *jid* , of the usual form: user@domain.
+
+**adduser** *jid*
+: Adds a user with Jabber ID, *jid* , to the server. You will be prompted to enter the user's password.
+
+**passwd** *jid*
+: Changes the password of an existing user with Jabber ID, *jid* . You will be prompted to enter the user's new password.
+
+**deluser** *jid*
+: Deletes an existing user with Jabber ID, *jid* , from the server.
+
+### Daemon Management
+
+Although **prosodyctl** has commands to manage the **prosody** daemon it is recommended that you utilize your distributions daemon management features if you attained Prosody through a package.
+
+To perform daemon control commands **prosodyctl** needs a *pidfile* value specified in */etc/prosody/prosody.cfg.lua* . Failure to do so will cause **prosodyctl** to complain.
+
+**start**
+: Starts the **prosody** server daemon. If run as root **prosodyctl** will attempt to change to a user named "prosody" before executing. This operation will block for up to five seconds to wait for the server to execute.
+
+**stop**
+: Stops the **prosody** server daemon. This operation will block for up to five seconds to wait for the server to stop executing.
+
+**restart**
+: Restarts the **prosody** server daemon. Equivalent to running **prosodyctl stop** followed by **prosodyctl start** .
+
+**status**
+: Prints the current execution status of the **prosody** server daemon.
+
+### Ejabberd Compatibility
+
+**ejabberd** is another XMPP server which provides a comparable control tool, **ejabberdctl** , to control its server's operations. **prosodyctl** implements some commands which are compatible with **ejabberdctl** . For details of how these commands work you should see ***ejabberdctl** (8)* .
+
+**register** *user server password*
+**unregister** *user server*
+
+## Options
+
+*--help*
+: Display help text for the specified command.
+
+## Files
+
+*/etc/prosody/prosody.cfg.lua*
+: The main **prosody** configuration file. **prosodyctl** reads this to determine the process ID file of the **prosody** server daemon and to determine if a host has been configured.
+
+## Online
+
+More information may be found online at: [http://prosody.im/](http://prosody.im/)
+
+## Authors
+
+Dwayne Bent <[dbb.1@liqd.org](mailto:dbb.1@liqd.org)> [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWMI2Y-Iu3gf2A6hYZUZ6OXZFfkXNdGuFAP3d_fQ9JDOVOHXOb5Xdy9KAn_M2FyRz-Tpu5WJ2pnJihrRMPWbOEQmsS5oq8wrdabtd1mEJcmt5ONZG_DK6XuCM2UD5XD1vl8R12hVqTOzO3Am2TZovR13KefjYXqL0yronCAk90t7xhZO1wBklzJPdQFPkpsdxX-eyc4hUG5-91asqCdyFo8BPJP41_Ljb-Ebd1AqEuU1oQRe1IH2YrdvJ_3JAyzM5FTGOz6qMQ-kkMId0lKve317kpVt8R_uuXETWFlOVvvB5Udb4zRC81otQXDOMb8otYT4QL1aVCFsK_SOhKjqScMMxn9KNPtF09lMfCI6ddFrfj57PlSRbRegJq5r2ly_kR0w5dxzad8BRSNn2YynA5jychnj4TVyY9yiLYaDzBu8bWeHczqcGqAd9yTAtHvdZh9hPVpBjLtWCq1AWzQwHOIDkyTsocBDN56hGYeovBiov26zWgpsI9VlFP8CKsMpfcBL9wVNIsvJxJkuBwagA2wI6iQgM7qPNIQSTy6jVi8a76qnroMkEefB0HO2fTJDts4nFJ0-TO7j9whGfPTrW-UmmjYeRpceK6pyHB0BdfTXWcLlBju96GOhxzBpZe31fn3__QZTvwCZjelr9K0jgXgx5PhuhBkhuHMkHi54765BITfyh9TTl_AZsAqqkKOjsokdiNhT-eEbXD4SOJE_IERcjTlp_W-pKGTwZ16eK4Qz0ZTfzVeBp4DR-DyfAS6mTZAJYrsirUEVZkbK7TwCKDmNTkQoJupiKuk2Pu3w8Dyreb-RlrFM_JCw7D07rtBT5ZrA0RK_uvqR1UIkrF6PFx8WR0YxC4ljb99opP2KVP3TTsxXZydbMuCjbYa0u2N-ll2JOu7wvQYJq1Rooav4gllAR2UaQtgCmJ8hl5Q1BY3tk2WvZSbgp7f8Ej8O2kCcy4NvPcxWWwF6-ypHrKqES5TG-F58_bTmuaGsEjBLAdYaKeJP6260kW1li2tzZf-9jZAyUavCtRO98WrFxs4VvGSBY9_5r0FnS3hG6q1BLYObiGfhWIZMc78MY9ucVT6jXjzGX2IoCpPcQEg1xsHUm9tBDmVR34Kw7idQnD-7f1ClHdqdNL5XMUrnqPV2pBhGLkQfr5W4GEJZG3TXkBWBZoIA1fYAHWvhHNTJhnAwgobJAMHXcYFplFjrFfK95yKOE9kTM4tgPatg7xDSoyf2J_dhCelB6f4XMtU2m-NV6c3nKE-c2mSBvs1-CGQbLFzSLX6i1R19wT-bEBAR6A6R_TxtU7yxSaKdzXKgwGKeoGl39ln58wwEXB90L2lQqQzPFBr6uCtw2rJga4mkjdRGHxgLB4fEA-FLP2jv37wY-exae-tCqgUhK3c2QDOPac3fUULsC_qNHj7OzlFQhtWHE2QHxoXDD9u3O8gnfHhW8xyL2zdgKXKusMWRZ2aqYJsA1qZnK7Q48j4y-2UaLVlQxmr56OHZmX1UH_zE4HSBDxV8JlL-7QH5McTFYgf82ErTFV-XB1_ZQA0deNKfJ1td7hOf7h_VWdALBku-RClQsJ_g5gVd_7bYs9XcgkMnLcuOwvUYKXpupt84JH1i-3bLEqzLEv8X_GGSPt6tqOVlMF5QDDB48jpZiWv6muBifv2UCGSx-JACK4CYVeq8-qBos-m4eriGOrvguaioOknLwl77JubcTZ21jsiSBcq3BrrxBUf_VDhdj1KxTwE3khsU6FvUVr9SoBQimoVN6Aw7iCpXlboawUqDoxvZTGzBhCkc-edANslSSBQ3500y5ooZd_-KGm3IW9p7cFZSAecK7uskUzttZdoWtJvFcEdq5Gygtxg7LbNQZfuZoAj-8JtR11SuZey31m6OdP6J418fu4DMMKXMzybIcqnpQpHdi9YeLBi0Yd4Ic7GBvf--ESteKL4Q_S88prZ-9yqaWtO6S170fXjz596PPcCFNHx3NizwxZgQ4-Q_dOWDQiKbXoXlDrHLy7WtuSTArXcSE_1M-rFMCZlBRu1w9fQWZBEykU41TglvjXaBmnrL0Q25UQYk-j6BTAkWFqK0CB-O1ebtA3MuxjXC3X5ROgW6kfu4pVXovaKYrIgKaOstftuAXEA3nKsPBs7nfXrklCu7qCAcIaOnyJm12WXQwiD06Uem5btot6TE8K6EWOEgOkJK-4XoyRWKuYugSfgEL7NDkp4FQscARRPbsOIg5UZbCA05QPKgCu_J7-um0BtoUfwDKXvrlnFw-ZvhQqUsQZUPVLxfCD5eS3CkboUZ3ozcobudVYz5zy7YT6_26ihWrM3KUe4Ualnf7-LCRetjnH9Ey1GkjiFO38EKXu0zGCfSlmHubh3vsVAnAcXtD58wItETJ-vEE7Yv6A-_OklEhbN8sT_oXhEAfvVUnB2pqZ8IjQfB_auLnkOTIvfIDYundbo_HKKrhrXOKhytK1hJy1qPvqLKXx-MMamdsm7CXVZ12w2_ULBS7d5FByTjRiaXb20LMQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRTlvDYM03qU6n2qYxBGVTa-fXykpZYKFJJ62hKOx46233j_xy6dFV0s6Uhu34YYTtibV3ptQUzYkiAp-4fSaaMRDEH3w)

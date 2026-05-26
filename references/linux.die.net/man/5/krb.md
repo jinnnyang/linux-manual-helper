@@ -1,0 +1,26 @@
+---
+title: "krb.equiv(5): Kerberos equivalences - Linux man page"
+source: "https://linux.die.net/man/5/krb.equiv"
+---
+
+# krb.equiv(5) - Linux man page
+
+## Name
+
+**/etc/krb.equiv** - Kerberos equivalences
+
+## Description
+
+*krb.equiv* contains zero or more lines, each of which describes a mapping of a kerberos principal ( *userid@host* ) to a local user ( *userid* or alias). Each line of the file consists of two fields, separated by at least one whitespace character; other blanks are ignored. The first field is the kerberos principal name to remap, and the second is the name of the corresponding local user.
+
+## Sample File
+
+```
+tyq4@ANDY.CMU.EDU tyq4
+tyq4@DEANNA.ORG tyq4
+ty347@ECE.CMU.EDU tyq4
+jj12@ANDY.CMU.EDU tick
+tick@DEANNA.ORG tick
+jy9o@ANDY.CMU.EDU jyager
+jyager@CS.CMU.EDU jyager
+```

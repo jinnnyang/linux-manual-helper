@@ -1,0 +1,26 @@
+{
+  "skill_name": "linux-manual-helper",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "How do I extract a tar archive named 'backup.tar.gz' to a directory called 'restored/', but excluding all files named '.DS_Store' and stripping the first 2 leading directory paths from the extracted files? Verify the exact command line arguments from the local manual.",
+      "expected_output": "The response should provide the correct tar command using --exclude and --strip-components options, verified from the local manual.",
+      "expectations": [
+        "The output contains the exact tar command",
+        "The command uses --exclude to filter out '.DS_Store'",
+        "The command uses --strip-components=2 or --strip-components 2"
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "How do I configure my ssh client globally or locally so that it keeps the connection alive by sending a packet to the server every 60 seconds, and disconnects after 3 failures? Cite the config parameters from the authoritative ssh_config manual.",
+      "expected_output": "The response should state the ServerAliveInterval 60 and ServerAliveCountMax 3 config parameters, citing the ssh_config manual.",
+      "expectations": [
+        "The response mentions ServerAliveInterval",
+        "The response mentions ServerAliveCountMax",
+        "The interval value is set to 60",
+        "The failure count limit is set to 3"
+      ]
+    }
+  ]
+}

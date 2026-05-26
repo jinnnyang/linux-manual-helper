@@ -1,0 +1,95 @@
+---
+title: trace-cmd(1) - Linux man page
+source: "https://linux.die.net/man/1/trace-cmd"
+---
+
+# trace-cmd(1) - Linux man page
+
+## Name
+
+trace-cmd - interacts with Ftrace Linux kernel internal tracer
+
+## Synopsis
+
+**trace-cmd** *COMMAND* [ *OPTIONS* ]
+
+## Description
+
+The **trace-cmd** (1) command interacts with the Ftrace tracer that is built inside the Linux kernel. It interfaces with the Ftrace specific files found in the debugfs file system under the tracing directory. A *COMMAND* must be specified to tell trace-cmd what to do.
+
+## Commands
+
+```
+record  - record a live trace and write a trace.dat file to the
+          local disk or to the network.
+```
+
+: 
+  ```
+  report  - reads a trace.dat file and converts the binary data to a
+            ASCII text readable format.
+  ```
+: 
+  ```
+  start   - start the tracing without recording to a trace.dat file.
+  ```
+: 
+  ```
+  stop    - stop tracing (only disables recording, overhead of tracer
+            is still in effect)
+  ```
+: 
+  ```
+  extract - extract the data from the kernel buffer and create a trace.dat
+            file.
+  ```
+: 
+  ```
+  reset   - disables all tracing and gives back the system performance.
+            (clears all data from the kernel buffers)
+  ```
+: 
+  ```
+  split   - splits a trace.dat file into smaller files.
+  ```
+: 
+  ```
+  list    - list the available plugins or events that can be recorded.
+  ```
+: 
+  ```
+  listen  - open up a port to listen for remote tracing connections.
+  ```
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CpdWgG0ACapuBEvi0geAPw6jUmAai1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEJqQLYV7mVGcCDPqgDAcgDywSqBNIBT9Ct_VVRaItw29odFUYsqHavonXdbkVCn8CyJVVIaHzBCQ9kLHV4UQo4kAXs5d_HmyBX9IAAFbDcWCwP7_3oq7dlJUiD64KHo9NKBtuhoA5LzIMoTlyQjRonGugHUB3j58PKrMfiZS7gv0BwQOTiFx7kfH4k5c80YTHW3gs1WX2q4eOZiu3qw3zVH7Bv4A7T-HUI80nx_WtdXg-GQxIMZ1CFFZ9wxdwIb5kFncSIW-PYqYynHPPpokGcMlS8Q92SLs8VO--j-dXRQSrr2x6KdtduwATO-IWl9wKIBY_5neomoAYugAeXv43PAagHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgHwsixAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYn-nBtY2ylAOxCZ25ziazGLHIgAoBigpYaHR0cHM6Ly93d3cuYWFwYW5lbC5jb20vaW5kZXhfdHVpZ3Vhbmcydmlldy5odG1sP2dhZF9zb3VyY2U9NSZnYWRfY2FtcGFpZ25pZD0xMDQyMzMzNjA3OZgLAcgLAeALAYAMAaIMA5ABAaoNAkpQyA0B6g0TCPj9wbWNspQDFXhaAAYdQxQVY_ANAogOCdgTCogUDtAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAADAcuBAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE&num=1&cid=CAQS9AEABaugfRkoJBrhRWSDnsVvw4PrXJlNVwyJWwDVCM6UYfwo17sBkx_W96BwBpUmR2dQDJFNwDS7xJy-HK8WvisbOLwS94KsKaDiMe3SaFftJQIEg-iWADnmvr_hvDudpjbCFiP1n4z6PBAHre1C5vvcJpsXC5UQIv2ReiUZd6A8swwKDCchVh02UQjgqfaQIRdoi6szIKNKRvO_4TG1ZyAFrJBUnr6oXDLHy5nE3zogKAAnySBmin7piJ8g5uvrVREW_SpKRVQN86dWCi-waFH_Y2U9f_2jxQSRZFzyRGa7nCO3eEfDaePEL5-69zTHid8eNx7oGAE&sig=AOD64_0xVK7rSdcSF-Ve_lQUcicrheqBqw&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE)[Best hosting panel 2024](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CpdWgG0ACapuBEvi0geAPw6jUmAai1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEJqQLYV7mVGcCDPqgDAcgDywSqBNIBT9Ct_VVRaItw29odFUYsqHavonXdbkVCn8CyJVVIaHzBCQ9kLHV4UQo4kAXs5d_HmyBX9IAAFbDcWCwP7_3oq7dlJUiD64KHo9NKBtuhoA5LzIMoTlyQjRonGugHUB3j58PKrMfiZS7gv0BwQOTiFx7kfH4k5c80YTHW3gs1WX2q4eOZiu3qw3zVH7Bv4A7T-HUI80nx_WtdXg-GQxIMZ1CFFZ9wxdwIb5kFncSIW-PYqYynHPPpokGcMlS8Q92SLs8VO--j-dXRQSrr2x6KdtduwATO-IWl9wKIBY_5neomoAYugAeXv43PAagHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgHwsixAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYn-nBtY2ylAOxCZ25ziazGLHIgAoBigpYaHR0cHM6Ly93d3cuYWFwYW5lbC5jb20vaW5kZXhfdHVpZ3Vhbmcydmlldy5odG1sP2dhZF9zb3VyY2U9NSZnYWRfY2FtcGFpZ25pZD0xMDQyMzMzNjA3OZgLAcgLAeALAYAMAaIMA5ABAaoNAkpQyA0B6g0TCPj9wbWNspQDFXhaAAYdQxQVY_ANAogOCdgTCogUDtAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAADAcuBAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE&num=1&cid=CAQS9AEABaugfRkoJBrhRWSDnsVvw4PrXJlNVwyJWwDVCM6UYfwo17sBkx_W96BwBpUmR2dQDJFNwDS7xJy-HK8WvisbOLwS94KsKaDiMe3SaFftJQIEg-iWADnmvr_hvDudpjbCFiP1n4z6PBAHre1C5vvcJpsXC5UQIv2ReiUZd6A8swwKDCchVh02UQjgqfaQIRdoi6szIKNKRvO_4TG1ZyAFrJBUnr6oXDLHy5nE3zogKAAnySBmin7piJ8g5uvrVREW_SpKRVQN86dWCi-waFH_Y2U9f_2jxQSRZFzyRGa7nCO3eEfDaePEL5-69zTHid8eNx7oGAE&sig=AOD64_0xVK7rSdcSF-Ve_lQUcicrheqBqw&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE)[aaPanel](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CpdWgG0ACapuBEvi0geAPw6jUmAai1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEJqQLYV7mVGcCDPqgDAcgDywSqBNIBT9Ct_VVRaItw29odFUYsqHavonXdbkVCn8CyJVVIaHzBCQ9kLHV4UQo4kAXs5d_HmyBX9IAAFbDcWCwP7_3oq7dlJUiD64KHo9NKBtuhoA5LzIMoTlyQjRonGugHUB3j58PKrMfiZS7gv0BwQOTiFx7kfH4k5c80YTHW3gs1WX2q4eOZiu3qw3zVH7Bv4A7T-HUI80nx_WtdXg-GQxIMZ1CFFZ9wxdwIb5kFncSIW-PYqYynHPPpokGcMlS8Q92SLs8VO--j-dXRQSrr2x6KdtduwATO-IWl9wKIBY_5neomoAYugAeXv43PAagHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgHwsixAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYn-nBtY2ylAOxCZ25ziazGLHIgAoBigpYaHR0cHM6Ly93d3cuYWFwYW5lbC5jb20vaW5kZXhfdHVpZ3Vhbmcydmlldy5odG1sP2dhZF9zb3VyY2U9NSZnYWRfY2FtcGFpZ25pZD0xMDQyMzMzNjA3OZgLAcgLAeALAYAMAaIMA5ABAaoNAkpQyA0B6g0TCPj9wbWNspQDFXhaAAYdQxQVY_ANAogOCdgTCogUDtAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAADAcuBAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE&num=1&cid=CAQS9AEABaugfRkoJBrhRWSDnsVvw4PrXJlNVwyJWwDVCM6UYfwo17sBkx_W96BwBpUmR2dQDJFNwDS7xJy-HK8WvisbOLwS94KsKaDiMe3SaFftJQIEg-iWADnmvr_hvDudpjbCFiP1n4z6PBAHre1C5vvcJpsXC5UQIv2ReiUZd6A8swwKDCchVh02UQjgqfaQIRdoi6szIKNKRvO_4TG1ZyAFrJBUnr6oXDLHy5nE3zogKAAnySBmin7piJ8g5uvrVREW_SpKRVQN86dWCi-waFH_Y2U9f_2jxQSRZFzyRGa7nCO3eEfDaePEL5-69zTHid8eNx7oGAE&sig=AOD64_0xVK7rSdcSF-Ve_lQUcicrheqBqw&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE)[Install](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CpdWgG0ACapuBEvi0geAPw6jUmAai1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEJqQLYV7mVGcCDPqgDAcgDywSqBNIBT9Ct_VVRaItw29odFUYsqHavonXdbkVCn8CyJVVIaHzBCQ9kLHV4UQo4kAXs5d_HmyBX9IAAFbDcWCwP7_3oq7dlJUiD64KHo9NKBtuhoA5LzIMoTlyQjRonGugHUB3j58PKrMfiZS7gv0BwQOTiFx7kfH4k5c80YTHW3gs1WX2q4eOZiu3qw3zVH7Bv4A7T-HUI80nx_WtdXg-GQxIMZ1CFFZ9wxdwIb5kFncSIW-PYqYynHPPpokGcMlS8Q92SLs8VO--j-dXRQSrr2x6KdtduwATO-IWl9wKIBY_5neomoAYugAeXv43PAagHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgHwsixAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYn-nBtY2ylAOxCZ25ziazGLHIgAoBigpYaHR0cHM6Ly93d3cuYWFwYW5lbC5jb20vaW5kZXhfdHVpZ3Vhbmcydmlldy5odG1sP2dhZF9zb3VyY2U9NSZnYWRfY2FtcGFpZ25pZD0xMDQyMzMzNjA3OZgLAcgLAeALAYAMAaIMA5ABAaoNAkpQyA0B6g0TCPj9wbWNspQDFXhaAAYdQxQVY_ANAogOCdgTCogUDtAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAADAcuBAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE&num=1&cid=CAQS9AEABaugfRkoJBrhRWSDnsVvw4PrXJlNVwyJWwDVCM6UYfwo17sBkx_W96BwBpUmR2dQDJFNwDS7xJy-HK8WvisbOLwS94KsKaDiMe3SaFftJQIEg-iWADnmvr_hvDudpjbCFiP1n4z6PBAHre1C5vvcJpsXC5UQIv2ReiUZd6A8swwKDCchVh02UQjgqfaQIRdoi6szIKNKRvO_4TG1ZyAFrJBUnr6oXDLHy5nE3zogKAAnySBmin7piJ8g5uvrVREW_SpKRVQN86dWCi-waFH_Y2U9f_2jxQSRZFzyRGa7nCO3eEfDaePEL5-69zTHid8eNx7oGAE&sig=AOD64_0xVK7rSdcSF-Ve_lQUcicrheqBqw&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE)[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CpdWgG0ACapuBEvi0geAPw6jUmAai1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEJqQLYV7mVGcCDPqgDAcgDywSqBNIBT9Ct_VVRaItw29odFUYsqHavonXdbkVCn8CyJVVIaHzBCQ9kLHV4UQo4kAXs5d_HmyBX9IAAFbDcWCwP7_3oq7dlJUiD64KHo9NKBtuhoA5LzIMoTlyQjRonGugHUB3j58PKrMfiZS7gv0BwQOTiFx7kfH4k5c80YTHW3gs1WX2q4eOZiu3qw3zVH7Bv4A7T-HUI80nx_WtdXg-GQxIMZ1CFFZ9wxdwIb5kFncSIW-PYqYynHPPpokGcMlS8Q92SLs8VO--j-dXRQSrr2x6KdtduwATO-IWl9wKIBY_5neomoAYugAeXv43PAagHp8yxAqgH4tixAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAqgHwsixAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYn-nBtY2ylAOxCZ25ziazGLHIgAoBigpYaHR0cHM6Ly93d3cuYWFwYW5lbC5jb20vaW5kZXhfdHVpZ3Vhbmcydmlldy5odG1sP2dhZF9zb3VyY2U9NSZnYWRfY2FtcGFpZ25pZD0xMDQyMzMzNjA3OZgLAcgLAeALAYAMAaIMA5ABAaoNAkpQyA0B6g0TCPj9wbWNspQDFXhaAAYdQxQVY_ANAogOCdgTCogUDtAVAZgWAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAADAcuBAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE&num=1&cid=CAQS9AEABaugfRkoJBrhRWSDnsVvw4PrXJlNVwyJWwDVCM6UYfwo17sBkx_W96BwBpUmR2dQDJFNwDS7xJy-HK8WvisbOLwS94KsKaDiMe3SaFftJQIEg-iWADnmvr_hvDudpjbCFiP1n4z6PBAHre1C5vvcJpsXC5UQIv2ReiUZd6A8swwKDCchVh02UQjgqfaQIRdoi6szIKNKRvO_4TG1ZyAFrJBUnr6oXDLHy5nE3zogKAAnySBmin7piJ8g5uvrVREW_SpKRVQN86dWCi-waFH_Y2U9f_2jxQSRZFzyRGa7nCO3eEfDaePEL5-69zTHid8eNx7oGAE&sig=AOD64_0xVK7rSdcSF-Ve_lQUcicrheqBqw&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMI2_rBtY2ylAMVeFoABh1DFBVjEAEYASAAEgL__vD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVrmuGD3oklloy3FUGGJzAoNHBjbQdbxT2AyGGs5g6Hkau5KkRnOKneMoSvMAcMrductTnEMAXUsHmI-79GlNRbN42Tbkn3LXZk0d1T9IyHGgkdosrxm_9FMV0rPeiVHrMoohcSd1WDDpfMRzQEIwQJYptesozMHpl6h3iyYCoS97NIdtyZWoP-KUtQclvuWuRAy8w4CLE81u0zw5YljVjngFN5h2rkNFkBsoXxOSfGKdzE6eyToJ_ezyQ4qGqlvbnvVae2X2OKJJXfcyFjRUDXg73Zz9p9t2j0gZrvFZ3r3Yyj-Xw63klZqqlyaQB6qLJn_ggi1mCoIRhW5jVUGOStBcI0z-HpFp8CTj5fDq8DKjWOpSrtUrcltXvc-pvMHAlJSdoE-DE0CjPTUozdpuRwe4jH1fS6lBEAGRhqCg1LIUOC0MpA-5fZQugNG2NRY5oefgzN6POrNYF2G8Pg9tjHipj9GoxLGZk2QKJf0nkv8KT7FkVxigq8MXWOFmHGEEEg7yUedEBRsjJKhfTGxMvd_wcKfHidg1TgnXaOllQbVOSjCJaSpBAIPLfW4sOii6IRgAzB1yTKEo5Ic7v8xGncEwezfsSsGDRKPN_pKfALJTBE2aKO6Sfdv9nWhCJChwEry5S7w-z1vaCqchpUX-cJ26R_JCANDn1Sm6ZjQCrXqzZoktfT2g5iMGLo-ukrX6w--v_Tu7HepSmDfuK1gjUY0s2S1EK6WPLAA51seIP58rMgc99BER3nRyk-ro6fsqLQldRYJ0e5okFIhw7CpDR569q6bw79vqyiB7FW6G7PnOaTz88imZWbX2RX717uATGXRClWXgMSFumgC6cOCiL2we1M-PxL45Ks64h7VdXSVreTgMQ-PQKtWnbZT6AM3EgJqkQYX0nr3Rzp-vD-e4Fsx9IymtEt_pBcPeuzGzwA-UIBOVmszq8OR6UFnQL2rDeY87NXayHw5eitzKT4Cgx_Wvd5NYqVEVc979agLqEQYxE_rNCaX4_kcwaalj-91rePpbRd0Nk2kl0Sdp9chydt37-_mMTOn_ztT_Su5caSE_vZiqDgDVhteWUSECy4mch4rYILMuw7-KQVGO3EBkW4MzeTvzY__ZFWvtGgXx5oke77YTbnWSP2Gz39eoi66THGq1I0zW_ZUef2LAusmnxF3fsjLMDGUGulGxPHf-gBj0I0mP2hdAGemJHz_pzxaIE-vqYi5QUP6qVYBG6LNjrm2eshwU7PaHiKuehPs8aPjx5Lz3_aGIjTbjGyEjZOpNwWU7mnQVf1rYy40hn2D2ooHAP9o10eIBxWc8tJsH7qGQWH0RdnCC_SvCaPwJKxDkQFZ2mgvaR644_kVTe_qhtoM7n3Cp5S4UBxUPs8OH5fZsmpW2ZCIwKY7tPWJdkPQpWPAiT77Vmn2jMb5CsI-zBca2_Jb2HDh1u7mE9PrvZDyIq99eEp6WQ1NtplbBC3mKS4doz0HqQ0C9eBhhOkpj0nV8psnPysKE3wjmA_WYuXxTbp3r0HAGi7Qb1J-LMQPJAcK6wvqh_cHwYXnMUxY7k7ksPYoRE1Ca_hRoSk6g8XOUVmVDyose-b0EUo4SpHusEiUsVJQWuSxaRRvtfENSeL2llFmylUAwB3hSk5s4GyI1sWtGOIZPMdf1VzMfL60jBVu-6BGHqcWMUZ67RKEIBycZrbxwVQhNVAg8MYoGbLwiqMHjxO0CCQ9HMnR3z9TFc0CmwAl-EQ4CY1f2PIYLeqww5i1fsWe5RROqy_JqfOHaIlEnujUcvPv55MC40DgvFRm0O5RQXHe5vDh4C0ZwH64jRvIlTnjLsvrpgq2jhgnuzNHXDnYIpJy3n0sMrSvK4vTsePLBZFr8bOubqMEn-w5hSPx6UgSLGljFSYvZTXHcDmqRF-H31i_cZkq5NNOPF2BVpVJYNUP71xX0IlHM2BlETkIMgvXX3xlx5g7rfHK0vbeuMymjmOPFeLjm7rWEYsiFPwCW4GHbyXAMUjyDqyZ6x0UQBnmbA1CrfL_VoJWjUS4RJr4BpcqEbtNLf91uRCkNOasTMGSHYOLkA1-LcFelr9zbQgdXVx9YeBVRkdpNMa4-G-pPc42eJIguELUxtzLAUlMIuXWMZJdrVlwiQA5ouveXdGvquL_5BMTQM8kByhANaXApjqP6M_loolu9Ma2yob4lrI0bmLfvdTrirzaJZDIfoutmaT-JxiHvBiS9hOxS5Mz-NOb-0g4Y7e6mYtllrqMlXg5kTayip2QfeME0ytO7W8BniHooJNxwS2skQNjwNctl_DojfStQ5Lb6g3vKEPyd6I8RvIUcysKIgTLQsFQm9_KhSMvJJ9GqqLmLW-LwdGgC3lc6FfK3neYyarHf4aJ7wDNvwwsTEKa6VTCA59srWiZ48eggt81Yl_0dYSb8g4vGjmuZ8ksNrhch6k-u0QWNzKp-qZ-DOLjFZVh34u4XpsRaHZ_u8sk1NJ9lK0EHXlyPDelA3c6Y8QcPharVw_I7RinL1aNdxkvtYsXYdoMXcaWTfa9Y93vHN5GLhhfVkE5wW5kIB_GtD4Pawqy-1M-fb19HogwR8QmDbjQ9t6oBAcCQN00maVw4lmXJ2v9nI6KKDcdsCUzAzjk46sLD9e-dVJYi16XU3B6jJch04aoPC62KcN8B6Vef7Xa6oC6SAlEIfAYx4&opi=122715837)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQmEtRZMwxMI4BNoo8abm_AM62SvrkXuMp41ZtDMTaswblPn5LgyIaRJFr1qEbeVY9RxdSKQZdqkSV6_Y-KkcRqNGcY4g)
+
+*-h, --help
+
+: Displace the help text.
+
+Other options see the man page for the corresponding command.
+
+## See Also
+
+**[trace-cmd-record](https://linux.die.net/man/1/trace-cmd-record)** (1), **[trace-cmd-report](https://linux.die.net/man/1/trace-cmd-report)** (1), **[trace-cmd-start](https://linux.die.net/man/1/trace-cmd-start)** (1), **[trace-cmd-stop](https://linux.die.net/man/1/trace-cmd-stop)** (1), **[trace-cmd-extract](https://linux.die.net/man/1/trace-cmd-extract)** (1), **[trace-cmd-reset](https://linux.die.net/man/1/trace-cmd-reset)** (1), **[trace-cmd-split](https://linux.die.net/man/1/trace-cmd-split)** (1), **[trace-cmd-list](https://linux.die.net/man/1/trace-cmd-list)** (1), **[trace-cmd-listen](https://linux.die.net/man/1/trace-cmd-listen)** (1), **[trace-cmd.dat](https://linux.die.net/man/5/trace-cmd.dat)** (5)
+
+## Author
+
+Written by Steven Rostedt, < **[rostedt@goodmis.org](mailto:rostedt@goodmis.org)** [1] >
+
+## Resources
+
+git://git.kernel.org/pub/scm/linux/kernel/git/rostedt/trace-cmd.git
+
+## Copying
+
+Copyright © 2010 Red Hat, Inc. Free use of this software is granted under the terms of the GNU Public License (GPL).
+
+## Notes
+
+1.
+
+[rostedt@goodmis.org](mailto:rostedt@goodmis.org)
+: [mailto:rostedt@goodmis.org](mailto:rostedt@goodmis.org)

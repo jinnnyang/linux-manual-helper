@@ -1,0 +1,30 @@
+---
+title: "buffer_putalign(3): binary data to buffer - Linux man page"
+source: "https://linux.die.net/man/3/buffer_putalign"
+---
+
+# buffer_putalign(3) - Linux man page
+
+## Name
+
+buffer_putalign - write binary data to buffer
+
+## Syntax
+
+**#include <buffer.h>**
+
+int **buffer_putalign** (buffer* *b* ,const char* *x* ,size_t *len* );
+
+## Description
+
+buffer_putalign is similar to buffer_put.
+
+The difference to buffer_put is that, when there isn't enough space for new data, buffer_put calls buffer_flush before copying any data, while buffer_putalign fills all available space with data before calling buffer_flush.
+
+## Return Value
+
+0 if everything is fine, -1 on error (setting *errno* ).
+
+## See Also
+
+***[buffer_put](https://linux.die.net/man/3/buffer_put)** (3)* , ***[buffer_putsalign](https://linux.die.net/man/3/buffer_putsalign)** (3)* , ***[buffer_flush](https://linux.die.net/man/3/buffer_flush)** (3)* , ***[buffer](https://linux.die.net/man/3/buffer)** (3)* [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU5uXgfhzhQKEON4EFB8-H2akjQDavFrgCE_W3nBOijLzYEGe520fj9brD_2-97BVmuA5B9cad1KIwsY5BsG81g5XoHTlO47Z_ID9goTziLNxpyVtz0O2zFJeZztM65VGb_5xtQSWGHFQvZwewmYYA3x-GGEW_2YsmIxdHM3ONNQQ-PLgjlFzns4NZen7d_QV4F4H-EvOhpMApJYXPg9adf4Peop8dEJJ5S3i429lHKzuRcg-tzT51HYVI5dDkU5IcwhKb_ulObo2pjQgz80IZ1myoNLU-FTy-l49P0HMaolF-__vGcdlJoOMnXnh22gGloSKmw1UuC5mKXd1lltsDaPdT3FYWyMNz0TFaqHERrpQKJ7jFJQhGOSlvRj_rouoAbTdQuN2Km2kjtn0KnejhB7lUcfcm9JinLL47amamkcLHuLYYKI9dVYcPo0XtZrNT2kidVmjHseOaAQoKfdlVyQof-Ammfg_qP-ZraSFVPLLNKKjSwaogwdwU2EyiIlTbGPEVmYJZaD-j3-WwXRf7ZuDFyxotA3cY6MURHw03LQMy1He5vbLXPmfXlHKDbu7fgh8o6MCScV1nVD0UJxOPvq3lsHL57DJEJVEy0c4d-Brqf856_7OKc1ivoiE6m3t8wjAPzBcWYLyiCX2xrNSLw0hs_vOJ7qbBeH0mwpt0cSRhqOwvJsMTvD7oPK_wupQAEknAbv2yRSE_7ENSZTgI1cVNxFXOIVcgH5r8lALsXp1oqk1w8rR-_ZIufmQptsBx7kFIfOjKhdNbbs1FVE-jTMtbYlonAq-Fi5yzek0GBMzmIh2mmN_mx6pr_TIGfo0WO5pKk9LOUARdgzgHpmA6HkyML-6jMmnyJn81w_jQN4T1kUsVIF5lDiWbM1Eggq1MdRyiaphExUA-ilyrgWLu1v20hOe6Gd5l-g2MtzFNxygV6jXEAeCPC5UhpxcvCKNdDc0M9k5-6Kv8YpFNHR2_68hCLrLeaZw_9Q7GJDnTve8fh3Bv5yJHCnDMVf5SLXBXV41cWWhuF5ueMjOSBDj_YDdxoltkZCpDz0xLBDIgdb7-bneKyWp1XVOtZ8WEuAfIu629QhNP8o4ezJDZuz1KQAZQbaHEQgBNvoPpFsHunn1XPF-iFXdSMcyFH8Lqiske3BlAC8dEhGOk9PM0dLn13F46hnetWWd0vpyeXPh1JYrEi5pfxl2703EDWJzedWmgVo2M1-2agD7Neew-CgmtsLUiorRZ9yi9BGDGio5Sc3LGqxlyMyzXWyP0TVOZfmHCzn_IBRs2GzydC10nUgX1YyFAFSX15bTsoJ5N8LCwJw5KiAzgxr4pfXZ8e4m_c2l6Ux3kkOtMTWbljNMQ4747ObYNaYw_pxdaHQ4Eka9IdVv6TpW54ALRutRQpFfLqKuKJdkb6slAN4ksEYJlnVxdngXkDBbeIMO-Av5Lwf55HSR2IqdH33i0X49yMloe_RGZI8X9EZ2ktqDRQKXWPeJWLYdwsNURn9-P3sFmkIpwmEr_G6tb6p-JkIYfsN_zsSv_vOT--9vsO-4UMZiVkmgTYa1fDktFU3NTFJVyE3Yf6Vb4e5w0SU85BWUbq_p0p7UbjMUPtOeX7W2_m_G4_rXQAk7RK99hI7s3E75iB4KWv92UZK8MECDHZsKUyFjM56hFshnDRS5clTcCswrN9-kVO7qPK2jCHNf6nYTgTn9ym6Cjo0JuTAydZH0kzJcwRqretfd-YjbcpQeXqUtLR54QI-HHQD-c1vhDJ9sxx8tL_agQWSmq0FuW8-9S4LAmp7hCwb85jiUDpn01QrQPFdP9u9mn54Fu3ytrrzNJSRRk1uTNTAy2oKh_fy2mDFZRrOsfbnxJmpx3xhayp3guy4vq_Ds-rTQOYuKKTdll6p-r8LDBwdlOLMFr3PvHtiaYUH8N2-OOOVTl_MndVMBYSi0Zc93n4zePUSoT4lBD18kOCbDBueu4LN9cV8FXbEMgWokng9k7bgTsxn7WxD2TS-CIW-TqZnMIIh2YVyT-po-Gz87NpNcep6RS6DaydYN_rK0IX9w6y2kTIQTkjiWTYq7TVFcQbdxrhTA3ERinNOF3NMV_vu8dgAXc8YRy-KI9wqszLr8U8AYKSAgo_2TsW6_0UdmZJ9u3dYLjI3vdcLAwV1RR7xuVM5eQlpMxnlOr_c3vVUg4rX_r22c5SlRmnTL6mE5VdFGdNeyK34pYZbbq7l-_6HQNv5Lb9tSYy9L4n-FY2QrnlzrYWP8rw_eIFXg5QEcRnj0WNnHaA7I5tYmMbgiRon7pHMDdq8Hl6yYbL09YZSmfFtmQ6lk30vSJ4-OxxZQyUXZu32M7S1I0-K5b1gyCU14bu3VOE7r-aHyn1pXDdKjC8wo_6WmNqYapb2rSs9Jnc8JJpw86bDEF6xhJcBx5Zxdgqh9EC4TgVecPhhdpGiAWsVGKXe7H_3j2yBym2FckWyMR9lnoXf12Jtscy9QUD5Rm9GfhGN8uC9pJOGGZPSJ2jPSjApnGZarX769ZGOqiu&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ-VLb-OPlO-zNPNu8xsatda_f3iNRsnYoh5ej-PGvG_Dl_jt_B2dqbyAXyYVbFQb-VHWaiJdZA_ptRABo9ejPRhc76RQ)

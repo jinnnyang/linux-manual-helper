@@ -1,0 +1,66 @@
+---
+title: rhsm-compliance-icon(8) - Linux man page
+source: "https://linux.die.net/man/8/rhsm-compliance-icon"
+---
+
+# rhsm-compliance-icon(8) - Linux man page
+
+## Name
+
+rhsm-compliance-icon - Periodically checks installed products against active subscriptions to check for compliance.
+
+## Synopsis
+
+rhsm-compliance-icon
+
+## Description
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXTbCKAPuwRbHM4P9QCj1lbyIuVCUFV3nONfNCRZ6KCxARqopryXwjtvYAhzgzQ1tH0_CDbJ1k4reOCfONQ1G6YoI1YKvGrEgz2pMHUogDrin-1Bh3o_dhH6sXbZi2Er8OKUPSIAI56FfVdejuir9qxmaNCPKaQemzBBzVmdhT6-QU3NameSTxMi_I1uxCHLPx5DTsIXPBgg2Nzlp2aW-xlkdJttdY_4DYZ1yy4gvKO2fU1iWjTEzvQ5vGcVI2tPihAACvij5_jynxXx6PdB7_AldmMZbdUels428kSnNxOJ-rVH4NGUV0U8xADMoAxIziwvlZwZnqqw2FZb2YW_LXO7S2hY3rQQzjUIOr9QPPwG_BtaQZU2MiTa_mCXgApajpJh6b5F3Ty6yc2nL9deJktUjEH4UW2nGfqkGtGmb2zN2eTAqr6IIxowukN64ojgkTMgUm94zVUg5Z4x06rcjJ40-zuUas1vJ3V9hIi2llOGf-RO_4BADcgO4Xar8p_D6DHqWUhn-HW-aCBaNXHtbmKv-eB0X6bEuUpQEb88PzGmPYvA4puCHLacR6kx6n341VOvA6rHMJNnJ6CyI86Oz8FQo_sBfAWZ8w6twszhRtM3oYJLrL3U1y5jO02WqZwi8Fd2hqTUK7w8xnDwuIO2K1fR7mQEdGDC9PpfBNXjFkLI0_PsCYXJiZ-4cUage9698mVcTE00SgkgWixj0cfLwI2Fhd38XLGFyvnB_2rp0AqkS76KnJV5R1TaUQR0CbQQCwma4f9b267CF6HECq5EprCIaS3rzcg9YkavTuyViNagBopOG7B2JLGFZbGoclsANH6UCXH6zu-t_rrIfaQP8P1CHdj3U6yOL2dEH6gA5hl3GdeDQsBOicantH0tTgfz9PhJjwtAVRRDTddOFdCIyKWbuP_foDKTCmqXR4eGgWI5_BdKy-i5YeesF8d9i8a004iB5Lv3mQiyKFvHjA9Rn9xl879fcSFa-Lnr1ZofZcwGgpWZkDoBbinyMVq9jXGJwlRMR_z7NGi3b3HoubrFG-kh43eQ155cM4mfdjhpYPqNIlklg4mv4TsMEA7B3CrouAD794C0kBgzowIgrUdR88eKLn_ez0e-HQcVv6iR4CEkMPk_8sz8q_WLsfGj9lawtdIDAdzy4UmmHGWACaCpuCdXIwTYuPnDAzQlz2CveWBTJToXARyb4atW3UkiDc3X4YvPuHLF_wS4V456CecxUgB4RHL7UYrwZ6NEP0rholTm6HHn-vFYBnwm_kN0duddgTdimbqXvqB6EIbrnUo16zl72N2C4I6GDJiXOBFm67kUuooFLvFX7bXwm6iD_SOT4jFzTX1lyvXFE6UDexGTS1BqGp6Ddoa3-FWBHa6lkMP94YnzQNZxQ3vWp-4F6GZMmK3jni_q87XIyZVjntCUVPfqrPJV7fwINYGBwQqBBZQPOZxAQ6s80uR4u9aioH04Ay29SalLWs6agctoHdggPVXMZwlxKE0d1xzMSUOkAIo_XrG63UBFUbtWLBzEZv6O2UEc7i6aexY7crc5Sjfhz-AFS-P2sNJ4hXjf2shiBAw4g8q6rLHNa5rwJpDA-Z2wt12Fkr6wnuf-sZYtCiUeFv1TXNybdh39LlGy35yxnd8BloBqiJBbfGnAHlrk0MgxGLl4-fL6c3cOF2_rmVIFuUZST44snV2JJN2ejIEwIrNefMIQQ4kb_7nlE1-VvhqfeS1zj8liocHWNTbGKLMObtDwneiw1JbimSjvXkctQ5Q3W6LfIRbDOk9PBtKnv1gtsBRFsVKqBwP2_xat8yC9CaztLcFVi5-XeOJjQlQb1BZQ0Voh9xLHg8IjJKozumZc8a6Z3XPv5-FxdVwqNee69cpWsqNEisOGGhO5wFhIR6YbBb_9kiy5zy7ri10MHZ_fM7Dxx5jfwWZTd_1h12dFw1lBsw7-jxHC8F9LnEhB8Rnh4Qkf-L7tv9wENbpgJ6Zy7UqCoABiycAxddieWUTYd_reRnfXTUFizOObKr33zxEAWqmqCCKFWaRhAwcgkeuPqYQR6V_awtM0vY2FXG6UjmazFYD7qHT4Kx7Vp-N2yHimrZUTQdhnB4AZtWAGLwWMzfV0VYGPd_QpZXM3-X1-XE3L14NYpkFyidaHKqsMnyHCXVXgKyEJ30YBPR2O5Pa5wjN9i89NvNQlYnTJeVgOZjhgoMESv1ApjJdgVc5AKdMT6SP6FECZJsBGObX4kWEfKtYZlauSyqEkBqgpayl5Gl3iu_7lk_xLKVveDrkG9T64rQdX3mZ4wVTgGrIJW4s4wBo-KHFaEWL4i6NHdNtK_YxLntkBfJVQ-FSxQomwhN95gW8iy0FYuqapEY-JKJFl5jQdpel-seTu-G54AnzB6sa5oSrRITjr8jYzmB9WnB3Ak4JZyCH_BB5hgLQpcwXiAkZP6c59WK1S_21YsQeRsHPoMtTgdNTxW14tkwW3WUCAeHfc8A2OTZqyKC1Z0cC0chIm1cXNA6r6sgQZg&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaT9ePZn848PGkLyh9R58tLM86sYj22IIEIK74KgroNZhh-RK8cxXvJX3fQz3az19eCilVphrYrugMpwhm_EoMi2Mg6zNA) Red Hat provides content updates and support by issuing *subscriptions* for its products. These subscriptions are allocated to systems (machines) and apply to the installed software products.
+
+On X systems (so, systems with a GUI interface), a compliance daemon runs every 4 hours to check the currently installed software against the allocated subscriptions. If software is installed with expired subscriptions or no available subscription, then the daemon triggers an icon and warning message to display in the start menu bar.
+
+**rhsm-compliance-icon** only runs on X-based systems. Servers which do not have a GUI interface do not run or require the  
+**rhsm-compliance-icon** daemon.
+
+## Options
+
+**-c, --check-period**
+: Sets the interval to use between checks for compliance. The value is in seconds.
+
+**-f, --force-icon=TYPE**
+: Manually displays the given type of icon in the start menu. The *TYPE* can be *warning* or *expired* and uses a different icon for each type of message.
+
+**-d, --debug**
+: Shows debug messages for the daemon.
+
+## Usage
+
+There are two reasons to invoke **rhsm-compliance-icon** manually:
+
+* To run the daemon on a new schedule (immediately or with a different frequency)
+* To view the compliance icons or messages regardless of the compliance state of the machine
+
+Since X runs the daemon automatically and on schedule, it is not necessary normally to run the compliance daemon. Administrators can run it to view any immediate changes to the compliance of the system. For example:
+
+```
+rhsm-compliance-icon --check-period 120
+```
+
+If you just want to know what the different compliance messages look like, then use the **--force-icon** option.
+
+```
+rhsm-compliance-icon --force-icon=warning
+rhsm-compliance-icon --force-icon=expired
+```
+
+## Bugs
+
+This process is part of the subscription management system for Red Hat systems. To file bugs against this process, go to [https://bugzilla.redhat.com/](https://bugzilla.redhat.com/) and select Red Hat > Red Hat Enterprise Linux 6 > subscription-manager.
+
+## Authors
+
+Deon Lackey, <[dlackey@redhat.com](mailto:dlackey@redhat.com)>, and James Bowes, <[jbowes@redhat.com](mailto:jbowes@redhat.com)>. rhsm-compliance-icon was written by James Bowes.
+
+## Copyright
+
+Copyright © 2010 Red Hat, Inc. This is licensed under the GNU General Public License, version 2 (GPLv2). A copy of this license is available at [http://www.gnu.org/licenses/old-licenses/gpl-2.0.txt](http://www.gnu.org/licenses/old-licenses/gpl-2.0.txt). [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskV3C4NF1ra2TJF1ogw3sxhmWAGoAbHveuJv-NJpnRyrKJr6hjHjsQN1J12OP05aETvFuAPa1SqttAX33Yr48JV_9aDC2txsUSowUCPsQVKh5TQVzsnSHJAjqhZzHhAYu6NfKERA2_ghQjf2TZLc7Jz79Coo8jN5DVrINMkzzSXmHvTTAUbQ65UNeqsKr8T9H-R_XP9cUcGiBd_uZaIWScXFCdTDsHhuTU6W8gR_vHFM-eDg5ypUNhCzcWqseaOm7tvclEk1FcCPkBg4lLxL72LqY3b2zJ4KJf87y1AG11SwAuN7n0X0TaVunBoxyeUOmGe9J4sxb43UQtbYSoukjy5iEALVadVvpjanSQJw7V3pjTWpagj_n4ULNrI56Lv83JkyX5ZL4m6DSkR4Q-vGEutnEv8-kLnb5K_3v_f7IEJ-zDr3TDDS_pjTFNQb-m0CXW-wrQ_pLHoUfOlLyhqfAgF4Hx2rIT78jPvlgC4vQrqbcZcuHKQxZ_vv0FxxoY5qrkV11tDUJpgrJMMCmmQF0V53pBIqL6L8C1cQkJB-2bgDe4GCP0WI_HFZH2-wHzuG_qGRinKYUYipGURi_BCWFz0hGE7zjHrW5aPUObTciagQcBHl8FEVILrSp-ZwienVoMfupxhcKz4-ToR6iUpfqpWGNiYXTa9gVtgaS5xg5sLKVdBfuwccTXDVbS513O3uLXwd82Ya_9T0zJY0bjOofZ5WvYu8an_t9HdV1iIH9puJm9cXts4ewOGJIGbJZ4UAYvjUU9BWqgYxPkVpOQGaHkxogo-bCIA1VnKGq62CsJH-T7KIFlSp-VRDVEvJtJuccq_fnROdOKCCkoOtF4mSBM1uR6RpHpCI6b2w0nltjOuCRw72YUeQuYDUasm_445uV3-hJnqs51SGlVLQZG8PfD15cMMrrRsB7Ffh21Qi2SXnHVyM8T5ho0DtWQaNvbUYs-xDCbYoF4VkLrodiU6iEXPpFjAdK1KNkUnJUM5PwtdkuNsfkVDWOC-QyjkWAPqs-1EXp7lZ-d_fXC_ai4Bbduu5wGbOiIh_WbmLxUqcUi9Fc8azksMK3H8LbfSxSITPCxkJZOnpyguaDQsK8nWJA6PorAqRciQuuryK1FrX07HcP9mwG04oXfUswvM6drW-yy9REVVikQcEyWHMk69m66zEvRB5TNnAOqZyBcI_37Pg-FkVB9KC50Acw_iZ4sqW5TfKqHLIXA-bj0y9HR_pL3uew80DF_yvLjTjPe8SbAutr0qoobjlRts4GaBbXaCjbaNL7vXal2w1MkGTrQy98U53U-TCwCzR5D3YTQSjzcWgrM52_xWQWcRSzAKkjMZPc1x7UO31g6Ga_teMplOl1Rn7muGjs43anmjkPnLDF9iVHmjlFeoyI2OoVSG9393A1aiwoQn-z-LSIXFl-dyhSNmOTkIlyHbdBBD4bbYtZameM26_0TD-mgIUYvxe22C16Jp-fkXI9gCz1I4md5vne7uk2imIqAK4BRRayMg5RrZHzCUaPYMAL-pydwSCWKdpFj4ErL08db36NXkb15TTfWGVjhdpoz7dxSgaRzVqgc6HLHUPLO1UdkbPu5V8A6G-153UOZEOGAlh0pQrXLh7_MUkvWJfgllJo_GMnoXHPWv2gSIJjt34CPEwII_gOlwgXpeRnd9tCh1LCM063b6cbEGZDlYH1H2RfgSs9tmdBH5Nhwl4WGfwVjGlVXl4CKvq0NmqlM2LX8KwZ6cc3RlCTmJ2K6gX4YmNrntpL85qKGSE23iNWYWE9F4zQBwpSM7QbugwKqjO4EonP7c1F5qVPuRjMMDLgSRWt1JwiPQFBPUjYA0yUGNdzA9pxCwtAPvSZNI38FOGCpQhwvK_kobeaecJVmXQmzdFoZ7VqOmDe30juxb8CDjLf3jrY4IzT1ZJKyPtZq5ZqZ6mLG-cWOwLMJ41SsR0X1BtsUppGNI5B9j6_o0KBlrEBkto-ip20OAiaz7xY4wvWlbtAXVdZiQQz2tEheZdsj7wdVRTypzXbfORYs3FVdUARilOg40TGLs7iYGX0suIm3PnOyMtN8bA6z4BL3ZXsL1Cff5vjOgf4xw0m-BnUZdBygMpCNk6tc7uq2WR01XDhZP6tazTiBEie_zX6v3VEyhF2v6gqZdwrm0gM3HsnSD04uF_ZJzVtNyi39zXciaQMwRTbrZ2DTI0yu0tC49P-2nTsmR03MJLFW_VIbz5td15X5ZrsW8wGl1D0EXegeDtsorL475_tdMg1lr457l1dRxb0XqrxmFR48uBeilUqOdPpHm6DWYEbPt57TAZQO-m6ewPKbAiqKdztto2Zuo7VELgbUEhrtMC_zKed-QfzUacl925gK93GLR8zZ5whDLy_xu_puTkOIaCSY2pZC1CyjtVS-PEI33Lywv0NuR7bkhaHCM1soIxMR_1sOJLvUeXNUw3y8LaBMJ_ihN6DqF-i0ljEBYmi5OrlK7S1iPWHvSI7rVP_0JRYHMgOefMWwbnwtAfJyzPDQ&opi=122715837)Learn moreReplayLearn more

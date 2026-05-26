@@ -1,0 +1,44 @@
+---
+title: gnutls_x509_crt_deinit(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_crt_deinit"
+---
+
+# gnutls_x509_crt_deinit(3) - Linux man page
+
+## Name
+
+gnutls_x509_crt_deinit - This function deinitializes memory used by a gnutls_x509_crt_t structure
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**void gnutls_x509_crt_deinit(gnutls_x509_crt_t** *cert* **);**
+
+## Arguments
+
+gnutls_x509_crt_t cert
+: The structure to be initialized
+
+## Description
+
+This function will deinitialize a CRL structure.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU0VfkjmLn6xDLZL671Gtip9M6Z_dzhU-oWhBjokdtjQmvtFfi1h9YxlL6BZTALgdQ4X6WVQFP8vkmp2mCmxjlEh8_RhQ-O_enletXEKqLuMbTQj8W2phtDWLfYt6hnO7nXipBXAUW6sXBicUA2j2RzbxCVKelSFVGd-z00o24KCRqLidvF2QETA7G7azdwfBF2MGpiA7ICejcH6oyJVY2JTHCH4sr5GQzl1SRiGhCilzn6HhcErnY6FogZYEyoOJriDI5Ejdk1rA5LDlFUQkzJwdAsXlQdzTsJrYv-FS81tr3IQnOFz2a_8xl5UzyyERr5CjSABGnYsv3Zkh90HAc1rPUeHbd2tjx4S1xQsyHlafLugBTZ4x1pAgDNuvtsQmVqnA66APKnA3UJj8zBCepxBzWwd-XxXORJefYgZa7vs7H5LeAcvg8l3cToTADAmwAN3ArNI2E-EtmGn4-RFYXeYmgzPLO2GBLg7Ko0M92VWTzFiWp13tZHvVWPdTC4IuJWXS-0BoCItJVmfv1KfAjII9j3dh4eALdo4PzWXvFn_XUEZ0xenSILpZnklL6hkBmj-9G6OWdU_9pQJbAVHvw_WBRVwWpWYj6w6Kc12NISWYHf-mMJ6coThd5RUXrCK5pff81ZGmp3SGlbLEKcPVBaBmyrLVMjH4jR7YjIy8OflgK--a3pyRBhuIU_-c7ldfQqFilYb_hYEHwWlLbo1RseKdVtO3t_bLzQvQq3l67rz7GIn7LkY4-Dzr-nPexzKhRNJPUL7Xiz2ZbC4yUA7_ytRRi4v6_eNy1dSW2B4Qwvh5ikx1-DbU7n7MU8y0X7iZpx3CM3uYIceGXrGxm4AV4AcMwMpPGh6g8BP0uf2sSeoTTEz7YB7kUs5k3HbxO0irVgls57KfgZD3CyZADAm5eOrN8HCrsbkj8s6WFYalk4e1hf8xpYciTRGy_fvoDtso3zqpvl7eBeK231hf3Wh1i2llqa2pNe23mf_Z7cbexCIt_06_9mBGyVPDk2XRn69I61XydqwHSjzvfgwuZ7-wDTW63sSZDdH2d3eDZtZrTEZkemjEYgvq6aU-RN6qKxarL81nZ064gkuFX2RpY572NX0oPEX0m0Cbdk_ofbj5u_mKh9DZ0UABEZKBMCiZ9mg5HN22A0WGMbGm6XCEST55ML5C67iQIDRkRQ5hbIW71Y_hiYnNOZaqdrtptJwTqEm2NlN3N5qdLI3r8TqE7E6xJjt71aw3A5jPOT6RR10Fkd7EW1B4NvUqk7DnCbjvkrEX3AJa7UtajjhpLh3L43HJJZwkCJsdO5Tu518Qaysv_kbVNy9ZR9VzjqE1snahQeOTW-KsGRthTvNbWhamY9TWxI3CGnj6cigjqr75uVvWugZ_GbbAHo6TeApl-38YNihBXYp_8RCdomKCXKragTHf6MGneAiFYdf0MkIvv83tKXQvYLRAoKxq2CZ5mo26I-4vWJqxQc0wek5aBmaVsCeDqATDjuT11PFWBaPVQMgTq4YHrSaipvZaj8suGtdNuNtrxY9Dq2FcTUwdyDqfHvp8Xu83LtjCJ2NFc3a0uscbaIh2gy2zXY79COOZA6dlCGW-3yT1X1KW1AxRPdAm7ONiEHOZDo_Xc9heHFpmrUBz0UGP8hJRhaM9M--_S4vGAQEsFbuQN6cjrdFcDEeOFOX9rOx-bwA70psRzZAh-_Sfo_-8mv6cZ19I7q3x6kVGTn10zYWKSsCt0UulbvbEfxeSvfRIKNNhZQuntw4a5CW-5v5hH3yCnXzpdARojecwzrEevgCDRGv2lVzMV-vDxrqj4xpl4PaUPuw3TXOISEZAfyQcg4M1QVXxXaJ4C7gfT-Vvz09J_4zwBQrW0X7R4GYe8iNaFC080NAWtXTzOemOAqFMWdbutJJi9-brLfpatTqK3IgsO2FbbgQPN7eDkANrjZOMGLqr05HnxZnrSz3KPmrM4ry5I91Jz-STTbKq59UTpZ7wATnL0Fdnz844yZ6i9pKMks7uonKUFA6-k3qshqjX52o3ajkvumv2ui-5za79HBnhHciQt2Kyt9h_djRWidVp_FE0SEZKHdeYU4KpulTpqB2MguaMaeeZ9lcUfa0KyO0VHcSL-gawQGJ0yLn6woU6OfCOJJIY1LmOLOrp-5F86n-nWUhahtQdJ64R0DB_Pka5zQBMzySCJ5UwvqU6t8A1QOeZDebxGGP8bfPxOaRKa7Vhv5GAQy-bdX7mPKAsXMwidAAsDpOkmEweFmDz7nWmYp0t8Nh-cta7x2CcnJCGrOpb9gxCTl0y7bb6bh2h2Jd-9ncSs83BgdVvelLr77ZguWQviAxX_3X6jIHURuKht7QtQwnT81BJCSLFiricCnCciVuC_XVAVzc4gUfh0J7qs9Q5r1rVoV0SyONvfVPYbIBhPhE2xUyLqtTJePws7wNRZMH-i8_LIScPgRXGgvpgc3glqnJLXlnH7By6JtelCOkhc3wlvjzUm4HbMGQ-34d_1STW8T06sXPLaNUGCptkU_Sgy8CCXMjkMg0YASVitF__3vy0BjDSVKDTkT7EkIHq5JzKAJPUT4B5MnsJE&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTedR6OqfqZ-i1F2Gc-F-_akuSbXyjxfna8absyKMA2MH0jk9jx_zNpQBHFuyNXzm7FXu_f2I5E1VYsw33nhPk_pLcLKg)

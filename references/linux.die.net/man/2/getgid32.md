@@ -1,0 +1,40 @@
+---
+title: "getgid32(2): group identity - Linux man page"
+source: "https://linux.die.net/man/2/getgid32"
+---
+
+# getgid32(2) - Linux man page
+
+## Name
+
+getgid, getegid - get group identity
+
+## Synopsis
+
+**#include <[unistd.h](https://linux.die.net/include/unistd.h)>**  
+**#include <[sys/types.h](https://linux.die.net/include/sys/types.h)>**
+
+**gid_t getgid(void);**  
+**gid_t getegid(void);**
+
+## Description
+
+**getgid** () returns the real group ID of the calling process.
+
+**getegid** () returns the effective group ID of the calling process.
+
+## Errors
+
+These functions are always successful.
+
+## Conforming to
+
+POSIX.1-2001, 4.3BSD.
+
+## Notes
+
+The original Linux **getgid** () and **getegid** () system calls supported only 16-bit group IDs. Subsequently, Linux 2.4 added **getgid32** () and **getegid32** (), supporting 32-bit IDs. The glibc **getgid** () and **getegid** () wrapper functions transparently deal with the variations across kernel versions.
+
+## See Also
+
+***[getresgid](https://linux.die.net/man/2/getresgid)** (2)* , ***[setgid](https://linux.die.net/man/2/setgid)** (2)* , ***[setregid](https://linux.die.net/man/2/setregid)** (2)* , ***[credentials](https://linux.die.net/man/7/credentials)** (7)*

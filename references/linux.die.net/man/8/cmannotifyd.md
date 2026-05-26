@@ -1,0 +1,60 @@
+---
+title: "cmannotifyd(8): CMAN Notification Daemon - Linux man page"
+source: "https://linux.die.net/man/8/cmannotifyd"
+---
+
+# cmannotifyd(8) - Linux man page
+
+## Name
+
+cmannotifyd - CMAN Notification Daemon
+
+## Synopsis
+
+**cmannotifyd [-f] [-d]**
+
+## **Description**
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CJNh8tfktvzm55jbJxt2S9SO4I__uMrKu_DUSjjlIbeg6Fnr52_CFhSwOn-NbP_PDKDjVia-Fy5gMe-I_q6MfACmVARf2xA-CCuInxXjmk3u6EVaY)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssgck-dPmr7g1DYSP4V8PMgvQCxivF3J1xGfdwLgTqpvNkBkRnGIm0RCGJOhWGrWHBiVB9lYWkbk6o_N4PClvsX5iL-YZUz5GAv6nqb114QcwhGAZ__ZM49jXY8-fl5LUpUK7kxtZDAcI9YZc0GC2mWnByEXctSmh6K74G34h4QYKAb-_UIa-Y2s54SQe0JqY4HNWVhAoYcmXaxKAcmvjNeEuqnYq-EvrfqpSgAdLe4qlOV8QgVzHAF_KYoXsh9aZQ4xce_Z6qF7YlwTMjg5gd2KK2qPQ2J0EL1i7P3oF0pLtnej1ZsOmYlVzNh2OAusL2Afn0iVSX37Bo0vLNGgJ5wZFX18W_Tm5NoTsl9kGT5Vlr_WkS79AR_ug71DMqZz9zU46XqKKwYTpkI4f3y9jyW225wwF3aLP_3NqG8ISQuw99Gel6KlUeJY4-V-Qc0nYbjD0KX7tRGHgfq4l_UzFsJvs6C7W9b4wnWjrPpWL56ltpzExToxN2tZT0GPXeqgtbKul544-iUlFMJDAb23t-677L-sKw3LinqYUJhHKZxyXqWM7lnG8dnpRm1kHeULrAkIa97rGsMdysUhvnZBH9d7K5fpuOfP986fzZyd15D3jQiGztQn66P1AYPZX_TZXMuGpOIRbUuOiOBvBiZAyk3ETCE_FXOaVQi_r0PRFVst6r3g88NMa2YYON0gwSc9dxp1JdWIG7K1COSTlCJgVNKoVo2aGZ-BP9LtBKNuI6jcNwSR1pwK2LhN_qm_GozWKpSZn2TFiySa3H4GGF21qgjMUOZexcdmumxoC_HDshg-otO7ZtF2Pr7Jo0K20fkQLW5j3bRkVUROeIkfORWvbludeBFFASfQ92ggSz7cL7mEbcNp-fkPpTC4N3sAxgJxaHPXOxsvxVDDBXLSStJMMvnxAH57EAX_KJa9rT-WgAin3g42zWNHGe27dSKvSIyOmIvAG_kIXcVWoivCLuCHZBdGB7nIkAeiGFTiDX7pwULajzT3WUhRuz1w8oUgnKRCXNAdpxcJNqJz-0O9JHYfjUAUWMevERWDlcjsjsY_OnGCqm5p9tEKSdezJUr6g7NGfNGvOIXjG6V4lBqyBQOEOr-6wMH-p8dHVY9c968iptQpsdrWEYVDOOToZVkbnED4cNMnEw2YWsI7VOyjwvRy9qkwG1hIlYZOVd-0cprW-zArdqC4ml4UK8Xcks9RCoRIMVrp8Ez5vhniTU6RvUn_JVHf5QJw2PdV5QO0YD0HBKEaFGTwerDhwQOW-FeBFDRSH4VpEEsxkmXbU3s0OJ4tVdQNtLZnwfvsKXTG1FKnAOCyuuToWyS8DTOT8vHThQEk5_RPVzKC3DflOt4QNRiE30yqHCEVLydI_hACk8H2ZOfvCz6pLHOL3tPDVAG0yNa-SOvfwF9aOQthyCZK46W0nBiWZS8QuB0N7YdwBHz3YifXuzypM2Y3CUmVv48qd6McRYq7pI2Ul7q-CQmii35CKRQ5adpuENbktFBn_j2gUVsZDkkkEG-fjjJdcDDSayV1syl80E6J4aqOoQhfRszx4CzCx9FlrUoKrhzaQQiET6ckxVW0Lhx9mYqTfdPY5C_dpgWUftNY6kuLSaG7Y0Z_ktiGOfiAKAdt8cvxa_OSY6yQm7l8VxHWHoqzjSg0l9IEmo5MeZgVWE-ee0qEMaETD8UFXd9sqzGy7fuV6psoCNP7dEGOyF8qA&sai=AMfl-YRbc_FZZuBxI6L-aNBDQnoHBul3plFoc3UZ8HVVK9FQwyM2RSX610-slCbgkIpGTAp36Qs-L9RAvr4P7C55b9-XsEXO4Lr5VM7Hez8VWcQTsOxn-tH2bHQmDbB14xDcD0yfh6OA7WZGqV6L20aCUtmnnMbKbqF6waQGDS97sWJmPe9gPUTaND08CmhQrrHY_eG6KNGviyXgMpvssAHXttrBNbR23L0ia-PmnCI2Vc2sFyrq-5Gr-gTbImfPj1QOli5iLizPSZD-AMNTXKY_FlqUIcoeYdDcD0-aWnydYgwXUCc1jp9kuu7AgGsPy1PSOI7UNOfG451tgNaGFN6M4gQFZc_yV2Rx1xO5T-ff5Qjs7oSd0e78lsw10jymthjoRe1AHrubB-4QkFkEIAWf47lMPGlpCPCTnocWZgSq-WFEqYJxFeDbzpHV-ML2NSC3Mt_MdN-9EcfwapyA-SU-yK-W45UUxPAP4AwWY_eWonvJ-dumTxS5IhuWKdjjPud-5lXpjEJqY2j615v-EtBdeUqOEoW92xYSZGUvWhfGyPCAHP10hsp6sc52FPRrU-g7qOq1Y8_IyHdFhYg8UhoibUlpjfZEl0pyBiFILHt2aDKpimliAgVfBgVArB6wVYmVbWNJC_iPZqiqJVduD_oNrLBCCWizfFIrC-moo8f4nGgO6nYeEEydQvrj8rFg9ZTGlHAn9nQQ4IzG-_d7Hu1yyF_zBGftSP2rmiUtju9ZQZfux4hKsrlc_RLbVlhCENRGXk5cUUI8QpFiZd6WJENQKc51euh0tefdPVeOYhYrClhzpbyMOsQEciDvvahNRIz-QnveYg5FTxB9E9ztSy08P_01UmaSFo_HrMU7-RbCyA&sig=Cg0ArKJSzNnYSMFuELzd&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXkCX1LxhFSQcRcnMIjjWx4_2VPCW6a00W0XbSKMX7l66NDXKuhWG8DOx76ZyGsaG3Zi_x0ET8__J--RO3bBdsFL0Rz0Ippm7PDZ22XyNra0EVT_bwH_0kBrItlhrybyofSE9JH1UPU_Ki1b2AkwEu1izuDx6YRyCtcl31-watmmTksDJtb91BfqSbcu7H_xXzwDIi-oKmEwFH0j0Rz3qqYNkvLMkCYnKlEm2bnjT97MWyM-z300J9JL8YURD5W3oVnm-6_c7J07myFvToljC_SSWWnwGMi1G-74ac-WahZZscE80bUbLviFtv1AOCCRHgQQ5FtsEZJyRJFBdulbZo_ob8j6sms4D6JtNRd0AH7JweMkWwCbQoYfR0s-ijpkHYONea0MGnslnruvj1peI9GEbNIER5j0J5UibJApIau4jsZ1olyCEfVU5PAETR8lYbtDvlIA_oKgKbkReqwz6GhgOYUeJis8ICYdWektvElQo7pGaZe3QBjBlSNLHE9dGrEc-Vktk4bjDbUC0RECWOfzPOu9fkBXXxUIGhxxcfWosnWJIczlrt9otIQHVo2uU_726auxif2DPM_b7Vj_Pq0251XbxUXaV6OV2F68kbxG0Iq_u9LMgebDdiKfLDvYjfbD7CphPlyWvpji4_UO_ksmzysBBJ0gxZla9Ofno193hU68Ny3uNl8t2G6ND7_D9XEQEK6IiwfBQvJgyXIlDkzzcuViM3S1lQqrar9gjhCLdKa525RufggtFJb0TI9BM2IOyn8AWXekfXrZIdIRXO1d6B_9U6yLD0JPHNrKR5kNzHS_hXjj9HzqIk-ztePwRuqeogw5pXxVevnzGkymvw-xk01iY1Mzkq6hR2p4ihQjZnBnaJ6IsjKfAERMrS5gHXWn1XiIcwsH0fzQnamv02Qpes84sWcidPQ7xQ2mcg_q4aO5IzUIH4VO9QQq0WGBahh5FSZEwkvRBohp9HM-EKW-MekZM23pJKcIhIbvJKY8gv2Ar3cU2F4SRXjqHVFnnpMPMOgk3OTXZax_X_Z8xOA9xw8aLWYD8bkpZyb43MNoD-jv70tz43Wl1pqBrZd4Zn3xlkkBSO7NlHqdeZFdpMLMjgHXKfTLyRnwYk-8KXKi9Ec5FLTrRtRPfNyUe7Jzj259sxhZdiNkNF5Nr0Do12CwqlJiuLotZeSyG2HfkNwu1BubZToRLO_HNAjdBlNfa2LRwMCnr3sSiF_FUnn8KeexkdCz1TKNxat6BSomYCwKVzFEl-yckXrl3ABvou9WIp-74bEIFDnDTKFpzm_qg14Afry-NbZphb0BwL7KJzM7YwI37AWMvrTUuSKOoUg-ZGZoZz7O--R73_qL5qmIpzOrxeTKHy9YgQvTfbmbCHKINlMygppKdrsuOr1Z05SwdwI4JognqyuafnpkGI00goz-om2ogcjYMGltEmlDinoxZPzcZoIfBaNbVrVgOerIm6MW3R2mclCVT9Bh8vz6Sv-PyAJ1HZx_Zaq9sLTa_kRG_tW82kTGwKoRXRtoDuy-0aKaQgC1QDj9Ua7hw2ZzKrzmXKAfwtejHa2Ls9x3W4WTTnaTd5HsX7UTAKmjaxbgydedSC7u71NQgM1El26KhSNpjdFSbN1Cjrkq7HmMgyb7dqZTyd8x4iEypYeW33dqB-VF1aNyWTstYxxGNtYxcoCiy70U2Qh6e9tA34X1eKqek99TtCY8IsF0P863x6P9D6MDZP6UZ4XI9EYFACwS0LHTEYKqzTPlpII62fsL1EJYPYo7ODBDLOZKGyQkyUZ9c5e4QgS8u3bBGiX8V1F1UVp51yUCuHVxie79du4naGmrDh-V_Y4GlTfGmQ_AnUxdJjZ4l4HjoFVcJekyFgOeV3Wg_-d6U2jx7aYy9lEs3qIZQ_36TxZaQHdzO8whQbDKpByXfs9TmJi7vRt36TKuij9zlOYxZYr5aYObmFrVjvsQqEHgZLMs7pRNTpZvNxkMHNgLajS1NoioOu5aJEutYSafgmAuGI4ORiv3MiU9GzDXZigED8VZ1Nf7kSLa8nIOGT48n6EgEjOaCKxB0dnzV5b6ajAyjeZOmo0ufW0NcTACVGxPT5cBys287bYaQR0C-l5LRn763MmxA31csqWbGYNfEqvGD6qgUhgrkrWDxpeNw6hd2YsYjyj0xbbUQX13EXq1MJXwyfXX7aswT_JnMLxOAYOYXAUfGNwLUV9uYsLTmq5F8eg24DfQc8kBHifoMFBYKa_jXRWgi-fWfI5WuAJio1qyvctchCA19n_Oit_vxFo2UtCZoh5WYf0UfmkN9vYoYsS5cNZpgwJWnCoi8-PNF7iumKEMgr1B_rxuOMsxPhpCzofXk8yIS8NK3dJnS8v20ngSE5MV1GxvaY2G8sBUGd2Qxo_8j2Gcrvb-yGXlJCvlL9eheMm-EDtYQ44n8DXRGsX7XNO)
+
+The **cmannotifyd** daemon talks to CMAN and provides a mechanism to notify external entities about cluster changes.
+
+CMAN dispatches 3 kind of notifications:
+
+- CMAN_REASON_TRY_SHUTDOWN when cman requests to all clients if it is allowed to shutdown.
+
+- CMAN_REASON_STATECHANGE when cman detects a node joining or leaving the cluster.
+
+- CMAN_REASON_CONFIG_UPDATE when a configuration change event has been detected/requested.
+
+These notifications are then dispatched to the shell script **cman_notify** in the environment variable CMAN_NOTIFICATION.
+
+**cman_notify** will then execute all the scripts in the configured notification directory (default: /etc/cluster/cman-notify.d) passing a very minimal set of envvars including, of course, the CMAN_NOTIFICATION= type. The execution order is set by the filename as shown by "LC_ALL=C ls -las".
+
+**cmannotifyd** logs are stored in the default log file (/var/log/cluster/cmannotifyd.log).
+
+**cman_notify** logs are stored in the default log file (/var/log/cluster/cman_notify.log). By default the output from the scripts executed by **cman_notify** is redirected to /dev/null. Users can either set CMAN_NOTIFICATION_DEBUG=1 in their environment or set proper debug configuration in cluster.conf to redirect scripts output to the cman_notify log file.
+
+## Notes
+
+cmannotifyd does not block on cman_notify nor check the exit status of the script.
+
+Notifications are dispatched in the same order as they arrive, one by one.
+
+CMAN_REASON_TRY_SHUTDOWN is passed to scripts for information only, they can not influence cman's decsion about whether or not to shut down.
+
+CMAN_REASON_STATECHANGE also implies CMAN_NOTIFICATION_QUORUM exported in the environment. CMAN_NOTIFICATION_QUORUM will be set to 1 (when the node is part of a quorate cluster) or 0 (otherwise).
+
+A template for cman_notify scripts can be found in the doc/ directory.
+
+## Options
+
+-f
+: Run in the foreground (do not fork / daemonize).
+
+-d
+: Enable debug output.
+
+## Referenced By
+
+**[cman_notify](https://linux.die.net/man/8/cman_notify)** (8)

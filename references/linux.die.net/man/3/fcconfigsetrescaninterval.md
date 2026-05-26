@@ -1,0 +1,28 @@
+---
+title: fcconfigsetrescaninterval(3) - Linux man page
+source: "https://linux.die.net/man/3/fcconfigsetrescaninterval"
+---
+
+# fcconfigsetrescaninterval(3) - Linux man page
+
+## Name
+
+FcConfigSetRescanInterval - Set config rescan interval
+
+## Synopsis
+
+```
+#include <fontconfig.h>
+
+FcBool FcConfigSetRescanInterval(FcConfig *  config  );
+(int   rescanInterval  );
+ .fi
+```
+
+## Description
+
+Sets the rescan interval. Returns FcFalse if the interval cannot be set (due to allocation failure). Otherwise returns FcTrue. An interval setting of zero disables automatic checks. If *config* is NULL, the current configuration is used.
+
+## Version
+
+Fontconfig version 2.8.0

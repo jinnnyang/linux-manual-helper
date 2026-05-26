@@ -1,0 +1,51 @@
+---
+title: "lpq-cups(1): printer queue status - Linux man page"
+source: "https://linux.die.net/man/1/lpq-cups"
+---
+
+# lpq-cups(1) - Linux man page
+
+## Name
+
+lpq - show printer queue status
+
+## Synopsis
+
+**lpq** [ -E ] [ -U *username* ] [ -h *server[:port]* ] [ -P *destination[/instance]* ] [ -a ] [ -l ] [ *+interval* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DxkrhJk372fH61ZFTL0ccmpgDxljcTW9OA9ec3yzDpLm7Nf8ZskbQKljwb1qOzn9zVhZXVGIrtiFWjn8s7VeIOPqy-C8a1x8DQvz0D772_Yi8Tt4Q)[![](https://s0.2mdn.net/simgad/5855524279542016491)](https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstr0hL1ZW3KbNPQ_a1m9JiuvLWwBYs61v73jVBW6mqqNfSgSwbOTMPc5znIZUjTvugEwVvaBpuoM5iNEyyO5zq2WM4sUMfVFG4KQcXgsVp06r_JACkWFYqRfDp9pRt2cmtf2Igp_O0etpgtmJXwZ93cOj3JAjSMQvQqiCK1RW8J0-I9n5oY4MDu7522egc6R1Jnn-RCwmpct0lVt6ZJsa18mMwSelypckKZm_kF9HfrHXgBnKV1tBFDFrrYIYknY22WO_Yr0QJW39bd646XSf_-iJ38JtdAiWqVLQzcsCvpckT_aPS8mvxAz1P_VN8UaqhaJ2qFFJDb0scLRmNfjJvAs7ABn04VkO8n97pAecDUnV409uypSMfDJj4Mv6SCidnG7NrIK3Fzrjx2c_GwX_yf-4UcUiBTF4wlF1a75JuhIP_od_9gndT66pqZki81yERUvvLYWhl5jZHdChH1Ab7M7c1S-_kMfKlmdhki2KBvXx-AvimWI69drrJr9SRmw7hNh93kRdckS0QKujJ2hlwUBpcXaTMOw1igScyFaVhIzJ3zew5g8RJA_1YbACFzBR7tofFCJVcFGs1J0iB-y3fJHI5Azxu2aTnz1gm9WaXF3NZHhFSF27va-yDAmny60UTMpJSwQDg61OOlDFYZcBVkurZDjiM97BrmaOMFWelnkADypOpxrurhmPpYkIcUG10M87_wlP9XMAsVXr2lvSH5wD44gLTCxd4Ewm2Gp3n2pDbQ8hk6v-V5lQQgyP4_mv8yosTKh6R6Q28xrSRKL50MCYDfmRRdXfrUmCwQNCMW3Y7o0WkCtbmLEUDCd5S0b5sMdMKDl_HTJlLn0CcghZ0asDnKyKv6IIGYCuxSTJMn7u6nXT5AgPKU_CfKuINA65pF7BQA_vZvqCPN61R9vxN31lJctoxy_G-gZImWz5z5CL0IiLX_SjF7mR_8oU347lZJo38gePyTgdXsAZXWSSGHDqizb4vRjOBqG0WmDMBFdTGLWpue6cyr3Wz4kk3h5d4wIEwW3HK26clW0ybuP9VjAgqTmg1fJ91KIjsVcEB7N8cO2_vyiKednw96fdkFL060JNeIKpZO4XJDyGE4_QedLNPbuYfagUTzv1JQETTi0NQOkmy_try-HLdP305YaBu3Pm9RsT8h28e_wFYnDLGBXASREK8mfJe00w7QnUH6UfYBXixcj4d3Cixo7hmuXkao7n5PZvkjqVMRtYAv-Jzcd3NFoFxOPx0t2JAdArQRqfSH8AJVDlC-3-N9IP1s0xsAHKKfLmkFNSGBxjcscXxAwaumKPkpBg7X27fAfLalKWgK0AMiQA00BXvKHMIUUjcQq9TNoPkMMuISJtjFkT6OBuIRqfkjUCAiSd6pQ_aoKXJ61kzfORa7TB5Ik7wiluz-VDQSI-0dMlShsw1X6aIdzs6vLM_LPWX1dXDOhdf7tSGrt4o7YDGrz2Ovs8DNCrPSqXo1gKsBrxRtciBYquIbuwdSt8k31_CoSjeBR8EejO80PoTg-jRpn-3t3HiRgAGBX9-YQu4-9IXgKYPRfe1OYkhZPQg6M1suIovKABnL1gopwRNIcal_60aGaXjA8o_I_LtPZ3RsoW1FC2EONzC2-71zZZgskDaMfdJlDxFh-YiJmiHZ88h5bMsrb8LiIWuDJW_p_gSk0FTds4Kg5D9xYsXsDnBqrKqpUSeqGNjhSoc6IbcwT6lm9yutri2tGwrKSrksEwu2iBYosF8Pj2ODqFVIIYSzVakqS1n7KExOsEcd_9mRFJCoTFCxmuqxmcDrtY7CvjM&sai=AMfl-YRp3ujUGr0KUQj7WuSnaJiokCCtaGsv8EAFrP79nOBEfSYsor7p-U3bN7U08FcUio8Ykn3dlC00HHGyns8_zwDQXdDZ843lESARyRq8KEp_9t7QEm7xGrIsNdxv3hCYLcFgrVlQva6o7-UVvUzdkElQJzLcTg-CmudTvK1XY3apv-NcIGstiqWvSbHJo8pe5M50yolk3-bGeT5TPn2OPBXQ7LKnztRudX8tVeocQJzgI0DV66ihO4vDkLYI32_eaqM9LbHuiUbogS0Rq83vO-ocDSBEzMlxSmURhxFDYN8BJ4R0ASmM2kmuR6v-L08G4Aa59oK_7Eu6Lg4hK-eufPN6NAa9iQs0638-vB3w8ZSgIYyuyuuDptTSAt34wZrQk6-xrR1X_rCu7xOeSlOWMD00UMI6bKL_I41kbpzUcpagPsI9Mm3DJxVYjxkyGuxjfalqmheLWet0HdwiM2IzyeFvf2eLkfnDhc_oIftl7wyRJ3VXeTVdi26mEf_MaicSl7ET7I6BalAFxKHHJxRujETHyQggTorKUNDagcOWkToDukiatJVMYsPKL1Sk4FoQm_gqftvw4kV6hCy9xn4clSoYG13R_N3VEWdJbnR_Gv-5loRZwGLXDIBrA-530RjTqCpuXlisJ5dDKLVxOTKttk-xuu0-KSRzBKoW7-9smfzkWPUTg2G_VDUxvrQS-7vjsX0PTq42SbaxzAEq_xc8RsEsfJpL9Ltmgs0nw8l9FwDfkCOxG9xNw6rhz0BqwWApwvng4YeIlzdrin007CVlnSvQ0KFxbZBY&sig=Cg0ArKJSzEBa9JXAem6nEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&rm_eid=%5Brm_exit_id%5D&adurl=https://rahgili.com/?utm_source=eme-dv360&utm_medium=display&utm_campaign=brandcampaign)![]()[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVuwE1-6Y4NoycNLS3ZnQphFbBqt_BS0TovE-jrK7l5ezHA4smexLdngRmwnE2mMXQrVlffwhI8J-QlWDW0icm1tnFe8SiAw6k0lt0Mtr3tvXW5CgFBu2B6DEaAaVd_JI2zQjVGbrmw1ZxFaueGgCAHC0C8YpeQ06Vj_FO2WGmf3EfZMQ4q7433jKIWuQoQYAaAPxJHBgwkMb9PscfBgwnlZG1NkFr44CX4yqfUMg5gel8KjSZI6mc7rHZ9ClyqZvnO9wD1WZJ17jUi0bPEyaQFp7rAKnN8_tWMdvGvMEYNLqonNIT59i0iLwi1jIBXhRQV3Rks_RCvm4BW2K7RWntyxU60xPNBgN8j-5lY2aUuPK9tiXaszun-JxoduICBk5dY-zg26iWLmuABqDRgKJllzMVWiPxotluuDWsT2sokPoIkI7jdYRHG_5WCMXaP-QecpHoqPWiYdoZ2xCywiDgC3DWKw5aRYiPRkZfE8kqpMd6GRny4iuHbFSjvrL-xYBAsep0uAN6bCTT_PSVDzpgEAk4tPAol5cu1VIvhlfVRroE983gR9-NkFuN1UiO7CIPRIHXDm8BJOi5fdG60ZQ_8QmHSrfjF2tY0aoVPfIjt6lCejGfUx9uEwo62UGXaSqgUnefarDMKVNLqHqv0DpzVWakABbN0RftKfO2lLg1X4n1TkpPbBp-QvFJMdgQ2l7KGrBW743zDYA4QzFKUthu-6LXDSffP4X26yvgHCLrU79ZIbkcA-IzqLfvexu80dgddzqvk7kNyMS7ctBheyVFRJHy-74_1a0Pe9C36R9h0WEoClLjJNRQIYweefRHomFf5Z8TIXPq467ZwdMUGVrDR52jsIZb-zUDK6WvEyqDxoN2tpDhk27i6-JCjTkH0w6672eIJ7EqGclEFFaw21xoIdXXziTn6jYzB_lEigXoTiPF1Drhly8H9XXoXKIuUaCPdE4aNFMerTjswseLboCPWq5dlXHv5ic-twhCrBKpdz5nDtMART0S8nxmwJdpVAQJqCMUkwDHII94VFeeZQslPoUFPPK2QC-Qdol1QlL15NY6xKEU_WceikEuhvqjiPlQm783rki20Y-eRhFwC5kyxaW7wi-vs3Sy7t34I55uEWfllE3CoF5RFeuvXpjepFpmiEZmAcghqYFKL1aQjn2YSbct3kLB0csTqiaKnqK-tIWYjF13-_yWGM84LYN0z5oEgmFHTT5ypGRj1iG0PL_KQAQQkVRY53TvhKV-bZHQauyWWBmtLfa1J1se-702Dqv3f_hpXA5KM0Twvu7uP-mMHHYfkhBzIRfNIiDI9h4Li4KvEufYu2hpABA9fLmkuEI46kKujYhsxfJOGnyQk0qdJCHZSM_T1J6uDbPmcThGtA6k7kqRd9-9O7Zmzhs0ldnWOTPEBqO_cJ9Wmeueiq1VsXlrXo1TZOECd4IzTCDkI-jiKs6JpQr8ugxGvNQQgg-FU-AtMutp9SBENmoWhrpMptgly41EVhwZfMZWdiJcqXBpV_5Y6-gpNPmXxVkXpTis3SKg3YC5EPJPKqw93jgnqH33NELsInCxKrvTSf8xPoNXQgzuXSu6KndCyrLEzLRijPEDYKlyH7LWh_3ZBRGUU1FiqLxJi0B3_T8rjbNRlVSLHydOcHAYRVxFM3q4O_Cii-qnhDI2o1hzayHAhwZ_c7-5pWl4T1PiYs7uTSiqmkryOmzy-VO1rcNIjRGEI-wU46h0cG_rXgAbVoGuHPb-rLUVHu43cBSb0OZYOMCWaGHbnmOjdmyyVg0HXJpCQlEpKjcNYiLPpxqGhjDRXfvi1Kf0qvBl4rdo_IsnikCLc1av9hQARJIcJxdHDEgE16lXDsTMkRXwBkDTveQtQAyVJep3dQf0k0HQEiZiO_BwWLpI2U_SCRnWFoLVsFiaUBRhkkR0seimW98fYjBWGbjDa2pUdR0-GrWU_BpLYZPhEt9emVqaSI8Gd4Blm-RW7V5H5t0NYxo3pFhH5pKOdTjWOeksNZv9td-nLXmElg6RNoHY_YwzzW317tLFE0pq-AtEEgQTh7uip0fDPSVaW6m9prwvgwHjIUUotmdwwWjjm3QxdzGbFxg58ONxmzqcQI8P01lDkcxwLLCe3t19zcMos7F7Y1e2-XLeXFchFbY94ET3VznMFS2UtK6h-95UXmBOhO6qbpHuwRQnSb6bhoziD0OA7MeYoua4eUPT0-KD4mpoWM4ikjMjMRQ5m29GYj0_DRMySbBe9N9IBLuplMvhFDdL4yXIsgNeHCX4vD0UW_F5cKhA5riZmknY_LIDxoQaKHab4XwfhdUQNKe8OJA7P3ab3v_tUyg&opi=122715837)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRqIbHKOiM2fn6M-dTCg-2IQ7VuMorPiQQAORG_2QLJpVIynNpuA5hsouC2X31SFe60I-DlONGUKxXb2p7hPVlnqRRl1g) *lpq* shows the current print queue status on the named printer. Jobs queued on the default destination will be shown if no printer or class is specified on the command-line.
+
+The *+interval* option allows you to continuously report the jobs in the queue until the queue is empty; the list of jobs is shown once every *interval* seconds.
+
+## Options
+
+*lpq* supports the following options:
+
+-E
+: Forces encryption when connecting to the server.
+
+-P destination[/instance]
+: Specifies an alternate printer or class name.
+
+-U username
+: Specifies an alternate username.
+
+-a
+: Reports jobs on all printers.
+
+-h server[:port]
+: Specifies an alternate server.
+
+-l
+: Requests a more verbose (long) reporting format.
+
+## See Also
+
+***cancel** (1)* , ***[lp](https://linux.die.net/man/1/lp)** (1)* , ***lpr** (1)* , ***lprm** (1)* , ***lpstat** (1)* ,  
+http://localhost:631/help
+
+## Copyright
+
+Copyright 2007-2009 by Apple Inc.

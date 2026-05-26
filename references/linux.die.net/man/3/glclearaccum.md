@@ -1,0 +1,47 @@
+---
+title: glclearaccum(3) - Linux man page
+source: "https://linux.die.net/man/3/glclearaccum"
+---
+
+# glclearaccum(3) - Linux man page
+
+## Name
+
+**glClearAccum** - specify clear values for the accumulation buffer
+
+## C Specification
+
+void **glClearAccum** ( GLfloat *red* ,
+
+GLfloat *green* ,
+
+: 
+  GLfloat *blue* ,
+  
+  GLfloat *alpha* )
+
+## Parameters
+
+*red* , *green* , *blue* , *alpha*
+
+Specify the red, green, blue, and alpha values used when the accumulation buffer is cleared. The initial values are all 0.
+
+## Description
+
+**glClearAccum** specifies the red, green, blue, and alpha values used by **glClear** to clear the accumulation buffer.
+
+Values specified by **glClearAccum** are clamped to the range [-1, 1].
+
+## Errors
+
+**GL_INVALID_OPERATION** is generated if **glClearAccum** is executed between the execution of **glBegin** and the corresponding execution of **glEnd** .
+
+## Associated Gets
+
+**glGet** with argument **GL_ACCUM_CLEAR_VALUE**
+
+## See Also
+
+****glAccum** (3G)** , ****glClear** (3G)**
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUAeudtcLGm3D2cscv9eK7ubnBJA_e3SQy_0axWGQlbW1Tm5jVYy52sYd5ii9G1mWiPxRnPdPCK55cQ2HCwF5KOE1M-pko93SoSVXVwxpckd3UQ82TxFzRoCYmw7LucobyOSfTBa8UGIboDs6UBjwJZ4RGUzLgeXPhPzctLDS0RuhC7muauRoBB72OaSx-7Q4q2vbyMwnkR2Eopw-6ySoCGj0LNWDXNtcK3QiLe89p43gvvq3qbFdTacTejJ8aMXVHEwV84vIVFtungwRorZ9WZvXRs9jga4Ofd7m7C_tJSbP5aKB0drR0-Ql31na7Y8kTrFrymtDv8iVgbFVJBD_Tf8glU_6Egy0sTtqAplAioLFCc924YQQtdsUQ3OAtbq8nj1IIjH2I5-BgOCqc5sM7zRVOUFwvk9YYdmS-PjHD90pGWdS1VwtDeFgJ6D1a1XZheXfQikPN6JWMW7VBSWA8v2nQ2aErHk1KYFvTng52HX2qOn0DL9woMeX3c8zCvaM1swWiUoHxoN8W9aIrsXtLPKbrLMw_0wXrHTX8reZJyCQ9ZALuWpWcLlRJZDZ1k2Ghl9U0fpFu1ogyC6LaZvM35afyKtxzA-BMqUgsx1DXyFZy6ZYhfvidnqjPL6n2oeHK3BjPjzSZN2QBjAhuAEYK4UFtYyZQ_LFESG7FReoSW5FJLKOvjk60SvvuyjmZUQAL2I8nELCdUJEfH4IyXzv34XHRp4Par1HozB_QjMn8qQ2HOf6Fucx9KLS-n09UmO4NFl6gNvZnCxx7zR59FXKHxzW-t_fMPBoLaTBCqIfLZXt6muxiLLM2_mKSlAtt5HrliSqd7gdIxgsVAtym9qpKg6GCEA2P7dSmz8hNFDZcqxQgfXLRHv8eDiLjxM5_6c-SBXHJ2rkYeTPWQhq9nFvkfFVOFCRbPemY7uFlHBCQfpxSnaF4i3U3YIe9wdyA7qmbaPd0-nD2_9moZ4dhTb_RkBPRg732J9GuFr7OAX7qfCImYWz9wchnATtnazP1romZHxKcPdvp58eg1utRm1RVYO2wekG4w7AjS8dxFXnprIQTn9pfqh9PZ--eJBOIv5yTGur1L2LMVhRedZUcvgkvQHkrpeQd4ruHSTWEkZzwEWep9v8xGpukcqxFlxt-qojw9G2BZrL-MuIn-TPhLQzD1riRxGf8cStp5I9is-qyPx78koAlg90EmOXcv52NIJqhc5e0_zkUq8a04IILNJjSUtO6hxRJ7QVQgcy5ETslDcJgUhzVeXf9071oTtmLj_iT8Faxeje15ce9zihjO2IXBMYrdZDAOJYQrwKxEsb_wKzUgkQToiUDh8DDURM0X6veqFjgdiKGDhKAsqieKipxEd7adls1OlvNjDSO8GjrLrU5_SbEP0TfUyULYFiO2mICQmy_IHx_C715-bf8L7Y2KREa2eV_KkAlrku3wC4cqJGZoc8wNRT8Rk3R3Gtn998BQX5B8EBy2a2i2vY7bNhV2gnroeYdPR8A45NZYX4M9hWE52DOwn6eL320w_Vnp72rQjQb2diUzvWWfXWDXmo_oILpQ7sRaku1OjftBD3VLyw_9MQoH9PUi6TXt8C_YtPgq65VJyZLA8zbBZP_RTucyEACWbQoHmFsEqazj_sCxjpxAFQC-Msv1GFfzHiFg1XbO1D7xX5PGwRxX7dXlsjbk--Z4v1aJKxM2e9TFNjXbKjcPLERVitF-r3ZvhwQFhXRgEZ5DQF6JSIlFmEyX6-lBIcfc5fq9hsj1mCznhIkKaZ4y63izLdXgn-9tKZJqhwq4wc_ycCnT2-zMyS0apPHlxzOIPyTM8acFrCfIKM4I1iXFEkv0GaQ2rqyAjmTwmv6TDlaXBsN6jMkWEki8Rd865Q5czPwENmfQHSQiixEJNw870Fk21x3fCeOAc8cLJ_9JvfSbjVjlUoW3Lp6gr--YHJl30YjJqK5Beyqke50mE_HQtzLpSnJ69tnble-HB0rY9bJEi2qfBcfp8gYC04b0_UIboMLlopbFpsryDkylQ4RIyJIRgixG0tvl_K-bxzSYNi-MrI7lN02qmd1KJNKRfRDEYG0WmSFZ4eygx4oPlqClhRHYsb-cayOlNa_AfIwl0zeRV65Sk2OpvgiGm7aLCgVJfGzPAVxlNcW0S3ypHoP3EK1YLF_y1YkIMJns81yuGI7W0Z8ogSQOWM02ssoU_mjUuNNATaRjONf1h8lcnJlXoV5zgEU9RupcFDdYKzq8FG2iyrIuVWyelQoOUQWL36M8DpP0vdPP1PP5J7YeMw_mZ2bJQrG838rA2LmbFrxbZGSYvetapJcAxkZeFn_KlZrKNYTKPGFFuMadoquKt2Lj6UK5kElk_kOMrUh-pTmvxisMUFJwpWQ9RiJfPBs3DpI5GfA9E2-fMXKWPzKVsvmghlFo_l3KZD2MJs6_LECm75vQ8ChFZRx9N_P9bUt8cC6Gm8MfHwEqGFI_2wPwvdDWcwfVygG5E4bCVw-qMZ0i3HXCuUY6Cb3YM2lVeb0B3-7rmlTVJf8T3MoVEcyTYgTZ52lWgpaLCCj0tYO8BJI63IKAtyfUS-D2jm8vbjMb&opi=122715837)Learn moreReplayLearn more

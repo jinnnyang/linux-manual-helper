@@ -1,0 +1,48 @@
+---
+title: gnutls_psk_server_get_username(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_psk_server_get_username"
+---
+
+# gnutls_psk_server_get_username(3) - Linux man page
+
+## Name
+
+gnutls_psk_server_get_username - return the username of the peer
+
+## Synopsis
+
+**#include <gnutls/gnutls.h>**
+
+**const char * gnutls_psk_server_get_username(gnutls_session_t** *session* **);**
+
+## Arguments
+
+gnutls_session_t session
+: is a gnutls session
+
+## Description
+
+This should only be called in case of PSK authentication and in case of a server.
+
+## Returns
+
+the username of the peer, or **NULL** in case of an error.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWp4KoiQfyoTrliEMR_80JZSmra7zx-YG39H2-z4qrSG32-HvMJvcCEbVPxzgCwm8m2XlZWqA1OhDJtWE6kC9fvL-lMRHO1egIr11LXxI9SjMF7XyJoZCR8BnJhmWlJXeOTbhWeypbpZB0s6T3ADfWh8svk1yKkUjLdjoQjZw6Edt_RLFZL4jRdxZxSZWDVEvPgxAW2iA3EXGn9lhggRwA8Wm5ubK5rHt0BDoOpOJReM9WVVQLQLrHjb1Uyb-KT9unzOSXDHJ2Un-w1Pe1U8A32IGIgY_pwqsiDxuYJNHMCAB4ulmquOj2SiaIdvg5_PieUksYan-rwrOJKDyNBQq7F_FifbrxcUbP4YCccmqal859NFQfPtzrYcRt7rymVFqg_dH_xYrx2eWcPokxNmhvglbWgkntD2Kjzh1kU4LtqAZ3Ei946rtpI6mC2fHQFvP1J81FxflunTFb0FddmyvJibAmC1XdqEDPWedMyxVa9ZHhtk0dyK0TP5QfSA-NAxl53vpjekJzWAfPKhfQ-B8p0DnKCUye0gAgmENINKRvG4wHGk7T6FhQcWUXB_GPC_DbO6DdZEGylULicH4s6H5HBGTCtNqdlKbyRWtTH9JI_OvbgA6G79jwz0TzxwK8jYD6J4daK1kQoTY8u6og59judK2aw5bepsM1G_tKrjltMSbM0Qda3vh1sGiFuoZBpKF46rTcZEahBE-1R5GtRRlHk5xpcHTzKc-7raSWPKL9lpFVN956Q4Jx3Zo8DRqOuRNxEEHobgowjC7MWDGggt4lTOSZw1CGaVvmmOejFAvI5o2xX1ozaU7KPqUAmDyRRSClGTSXWtylaQurw-oeo8MXurW_qm04nkffgU_60gQea8KAadtAe15aOC3WXDYu8vk2-gY8sZcEAtNkFTmKV1AOzpvGp0yyJXS7GJ87Z6neoo3FSIi3tcC_5H-2SKOiyAjHHcy9CiwqkeFmSBWmdOnCb28I5g5fKHsMzM5B75ViJmQ1UjbBofNgftWS3tZkvKv3MH3owzwWh3mGCVQ_ycLALoxJuGE8EYy2xlZSFZYwawecdfyzpKmOwD7RrLWGzReYlR2vd_hjspmDDY7Ua7yVuMAPpkpX_JGCK_7XYNR_4cP3fZRdy89bKKjYpMc8UKNZqK4kKSd0nMbO3s57WJP2FJ1DqfSoNJQ4LIT5M6aWQxlGc_4qs3eM-WfLPbum_ZnbM4IqoQSISGAM6lt_cq5ZxRnOGlR0E_-6znn8tP0UG_nvOpK1pdBFinJNCal-GBizU-vI5sTaByW_VRa1AD2QBMpmUsxDhAmpJtrlDuumbmD_5kwscyZP6TkBXbW6fplllbE8VZ_hbubUnLf5Wdjtv8C4jHwgPk6LXvTdeclVw0YjEwk5hl6ELigOm6MyxoLNXqPKDBfISnVwGtCtIKScFmwBz0wmA9eax6WGEuhjMKQZaaPcUx5pLMM9uDbMnP7fEwqcCfkXsyaZtzMvd2dj7nmZpN3RDg3hdNauNAFp2fR1ONQyoXzwKyr3leCorIEfF6iRNB9ObHkr7Cg3ReItLHoyqhv1gMExk69ZHsQXEQPW_Q72WBYTqN1RfNhZ3GJ3DAfSr0ywAt_aEgjHq61YcHXtwtayCEzvbY6VlzDPIlBaVelzaByctWKUz7sWsG8WAFaXW8hv5f2SBpDRXbuBaB9Vz5Q23YxS7XagsQkjTFow5jtGQdYHo5xaEfybwcz-d1avWDwSCEbAlvY0W97-wGPlghobWymB_tXVMe8wjLVGA2CltwiUasCYQjE7tuAGcbKMS0mn2j7y1_SHiq5SS5ffDhuOND61iMd64uJ-80kGIO3-7dgJZKVtfwn4jOoSJBw5_DMkdxCO1PofnOhu5ZFFoY9_6AeQ8WIvdmbJgiN4bfm5P22V4ceDmpV_-d3zcA7ZSRNfjVkC9g1DpfrF2OHjogiDv9f0t1iFwtCCH5-mMWPw9jAclDoc7yKF86vDttmxfsfof2idgPU_9533_iuU77XgvJ0HHXnxXhuoO5NwjeMJKcQMBAqhkC9-L6hvKQrhMhPGEw78cyPwKP4HM7_yjkw_xqWP4zWCffUljoPR1grmWllMD724RQjqkVTAfFEHAqDqSHa-5YlnS_ihqYlSpygqXo6Yj4I46NFaDXKKHiG-Tdr8mzfJwJEfqdbNqBnQqV7D36bu4EUm55L3XVeyHErqEwHWkEe2WA-97KTfIvYbsx4wUo7dNwInMWft2inf7jWlndlGcJGz9yMQ3YT9vGGFhI4qnaMS7H7MC9nRnnyuRmLTXgcmlxWeu6OyNbY-MbCDWCa-Y02FWs-9pojLnL7PH0MroRV2WLa-IdsMDAbBgAKM9Vs07FI5x8MuxxZx6Dsa-1mj2Y14Ckw1I2kyvu8nRVB-W6RBqQhsT5y7-UmMTOlqZWssRW1ge_Xbbx1jTUnhP58H_t1RtSUkV0X9XO2wvBOKIWnr4Nfm10F8irOk5Xy91YouMw231Eza5pMLFWX3AniM&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaS172XURo-MfpybSiNHXwDr6BNC9l3PLW5GNDm70h6aWABJfImS7o1F6oZ4iLwVLGv6b_nuFBIS8IAzJlJ8iBmRqD__Zw)

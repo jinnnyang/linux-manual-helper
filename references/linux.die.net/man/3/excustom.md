@@ -1,0 +1,24 @@
+---
+title: excustom(3) - Linux man pagetemu
+source: "https://linux.die.net/man/3/excustom"
+---
+
+# excustom(3) - Linux man page
+
+## Name
+
+excustom - Creating custom GUI objects. Allegro game programming library.
+
+## Synopsis
+
+**#include <allegro.h>**
+
+**Example excustom**
+
+## Description
+
+A follow up of the exgui.c example showing how to customise the default Allegro framework. In this case a dialog procedure animates a graphical clock without disrupting other GUI dialogs. A more simple option shows how to dynamically change the font used by all GUI elements.
+
+## See Also
+
+***[bitmap](https://linux.die.net/man/3/bitmap)** (3)* , ***[datafile](https://linux.die.net/man/3/datafile)** (3)* , ***[dialog](https://linux.die.net/man/3/dialog)** (3)* , ***[end_of_main](https://linux.die.net/man/3/end_of_main)** (3)* , ***[font](https://linux.die.net/man/3/font)** (3)* , ***[allegro_error](https://linux.die.net/man/3/allegro_error)** (3)* , ***[allegro_init](https://linux.die.net/man/3/allegro_init)** (3)* , ***[allegro_message](https://linux.die.net/man/3/allegro_message)** (3)* , ***[blit](https://linux.die.net/man/3/blit)** (3)* , ***[circle](https://linux.die.net/man/3/circle)** (3)* , ***[circlefill](https://linux.die.net/man/3/circlefill)** (3)* , ***[clear_to_color](https://linux.die.net/man/3/clear_to_color)** (3)* , ***[create_bitmap](https://linux.die.net/man/3/create_bitmap)** (3)* , ***[d_button_proc](https://linux.die.net/man/3/d_button_proc)** (3)* , ***[d_check_proc](https://linux.die.net/man/3/d_check_proc)** (3)* , ***[d_clear_proc](https://linux.die.net/man/3/d_clear_proc)** (3)* , ***[d_edit_proc](https://linux.die.net/man/3/d_edit_proc)** (3)* , ***[desktop_palette](https://linux.die.net/man/3/desktop_palette)** (3)* , ***[destroy_bitmap](https://linux.die.net/man/3/destroy_bitmap)** (3)* , ***[do_dialog](https://linux.die.net/man/3/do_dialog)** (3)* , ***[fixcos](https://linux.die.net/man/3/fixcos)** (3)* , ***[fixed](https://linux.die.net/man/3/fixed)** (3)* , ***[fixmul](https://linux.die.net/man/3/fixmul)** (3)* , ***[fixsin](https://linux.die.net/man/3/fixsin)** (3)* , ***[fixtoi](https://linux.die.net/man/3/fixtoi)** (3)* , ***[font](https://linux.die.net/man/3/font)** (3)* , ***[install_keyboard](https://linux.die.net/man/3/install_keyboard)** (3)* , ***[install_mouse](https://linux.die.net/man/3/install_mouse)** (3)* , ***[install_timer](https://linux.die.net/man/3/install_timer)** (3)* , ***[itofix](https://linux.die.net/man/3/itofix)** (3)* , ***[key](https://linux.die.net/man/3/key)** (3)* , ***[line](https://linux.die.net/man/3/line)** (3)* , ***[load_datafile](https://linux.die.net/man/3/load_datafile)** (3)* , ***[makecol](https://linux.die.net/man/3/makecol)** (3)* , ***[object_message](https://linux.die.net/man/3/object_message)** (3)* , ***[replace_filename](https://linux.die.net/man/3/replace_filename)** (3)* , ***[screen](https://linux.die.net/man/3/screen)** (3)* , ***[set_gfx_mode](https://linux.die.net/man/3/set_gfx_mode)** (3)* , ***[set_palette](https://linux.die.net/man/3/set_palette)** (3)* , ***[unload_datafile](https://linux.die.net/man/3/unload_datafile)** (3)* '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&temu ![](https://www.temu.com/api/adx/cm/pixel-google?google_gid=CAESEH04KQ1tWAUBTj8B9iG-ZrE&pixel=true) ![https://img.kwcdn.com/product/fancy/6861dde8-c473-4a54-a17a-592e4f9f9318.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/fancy/6861dde8-c473-4a54-a17a-592e4f9f9318.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/open/c84834c6f1d14225a523f0c445680b03-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/open/c84834c6f1d14225a523f0c445680b03-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/fancy/e2c54e7a-01fe-47cf-aecc-d29062d803f1.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/fancy/e2c54e7a-01fe-47cf-aecc-d29062d803f1.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/temu-avi/image-crop/845638fd-5cb3-4676-a118-450e5421f1b6.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/temu-avi/image-crop/845638fd-5cb3-4676-a118-450e5421f1b6.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQDP3O9cuAwVdJZWjmJqNti9PAgo2HswttPqMuLmrDOQnzKFDRUspB6e25RSstwbab49s_hbn-jJUYf0TQ_LcqJD7ZHhQ)

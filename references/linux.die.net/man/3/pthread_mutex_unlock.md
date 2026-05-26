@@ -1,0 +1,125 @@
+---
+title: "pthread_mutex_unlock(3): lock/unlock mutex - Linux man page"
+source: "https://linux.die.net/man/3/pthread_mutex_unlock"
+---
+
+# pthread_mutex_unlock(3) - Linux man page
+
+## Prolog
+
+This manual page is part of the POSIX Programmer's Manual. The Linux implementation of this interface may differ (consult the corresponding Linux manual page for details of Linux behavior), or the interface may not be implemented on Linux.
+
+## Name
+
+pthread_mutex_lock, pthread_mutex_trylock, pthread_mutex_unlock - lock and unlock a mutex
+
+## Synopsis
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNNR2oxT2lQdHBRREZjNEdSQWdkc25nc1J3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAES0xEKxBFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN0aEJFOVRyd2RHeHB3a2RPR1loTjhJa056TDFpaEdkZ1BhYmliYndnNGtORnV5eXNjRWljNk5yVUdSaVpxdTdGeVFTQk5OVmEyMERrcDZNUzdNOUVENW9VMm1fUFhPcTdrNER6Wkl1VERSVmJ0cTdBS0dCUHRFRlVyRjkzbXQxdU5WdVNCMUhLc21lNGJnbDFIdDJRcWRubktubk5QTDRCQjFrUlI5TlItVDFEeWxCUmJoLWlNQnpSNkFJN29PaEUwRTNFTUNFQ3Z5LXdSY2Q1bU1tekdia0tpSmpEZVJXUG9HbmM0V1hsUTlxb181MlFoTWtQWm5NbUZjNjNPLUVqQWp0c2p1cVY5Z1NzelJYSmNnVXNzMGxVZXRpRE5qamdEbmFlMS1KOXIxVUNTSzhxV2V6LXoza3VGTWJsV0xJckJHT002WGM0Y0pOeUpHRm1sSkNTeXM3dGhXeFhtVGRvUDdWelg1VDRqZEdqbkpmWGIxcC1FRFU2TW9tMHllMXphMzZOUWt0OEZXUk9odE5WV0JMVjRnUTctOG16OE4tSm05N1ZKX2dHLS1SREs1WlJJNkFESUJVQlpJUkNkXy1xRzZlX2Z1bXpYSGJBaXFCb0J6V1RFVXp3X1lsX1hHNDJLZ1M3Ny1aZzlLS3JJbGppR2gxUWhBazlSbzFlRFlTczhvQmRjcHdoRFgyRXR0NHdZTWwzVlMxWlBEaG5xUUx6RXFPRzlJemkxaExzUW5BX2FEenVSZEJJQnNyU2dISmFLcVF4czk5emdkNnY4VmdNel9xNF9lZElDUGU0Wk0wWm9QNk02RHF3blZtWEkyNnk3RFVMNlRSQ0N1MktpU0VpSlUxMjVHTnY2dXJ4cndNU055ano1dzZmZEpuYW9BMzV3bDY2amtBVm1RcDBtT3lhYzJ6NHh6R292TjNOY19zOXB0TjRDSlFsbmttNW9JS0pvbkdUTHRaYml0U29kSVdsb1FWcm1HeFFkWkZLNmJTVlN6amRJaU92a1cxZHhxbV85ZGVOMElwVzJZVjRXMnktUEdaY1RXc2RLYmhVMF9rbkpqN1dQTWQzdFlJdkhNUGl2aDM2YXpGWW9KYVJFOHdZbUdTV3dyanBEaTF5Wk1iV3hCeFY1SWtmLVVBYkF4b2RXMHNqUWZfTmpPdFRWTUFFX2I2X25NbTlfMlZ2MFlQb05MZnZOTjZFTWI1TExJTEIzZTV1cjlJN3ZpaGNuUks3eExJNjR1U0EwOUNYQTZIVVZ6bmdFd1FHdXB4Qy1nQkRZbzR4OEstWFVhbExNTURXeDBJa25Xd2dIVXJWaGpObW1pTXU3WUxEc0Y2cGN4N0tCOFFuQktfNm8yU0x6OEFXQWVnNnBWU1FIa01mUGExU1dGNHdPRFo0bUpud2g0SDZ0WHA2T2l1Y281aWpQU0d4RXhrYkhsUXBtVDZLSUdORm0yOFQ2azRTS2hMSVI0cmFQVzJKbFFjUVpEeGpTYjhoeEpLeEk1eE1WZ2I0VTV1U0xnYThIWjJBRlJnaUVjWFhSdTZJRlNqemV4VXg2ZEVvWUlfTWRSdzJZa1pkNDd3MnFoaU1zc0NPZDRGbmkzS05tMWtPTmZDejg4ajNzVmFGYUFGc1RfQ2VtZ3ZJYVN6VWZWSVpFT2VrQUItNmFWYkJSOUJWaXNST0xqc0F0aDA1TTdQWHMyaHVCSmZScjJxTm9nWkg2YmZGYndiZWt6S2NLc3hIQXNTNjhkRFZJVThSLUtfejVzRHYxdzgtSUlpWEJxT19MNFdOc205LUdheVFwYy1YY3FoN1FOYW5fZnNsdWRHSjRPckhtOHpWSV9ZRU8yNnlvT1BjLXF5MmZKNkdaQV94My1KMDRjeUpONlVPWmxBUSZzYWk9QU1mbC1ZUmFmY1N3VkZFb1dMUUVvRk8tcDluTEdUUW9pZllxU3QyZUhKWlBLOGN1SmNfanc0bUdPeHdzWkZvSVUwTFFCYVBRLVRiUVN1eF9wWU5BWlZFcEJhc01Qa2kxQ0lEVUJaOU42bWJwYk5PbndoaU16anp4bWxDZy1PdGYxU2NKSHFXb2tuekNLSVplckNfWGY5ckgzVTJ0cUU3RHZiTTB4R3gxYmNnYnpJOWUyT2hYTGROemV0bHhCeXMtTlQ4bmk4cGVId1JSUFZ3OUU0NWlhWXFDNi1GSjdVRDRzVF85bURmdkpoVTZtMkpsM3FiSDNRZ0lsVWxfOVBENktfTXpQVXN0RUZkM0Y5MUIwc0VSMzBNcGhqdnFYLUNUN3ZySFdUQUhuTWUzOHB5YkxJc0hZWFRtTGc5WGE3Vlc1WnpuNmlTdFZXNU9PbXJPZ3ZuRWp1SGZiRmFtbG5nblU3aHk0TFdRZmdYd3FwRUs0YU1NWTVpdnU2RUoxX2tmZWRtRmNSNXk4RUhkJnNpZz1DZzBBcktKU3pQWUNQWi12Y3pLRkVBRSZjaWQ9Q0FRUzlBRUFCYXVnZlFHdTNQcUxnd0JUdFpra2xfVGxwR0NRZ3pDSlg5aG1lZjBqLW1jblcyT1RJcVJRTFR2cmlPejhHdEVYb2trMzFyYVVyTTJwcFZURVFxX3NxYWVxQlROMTlTemVwU0xSNHFRQ016c2RQbGN4SnhLem9nSV82Q296RHFPYWtSMFZKY3VUeDFHdXh2ZGZyRWhsR2xqdTJTMW5iT0pGNXdXWWpNY0NKSnFqck1jeER1dmNKcThsdG1NNWF3dW5VeDE1S1lGRm5tNkluVi0ydEI2WTc0YzI5c0ljSUcwd1FYaldiYkIwTTdFaGg1R3p6Y2ctYVJ0cGNWdG0wOTRRZ2FpeDZxMXhkdGRyRm1wNHdCN2hqcm40alpXcEh2b1Zzc2FHcFFWWE5UV1hJc01aTFVTdm5GdUdrak44VUdPcEc3WmRHQUUSABoAIAEoADAEOAAaHgoaQ01HajFPaVB0cFFERmM0R1JBZ2RzbmdzUncQBQ" data-ifc="[[["5,5,5,5",null,null,2]]]" id="square-editorial" lang="zh-cn" data-creative-load-listener="">天翼云天翼云[天翼云](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[OpenClaw一键  
+部署，开箱即用](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住数据安全  
+底线.](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[查看详情](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CRgu9flsEasHsFs6NkPIPsvGxuQSe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAhFZw92Pw4M-qAMByAPLBKoE7AFP0E7eUTTOqQMStE8GnvE9N7khJn9big9t1RTDeB8vfl_cS-pnyu5raWhvJLZreAamwJ7iGt6Nuts4reLYPTjjJTk5R9WAW-E9lE6ynft4KMtWZK2JxgPbaEUa9V5XSHTygMnOh4q0C866CGLnH1D4nMalbXyejKNErVUgVvvNFX_Pv6SMG1XGk7Q4fZhAaGoGpYjFVfyniLvFPkUX7w1BbV0lV0-IqMHIWeVPyfwcHTinNHaDa-K-a3LUcNLD4SBAdIxaxqq23Wtap4i77ZuY7UTCUJ--a3r7rkW1yu53Y8cyfzEwo5uF86-uW8AE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJ-J1OiPtpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCJ2q1OiPtpQDFc4GRAgdsngsR_ANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE&num=1&cid=CAQS9AEABaugfQGu3PqLgwBTtZkkl_TlpGCQgzCJX9hmef0j-mcnW2OTIqRQLTvriOz8GtEXokk31raUrM2ppVTEQq_sqaeqBTN19SzepSLR4qQCMzsdPlcxJxKzogI_6CozDqOakR0VJcuTx1GuxvdfrEhlGlju2S1nbOJF5wWYjMcCJJqjrMcxDuvcJq8ltmM5awunUx15KYFFnm6InV-2tB6Y74c29sIcIG0wQXjWbbB0M7Ehh5Gzzcg-aRtpcVtm094Qgaix6q1xdtdrFmp4wB7hjrn4jZWpHvoVssaGpQVXNTWXIsMZLUSvnFuGkjN8UGOpG7ZdGAE&sig=AOD64_0aKkisrtTXuSX2b6sNlik6tMUdiQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIwaPU6I-2lAMVzgZECB2yeCxHEAEYASAAEgLx0vD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW8v3FqCq7Bj1guSej9VsnyuGlVTPgVik1_4RLFZ1MTi_kRLkCTP4KkRPn40Rhg6j27o6vAvHlzMnsXF0lVerGm2RO9S-xcM0xCO5lU4X5aWLhlgRCuKzb42f0i3C_soNTIjfxiCm9nV8NeMm-IZNxSMlhyi8P0CVWc0nf73NeD0GlcUxw_yC6THDvQhPS2Ql6e7Bgo2o5CAPO-1JS0m5Vkd4e41M4uiXP_GSJkEkkeFjdnfQYEscvhdkcJYvtF9T-BC_E5qBk2rCy8kE_eauFxLYpbGGoOb2n7PuP4e7rWRWEof8xrvxD1EgKis8RIb5jo1lfuC2OO9ZxtVnJOg4qFv-bJ0XdkN3YS5tYqC_1x8KhumZaMpvxIzoEBWfWByl6vy195AHcr2ZeLTi32jYb2TKJBbEsDltHHeDI6UC798MVoD2ZHdC8WDvTJAD_MdF_BBfiNCgYl3Uxw2JvInO8OSO4_P75n9YBwx_lleVZAKR1evUqagNs5YSspXv1rLvfz9sWDv1FGCfyUUh0VI7G4H25cWEVFLhkLxO246jYYshn0I-iCxpydjuai5e4fNhFCt_o47Uo3Pi7gP_Zj2x4rXzKfi8JM41KtuETdKTNgVdbh-np9XIy6w_zX5S2ifHjYBQcZ1EauUipVpTBOAhE1_kl9DLaXtgxzgIVJdKT1_6S21AEc17qk09KLid4y9k4SXukT4uzxV6r4ihE_M40Za1uAMh9TTl8bbw_F_3V5eNmiHZMeXxB6P6jqZ1EsZEmx0KbYhVPmKuL_ouYBWEQN6Olpip2E7UWYpLDbGw7LlaRoW_TIhKfVlSqSkA4zwOQYZfeJmiOV0X0IJZ16j10Bf2cdUGf8lxxpW5jd1EhFDK6awx1ag1ZMqsw7FPqC-5pQpxbNbXNaICGmqZkDL-HY-H1pJBCG4H9K4wzFOLJeE498LcIXkPHXe_ct0iXFXMfz0qjh280hDjXK7lllvehlGAemvwnFp19htN4ctiv4a9ac5PG30PW2w2KKgqDMuuhZBLsYtVXZWiBk0UFPwLLLn1Pvi3M6fnAj8Vu9pUCN4wq8xB-7M3TtKQlV6jF2GyfObDLFiQaXcm1TO_Nj2AedhGgpbvFrysc4n8ZScMyC1Lo88q8ktjtRQZ5Lul4CkCMxh7ql0_MKQzRnHsdPG-UM711GsOmY2gCUX5kLyeXrG05ma35kpfV8ovTbyLi-Rm1nMlCTEzLQ7wflPXVTYs1duKIOoOeDU3335Mzj3PyPKLbCDFxIopNHse7wULZtKEN4sziqPykZiHYeQfiX97UOJslk6hYp-HXL44MTjka5uifJhpcgkV95LqVrlDm1wGk2m8O5U4z180XmEOSE5sNps71kH8zT0kKbKEc0PAPXCWiZ5mIe2OCD8zTUyJW8X3yTD-kY4Ux5Ej-Tik8QH07HqEB5QkKuWYufl_E3KoHpaFByPi82SsxjZWbzQn1qLHHp3ey9pg3Rjn0BhF716QU0hkpPmYIJIqlquitqf-EXkZguHsWfrsSSjCgkHrYT8oZz7c0-weuFulCgBzEAUpE6vb7vL5Mm0EOul0NJYqV8zhwHTZBqEdLS1CQh87w0fgFOX-EqS1rLikOfThd6_5dooEdIanDW5eJzmCCEkVBAxkMuKX5DflM3fzxCydKuN2u3Q58IRSNgCrIwBBEAsJz3a5QrgGpWtkY7QI-cZ1JGsorWcdHqx9irfz7DjNPTcK0-664G6SS4v5G-RoeqCTYJjUIkbHLPI0Ae59bRKW5-Iy0xexR0iZwcWkKlJZLMbkGGFTblrwipODgKqgqRGlPDH_Esi_QsgeiwfzOPJmrFOd7ro4tmJMLXR5IO_CUHz6Z87Tm1MmQ6IGXGUr6MVFoen965VXajutQrPQNJUOt89Cs9qFxHNK1zn6UTfG1_avWCgRgVh2Vrk_GrcW_zRcBFKGwyV6LiC8gDArRGL4HcLgFVhOBsWDY7NoOVY2cG4FjsdQ5b8fYFRdFkM7wC-oMFIoEQlOkZMqZw6Q38YHYmQ4McUOA0POYNCW2ASAABSDl02UuvaSZV76saiFTuOngeVitjQh0WXS4LzDi2Gy5be6CUoXTJcM1WLYFOaCyyhefpP6vK50BpyonNnU-eWJc_2qcDS84Fo3H2GbYmfSLvN7bFHtV7JhaCbOKF6ThPk7nsQx5Jne18XnfrprUntHHJrtxMsZ2ITfDAHjt4wsX3e6lAtVqp_utLSwWmCk6BagCMtsfbF1tzEaOryEk_eI5HwHsaL-XmT-vHAtieI8fgxHOTt_SMj3xRHjVAsUbxDbFiO6-DkO88N7XM64Onpxax39Axv1coHbXQHsIsOHub8bGdpxcOpaYuJAY4pz49ANNMflg8zIi0C8P7VpNJ6WbKmO0nZKGtcr2UZh8FnvlTz0gdMgyiH2n17BN9MCpR0yYK7a87_19GKjAjTXfWZ6bnpt5x9GZFGnuVZ8poxKxZxOY5i7-rdik9CY8R3u-C0AM&opi=122715837)
+
+**#include <[pthread.h](https://linux.die.net/include/pthread.h)>  
+**
+
+int pthread_mutex_lock(pthread_mutex_t * *mutex* **);  
+** int pthread_mutex_trylock(pthread_mutex_t * *mutex* **);  
+** int pthread_mutex_unlock(pthread_mutex_t * *mutex* **);  
+**
+
+## Description
+
+The mutex object referenced by *mutex* shall be locked by calling *pthread_mutex_lock* (). If the mutex is already locked, the calling thread shall block until the mutex becomes available. This operation shall return with the mutex object referenced by *mutex* in the locked state with the calling thread as its owner.
+
+If the mutex type is PTHREAD_MUTEX_NORMAL, deadlock detection shall not be provided. Attempting to relock the mutex causes deadlock. If a thread attempts to unlock a mutex that it has not locked or a mutex which is unlocked, undefined behavior results.
+
+If the mutex type is PTHREAD_MUTEX_ERRORCHECK, then error checking shall be provided. If a thread attempts to relock a mutex that it has already locked, an error shall be returned. If a thread attempts to unlock a mutex that it has not locked or a mutex which is unlocked, an error shall be returned.
+
+If the mutex type is PTHREAD_MUTEX_RECURSIVE, then the mutex shall maintain the concept of a lock count. When a thread successfully acquires a mutex for the first time, the lock count shall be set to one. Every time a thread relocks this mutex, the lock count shall be incremented by one. Each time the thread unlocks the mutex, the lock count shall be decremented by one. When the lock count reaches zero, the mutex shall become available for other threads to acquire. If a thread attempts to unlock a mutex that it has not locked or a mutex which is unlocked, an error shall be returned.
+
+If the mutex type is PTHREAD_MUTEX_DEFAULT, attempting to recursively lock the mutex results in undefined behavior. Attempting to unlock the mutex if it was not locked by the calling thread results in undefined behavior. Attempting to unlock the mutex if it is not locked results in undefined behavior.
+
+The *pthread_mutex_trylock* () function shall be equivalent to *pthread_mutex_lock* (), except that if the mutex object referenced by *mutex* is currently locked (by any thread, including the current thread), the call shall return immediately. If the mutex type is PTHREAD_MUTEX_RECURSIVE and the mutex is currently owned by the calling thread, the mutex lock count shall be incremented by one and the *pthread_mutex_trylock* () function shall immediately return success.
+
+The *pthread_mutex_unlock* () function shall release the mutex object referenced by *mutex* . The manner in which a mutex is released is dependent upon the mutex's type attribute. If there are threads blocked on the mutex object referenced by *mutex* when *pthread_mutex_unlock* () is called, resulting in the mutex becoming available, the scheduling policy shall determine which thread shall acquire the mutex.
+
+(In the case of PTHREAD_MUTEX_RECURSIVE mutexes, the mutex shall become available when the count reaches zero and the calling thread no longer has any locks on this mutex.)
+
+If a signal is delivered to a thread waiting for a mutex, upon return from the signal handler the thread shall resume waiting for the mutex as if it was not interrupted.
+
+## Return Value
+
+If successful, the *pthread_mutex_lock* () and *pthread_mutex_unlock* () functions shall return zero; otherwise, an error number shall be returned to indicate the error.
+
+The *pthread_mutex_trylock* () function shall return zero if a lock on the mutex object referenced by *mutex* is acquired. Otherwise, an error number is returned to indicate the error.
+
+## Errors
+
+The *pthread_mutex_lock* () and *pthread_mutex_trylock* () functions shall fail if:
+
+**EINVAL**
+: The *mutex* was created with the protocol attribute having the value PTHREAD_PRIO_PROTECT and the calling thread's priority is higher than the mutex's current priority ceiling.
+
+The *pthread_mutex_trylock* () function shall fail if:
+
+**EBUSY**
+: The *mutex* could not be acquired because it was already locked.
+
+The *pthread_mutex_lock* (), *pthread_mutex_trylock* (), and *pthread_mutex_unlock* () functions may fail if:
+
+**EINVAL**
+: The value specified by *mutex* does not refer to an initialized mutex object.
+
+**EAGAIN**
+: The mutex could not be acquired because the maximum number of recursive locks for *mutex* has been exceeded.
+
+The *pthread_mutex_lock* () function may fail if:
+
+**EDEADLK**
+: The current thread already owns the mutex.
+
+The *pthread_mutex_unlock* () function may fail if:
+
+**EPERM**
+: The current thread does not own the mutex.
+
+These functions shall not return an error code of [EINTR].
+
+*The following sections are informative.*
+
+## Examples
+
+None.
+
+## Application Usage
+
+None.
+
+## Rationale
+
+Mutex objects are intended to serve as a low-level primitive from which other thread synchronization functions can be built. As such, the implementation of mutexes should be as efficient as possible, and this has ramifications on the features available at the interface.
+
+The mutex functions and the particular default settings of the mutex attributes have been motivated by the desire to not preclude fast, inlined implementations of mutex locking and unlocking.
+
+For example, deadlocking on a double-lock is explicitly allowed behavior in order to avoid requiring more overhead in the basic mechanism than is absolutely necessary. (More "friendly" mutexes that detect deadlock or that allow multiple locking by the same thread are easily constructed by the user via the other mechanisms provided. For example, *pthread_self* () can be used to record mutex ownership.) Implementations might also choose to provide such extended features as options via special mutex attributes.
+
+Since most attributes only need to be checked when a thread is going to be blocked, the use of attributes does not slow the (common) mutex-locking case.
+
+Likewise, while being able to extract the thread ID of the owner of a mutex might be desirable, it would require storing the current thread ID when each mutex is locked, and this could incur unacceptable levels of overhead. Similar arguments apply to a *mutex_tryunlock* operation.
+
+## Future Directions
+
+None.
+
+## See Also
+
+*pthread_mutex_destroy* (), *pthread_mutex_timedlock* (), the Base Definitions volume of IEEE Std 1003.1-2001, *<[pthread.h](https://linux.die.net/include/pthread.h)>*
+
+## Copyright
+
+Portions of this text are reprinted and reproduced in electronic form from IEEE Std 1003.1, 2003 Edition, Standard for Information Technology -- Portable Operating System Interface (POSIX), The Open Group Base Specifications Issue 6, Copyright © 2001-2003 by the Institute of Electrical and Electronics Engineers, Inc and The Open Group. In the event of any discrepancy between this version and the original IEEE and The Open Group Standard, the original IEEE and The Open Group Standard is the referee document. The original Standard can be obtained online at [http://www.opengroup.org/unix/online.html](http://www.opengroup.org/unix/online.html) .
+
+## Referenced By
+
+**[pthreads](https://linux.die.net/man/7/pthreads)** (7)

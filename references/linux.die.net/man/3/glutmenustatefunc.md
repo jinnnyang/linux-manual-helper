@@ -1,0 +1,51 @@
+---
+title: glutmenustatefunc(3) - Linux man page
+source: "https://linux.die.net/man/3/glutmenustatefunc"
+---
+
+# glutmenustatefunc(3) - Linux man page
+
+## Name
+
+**glutMenuStateFunc** - Deprecated variant of glutMenuStatusFunc()
+
+## Library
+
+OpenGLUT - deprecated
+
+## Synopsis
+
+**#include <openglut.h>**
+
+*void*
+
+**glutMenuStateFunc** ( *void( *callback )( int status )* );
+
+: 
+  ## Parameters
+
+*callback* Client menu status hook.
+
+## Description
+
+Broadly, OpenGLUT operates in two modes. At any given time, it is either in menu mode (with a popup menu display, possibly with subitems) or it is not.
+
+When moving from non-menu to menu status, **callback** (if defined) will be called with **GLUT_MENU_IN_USE** . Conversely, when moving from menu to non-menu status, **callback** (if defined) will be called with **GLUT_MENU_NOT_IN_USE** .
+
+This callback is bound to *both* the current window and the current menu .
+
+## Caveats
+
+Obsolete. Depcreated.
+
+## Bugs
+
+Your callback is not actually called presently.
+
+## See Also
+
+**[glutmenustatusfunc](https://linux.die.net/man/3/glutmenustatusfunc)** (3)
+
+BSD Epoch BSD
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUfEF6uc4UJliFwrOoRFrxVEHHjaSkfaaskvkyef3spE0ulwVrXXR9514nYioFxOqchyyRne_SYAIrPK0cthuD_1eiIQUj5wG4OD-gnS34NlxlC7rOJa1l9LZwt5ZnAkJuyNxkpuK9xvhVy_q7df7pLbHxLePbmrLcQXmwqL4dGtYj_CsyxmPSihSFHLEMD0oIWZlvkLj3MooSO2rZLjhMED3G8kkfA6CS1ZkSmEJvUyOMnNCaXDx8zQowZYg5H8mQ5DwByq4BRGxFsUXI4SF1-SKLWHiztt6pd_qtgu6agWUtH1A2kfDSNCM7DI8xoZSCU_OwiqQaS2zknToGg6TsxRVXI4Wg7jUfm_HKnAH518DFKMMCXGzy2W2vLucW2VIKgA_zYSB53UKr6vEUaVlekVZDyxvJc81owYHV-JQl9ZO0bGWF1BFBzOKuWWnbEcGjZofn9TOk4r1eP0__6wkFJPorT7ke6X97qJa9BTlI2R9bNHRnO0HaHUsW6JzF9dibccZMz8kxx1sWdn8I16nztF48BnLw1FYlgnSoXJlpfo3aUbkw1JKzG2fHIZ3tgaNKTGVFGxEjZXQOGAphHH5sWBiGGhbbOrmazwRbCn1MGf-ZyovWa1YLQtyEka6pfUPMk17xKEt2ppnmI4HlYxPWpAy2oTESNhsqEAZLOkg-uuFCY0BmrAer3y8Y8KgArnX_r3S_X6XaEIs0h2CjnQsfLwppgX7ga7LAJZPJUtrTAJdKU09xzxsPmaO9ECw8QfvIuKznZ8tKbeEeUcdVGGPvyCJma8tmCjLOBVVwRVRGOdht-ps51ZdN-4_ckn3TE7apBffTRLYA5NgTDOVO6zq5ZPsDGjoLX-kOgGRLcAPbjMA-si3mmMQ-83vnqmecykkPgLXACBVTh2VTDXgbpgy1hu9qgmlNh5PDM0ILkSdvnBXw8XFCae3-DBuxIbRY8cjpvjVpO1GbX6GdfPwTQQVh1nmdfjh724bnAyynFNyQez5sEyx5YWhcZ9OIlbu96TIN24UylYZweivckaxm3x1GsmYP7vnlp-wXzIjO1ydZ-abnTBCvRDOa0goxlBFnIwT1hsdWGROnSOFstarZTlg-rFMs0h-05zYnMONRHWD9-SvHSdIEcYGYErtCXJIh-lSgBv7BGo7Fku4rFq3H9GIuePd7036hod04ZVLDc5J_atY1COxn703fLZKIKLkVanorQylWZ43r3lFq4ljexbyoFXquVrxIxtF0Ym7ifjQgx2F5mzFqQeIdmYCdfQIRLhDFuhFmfTVS03EBd9miwrzcP5oWzRLeDBPLN_GmR-QWCShdTPGRAJAWMbJJIsoQlXDgkCswhEbIOTET-WkuZbT_cWAZqtEhn3GbitG_esyLWw81PWxEtv5EpjpE9aWTWWlZHJIJYtP3M0XjaSOPnRztkWuXSbwhyQj30jB5vPc0FVgY8wVWMldCOEQuTOZfhis-q7uzxhkQwjtTeF0OnWTZ8MATz8S-fUjahyAvmAtDGAkwptSiUnMxWFO2koDnaWGbCE6WoaoPOSlAm6Gs35aBRP5l_HWE4xnVCzKo5BXzaNDQrfQHB3AsPtArN0MikUT71KQA4qJM15_d5R9ufstcNns--wKNK9eQov2i-aD5UBI1wexHUyoWSEH-qM31zqda4aQinsPzSfarGI2utLkcYW3clO0OeOVhti1kUViLUqVPCT4uwRViBz1wjFL3Iy2ji4zX5_mxNEfFmp-d_OHdAvseb69-eOBMgt8D2ZW2AOz8RkU-L5H2LAlXzZ3kMKPY9SJxLHzlIGuDp3-Rt3k_z7dybHq2hIMlQD_jtcCRHnfzc9TNZedMPAcEtkx_dtCGFZszsFUQCj_LfVtfWqscbuTL5mYkHRCExVwED0V8zn3bI0Q8uQcheGRuuYbYsZ0bGbHo32OHZTP3OMVIIeTufyLKrZ9cON1EKVfiMVGNtG589HIXdVRSI_1AqXNmGEwv-Hukt1VIJb7V4KjuGN9xPZSTfsHz_udGZaFQsBBJGNfY9u_op_rmdu0yOmujZ7GOwWTgh3QC6MQU3iYToMZF1fBsh6nCV5EDVg0QdnC7uSaiIlSjXd9KPWiuCqbSmcqCLI1dt7MuTd0LUHAmTgax40xzePCdA386cJ7sM-t5mRP8nkjixS6qFqpoHIta9VgSLfXXoIB8vqsNsXeCILNCvHjut5eE14xOPsCfPBEUuiweV_Ev_-JwJ1wNnsJqk9CGc-0JfS4OyWxLweWHJI80jbaMj0Vy5KbwyI7wez3LJlYwJwJmwrsZnaoNko7I_myGhsRp5DkMX-ViveOryBFvPTZJCbWCUphmkera0VvnrQiRtcADb3I3GHLrotR5HCCehvb7fBWhY8I0lLe5Fx7Yp0MaZYJOByWUmpheby0LQW0605K5OXrRAQyIe8z_JY_37de5zTln9BlzGEIDYK6TINkczeoOc2KxF-nf6rnFubz8dWJmURKVFaYB0qYqUlhplB5p8dmVpIyw&opi=122715837)Learn moreReplayLearn more

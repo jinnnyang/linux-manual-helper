@@ -1,0 +1,38 @@
+---
+title: swift-object-info(1) - Linux man page
+source: "https://linux.die.net/man/1/swift-object-info"
+---
+
+# swift-object-info(1) - Linux man page
+
+## Name
+
+**swift-object-info** - Openstack-swift object-info tool
+
+## Synopsis
+
+**swift-object-info** [OBJECT_FILE]
+
+## Description
+
+This is a very simple swift tool that allows a swiftop engineer to retrieve information about an object that is located on the storage node. One calls the tool with a given object file as it is stored on the storage node system. It will then return several information about that object such as;
+
+- Account it belongs to
+- Container
+- Object hash
+- Location on the ring
+- Content Type
+- timestamp
+- Etag
+- Content Length
+- User Metadata
+
+## Documentation
+
+More documentation about Openstack-Swift can be found at **[http://swift.openstack.org/index.html](http://swift.openstack.org/index.html)**
+
+## See Also
+
+****[swift-get-nodes](https://linux.die.net/man/1/swift-get-nodes)** (1),**
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW8OliAljlVg3Kx9i5ZSunmnRvM97lw_X3W0WyyM1X27_y1-a9FUFROyi8cLYI62dDPwfzi99Wk7x-bFtwq-J4pkoJgQ19S06kB3SrdVER8JUYi8yRSY5BnCncxpQi3S7K0ipwzVhQ1YBcl5-oAcDYoL5w2zdMRzhxJ74qrJEPxds4-s-r6__20MOtydaKe_g531gwM3zzktrl2W0zHV0ucElDdxBjUl_wqhHvGsPzG55DLMLIlXdqxA7RbMPVI3Is9PlVip2u4M6Sp4u0MrHTpWYq6VybPr0eeSLvuXGdPG52_vaSi7VqJzv7ZCJpZP33ThVpzhwrpek_VMobXRTTNJ2Ea9aq9WYn8tev1WQS06oCezlyfoalTo0DGH3yVgermg6LQLCz8OS1GQjHOyX2aMt8fVte0udRNgjYPXrpgw8zaL6jnRD3_bUhhe6yooK58BzmUsSDfpcDpHfxU5h3FZGzFhSYA-4dbpkHaCflMUSzb17UAJQP5QxrVg1bNUpvMbnNdKg5T4JlYWQI8eyNf_9afZEJ8w1b8xUI0RsQoPTNKngfPFVbvuKW7HS4bQrVr_r9mT81xubiQIqfXSCwFlGfMWH-BsoJnBye2IgAwX-hYgKPafuijnqNfDBpg6Klvm3vI5t3mQemoXfeWpUkSjQbh61pJJrO1KmcglXBsqZaeV7dOrg3Hojd8R_oIT9flD6o_LKR-A-unqv7EyS5DQ1IyrAwaE2q6a3x_BoUPD3FBgX7BkeTReC4g4CDKqh_3NBAbIcska0lLRDABv3piA9KVtWeWHL3PHANbe7DK_J3dCX5lq_Hz6qFjHDCCYNtTjFmtkqvomJ_hmGz-OUWMGH4jruZFlQtTnxtQBroUj8qacz9-iqFjI2ZW2PJbVhv9D9vRE6oH0E2AmWidwMvNqQzrDv48P1dlm2HvwCQEEencKlhifp7AEzqn0t6DS44XCtumjQNWo_TagWZkPk_1Fw_Zk2fcEK_USpp7MAQGtofPT0bHUIzV8mUf5y7bZ95EpcaT8LjDJc2-UdByL4LJfsF3tzcxpNYs6HIhHEmhi6zBcFw-2OeBwuPFlWrE-wO36BxSUoFTD9mnN_dK-Ip1QyaJ52-MnTpwLUSn7u3LzX0xLT0qOyRe5sYgkxfgaZ5dMBklXw_coVKkRehHlzBRhAtCkBRO6ZmdWF7leytRNUE5I49N2qtpnR-XFsT6qRqlpAOd703fM9dSSEFgd54NcrlxKKj3ANSbOsFxPEG1zSPyYUdvRX2rI9nroAK2pTWXHuIFM64BIE4s6fucNCaFXbn91gGZzOoM46ZHrubqfebvsicOu5egRc6kCFYNwhFA0dk4sZNnYX9J4apLEkRUmK35qasrWEgRabnnX-_1QR2hwi8WY0YNlvzcUWZOY9JThel4PRpBisWAlus1T1DLFsJySoc35cfmEwEVWUU6LSPdTc_KVu3AdH3weX8yV1f-Qwpvh3jdy2J0e1FUKMGqmSdjRnb1sjgpbEqFm2HAkRUgeTwTbwH1H5irFZ3TAn-etnqqjfsZpU2Fdc_Y7C2vWh8XwDuY0HAJlmhL45T4em3eCpQZQdK6LXcqpzZNFiodC_voxhcJV7vNIyGDh1KrJlONo3S1Gs42GrcULLigySViDDDtfrP7YuGTeEYoVH07IJmR7h1b2K7ecGIOw-rCpCKyFAv9SOkA0H8_B9a1clZkdvfldYDQik8630b7xg9IFxxcEdW-I9bnuobtIXEmy47ZbXAPXGAaNuxhhLi7DXChuNHYhxr79GmiMvrTdpjv7GPiaIvLS7Al7vjtvTWY7DUwEx3XoqT1KXO8hgAJU7nGyRQIxfjsVIO6a-YPlu1IOOwTvcfbZImHPxpdVae-NAXaPqSJ8XmJhrNxqpVMBeoidNMzaQ40_kiyfp48tMW5jOA777D-IWkurk0vI6jLNAHnlwDuWhMCBw2SbPecOTVCgK44pZnFM1uHtDaVRmj76SvBpBXO6CgiNNEKvFSvqZVgOLwc3-YsUx_sE332Aav7OLSucDUcUoIGfvzYL0SWboKWqzkXBrhcgB9NciHh8uar5gN_ekNmAGcIBfoWhXz9U2cbJguWF-Jz6LxdpiGxe9XFVTJsBOwoe46tx68_LSLgJhqBd0LU56u-llG2ubD6DKKV2InWobc-09BvhWwwem3pgA9V1qXBrSJ8OPzcKECPiOBTUcybrFRuVzD7u-3OBQyJmun1__4OuEFT5ytSr_z6XAes6Y85l2U2OMYxjhZlBqNbCcQWPxQmd57MOPYhFw27DdTXe6bZbnfuyIQOWj6GhxyodnZZ6A1KcSPKK7dUB-UlCw6d9BQeO340Y3LPIHcjk-pUkCiXKqr_59jcBKtubsRwnl82XmH3I8OpV1nt_PjrnixXo833qqKwNxng1CuaovXbKDiFKDI6dzvbS2-NfMJxPYW_U2HsbNEPiwfKFBoce3QQc0Z41t5QISwL5d2dD6SBSStnUZHKbfDE&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRxP2jYVFG3ovbXE_cHga2QsoSddcHEIX9IKykxVQwTY_tCocCKG2WIbffMVEqJW-JN4kgmquGQyF4pdcy3mwVStOPgWw)

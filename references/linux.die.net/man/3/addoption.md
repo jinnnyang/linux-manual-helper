@@ -1,0 +1,63 @@
+---
+title: "addoption(3): Add option to option database - Linux man page"
+source: "https://linux.die.net/man/3/addoption"
+---
+
+# addoption(3) - Linux man page
+
+## Name
+
+Tk_AddOption - Add an option to the option database
+
+## Synopsis
+
+```
+#include <tk.h>
+
+ void
+ Tk_AddOption ( tkwin, name, value, priority )
+```
+
+## Arguments
+
+Tk_Window *tkwin* (in)
+
+Token for window.
+
+CONST char **name* (in)
+
+Multi-element name of option.
+
+CONST char **value* (in)
+
+Value of option.
+
+int *priority* (in)
+
+Overall priority level to use for option.
+
+_________________________________________________________________
+
+## Description
+
+This procedure is invoked to add an option to the database associated with *tkwin* 's main window. *Name* contains the option being specified and consists of names and/or classes separated by asterisks or dots, in the usual X format. *Value* contains the text string to associate with *name* ; this value will be returned in calls to **Tk_GetOption** . *Priority* specifies the priority of the value; when options are queried using **Tk_GetOption** , the value with the highest priority is returned. *Priority* must be between 0 and TK_MAX_PRIO. Some common priority values are:
+
+20
+
+Used for default values hard-coded into widgets.
+
+40
+
+Used for options specified in application-specific startup files.
+
+60
+
+Used for options specified in user-specific defaults files, such as **.Xdefaults** , resource databases loaded into the X server, or user-specific startup files.
+
+80
+
+Used for options specified interactively after the application starts running.
+
+## Keywords
+
+class, name, option, add

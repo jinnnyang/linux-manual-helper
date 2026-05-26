@@ -1,0 +1,36 @@
+---
+title: "avcstat(8): SELinux AVC statistics - Linux man page"
+source: "https://linux.die.net/man/8/avcstat"
+---
+
+# avcstat(8) - Linux man page
+
+## Name
+
+avcstat - Display SELinux AVC statistics
+
+## Synopsis
+
+**avcstat** *[-c]* [-f status_file] [interval]
+
+## Description
+
+**avcstat**
+
+Display SELinux AVC statistics. If the interval parameter is specified, the program will loop, displaying updated statistics every 'interval' seconds. Relative values are displayed by default.
+
+## Options
+
+**-c**
+: Display the cumulative values.
+
+**-f**
+: Specifies the location of the AVC statistics file, defaulting to '/selinux/avc/cache_stats'.
+
+## See Also
+
+***[selinux](https://linux.die.net/man/8/selinux)** (8)*
+
+## Author
+
+This manual page was written by Dan Walsh <[dwalsh@redhat.com](mailto:dwalsh@redhat.com)>. The program was written by James Morris <[jmorris@redhat.com](mailto:jmorris@redhat.com)>. [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUAsfRDyfRtH4gyQJVEJXvhhR31_OY-tG7ehWB6NIksMy4Kid0IDtyL3l0jfSqA2cfeO3w_4IeCZWn03EudJgnSNlcwvI77okoftzAnvL70nLe--S74R_nlDSrz7k_kVwzQcC0gFboCO0Qg3sn76On0R7omd19b0_Po4aC2ihD1xzwSdGIgPr8bt61DNdw2lN46as7k3nqIgHJVnxSt6RFJn-Iu7y7m5FsO1Zn9SPf5fUOF5zkSuiH9YgNd6SS9IkgQCTO5KkqGeQpzBLpvuU7-XmieUs5M7W3TSa5SRiKCWHm8tYu8bhCSJIWAPX52qu95wiR_ZSk8XeRZAJuIT8zh4iBA837-69J2ShPQ4uYfp2QVmEu82sZkOebyNQKtUF5yNZ5REVUI8RtuJ3t8X6SZgYWUzTHLoQ6ainkZGK6YulV_WpScKD4CgbMZQ7z0Quc-DGQMmkeUOA6ZL3hEwO1TunNX_e6MkTJYC4H73pcxY3rLJfSGEROE_qeA6p3K7SKHA8aVSvQbVf4388KTqxp8GNWzwDqMlNnWJTqK2TXVEKkVMuufOsguYmFFJWGtAiKGuOJ9FzyV5GOhIGK7t4P1hs2H1rhH4OAb2XV-UeN7FBbV-iKzmHYRtZBoo9BQ0bhscOwDoCUCe-fDGZAENhZgPvGE7BIdhu9IxeCLCux71TztpYx7y3xy4LHPbIgdcEkmMHxz1YK4aHAjEJx2cR_7akc25DuqaHCFfsEgDidTjudLdKO-ZDb2P9B_g42vPS4Ccggo39Ak_3SREe6pVOAxX9MBcDV1KMAWQoTG7yDqe0NREro5o6iEZ_HdEUWK2xB5O-_Hq5sch17FKCQMGUuQCtbWpwqu__buiSnZYkjcW5PQCq9XBqpCvY6t0GgRtP3jd8HGm-7Ll6Dez3c_9U2oi3cplwQI9XZlD1der6B-A-W12iRaCUi_UYUNcg5WI4WhdgbEvIjMmo1UzNy-NmJPnDQ7Ncnv94-XL2Ng2EzzV6HA81LuboWT-llxITCK33AMiXT8bDzLz-axUPIF-dWRCRe2ZkWdBwYzG-ekbhzXF7yiuZehCtoLRtPvI_Onc9wCv40xUVfbEwGsc-ygqMJvNVfNyzZhCuhsBxbpZZgSb2Um-58ncerJrDynKye0mMPkiajPEcvnS6ul2ucmWB0UAQSF70bofFRItFvuLPOBxRRHZe_t-U12o1J27L-4U8fBGxoRoBETutvTELJkAak5qaEOrXg-SY7bN10C0yZk9Z-z1kRW3ajePA4FskDxvUiMdRV4JCHYw4bJWiX8VFk3zKrF5-SENLRGzerGqWmw5kbdxFyu8iBOdQN09Lt_9_4ooauTXNElsI2nprHF_dIjrLAzJGsxQk5KXpxlWUFuFENnHCe1ew8uurI81ZNgvksqLVKlN1Hn6qk1cvQ78mTK3DEepIn0d4ZjyMRfvfpJH99zWgaHQDq07eUoz6Kjzmn3FFKcdJL37c5HKbebYWhKWT1tvokWZwN2zP1XxhfRpqcYDAGRQ7oOBPhjhtIupO0iUbqjv5k6ThUMfzqgC4MsQ65qBhi7Aj-SU9_fxWEAQyQo-eNMzygf1iHwYfypRKkpem9JKeNbdjGU3Bi_iJeBEYCat1rfuPoEcIpo-YUT98SoPeQyZr_jLH6DfC0iBoWq46LEqR04ragNN3aLLXCxVBD7HxjEMCIzGFUSdnFIK5YBXZaDB1HVTIbFcOzsFxlLub7Mw-P_rWcE3d1MWerCbbviAIyAPzgGpIJkMVIgc4LhvEXM9_VWz5DPFPoLKX0Cs_LzuCWVzI8vczpU-MEaC_LRE7Dbo3s1jN7o13gf2geKi1hKaZ2AvDTaOD5Gi-FKdhOhkAOogIhj_2BcltmSf-MdYiOHxQLJZ7marasiamNPWDnXBxJHpC2Gi_tvcj6l2rmKLsIsL0SFXlH1Nn_nzc6p5HH5giZBTaJL4RhH_ypLkLJHISygvg69KOhBmcpHjkZiffGeOaXIMnT5oiVuWB5NaZh3880mCPyKPIfO77MrOFnXCIB89pCuBRmBOyDQPeXD1BW8S0XTYh07eH2gOzNzb_2jmA5yQUTWUyOk5_4gugYXj0bPXRAbSdwTfRwEikoruW68c3z8d_jUy9OhSh2A3HYzIMmwRu97oY0Ubz-66lQvsBmCVnQXIrRyYga4xtqPOKoQGnNCYoEw5hvdUnjhS6DYipWTWBb4i_KszeLjNlGmZiqfNYuAkJsPrKg5mh9nbjyMa8G65x9A_ggN2NYMzpM2js4QyIpavqSZPcNltPxbX3zRmACGi3e4kBCa-Eo2Wvod03rEc62lfexVpv7nkzPpO9T_uhcvd-FXXlwoGCeyMIy_VmVLoUsY4t22th9u48CDjtP-eWWbBuzOp2M-7eeWqY7klbIgjZrgD4lYsXY81g69xa2m2Z-9T-QW9LYuRigQDpZMy2OeSlA-fA9ttPqKAAGtuNdWnXTaX0qtexoyBNZ0FMBa2HrqYTguv1zJFe4L1Loh5IoRAFyINR-ImCn4xkU&opi=122715837)Learn moreReplayLearn more

@@ -1,0 +1,34 @@
+---
+title: hgmerge(1) - Linux man page
+source: "https://linux.die.net/man/1/hgmerge"
+---
+
+# hgmerge(1) - Linux man page
+
+## Name
+
+hgmerge - default wrapper to merge files in Mercurial SCM system
+
+## Synopsis
+
+*hgmerge* local ancestor remote
+
+## Description
+
+The **hgmerge** (1) command provides a graphical interface to merge files in the Mercurial system. It is a simple wrapper around kdiff3, **[merge](https://linux.die.net/man/1/merge)** (1) and **tkdiff** (1), or simply **[diff](https://linux.die.net/man/1/diff)** (1) and **[patch](https://linux.die.net/man/1/patch)** (1) depending on what is present on the system.
+
+**hgmerge** (1) is used by the Mercurial SCM if the environment variable HGMERGE is not set.
+
+## Author
+
+Written by Vincent Danjean <[Vincent.Danjean@free.fr](mailto:Vincent.Danjean@free.fr)>
+
+## See Also
+
+**[hg](https://linux.die.net/man/1/hg)** (1) - the command line interface to Mercurial SCM
+
+## Copying
+
+Copyright © 2005-2007 Matt Mackall. Free use of this software is granted under the terms of the GNU General Public License (GPL).
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXtNv-0nhoVJkFwWsBEFxFOpgeypum4IBL2hyf4pvFrffAQnYhBb3tryux_m5pkMrxFGBR1vJe2PM_3qtpcWfNhT0A_3e2dQU5t84rodZVJD9zSb5kcH0N6bHoFU4VXYTH-Gipf0m-ghCsMHD9uIv8eJGfZhTGYqBkgeq3TruFWUysCSf4msoFlrcnrAQpzShDbz9PkJLobaMszJP8vX0a0D0ZUeHiRRe6V1QzSZ4NoUbmuCLp-QO9n0ZbrIvWqQ6AMhhdjzQoZRAzAx1ytRSO7X_hxJE3bA2HhuJAIe-1iHuN1C_uT0uyqzV4lkU8MlFgcpHOvhaIukSytdhdcdf2xQR-dEoDACD-7DaRLFYk3utxgfGEQQiFLq260TpQqOvlQo2tR_RDyTSKflM3cXrxIdRRJn2bLa0tGOMV8RbEcleOq0rooHFkv93JbDthtPhc3nDHfW3wNoepTV8xI_HXsMkf8ub-N0lVYJIobobUOhS_aVTcX0T1lwGNwYzFyI3dxDGEsrLkjxEWIipo5tlSckg6yj7hzPBXTjCgfdhWtgmcNdraDguMLDWkb-WdaM5R9o0d6GOVtjoxen2jbtMeQtE4AmTtR1b06DVx4aLmFVWFtykGZXisffwaIpoZapgpn_tWXYydojSzuMpBmVo-Z6tkCpL_YJZMy9TJ0kTdFEjBDLezrHggvXZtEafoAcnYIre69a8ka4o45k1QYGMCD9twjT-MGAmVdGuGMuLflrt7924nBZXLNvj0fWts5PLG8Nm-JYWr_RU34JfrrJozKLeGmzp6wSQ1WQu0sk2YYneDwfwBbLTa9RgeilmnWFyFyOymIqfj_Z0_WPSp6RJeVCFoxmmdRDlUewbRx-lHA91V44zuHvx_I5LnIzmvnhvMtf9ICuoqczTLUuxCtvstWoTW4uV7YKQ9pxhnhMkjm7ijaiSlADpdKrnJnwYu1JbVGTkCeWElEgw3C29M0qnywNM1SPKeZH6OGSm-TTXtm23Vdj9pkuD0ng9eYxFOwrlmInWZL2VHSs2f94gyi75uQVvkoxx0NhUAYVqlmK2MqIlBL3imeeeQtjEdNX1zyQieOZazYPVavmq-mCHoEoEDkoiy6EN32wbN79VHTZwiicq1o9KnsaDdBU3Sd8MsmdLBXghWZJJgwzzfDGiD-BSIUedfQTrSIlSPEHbRkHKAph0aGN5YUxBsoHb7ctY3-02KtERjtvCd-fgnLz8nk4keV5-gRVeSqL0hY-0tyIKZcHnnp46AEjjYWFhmDRdByvByrGWOPsi9zxgqeopFby6GaVcEBY6z95oWqYnpfGhumJpIjWX9BQKEzo39IJRj0G7TUsLF3pXR0O-sxiOIq9Hv9MH00i1SSDWMZIBKXtVrwAAc6YFPZq4nueypr_WaADlImb8_e-g2b8iou2LEtttqvPfmUjW1TdTSy3F5QZd0LcQvGoEod0kcYV1BgtT7QPohychSaiwUb2P0H4wZJVzrcfRV8SJjnZbThYkw_NjXMkTOXSw6P2rc8Bn-FaL9-RTc9ImXndRaUhDz83DgYh3gkpJqsv03BHVcCLE3Wc_s1EEgsULQzlHgY5InDj-8eKrfWfVbdoevY-zwsNp03huzRgqKBz65w7UhX1lo3NWGGBj5xCTrVd3Htekn1pEzbl3u1fcHn2FZpyaVvteCIP_X7N9NIhlENiFvXcvBbisp5iKp-ppVuNecPzkito_WDw6DVS19NfaSO49ciqtQWXpcu4OI-X-V7AEFUhpevLCsk6dEp-INM6ZvAMXgE22atWMr1GeTi97Irgaz8XgbbXamFtatV4L7Msr2ApYCoxVNxO-5_c8WtiSFL7njhIP5B_FTTHI3MwlupuIvC-wLn3wTORZnugdaJXMmkniR90Wk198B0OX8DSYQhJjkruyIwMa6tdxfR1tuo960O76bfQMY4z54HSBs3agZ_rWfKObW5TJZdVQ79H236UJbSfqWLO99HS_tBu2WPtB7lnTqP4Ns--cDzt5zkve7GjKWjhfLe5nsQDKSARXhy0DEGNYjb2lbIkFZM8rkUbBylzw1EdtJSVAowt4p-KxSYYxaBgmPL8ZHoB7-sGVtW4RQ7-f0QTRm65yNqK7FMqKkzeXmxMr3xQ7NKm2wiEpciLW_JEHQekOWmMoUI2em_3kOLQEO5u6iLVmR045bh9rGi8-aGpmc7YRkEdnhUgJHoBHi6Wm0QQly52iEHlyeYObl_LYhItbUNGUvxcckYcCvkt0t7d-qde5Hl_VF7OPvhILtV6_Le62pqQL1sSELo5iz-S9FMK5SY_g0VnbCkMeCp41suvmiK4kRoEAGEha0RH4-kyzgfiyPXeYdKcWU4_3TOj82rwk5mDWSuz1fFUtNY_ShP9OQYXZaLtwnXHpNTAktwsYor1FiI1s71rSpXVCTXchYmw-hM0NMdIADu6eRJISQLVPmDojCVgKxWDwCEr7RFeu_eHFe3i8TXWQhUsdjpeXlDtgAnDy57R1K6E7BNPGhclV0Ln0umaAdhO2VJToA-RntV2zof&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSUOjDES_fl_JLBHVIdW0JFPD1FzoHe7GkFT0nX4SxTir1S9YOiBz076bX6rhgv_OrEpQ1YnPPo0Zo6z5paHx4y82zz-w)

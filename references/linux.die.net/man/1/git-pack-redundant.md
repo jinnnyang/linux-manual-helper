@@ -1,0 +1,57 @@
+---
+title: git-pack-redundant(1) - Linux man page
+source: "https://linux.die.net/man/1/git-pack-redundant"
+---
+
+# git-pack-redundant(1) - Linux man page
+
+## Name
+
+git-pack-redundant - Find redundant pack files
+
+## Synopsis
+
+*git pack-redundant* [ --verbose ] [ --alt-odb ] < --all | .pack filename ... >
+
+## Description
+
+This program computes which packs in your repository are redundant. The output is suitable for piping to xargs rm if you are in the root of the repository.
+
+*git pack-redundant* accepts a list of objects on standard input. Any objects given will be ignored when checking which packs are required. This makes the following command useful when wanting to remove packs which contain unreachable objects.
+
+git fsck --full --unreachable | cut -d ' ' -f3 | \ git pack-redundant --all | xargs rm
+
+## Options
+
+--all
+
+: Processes all packs. Any filenames on the command line are ignored.
+
+--alt-odb
+: Don't require objects present in packs from alternate object directories to be present in local packs.
+
+--verbose
+: Outputs some statistics to stderr. Has a small performance penalty.
+
+## Author
+
+Written by Lukas Sandström < **[lukass@etek.chalmers.se](mailto:lukass@etek.chalmers.se)** [1] >
+
+## Documentation
+
+Documentation by Lukas Sandström < **[lukass@etek.chalmers.se](mailto:lukass@etek.chalmers.se)** [1] >
+
+## See Also
+
+**[git-pack-objects](https://linux.die.net/man/1/git-pack-objects)** (1) **[git-repack](https://linux.die.net/man/1/git-repack)** (1) **[git-prune-packed](https://linux.die.net/man/1/git-prune-packed)** (1)
+
+## Git
+
+Part of the **[git](https://linux.die.net/man/1/git)** (1) suite
+
+## Notes
+
+1.
+
+[lukass@etek.chalmers.se](mailto:lukass@etek.chalmers.se)
+: [mailto:lukass@etek.chalmers.se](mailto:lukass@etek.chalmers.se)

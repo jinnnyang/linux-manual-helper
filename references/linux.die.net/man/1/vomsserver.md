@@ -1,0 +1,48 @@
+---
+title: vomsserver.pl(1) - Linux man page
+source: "https://linux.die.net/man/1/vomsserver.pl"
+---
+
+# vomsserver.pl(1) - Linux man page
+
+## Name
+
+```
+vomsserver.pl
+```
+
+## Synopsis
+
+```
+*Experimental* server for VOMS using GSI SSL connection and VOMS protocol
+
+vomsserver.pl
+```
+
+## Description
+
+```
+Currently undocumented
+```
+
+## See Also
+
+This module was originally designed for SHEBANGS , a JISC funded project at The University of Manchester. [http://www.mc.manchester.ac.uk/projects/shebangs/](http://www.mc.manchester.ac.uk/projects/shebangs/)
+
+now [http://www.rcs.manchester.ac.uk/projects/shebangs/](http://www.rcs.manchester.ac.uk/projects/shebangs/)
+
+Mailing list, [shebangs@listserv.manchester.ac.uk](mailto:shebangs@listserv.manchester.ac.uk)
+
+Mailing list, [voms-lite@listserv.manchester.ac.uk](mailto:voms-lite@listserv.manchester.ac.uk)
+
+## Author
+
+Mike Jones <[mike.jones@manchester.ac.uk](mailto:mike.jones@manchester.ac.uk)>
+
+## Copyright And License
+
+Copyright © 2010 by Mike Jones
+
+This library is free software; you can redistribute it and/or modify it under the same terms as Perl itself, either Perl version 5.8.3 or, at your option, any later version of Perl 5 you may have available.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWXvS0yp2Go7iheTOQuIodZSDUI_Agxr-eIE6sb3wF0Mr-mCPQsA_GmrZUFSM4tBohFpNQ8hk07U3uhtrL4He6V8bu8a_w8LKU6GvXB0ukMMEAIHW6MAg6E6dx9vk9pt5QVldfx3j0qCA1a1wYwkox5OxyWwR9fN-rz0Bxdfo7GvNWQblh1X8VuJl3pznftIs-01F0hzXxOkOcuiMaoOX2fRg7gHE61djTG2l_XUyUzX2msQr4M4Z9AHrvCHMraGxumBr0sP1O7KuvFUkih3gY6SGGzxThEKPNPDthP2xPVqeMx36vKEuZza2I3cvPk3K9hLAEDz-zqU3ziNoc4uaX-XgQwJs2AbNQC92zIqmJTGNAShrtVjYttdSfH5MY776-ZZSVVWzhN71uknPL_MKig3244uJzsR5bJnU06iXwwrNMtl4U64fY9xglqGVTbrZzmSpKcqsK_24osmv5Hjus5LJI3IZ7bt-AUcyFMXXJuN-9XMCAwZpt7en1r-5mX2iwJIcYOC1ThWvCs7znIeGt0ntukzly6v-Vlt_K6PDYEW9jDOjhI-ANw_V1dWhDSQVuRML4SHetDPTv9OmQ-je2JYpk__1QoDKiotJojeUvmm5l2dXyCSg4qMYPmWOOxE89oeKnfZxr32kIov845ct9Xto7mgjNrf1KrjaOeFOQlFBvepbZp6dWnk4mDJo4aDR5LYDHGp3TX2V1jTKblKxrXgBpgaK9B3t7zGPP11YGdN_0HeXh_hpzJlgArMLNj6x-2Yb7cwjaL-KhtSrKNJC_VOas0LidHb_7Qu9w5blSBmNiXr-UzytP3LXLyI1UX91MMzYv_l31_goLmRH-aEF5_pNFemXYnv84bffmXZiQO4Ns7aT9fd_D428W4T9FVol14SyfU0_uG5sX0WVF425YkLsmRA-WOqT-sfzMbjVjguVgXpbRvExCS1b3tPgxV1M2ejt9VNfhZ7Wd91ou4yyo9W8vNjafNjqQ-ltxeGX9TdlRc0C9E_WmeEREvIng2HPaG0GTz78zuG92bI0NXkFxwR6D6khus8c_okqFwDQK_E52sxELscFnvIO4HaZzZeR-HEaXY7SlhuH-b5-hqDCZpcqlD73SB9sRlsHcJR66CLjpbCXKlhe-SLhn3e6hOiphJGl8-MIXtRsDTGByPaHt9ZHvBBtV9JLonZ91sGoCLZdJAMrMCZvGHMClbUxJibXIqzVEiDZWWHJYYjsNp0rEZQsTaXaptcajqestB9EveZY991m4EqFQx5P5IzV66r9KoLJT92OrcAMWxgBas0HnRufjSiOwhXDxcNiG4wFf19pSb2baAw2BhaluVv7__LxnahbUnEzHx0gvENvppFwkR0sNbKswEgmUHu2p27aE51We_YnQNNyHdLglsV9948vzHX_wFMYVENWAWHsyC4P8ysbbsRE0b2CMcXNjB8RgqsaTxKo3itTjxhvAOXu4JcAi74SfHNjLMqGceOQMbmNHJ94VC7oBQDkYC4WI--Y3uzsxdkxVSEBUZSeWd1Rw9Ik8GshXKzKDVlchtVFPZ8EUA8yJZj_BE5ETKEsQxAJFvj3bO9KvSdmWi5y2FpF4xTE2DS-ommPYGyOC0e5fz5tXgaFwmNdPdM_qa-iMkjSbJSBFyxRxXQjtrBZ-f9S57dUzOW13929ImIy4SLBJE6xGWrgOBcKDSY98nfWwHTj5VoIZExsp_yUEyBZq5GxaWQnYcVgsVxQBI2NtMmSEWuH7SZIwBRNlvWX0Rts2MXWBu6xNb8NwEd37tlDzCRtCZLv77XWOw2iDc7smOgtMlACbCwyE7PXTYael2OOPQVx3D1uI0uRc2jvY7vVB3Wm4nlHWDKyMfTyHF93dtpOic_DD4MYeEay5D9TE4_KYTAdIKC_sHrw7mGvNt9vbhSaVht6GtSPzwjT1oHDELTq3Q2XOXweTeaLq8LdKZgPVtSJyKpu4Z8LEaLoyszY9Yv4dFoTyBGTnskTzCAGOdzEiOWWTHB-zMhnGwN2lyos-bJ8hbPqC91-oh22EpiJCa8RElj-RcLXg-j-oQ1_b-8ZJFtHix7SvfgnTXj_ab8vp_jGmGys62hQHOfyWBoNXFc_JnizJLABCRS-PvEEdadfdoGEHW7ubEGHv_YC4iTSIXPP-cku0tb5sqENw3RnuU7a37GTH_9wgeFYUwaqdJHaQy_alzscEg3iRrRBMu4QyOOLMOeSIquDmMgq9x2MGk4IlYJPS__kgcWKt_8T6Hkx-rN__vi1F8BxKAAo2KwRGDMJSkW8mTCJ1PhX6vumxjxFw3P31ORzGYYzVTCe3WwgYYIci7OkAYpACVrEGMdgrkALzDCw3pFauHrVY2QOMur2ztQ2E2nO0OgjBWHmvi8pAnC1U3LFmeqNum6SKb5gJi07CvlJVXb4GTiIxcgPTmbPNf_wKJTiVXNZAulLYINIngSSS7lOGg5BVEOqxPhZK0_SDYn6V9n8XIm-RiiyVt-PrF2miLiCgo0AWmnA&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQutNQL_Jx-C5z7_bMy7uoGEcIfGiYEOkEyZY69ezh4jQ1on-S8ubSJTmcdp-fgRjotanzLO7zJ4IngCvQbr3FP1KPqCg)

@@ -1,0 +1,61 @@
+---
+title: "dpns_setptime(3): set replica pin time - Linux man page"
+source: "https://linux.die.net/man/3/dpns_setptime"
+---
+
+# dpns_setptime(3) - Linux man page
+
+## Name
+
+dpns_setptime - set replica pin time
+
+## Synopsis
+
+**#include <[sys/types.h](https://linux.die.net/include/sys/types.h)>**  
+**#include "dpns_api.h"**
+
+**int dpns_setptime (const char *** *sfn* **, time_t** *ptime* **)**
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DJStlBdU-Mexv1kWxzGj3Xq2K7IFfSrhVMQc2UmDEjAaZrgW5gSDQy-JnKxTTcpaTCSeEji4thOfz5WBpQAIRMd4L5c4PDHsuzJsYrrs5Lxd1hc8s)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssuncsn70XYYtwjYVxQnT7yMeGk3GxkBMAUgcXrgdd808199z3ZQKTldZ-L8SNaTG7-Wz9h_wYTbgzWBz9WR_4CEgzqRVgUtpIzN-77tumzfte1njPZUqWqBbI5KUJ_Dj71GwsfyQQ3k4HG1-RppXECvdE2arDcXJzbPs_XvJY-hIRIHexrybgX2FfDbQURbfe2Kx3qWD8TY-C2MV0S1oScqccCxPM_L8QPAO6QaHHX7g2nllPtIbBSxtIJj-ZR-f3S4T3uEH2_FO3MvheODs-_OAd4uetluk9hs1iUpCEZch9e0vpx5IKhdg4yP9zcr9DBaczf4wv8lp25tDSxrkahs1E2qGU8xDWUttwaLsWcHOq99JWmdfVo-2iu15BrJ04HxTDroqaq6GXlqUxC3yt8INBAm1anK-cMJSgdPVD-SoOqzFdjLHvX-D-gjPNoPhTlfxeWfkeAjeqRz5dHbkTGY5qbOWyA3dUDV9JRvRCX1vnDAbAO2bGoSrPK3CjcMh3bQ8XggB_97feOPJNgLzAjTkmdFXkZcdP5xVRpHdMGu7jrKVps1R_o54-sP0Kf-zxAUqK2JuvKH2vzgbgjcdwsuyPjU8lCn2lxr0WhZCehVQy6y2z6z6lBVXkLZg-XSMLYvlpgASe60Gk4-zYGeT2xCj43izlO72GNloI6idjhU--wty2sQjbUFmgSXxsiv9ucug5bldi1VoMQd-83arUuZawzoSa28RpEEdREPDoe-JqWrgJtfPBnaxmggLf4aLfakknjX7yN4RbH0ca2fWC-DWw2A2FwyPLzigxJNeNMtEMUk0USFweGPFu4Uc4uRO1WtYyc3mYJKRMTvU3dYGNLIpyxWuav222HqauIlBlAfQ1Dwf9bzNyLZqwPCHs4sVGa3NlgC6dJNCqdamrtTntcoUDyGsfb2NkodXFZiGdsAOzN-uozL70RMwGjkvNxCgqdmhZaEUesjcaBO7k2IdsjjJnW1HKaLyWl0I0VvqTX2JOETlWOqqa_yqtqQAfyGa2CJaTyaruxykef3JAmfAxZ25j5mn9BdIJ-oel9N1TSP1ufG2DCHGExhRxmNzrTwjiK8W5n3xi_huzgqNt3aRUmyqZxV0Jja4GvpnmwtbwpRhYaz6GlA9ubgwXTbVuEJFxeCIRwCn9YHm06vIDHnatpKbvi38l2MzTUIUKL09F4b6VaGektXX5e-CFXdVS11GmQ5E1IDn3M4ei1d86xg0UHzE7qjbZDzt484PakEuUX1EcDMytndCZs_O9btQ2rf1ro2Sm9sfKSsrM3Q9prp4vWQWG_RCWkW5QJfd2e0dKkQPnW5ualReH8193XucuYezS4Gy-JjrJwA-4I_40VtaRl6tUMYdZc3yVd-8nymlmAREXAHlQ9wN87HuoTkPFc-uzESJd8rybtcsMJz1rugMxJaAkeROejh2sLMVVa5CzkTu0vCEOyEn0H0SNpqpKPdlzjX9geD7F6_4xLLqnZpsC7bmE3_F8uCWqvz2tHHuQD5dw8XhTyWudBvSfii5-iEMjqXBfZlz23UnwOREeycyTbjdLz4FotIzEnoDMlrLXPcyV0Ow2x_lG53mAjGMReOOtVRh6ox1T9-6f7PA1dOM1Oj_Ui9oXBv_YVod2o7rruPF62oCJfeRfHuJ-9z2vV2IeIbgqSah5aPTh1z-UFDqqAvFL99DZw75USLpYBQ2B9MZPuHPd-h6VJy-dkUuR7ee-CZeu1NOXbaQDEA_1omwJ-xQ&sai=AMfl-YTiCKAsdBC4UC3wQizana-Fc32EizPcFCZ4iMM_xaAbfCDt-rQknvlU2-sLatmP7zmiGZLWZZq68uX8fGtXP04qS2A9RtR70mHOyUQXQbJAoXpV6TiVj-FZAynVipydgTdJ8Ibwg08ehhDBWC21nbX6qR8rhoBxT9QxQwN2jbtATW-nSbukMIogESeVOlOc-gkHOpfU4kLnZI5sEzvWgJgpWf1p0gsCpb-ViCCrl6IlqbZ2B_E28U0OukvJwiFwdusV6tbLGfjGz_Q47a7w1kcpLTZoipeRHB63QbvVglkzn-rzr362H0nUoiHG00oSHH9zAjfO1XfvaBhrSWccQ7pv5bCTIoT6OiSmUVQvUAvHODjyMqHsLMGWR7XMXz_uHGbzLWfrnn38Hiq9xCIID6i6WyuYsP-kTYFKUCZWhX9vJJJTcIpHxGBaG7Fak4rEniKJsC0CQuV2tmXUGH7N8JgixxMqxL6XqolRwBhPomFlCs9h9dLx2d44u15y-KKkaTFDuZrzGfwozdsV2rXhrHKUNpk50_yyFSF3xegMzhJv6yURdwV_EJvWuZi0Qo2AG8PPzcw7Nh2gd9ONVMEl7O0OjYbIHvL4lZuTa9oDMAZ-ivpl0qroDF6HNX_MXBMLgS_aaZBCRADtYpSvDPjncj_KVkf0wEgHn9TL2Fyer3TPP_IR3p6bNWpzx2Bu9TvoK_CNPUISevWXR1peioz5lKG4a1cgWRlU1nUx8XTB5bR00MrRd4UKxDoDn7JOPLTjV80&sig=Cg0ArKJSzGv3AtyEZ1zA&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUPM1owluvpedco4qPqcd0MpJIJRiWDBychegdpeXs6r9n4fGUTVPAGbTiHpth9VNHUX6pVvEJNEXgKDW9ffyac5iHbq7R2Jbue2fQtg-JdFEDGYpSVDZf78PUA1BPv_VnLeOkCDpekvyEQTjrIU_a5H5KY2RAVvYeQ9d-xuxHSiDRTmfkflOnC1hUftZC80_QbwvdMnfCt_l_XsGk86IhUgFv_t43t_EYI-Q_SxacKNUJU531RjpLUV9UD2-9gtbeURSUJkodLbyMvPOgvNVXMXDczzBedfjsEahxULRRyXW7cNpXpsMGORNTRPduQppipv_8I24nj8v3qVIanQAdbkxmkcf1qhaDvHmpBTlr7QzwJqWuWnIkMuJOag_cYvNLJmB3EH7JApdAAVJ0SNrW-KkkgoH39TN7aYo3m0x0tBF7IeHTsDhizobc02bfPmBU3gNCQIYjnqf_beedfmpAidRpa7_87tzoTXTpIU1XPhKeV_dxBHfEw5Du6mrbF50_hb-8-njwkKXAkyRXAu6kN8K9meWzSXSknV5qX0S81ARPjn7ByeNqQ7KcDSweI7Qo8C5L388QZ4SA9zF7ot1aY1olYBfK7Nu_LoruZ5UUGeskGloVKvkCmts_8xsfqin9IufwwyCbk0NNWJokncLyi8aCcupTSs0RSOH4l_qBL3G7iGokiuxyH_uA6ryJ9BwcOvD93ESHaL0acTKjq1FJbKwgKrs02256AW31UvS5_BPb-MbTdOaTYivVjk7QJ0k6w0Dia51tpdMKrHpIq4WK5uHe9H_RZYxCaB6r4JuO-ZJgLM_iZYk7NzcORr5kXQjQeNVzOFKVC8Qhe5-wOL5y9R4mYuaQ6FNHjsVa0szc9u9otPw8n0_SZds9d8v-w7k7T_EHShTysVzCDgxY52AJLb3R89sJCoFkk9q-VrEuOUVWLn2nlf2PRinJeYNwxBD-IWtvQ5sVPmY12xBzK3uW-uoG6ze6ifWhPtFYrcJiM0BH9pYTHy0Wez7SRnUBifBQY4SKPEESCQLO4lY9zjP_N65oBJjth6AWqMVsml0sIy4xe408Hb0GKn1ROuJTaBEDqAJ0X1T67KU4rGgu8RRtdxAtt_bYipcSMrHAZgPg1MYpIHJ5c_BBb1agvMwtWl59LasDy5J9ZJVeoe0VyYKopBzDLIX4bWrLEsEjB2vYlikopYMPn4YAoIayUY1DGVrhGoYx2zG9z_XzLz7okkc-XXSIt5UCflusv82oh6MADz3cE9lswFgDht0fHxYXsbo51Nwc83AToX4xpCoBbf4KyyLPK8EYDvdHac7iNpbrd_G51xMt5jT0zUS_sJF_7qlXuOzJ7J-8WSdHEHA3glBrLgVtIaEWvySwkVgs3ZnnbACkCclAaVBUFuMt8DgDNxx_8GHfNKPsKDYFZEhVNeScbNjGs7TPYfgHRo2lRfWXwrA9qtocIxfdp79KphMz3Y3bKbGXcreeXDy4yzIYsRKREo5mKLkeaLDN5d300Tvd-470w7PlHKExdNF_aNM-7mkOFC7DBr1q9Cf-FZd3-Rc8kS3OcjE7QW_T9QHVT0H89FREWAgcQGXL66kz9OfzQHl7vaddminxPsIHJq-N5E4Zmr2jLcmPQhaCSLZPUYqQZtvCtCAbZaSVacnDJaUOeiQwIVnPUaMrO45JhqMKdlFOiyXyflT3ZZSG8EKBKUpUFE_XrG4LhY9yNsqfSJrnsgAEvZ5vdPaVqnd0pqa5TKv6UFRgObvTUQuFSppdlU-O5SH8M3gSyRTDaYxXNQUO-TEA9ajxbCOQVlPzFpwz3hwmN42JYIJON-YJ4A6s-DScRtK0otkji2k7l6bo_xAUacziu4Hs1DWatdMAr9VyRbtFOmzfHuK-ATvpuqHsf1kuaIp-koSFWrXoyrFs5r1eCgs_1q35sTpFoLizDlnBvbdMn1Fp4FgKlS4XTr0w4sQn312wlVKxLwKHqej-Bd4FUMl_83YLL9GG0t5c9FWliEwsHolS7RUmtIEMyrLipJmCFM2ItjYtE_z5_vJnq1YA6VeBunUXqm-7_FH9ppUM9DOJsMKoHcAQR0yuqUvCPSgS35AifJgFwQA_-3PNPdjAsT31gMllWl4KWXuoC5wSgMAJgjkPZfQL0oMtcfugZ8rV6MVJaouKfpAmyQTEdvuYK7OW3atusDc5kL4_-3lY_Lm0wKkACXK4P9gaH7dpuPiypXbmPLlRaoM-o4LiyjXVVH7IORudQR4UJ3WZ6niAyYvQZAZq8bR1Il-SBVUTT5_QYga5hL_WnU6RdZkbj6TJNpl6-tBV0gpJeV6RbwWzubyQzfBOkbb-U-nHnitA0LZEpSibPgxAqsPaXlIjNFyRNHddOMcEUe35lyyLMyVDQXZ9txvRAKnd1pyyuVzhLxtYLl3QMr_9rh-bQ)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQWb2MJ4hRBdOhga8iWQoGN8wdLu5sf1Oz9MdQbCIretdwPGdiIbpu6LfA22Fy3M5jm0j_cGAy1P5TofAAQqkj7l77SqA) **dpns_setptime** sets the pin time for a file replica to a given time. This function should be called everytime a file replica is created, when its lifetime is extended or when the replica is released.
+
+*sfn*
+: is the Physical File Name for the replica.
+
+*ptime*
+: specifies the new lifetime.
+
+## Return Value
+
+This routine returns 0 if the operation was successful or -1 if the operation failed. In the latter case, **serrno** is set appropriately.
+
+## Errors
+
+**ENOENT**
+: The named replica does not exist.
+
+**EACCES**
+: Search permission is denied on a component of the file prefix or the caller effective user ID does not match the owner ID of the file or read permission on the file itself is denied.
+
+**EFAULT**
+: *sfn* is a NULL pointer.
+
+**ENAMETOOLONG**
+: The length of *sfn* exceeds **CA_MAXSFNLEN** .
+
+**SENOSHOST**
+: Host unknown.
+
+**SENOSSERV**
+: Service unknown.
+
+**SECOMERR**
+: Communication error.
+
+**ENSNACT**
+: Name server is not running or is being shutdown.
+
+## See Also
+
+*****[castor_limits](https://linux.die.net/man/4/castor_limits)** (4)*** , *****[dpns_listreplica](https://linux.die.net/man/3/dpns_listreplica)** (3)***

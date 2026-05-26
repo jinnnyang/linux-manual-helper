@@ -1,0 +1,42 @@
+---
+title: liebert(8) - Linux man page
+source: "https://linux.die.net/man/8/liebert"
+---
+
+# liebert(8) - Linux man page
+
+## Name
+
+liebert - Driver for Liebert contact-closure UPS equipment
+
+## Note
+
+This man page only documents the hardware-specific features of the liebert driver. For information about the core driver, see **[nutupsdrv](https://linux.die.net/man/8/nutupsdrv)** (8).
+
+## Supported Hardware
+
+This driver supports some Liebert UPS equipment with a contact-closure interface. This includes the UPStation GXT2 with their contact-closure cable. The smart mode ("Multilink") cable is not supported by this driver.
+
+## Extra Arguments
+
+This driver does not support any extra settings in the **[ups.conf](https://linux.die.net/man/5/ups.conf)** (5).
+
+## Bugs
+
+This driver does not yet support shutdowns by raising DTR. Be aware that shutdowns are not possible with the stock contact-closure cable. You may have to build another cable with DTR connected through to the UPS for it to work.
+
+There is no way for this driver to detect the hardware or cable. It will start up successfully even if no UPS is present. This is a fundamental limitation of any contact-closure driver.
+
+## See Also
+
+**The core driver:**
+
+**[nutupsdrv](https://linux.die.net/man/8/nutupsdrv)** (8)
+
+**Internet resources:**
+
+The NUT (Network UPS Tools) home page: [http://www.networkupstools.org/](http://www.networkupstools.org/)
+
+## Referenced By
+
+**[upsd](https://linux.die.net/man/8/upsd)** (8)

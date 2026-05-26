@@ -1,0 +1,64 @@
+---
+title: "form_opts_off(3): set/get form options - Linux man page"
+source: "https://linux.die.net/man/3/form_opts_off"
+---
+
+# form_opts_off(3) - Linux man page
+
+## Name
+
+**form_opts** - set and get form options
+
+## Synopsis
+
+**#include <form.h>**  
+int set_form_opts(FORM *form, Field_Options opts);  
+int form_opts_on(FORM *form, Field_Options opts);  
+int form_opts_off(FORM *form, Field_Options opts);  
+Field_Options form_opts(const FORM *form);
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Af0N5jsgRgYboAKgbV7FkAjni2_2zuM8DFH_BOkcV8NGuNUgZV2pWl6G_J3f-g4AI6uXrzjA1Zl2UjP-LOoy8rwA9OWDS0Kg82RNSQkh4uRDcXZkE)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstm-3Mfhy_7_efER25ROmEyYmwVr20MaD-ET5OaCg0TLYZ1CPosRoNuKOuuGG23iSHNImVz29nm1g-uyTVBajJBvn_tAnEydTGQZJYTmnZ7HRsyN4NnksczP0Ukdv3vYlv2E9oGqWyLUTUDB4xzoHnkiIg9gtR89eLFNs-s0mqRvnI-odVvaiPpKx8oAuvcGenlujVXS4zKDoXfzSD1Ra7tV4xbeiTyBRTWPZ2DSSdGHSgzD4RaNSTXTxrcWf35Q4DC2oaFualkbadeGk1-siKfRXNvDSY0xogtJH7Gaf1kFu0tyjjQR5M4EvLfpFyYm5_ojVs2SQs8RyWlkgUNSa63_9Eae4IPpL67fkZLeE6SdqSm6t_LlTNmOvyyJ2qgMMts6JCRD7JbqtGfBbN2PDX_zUuocmrc8WFpA2DFhGpBl6Pm_lauXpPBmttkG_A1VWYJtaJgUa9x_WGPx2eYz7b1bUoHsyScWUndJdfafL2YZj3EkrsGN1IZ9VHVfFZCp4pcG7tyubEF99D9wQqiO7SrDD8ovruqOPQ0qR8oikX8tIetsT0XTr1dRfJfmsjJWGp78fDmcgmXClzqKJ0uWQ76Qbu7p9GvKNpoj2HtvTFGCR2Pr9UtcvzQZ-ohuj2228kv4jWHsOehwhIBHuEISCWU0rfOVgmT9G5r7nIG-aSfNuZPHd57jnVnuBQGcL5Ai95WSZxQUVqRL4Ox53mDvqyIijcj8GEyAzFcv_jICK1AUvip6YWl936eM6GprlSi0aBF7m8X2MF8UX58G1z5Q3eGxNvNVf2vRzEM_Jy7xTar4H6BhxJDbbUs0ijkz3Wz3eS5ZstliCqBNumAjvB7zMQRBBv9yYJJ1bw6SI4UetnMkrnCQkYkIWm4mzJQnf6t_9FWDx-AdAk-weUdui3IWxBhIkFd18TmMaAVuxtSAHC5hgsXMWNH_exMrZs7Hr6Pi8k3OG33O12dqKefSZfK45x2riA_KRh0w2SOU3TCN-4CYnCs6lvG2855FSgxmEQiUI2tuEyooZ0iKYP1wy7JbCkP7nGcnz1PySCJ2Ol-X9_mKLT8yJuphTK1n3nMuuIHP3-4xSXbRcEre166Q6fOLU-JoEVFe0NI483uvvvK3XidX15C6p57Bq3H7ruvDcfHBmgjxlo6RugOBZC6qqL7Qo8PN_6E10o19fTCn9coW_6BNAT7ZLP-B8X7Qfdu0UEVZ7fvY0QNVrtxDbJ-Nyqf5XZOTuJaw84KhLklmQmOYSUfFPUvRqDkm2lEhsgXcISvsa3hF1x8RPzJDRzjhb_R8U2uXooAsMOI3lbCEbK5igx4k9C1IULHIgqQNQ1Y7Bfy9O5MdA3FCUWPWtfvDIOxzb14jCI_pCmUfxrdUnllzl-5u1RH-CynsdSNSHOoF12CxZTsZcar3_c5wLph58wspO5_tFtBPPTJ7kUpiUeOUiepUKq3KYP1Cms9aH0jG6hTWmJ_8QVPn9z9-l8Bc6pWSJVuNBD9EPADCIH_MDt8jFzcf3y1t7nHvwRGLUG5SeuWTaoFYpJLzLPTWDhiWXJO9sNC8Ij2413YmrMTTm_64JSUVZztYPKs8QYOevqby2T6-e6ZaESs6CGoX2jzqQ3mGqx8DxeT4sbSm1bR8wpvQcbmV1XYLAWV0c6Mbx7LwRMsrVR3MJSmq9n4e87sjVoF_Qt1TNfJ9egjKqJ3kEhw3W2s_ovTLNw&sai=AMfl-YTjqTW6DjUrSaFWi-fmtH666r7KgQNIyS0O4PDsfrF6Hw0eCfg2QbvFSxg0GR8Soei1AghMPfEaW88ZO03DFVL4x9pMY0rx1CcLiPEwbZ8DCkEZuOEjAhV40rfRjyLIrgHP1GjMI__mYLeAp_zzndPg9vzcBrusKFtfHkvS7HzcM0IhCIKKlEAiCBiNDueEZ20sVQ89uPK2OMhFzhp2EtzQW5pfAAiNsf4DJ8aj_2zlcfdVQoZZkC7jUc5l6n7MVTH0hjqSoPJv825iS9e_o0QVcNWkfRO-Yi_yOItuh4VmtLeaLWOAwoCRDtXQ35TD1Qd3QAfteNYfvQiSmlX5kOxOQFt6HpppetoEtljxzaz_2FiXTAua76thiRNwp9-KM0AdzDO1rXm8kFWfAZQMFy2SZm6zucMEyod96B-f5ikkuPeGj76sYxo4RLoA4FhaAYgjaX2syxNeZC-t2fban4SkNt9xsNwLWuPzk4CZBFHVVbRTqiKS1zGoZQ474erfcycW3yT01OHRooGfEeh18SqfNJUyUyrMg77cRrHIYkKnoHC2lYJ5-Q7DN8UoWQp3hMsUGDgctcSULOUBgg35FqbLRtk4W3oUfN-PNlXvJcXnooWrobNek3gUcY7j8JuKda6s0OORsXs6dCKSVnsZMeTV8yAiXhvfmrQ8rDEqTV5PhagtgqU-uxRZmsGJU9fHSnZfq0i7EdaIpj7R-fKJ6DcEtl7vbZpHlOh2S3t6gCLqArdl5zQlWJ-OSb3B7mSNogs&sig=Cg0ArKJSzLLqWXNwVclJ&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXWXi_42zlntRyqeR-m3j2_Z-qlyqlsI0h4CYWTX1VRZbM3y_6ptb6JPUogF7Z7x4jhzU-rKZdyoqqFGUzmn8bPQFVmI_MsdRltL7RIENVD9y84MUrqAXvQnqnfnEvRSmsT_S24fsO1Q3c30cTeLxTS25CL-msPqfmw328XJIl1vLI7Yu7C1ePDf4GNL_LtuZavIZOIPSGEZTNMnZeMxaRg6XMhSPjytwNeSXKN56kR7MD4vR588_reEgctc8So_WdgnRiTaJ-yHftfsFhouUeACwxRJ__3XP8mJOZf_M0uuBYZkTdp3-nz4XZHH52NFiC2EeJFnrZv2lzwvC5uB4j9ARv5GkDaEpapvep8BS6dTqtM2bVgRu5fKlx8PcXkRqTsCapqAtnJ9lu01wn7EWigJE63v1mxKfrpSb0SuRe97X8BSj8z5FK6uCgaBw2jKUCHCFA8Y_ZvkKPTmBUi7CTawq6YZvU1FY09AZVhMFdIKWjERNvulzL8ym-xRuBuLtvWLrkWvbCjB4KMpj_u616O1_D9By9A0TFUpavcAXXe2-iOOn_ljguTXHGKMiFZbJvJ2Fbd-zhzHHTTkgtxdMkyiHsCk7RsWa-emN2oa88gz4R1PuCX7BMQ_MrMj2na-lDg_qtN-39YsiMRy-zL0Ix-kI_YKL0yIfYdnLrEuxL2cMGHcWg4UZoCNiNkb1ewA64DaOdRzpOVedvetSdKlqed3Wld573uIJrIO9lFzFanR5lz93GkoNs9ybBuAbGalKqjWet5WwJ6ugCK8t1ZvQszVGauN77q92UbY3LofIAqa3R3Nw7vRk1z_USfT0ekN4Bupa-MnmiU7wZF65XsOyrsYQ1WZGUghMZAkfvyDcqIB6toj3ADzHeDrO_ii_lRHwcxNhoEBzTtT-sofv5nPR-zGIZEf4CFJhfuXmc5TsBkkDZH9sTMjaJY_jFnhhQDvVmwkvcNTJS_Bzu2xnugSoat3bnLs0M01OMTf9lrFGbHCcQbCJqc8825vCF4Bi4P6tAsE0vykbEmxqxNUPTHPQBhrtZXhmU3NhcHjff6y8iOVA55CKlhT1ruwzTZjp7_ZbdlSz9upug0J7cSMVJAv7l-pv_h3z48Gv9W38nidAMMMc5bSm3RYhfUPdDB09YZDsC7OUiM5r-Z-0HjPL9Hx0LWzznmVOizSMOHTnJTFQywnmSdm2IFQIgXjHPaCsmt55oU6zPG3CPRgJc7iULdRgH-EQyM0YEcFoRoL-RpxK6XY6AEjbiMIQXPjkB8HSEP1GDnYOm4P355huDGtCXnFmXVi01dFhfRjsGnjzg72qM_O4NLETwsf8E9yChI9i-k5ENDPpJ47f2OogH-jrFhQ4PoXDNGP-gOchlqeOPPzXfccdYsNzyGex_un1X5q2SOnRvm6-OC6Fcribw5wI3O6lnT9x7AVgaKWtXuTf9d6H5M2ajQ62Mvltp0SYxMplFykvt2q0BR4yBrTZ98Vz1oGzoSHmejr8YjpaxvdYW5WXqNfNuOYviihoJTGRFd4ZgNuRpl12ZrE-GA-ob4WhzR8gpHvzu5QlnS6XtzW4Wvph5YFdBXVqVl8LOBSF780Ncpu6lbouQnBfOuhw2pE1dMocJZDRBm5rgaVWvwsB9zvCXi77fYbVtfaXHgSVrcQdvasvgY3Tgo9jnjCydkMrTid_nVZ7w83aL80cka4F0EMDcag0Dc8AL9JMIK-KhaWIvqdyTHIAiA1C-UXVHFtdL5DgKbE2BhDtDeg1nLo5b7xDvP48igYl7wsQDgIrcbURXvlw5RXo5Ph5a6Cqec4QngbZwNzR6Wws1f1CRqHTfCD5oQ1-CkMdhdbNE06BPgYvSgJUAjuNGL5Y-cpa2Yo3-wpCRv1SxtyF8ad_iLgqxtIAtaRcm2prZXWI-ht1sa2epHZ3z8-s1eYLWt6oCl7QxQdEsX5C9pMOGIeurEG1qMOS-bnm1D2N5B54fLdU-L55RBPwPOtbwNhBHpjHBKesxAs-d4-mp8dtoD88TnyjowuF2rkifrfl9j8a81r8huHwMP11eNa8QeSgF6-pqFxO7bJNLpDMboEd5f9p2rxVUZYEXsJpfnjHqS2dYGa0ZGoHFZbicoBPflqMVmmwwWcke-UwifZ24TR1hncVSSoWSAdDzh_61tlEbq7mqbZPpfGEkp218H03Fz7BdvemtSViKJjnuXwOXo97f1jtm9ruuAK08Cmf_ZI059lP7ztZudNfHno9WtuzhU5M9aN5v7SG8dfMub4AgotS_T0xpxbqHzADqOq4Tf2Y-v1lc6ypnZkL47mAD-o5OfQyzzb_cBVHKdtC0WOQCYpu8hb8y7EAwB864TVeHEZQBzspV76N1qgjSWUYzj_Cx0-ilQzZwVKg)
+
+The function **set_form_opts** sets all the given form's option bits (form option bits may be logically-OR'ed together).
+
+The function **form_opts_on** turns on the given option bits, and leaves others alone.
+
+The function **form_opts_off** turns off the given option bits, and leaves others alone.
+
+The function **form_opts** returns the form's current option bits.
+
+The following options are defined (all are on by default):
+
+O_NL_OVERLOAD
+: Overload the **REQ_NEW_LINE** forms driver request so that calling it at the end of a field goes to the next field.
+
+O_BS_OVERLOAD
+: Overload the **REQ_DEL_PREV** forms driver request so that calling it at the beginning of a field goes to the previous field.
+
+## Return Value
+
+Except for **form_opts** , each routine returns one of the following:
+
+**E_OK**
+
+The routine succeeded.
+**E_SYSTEM_ERROR**
+: System error occurred (see **errno** ).
+
+## See Also
+
+**curses** (3X), **form** (3X).
+
+## Notes
+
+The header file **<form.h>** automatically includes the header file **<curses.h>** .
+
+## Portability
+
+These routines emulate the System V forms library. They were not supported on Version 7 or BSD versions.
+
+## Authors
+
+Juergen Pfeifer. Manual pages and adaptation for new curses by Eric S. Raymond.

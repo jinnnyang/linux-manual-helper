@@ -1,0 +1,42 @@
+---
+title: web2py2po(1) - Linux man page
+source: "https://linux.die.net/man/1/web2py2po"
+---
+
+# web2py2po(1) - Linux man page
+
+## Name
+
+web2py2po - convert web2py translation dictionaries (.py) to GNU/gettext PO files
+
+## Synopsis
+
+**web2py2po** [--version] [-h|--help] [--manpage] [--progress *PROGRESS* ] [--errorlevel *ERRORLEVEL* ] [-i|--input] *INPUT* [-x|--exclude *EXCLUDE* ] [-o|--output] *OUTPUT*
+
+## Options
+
+--version
+: show program's version number and exit
+
+-h/--help
+: show this help message and exit
+
+--manpage
+: output a manpage based on the help
+
+--progress
+: show progress as: dots, none, bar, names, verbose
+
+--errorlevel
+: show errorlevel as: none, message, exception, traceback
+
+-i/--input
+: read from INPUT in py format
+
+-x/--exclude
+: exclude names matching EXCLUDE from input paths
+
+-o/--output
+: write to OUTPUT in po, pot formats
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVWlIvCQjcOemjbxJSTO2B9qnE_3yubS9RzotTuf2kJkPn3nAql7TS60YVHnZ4Kscm6OnenaGlsXSJ6x2qJBWjK22GmsRtLBn6z9wT5xlBCzTILjQF9fEqDXm1M5LUR6YJJCxM1UBQpELK1D5kUC_AMsZU8J76Uf4ISUiSQAhGbz9C7dt-jTEK_Umg5iJRvCGroFnhNQjLBb6RMtU4Bu3BYEsF_ZuSnE2hxuNqHjdea9YkyzHddnGhR1rLKagZ9RJO3he2iM8mUpwLUXLtqSu0JKQ-PMmzeIl29MSvLB-4w6PmJkz5KwQ1xW35MdTTKy6uqYMAgyPoNiplXh0S5xUXf53blvEF3JJipVKan6AXJAzrZ5CW9BS9a3x0RhH4W2APu1lDgrIy-Mh5OAPIf4z1UgjqeLgnkjo_iGVJpOCedfz9q0IQiXq7LRr4RVAUIO_kx45GlIw89lN8BTLg-0GRyQ4s4ki93ecAvM4fnI1EITOTqhfn56UU9TitmWIbNgUSUuy6slbVOrZXBB6L4zS1HJYE8nh3rdLzyuGQRj8B7zomdqn45tR4Py8yPCqSgbsA39uEOCeLmkLVSJn0D5TadQkWQurmFCc8NKEH_lMUStHFA88o10ZwcuyK-pBvbIfn9jT5_z8xcflG9DnDKyxf0T9pm3a088PQ7nRmulRJAL_Zp0EMRdv4r8klKRagWfWVb06BUqJeSF5c4-jSr_s0BQ2Y9Rj6r6r6-aX3cuV8azCOPAg9oTFUn_7BwyVkfnnwmBPPG_DvBqPV2cmsHwV2n9Fq0EPzw9zuZ8AZn8HtJ_WMrExLnQtzdZGVWwK8A-MzK1Q8Imu3XVqkAV4zOWjOXqozPJ1Xyg2NBIFIPRtW251-KAbRCSYX7jyC0oWgTT9WsM2v9lInF2KxcLI4vDQZ8RGn3zAhvNZrWZ1PANNAPeyF0GqcO6mM598UnLXYNDKEEKRwDPustYp2VbwfqKt4TRV3ZsUwUKZLYP3UF89cXgzk2zv6HmGtlkuogUdbf9dc3c6r_PqXp0R9L7JB8lvAaUm_b7VgvRHhHqhY4jQDS65_J819O9MshyyI-wpJIy5aXWjEcSNncK7op3ffKViK6o7-JhDFJkA7u3lGgjE1hxSuDx4d_TFsdGHgmB0q0PDQmYb1IczBOKcpFiXGHFdCls6BfLIx6GXEdk2OPui9uDlGYKlz_BBgXCvtX-hFjmL_IhcENsWcJSmf1T4733KC8I5LTeKYoSROIF-kU39W80XP7mLtXKMyhAIcKk6y_GeanVEsvhyMab3vXINvpJqNsQKmW5vCCYu-Tm27t2d52Cd6pcwABp3tQr3O8VR6laTxPVHP0-1KcwHJP66I5wZSdgJoQLpWBd_r_DW3b6jnd3OEkfxHe7SbI7FvdXNy3SFfR502C8fBzG0aD9CPUCX4rhYU927NZRzMZdr9wLw7T63y9XpiOOB9WtdzD7BttTq6QkfKxp_Vy1Kk3fPZ3xXYV1BcSrA46AekuDog30VOOgiTzfZqie_edby4BOfCdp-P1OqfLjwJwfewkyXzr-W5F24GtVrW295y36g9-nY3bdAQuQpNULl4FCxZUalRr_FTryUi87r8PkmHRr8ig7eQC-ID4ZGEX9NrbmZyOY8m6N0cvv5R0hOhGQr9lBwHS-qt1hYwxlioZUURrq0DcNhmdVgpRPrd3pl3BUrGj5qr3xj45g3kAfSErU-taGlFdHigMUcvaEW_zaGCwKlA806lijn4WYw7UzwjkR5uWbJpZjbihUKV9CA1dBBXkoRtkF6EhWc4Am8CP_BbgDfzcth13QQEPJ6GgqAzBJjsEPgCFhRoNgOHTNAN61Dk4HwW4cx6fQQklWvH-mt_nybMbE5ZjIerYjwazN2Ik92nYXNrM0wWQbd7KvzVAtrAhLuJpsDaze50Ogo39zzLc7UJRxmQLRXfm6oGxhd7XAoD6Do5wxzY2JapdZiYnh9hjnYvX4QKvS2HufzkRnkxuRSE3dvjv-il3ITs95MBxw0dZ9S7nMuUXCBiUBKZsgOibEy2VeinYFFM73g5f0m0Q8Q7by7j-o8M3n_NQgKpt7_rxyjxnvWnT4ZKlVwrThr2snhkkw8VAji9Y265VJV2mjyt8J99ahF9k68PFWhHlqSPbJmspztKtiftzx5knSdaa_1wNcV-VDsw5MAN1e59_SfVEP6sv4xT22QIlcmjFTc7udhaOXKFnHpuDauQrh_RTRU_clmyWUbwSKswRfc2iV4W7emGmCTN-3sQwND3XhDRteaGmdlgO4nk76EQenTSFJ-u8K7t5BD9NR43yKPH0DDX5PwVdrnM8JfLmN2PysqE6TjZlgoyjvHcYgVQ7728mSd0bh8hGecK-VVHNd7pB1hbrq-abkxNwvNpO9SjEDzQ4hHOwDZ2xKnOkzi8OqTaRfeytI50ECn6Z0xwGtK0&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTdw8KFn70xed6b2_6_deRkkB7b6fVqH4RgC1e_Y2lrAEF0RqVC2z86kDSGq0T7n6aDicbv02rC_WS7JnfZjK7dwLSLiQ)

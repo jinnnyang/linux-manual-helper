@@ -1,0 +1,48 @@
+---
+title: "getumask(3): file creation mask - Linux man page"
+source: "https://linux.die.net/man/3/getumask"
+---
+
+# getumask(3) - Linux man page
+
+## Name
+
+getumask - get file creation mask
+
+## Synopsis
+
+**#define _GNU_SOURCE** /* See **[feature_test_macros](https://linux.die.net/man/7/feature_test_macros)** (7) */ **  
+#include <[sys/types.h](https://linux.die.net/include/sys/types.h)>  
+#include <[sys/stat.h](https://linux.die.net/include/sys/stat.h)>**
+
+**mode_t getumask(void);**
+
+## Description
+
+This function returns the current file creation mask. It is equivalent to
+
+: 
+  ```
+  mode_t getumask(void)
+  {
+      mode_t mask = umask( 0 );
+      umask(mask);
+      return mask;
+  }
+  ```
+
+except that it is documented to be thread-safe (that is, shares a lock with the **[umask](https://linux.die.net/man/2/umask)** (2) library call).
+
+## Conforming To
+
+This is a vaporware GNU extension.
+
+## Notes
+
+This function is documented but not implemented yet in glibc, as at version 2.9.
+
+## See Also
+
+**[umask](https://linux.die.net/man/2/umask)** (2)
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[Draper Average Guard Costs for a 1500 SqFt Home](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=933c49c112704d5d9e252fdf83af78a3&acid=21238&data=UWxu5wHG1O9exNkBtbOX06gqKRbs_LGrqYUHjYyGgzANzdG56Yr1uGA1dc_CF5dvCWdSpoTaAzR7cw8Jj_zqhKR4HfxQuhGPrgP1--7PSguUsgh9qSwR71Xm2pgD7osSJvcwOkKR1JX-qlNrBQDWKhMJexTkhi919Z4n2RZYgfHc2S6zCHLr6iSaxiZ2xyhykGQt6FHOXp4DtwLqlu3qzTQ_oPFoiNUli3xiv9HkO0Ndru012v0YNUFY82l-dhzbW7k0EQ9wbHPT0nLYo1cmdv4MvZjpIdGwk3FlrMjw1VCPfJUKFQb0paBOlWpxxuRvr2kU18pMFNRZBU3TL8IRAHJnCZHbkviqbkhKmG-4_-w1rJkoWfyqsFKVx8kYRSoBLLkOrBtjDI--W75-O9is9t_f8H6DHhQsZ849E__KAkFN9WTz7OyK9Mc9iP1rsTl-4_KQCgyL__4ZzuJichcwoklIb-BhPWp81KR7N0nVGk4tBxH_9mi7ZEJPwyI3D9--8nrd_qYTPq2qJC2r-j7JcTcrV8ylqfWaDE274AyBH831tQU19KCkOdwKz7Jn24JMoLwRBIsm58IOEhXm9GYksXB6kHlJEAKel3usokVv8pSw8Wrsv0kWjxmBsA8xAbUO_39E-T1vBF4Hjz4vn_omVfA29X_W3UFD4y6GuDNYpSk-x2Ol2jANl6uBOVIpf6HX6Tp3bi83OIqBFXffh7KSCwDgJQ4TDRtv7mgBuRuKHRnFJLmPwG-hAMM-4OQtjVZgN3NUUSCft9HTD1XV5_WL73voHyHLMufYpXKNjMRVcgRk0GrY5PD5idjFRNRH3fSAoNR6HPEz_77uY69G-Hmc5rbHln9SsvhVEpr0sz436TGRJ3ICyWQHXRuWFqRHpW304Qg45tOKtdTO2ghHPyqRUgXaBtr5cVydoJMyxg6z3r2ZJGBO-3JwkFmVtlp3O4PWm_h42gM5u033tx9zVjjBE_qnJbLHl7u9-XEYX0F7bPIlUY_tcLiDjaschFB7lgsEvhM8KMjAkQcrRgv9eHjwVrLejRPzH7B6F6lJMXGNyZH9wE18DnTwVA2xy6J1HXL9W7UFWOv2V3-JAUyUwouQbMvj8zcOdkHvjafEK0x9yZliLvLYhBLiGNAxx1gdCiOuynZCKya2o3MgzGMdiD6YduOox5aBREoa0VsHHt80hXgR4hy26Z0EHfVuZs0qcqCHHwplhBLtHrLs26MUCf_m-IiNLATiQwGk4HL1yuT-xSRGG1_Wt6jjcUQv4VwJPFmGKvqEPbXhUbYmaxCKYilCOVE4tdF4bG5U8on2Lyo__0exH2J7JZDmCyvDVETBezpFfyxZ4NIFDGA7el-qh-fKiJYvnCASVmxAWcLd4FLUj0k-eKTZQYpqRt1CbzYVuZ8_McXFKlvS2iStm7TOui_eiDzsdZR1pXR56XBAyzjoEXI6CHX44FfwAmzc1BJaviuzT4egbP4Ukmvy0U5k2UGrO7jdXSz1AiPZB9I7nzPi6gxiNsmO85iuiVk-VYPsLwTTrFE4RlKOzw5F4Y9Li5L9C8YYgbf1OQNo4IvBYKwHfpwi1-DW6hpSYFntuQiEWr15Yfl2XxTYGctUdsD2fjcuZYJXUOn99LhB-N1-brymbkIZRovgNw1cFOJ-i3kjXk5q6xJoQU0_WnYdDi23O99rtlQDcFzeHD6bkfIRRj4XfQSp64MD7MGOvwNR75pBEaI-hA9AgwtaG2-CmVU6M6JeLDfEh3FxjlT9d04hJvzYyKfhgWKV6YqOMNqdU0sbynnDUjp7i_tUJY9uIbwe5eWIwPM-ODIlOX_p-4W9Ij_Gg6xDFHIJlIwWosNZBvba757YC1Bbu21tAyw5Jr-R1jITGd5i6bQIwZWAm2NoHhjDxlZkb4tuSXEOmj2xdggaJURMA1402vHoqdF1Mw8KFK8BAblA7RmqkQ5aX9SLXJYKvScWZIyt30TplvjgvDWYxCqRpdkMhXIEOy2D1QSl8AanbOoi_PtBD9ost1XVEhBiR_T4Dpe-0QYUZ1WQLOXa0N-wDtUgM2Iqs96whZuEjIHPJOWrg8Y2OBP3XVTSbiCyA81BHUkeqm7oRTXvYo2f_HIS&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.056157&tid=102&gprice=446N5eclS-3WxDsVVauRO8g_HoBpVyk1vKe5E7YXHdU&campaignid=5079861&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCUcAGlX4CavvQKKXZ6tkPksDzsAmltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgT-AU_QZQBfJ75VOtPATSAryruKj8SNZ5CM2x7XVtAP2oGY4_xzLMnKKbD8iX-XnCmGOP0fU9hjhtLfHI7hQuXpJNWeTQbUcNgpH_zZerwWfP00gHTe09kp2ltuE9HRG-X_aIoOrhc_KTbtmK-Jtjtl67MRsRP9ivkMlebyp7jV5BcrmJoI4MHwdJtqmFvZT814bDoakMmBM-FcK-HBcsgO7R0t5n3z0jaMWYcDHsjXE1sfYIrXNupCfVovS38UNzvBGjT-9110-z12awTK-FxWyhyoHjgKhdDejkLXu7pE-zymHiDDqBs7BDHutKktfwD4VOAE2AUlVdU5s7Rew8bFgAbEiuan3Jmut1GgBiGoB5PYsQKoB5TYsQKoB5XYsQKoB6a-G6gHltgbqAeqm7ECqAf_nrECqAffn7ECqAetvrECqAe_07EC2AcA0gguCIBhEAEyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDkBBIvf3BOliswZyAybKUA_oLAggBgAwBqg0CVVPqDRMIhvacgMmylAMVpaw6BR0S4ByWiA4J0BUBgBcBshcQGAwqCjkyNDY0NDU2NDRQAaoYFwk4iUFgBeDlQBIKOTI0NjQ0NTY0NBgB%26num%3D1%26sig%3DAOD64_3aS4J-Rb099rvghMKk6COsryDPyg%26client%3Dca-pub-5823754184406795%26adurl%3D "Draper Average Guard Costs for a 1500 SqFt Home")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=933c49c112704d5d9e252fdf83af78a3&acid=21238&data=JM1hSxMkcz0IdDz-DjHNeD-YjloOe1donQiJXpjId38ZCtHVycmYknLCCFT_caQ3LXYr0rnh2oDjXFRAHHFI5-_6qHJKHfKk3_kdVzzUib4xkxRQUf8RFVHChn0sd396FV_dfeU_2JPx6GI5evgtzPiPA2cFs-npqiCuyGYuLC0GVd9fT78UwqfiC4ysq8QgC35vcWiNtIVoZfxyPtuIa1dTR8BUmYm8uhCy0mxMgMd1KcN_VApp5gGA0qaiX3Vhwn7b3eF1Ek1ZQeHwjvvTV0zpWiL6ZP57wf3TKSuSSoiN156zFmk3a3P2kkU3GWpfMciwBmri_ZmRXCwAZhfYoMK15tFyOZZoFGm1M59QYM4vbnxdxDhxoFkMGAzAlXZ9c-cASt3HPI4Zn47xYGDQq9k2lvhl_mH8Qghop44NzGc5hsloxnIguCuJfyMwcdZ4hbUrbOuMYbriHUWUb2lJedRy2Pdx1G6Z8o7OZiZrdUcyKzzXbD8MybzZ3smmwbaRKc0_0TRw7tyKFWTo4Y9glvNV-19cAT1HSpc5WZK1-tGjAP0Aw8udo8VCUsgC1PTi9VSZAN6k0N7qPgBWJhvJUslHaIsw6UUz7wchYoBl6mgyuENhY5iP0Ny8sj48heaOgGTl6sjeIO7EZCH_Y4sDUtdAUaWSHpv9OM7LIimfKPhIKCcKOwYita1dW1hqYnRf8NIoVJSF3mKQahxwVcKLGHRLMN4cQ5ir6NAZnf4lUVHdVUg1x-HbbpEa2hzzICiat8_qyda3ww_58HU9AFCpNjU80JmDzlJPWYgrTdMfqqFu1OjggijzeFcEkhN63uYdHJX4dOorsp0rkRCQ8TdHZQcXP8uN6FSjrAkc5wG31iEhe489F48L3WSFrrfGi2Ae8U4wEgJ_j94S172CsIs0GkxPogp9jKA8P6V8pn9vNsCM9qa-8OtFm2Iky9MQXAzqh90oga3-ndMgD9byf753N8arK5bWsCn5u7sKA03ZVTy_MCrsItzplto0ic1sL0GXFgC0KdVo05XtAxpzHMtTbuI6bv_at7h-_PJgbX_b6A7855YsJA2HIZu7N0lNEXiLYwvj9iMIDy5MYVH4vweE1eRg-vL8kJzv55ItyHIugpHy_HnPyAoIBHSKCH7Qx5zNZj8iokBwyS59-qFOQTUBbaabHgIueAQj9MWPpWVtx6whn1Q1Wf5bVSHbELZkkJciBAcprwVMBTCDp5_MxnT70LkI9bp8NLxQklU5QjLz7D2PENFQzv5ASsKbmEInk9SNpafWWXqq-6YJhiY6fOGKSwamdGTtB4X2pFhDYTxDqqZBVqiq5c_0AHkDzP6nH1SNAsVhLZNYy6WDzpdCP_tEzHwvnpjhyuUfHHjBEPtjJ51wDVkh-I79ncylEJpQ3oIESdPx1IyGdFsk1pFn3eq6bk-UVKZsEKYptQrlP9KzVJGVi-Z-aoWa9tLG0ZObkJZztt_umkM0y0UfrnYX10pmEb5mKldcd8DT0GBkh_ZSNRJyafPEAgIs7UzGqrB7gxwsa0GJ8KlZ_OhCKeK9tu9t_ADNioh_r8Nt_FhywxrqghCe1TDdCTwC13IfcITGU37HjRJEZzt1tFI2Rk_LscqQd7TczPoLdh6XopNTRu-aFJnCaOc1dEuH9eiUB5EVibp_dhmNKWiS9v4ZG2jEraIW_fTvOkGwlBi6DUrfzi1b51bz9dRMDzKziVVZqQxxGzkHrbZTH1dvVICmq0BA5Z1Rdw&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.056157&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRpAy07OkSSV9vhMdo_gDfys94d7GIIIWAcvNLdxnyDC9aRKqojmwkyZJea0cEGfg__nBEIG_-fHQ_8wSRy-K29Du9CvQ)

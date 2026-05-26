@@ -1,0 +1,54 @@
+---
+title: xmcreatepushbuttongadget(3) - Linux man page
+source: "https://linux.die.net/man/3/xmcreatepushbuttongadget"
+---
+
+# xmcreatepushbuttongadget(3) - Linux man page
+
+## Name
+
+**XmCreatePushButtonGadget** - The PushButtonGadget creation function
+
+## Synopsis
+
+```
+#include <Xm/PushBG.h>
+ Widget XmCreatePushButtonGadget (
+ Widget parent ,
+ String name ,
+ ArgList arglist ,
+ Cardinal argcount );
+```
+
+## Description
+
+**XmCreatePushButtonGadget** creates an instance of a PushButtonGadget widget and returns the associated widget ID.
+
+*parent*
+
+Specifies the parent widget ID
+
+*name*
+
+Specifies the name of the created widget
+
+*arglist*
+
+Specifies the argument list
+
+*argcount*
+
+Specifies the number of attribute/value pairs in the argument list ( *arglist* )
+For a complete definition of PushButtonGadget and its associated resources, see **[xmpushbuttongadget](https://linux.die.net/man/3/xmpushbuttongadget)** (3).
+
+## Return
+
+Returns the PushButtonGadget widget ID.
+
+## Related
+
+**[xmpushbuttongadget](https://linux.die.net/man/3/xmpushbuttongadget)** (3).
+
+## Referenced By
+
+**[xmvacreatemanagedpushbuttongadget](https://linux.die.net/man/3/xmvacreatemanagedpushbuttongadget)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX4W0EKExfj91tD26TWvNv6VoVulKmKFHoKH_t510_E5dxnB2AFBke33sfkWaw9C0Vevsh1qP7D7EqaD7EmsD6pQX1MVc_F9ux5fb-c7xzol8h0Kei1CvU6SLdSSW0OtcS1q9P5QnUE3LGy-A0OpVNpP0aXQg-9crk2ZF9jBGJRkP_dDy-hIQmiwG_EifEac-oFT10-aFVlie_4XHQ589l4gm9PxnKgMAunCy0nwVQmycTyNkD2XzPiKpkMvRmeAcCRXZuGYxBewvxd4f2su4uWER2_cyKOcy84Rb60poKcKKaUv6FeMXanan_Y-ZVa82gs_av6cBn2x2rDBTW87bmn3uiMEbmRoeEYOog4qF9aVZSkBA2oTGmRwMaEkMQux681R0m-Pe8PMojsxtQJ6Nkwhb9dnR9kYYzLG290z63PwcO_U7pNgSyrwnB_ZOynaGVa1sHELMK3ybIK8NY_AADgCY7nBuS-b8tzHF201xfeEsSu1nVAQbYt1QwPvYSku5f1-X9Kp_9bgnbO_P5CuyiQBRT3lkbX4QIrRr0d6byF5JX6z6QKAQrSWIlnBGf57NfaR6DxaTF1j0YbGSWehQV1gkk8aUb1hGBKSPlgREnH7cTntWQ3WIUvYIUa29gj54wwGL5g0yW_VetATj9YgyJfERtmbi0chmVnR0uCG5leScYe6jJNoabL0E8XjXMNgQlgcPrh8iHy2VOs9DthqHTrHDIBfKrswjgN_pzDtAlm2S12IrgrR1dqBMBQEV8_EgjL9by9oKEsW49Ppt-FCLylWhFMNrnDQVg3ReVJrWMeanVPXEpklZ_VOU7r5dUcQunRDTDXcjZsrTyFMi_Te8dmq2QO_InhxPLWkrISTesYzWcHXA_QQqGP8fDEPjRxgF6nDGtKA7VncxcI7DJPQOcT6Wdv8WxDiAPr4OVvOlsOeE8AiADNO4VrB1Va_UzrwEZ-Y2uU5N2oaV2IegauS_X2RKcdt5k8t3i70fVg_ozaT1C8Ixm5SwpaHaeXG8_WXwONRntse6MY_TMfuLPy5IDC1-guQj4imYXhjmhttMNZZgOeKVLC6bZcLLEOz-rAMKI8OUQUBaZyp7ylWV2kcNyXoC45NkCbWyM-JK11Qre0jnf6diMP-VLBfEtzy9lSL_6jod80ZfBXFE-dRlAl5BFRdoRyRO6IFt9C4Rnp1G7hWms2eDNzbFQIOq_oav7hN5QDZX1QZtRN4IjcXS6Pa_8g5mJjtZZHwgj-wbzkHd0MgHQQwJ3Cbe4_Gf445dlzVKdUJCtG3EtvtQ7_4NMI0Xkjkq4T2DhmffJ96kgHBMYlxMQRLJkKbsijMLWcsw53BTMkn-pLp90EQ_Sg9SNrDx0vTqROvyczgj48cC87IBiDpH35gcv2rIOPPYZiOh9z_IjcBl_IyJzPXxJmLy_u4hqegdHMYy6UYTPiFtUq3a-28bduEqrypfk4_DurTQ_JFuTX5AN19QwRSc3I7tnAftLcrjd-6If2aZc1frj40QX8XPm1AjPoOQ34JI97XZVy_jQdzdzqU_yg1yfbQBqgHkah7bmeGogMYAe8Mr_YDISi-f346Ymr96JWe8LRioN_ADcHrWaLd86pIXz4VcBXdxknqqmMolPK9joDMwzUK-Z9OSbn1tdghdrwMO-AxvMsr5CDvSFdjWcRqeFr6wjw6_VtKWSsiB0b9IvDe8JSZ3E0FS0WeIw2wA6VAioro9lYBYrovbQdPy3w2YmUHVNjwivMsXx0cEK6y1EH86jaC3BGPnHh_duqxtMiCQmuQ75Xu5ifEGbBwVPOez_9PMXTah0MMTb91T2yIcU07CNlFFQW2usjTLkug_fU21S61nRPXr1kl0ze-qF_MKhewZaIZQK70RkCdbse1mZ5Sd0VLrsSmkx4gJCz5vsfAAXdj2HbgACi02R7LREKTduHUpucVjdF8SHT7340HnXDP04CSkNQkJlmrGZxXvcGaNAsStjhusIxmQcYQUjHVpuj2podp4B4h7YO0bjtrjM4HIOusnslguc9tpq68V2yY1ax7b97U1GVSdeDJVQTpwNhmqCKZ_wZfkLQRjuRcx4P62ALxBFnLobchdxFgq3J3s4ZKtGuRwn_HRng9h64Lf4a5UE5wKfpqMavlYod4of_G6nT3rjpBgNTPatxUii-i717ywYTTVwSO-sZ6Z1y9OPery0eJpsuTEw0EoRN1c72iRCpiiEW9fEnkHnLjEkUg7K8MiMdXuo5nWinRUI1w3UzyzyXxBJtcAONlIgg-2pMywD1pasNrNntxpbAu0h3sGe8DmPCd_icdysCDQT_q_NrDNnLry7Xs_9WWXv3wt4_1kk2O-ifH92fJcHOmNhRfrqRZEFJTKqOifCme8S577fQrb7BWgXzecVc9hdxnzHXvGigriMkdmqyT5v-ij6yoaajyFli99jDir3HVzkcalBCwtPGweqjV8fESIpIXSBFQb1oYdNUhCy-Ygkjv2oLM1dNhzBIIZEZYVgBGpFeywpXoo4Vmnxy-0rUQTzSeWOSshFTImnRa1HiO7TCGWHPIpjkYLARqw-W&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRpPB8O8cHZz4iiF_5RDa6PacJVTsUbI60FiTxFwKIC2LYUOd-IB67Cd0PiemscpGJGl6fGs3lsqM6CcgrkgVUfQmcb5w)

@@ -1,0 +1,41 @@
+---
+title: cp_sorted_hash_lock(3) - Linux man page
+source: "https://linux.die.net/man/3/cp_sorted_hash_lock"
+---
+
+# cp_sorted_hash_lock(3) - Linux man page
+
+## Name
+
+cp_sorted_hash_lock, cp_sorted_hash_rdlock, cp_sorted_hash_wrlock, cp_sorted_hash_unlock - acquire / release a lock on an ordered hash table
+
+## Synopsis
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW0Ev7JgZ5RIeOG4EKWbaWhS2HjYLwfevwvA1HsBbaVKtOb1zqmTg7QOqvlAz0zczQtI5tDaW3tDJZagJu7j1tRrCvXsBmBOaskvfdLg4Caw3FmVLjM9VN7h6TJdc633ZHMVA2TGzlCRK3H4XACJJsao9pqqIfjktXeLyCNMeuOZRIhsBWPoRFLNCSjI3S5bWrssYdZtEGxRqnxtnQzyDTfrcR5mTwdTcF0oONxvOlThr3znzP0BGenp_M65qc2cJgqjbhqD15Pu26tJsXDpz2KShxjQ2eliDm80vO9uuMdglJMFu3pcQwQQfDue5emL2tq3-ooIni5tfH04NCYF-1jpjqGDVbKceDUF5HZqVWIdj9FlLtsNOFZ0DnjYGLy64ped_cUSGe9YxQIGuv7r7XQ2xB8QTT2kZt7ebEDf-2-Xi7yoKbUt4qeHvVYxvSwcYaLuyFiZvjW8jiPjDN0XCYAjP7Ib4-oLuYRoOhChTSry84I5yFdfj12niN4fHqEua2tJAgVUm1_ph1PQ-cLPUrYO4SZHRd7lDUifdOn3nR5citVF8weXOIM_j7H3_osk7e5tZJ5YbsGHvuCWZRE94i-b5-_tNCJp2BysWJu6aIqzgmwmXFRYKu-uXpfOiO7m5VdUUfaPrxgkP0w4bim0P93EbYd4dxZfHuIBolWD_I4a_G3bh2xFwJx275MWDabzmVX-K4s44b5dyHSfj-ip20hZLM0QhLURbv4MTcg16BpmEiuCGOYTMVMqKu8gtYMjOgVSXNWmpzDLNzXkpfAYUrQtYqUpF3pTsV93F0SxrgpDYleU1u9wcv0NkFHY4BsTksSBUoiugjg4wFrrXA2Z6cNYLAV_gS7oTw-USm_DZ2by60WbVFKAVz9P1ksMgHh6DSihC3jloXplIPJE4JfnZaw6tGPqQ-7X5V48kXS5H092UB2MhG_kU2LJKJNzwBvYdbamU4V0Il1-ol5WoYxkDQLJHK7og66lS8-EZ1GYAM5lM0_kGQihv6DN996MHjRaMmHZa4yJqM7lDxkU2Y_mmYsOG5DqAkSdFNWGyNxAi5EHmGL0TMbcpDkVhODxCvxCI5JAuaFtrZhAHwtgvsb6JPhWoXBgbcPAYajlyPQWRl7YagIZ92zWQYVWdvO5-vkowmQ7n1gmaUBYG5V9Pzm1NSu03lH5QfIiPYMJR_mqzadqBLCTy2SXZ5icfv3HnrIVt1TWwCmGHVoiXUUNQPwZXz2HUxLWkWcx4MEEkuO9naFTLQxNZDzMb_3m8sqtK2rr-F0bLWBexcIf009kaSXzC2K6XRYU884_6vNxmR1vrAbUOkYZYpgzENr2zQaFfdKCZoyxl4x3zSgSwReYcrk0QWw55XHxeDTET6FHnlCCxuSwvu3YvlMRYoecyNy0UOuVIeB-KLwYQAe7JCFuyYlEEOUvu44b79lDX6K7kfNTVtSs77h4HDhXKghTFa3Qot1ibwhjkiDm8IzliqFiHti8d7Jm4hLwF5OWVtd4BKA2khQ1fr7MNCXo_GMhLYjs-8YGSbYGg--2DsGd3SFB38uSzvJpOnDcrwtum8uNagjlRMkPvkZqTAo3UNMShHYqa9HbHbuS740jCpVmX51Ut4q4Xrzpou94qYRBpeYsE_Re_TaLq1ze9MhXFh3yZVFuYlpklgRo8USI5ohKanSDY3ywCzh6uP0jbrnlT14oFRagvT-CMEJxXsEKgH4KP7oKJtjooFgpSw8qCyg1IjCuKeNkXQYSyFvQeUmQBd8LBim09yrMW36h67XlwD97OqOtKE6gD1YcmXVsQE-H5HJE0q4d6b_yhuD6U_XGTNQ3Mq5y2aKb7s6f3dsTvi1jRuySZpHlMpG5-ohS8Qn862FgLJ_lZbrj9Hwnsrp7Yxk7onJ-c7mlzN1JHatTe4YuTRWzBfBgUsg5pIk7R6F55uBNBMG_2KnkfoTuVuKBt0p3jlgr1DleYgA8n0m4CEei5NltNpqIH-Ja4KiWzndky8d_4_6k4g0IqGxIwrSZNFC9Ru_celiZVdXIEhDtnA5yCaCMjMuNAcCryUIFTyp6ftj9GP9eRQUPhsa6zb9R_wNsv-NL8hMmamMz_aOEXgWo9klOEtOM5EB-oRC-2bDKvIl6dfcmgTobN5jWdomiYTia37uKlhPW-KcnCllAZiq4ErJNJFNExp0gKwSdLWe2OFmFUy5ZEfmNqpl2OF-L19dpZeIU4l1KyInsJseWdI1gGN8HgeaKvm-fpTWPTLs1Rr6SqwpNQS_8jOilFWdT1PSIRQ0paz0zpo9SF_h5MfhJE8eldHgUzfTnUSQt3sulhs1q_2GwG639-3adqARX5H2CziHOzJUm_KWCGuLDPNaWTqV2NbuelQ6L1--F52r4-_ipq_KtrQzYpj9o5zyt22XwCBtR3BAlLPcb_J0YxPfm4mXoQtA8fJZJsbM_MAVGFn0_KfperYS7IP0lW0bxq6GAynG1KVvS7frsSsd9Q&opi=122715837)Learn moreReplayLearn more #include <cprops/sorted_hash.h>
+
+**int cp_sorted_hash_lock(cp_sorted_hash *** *table* **, int** *type* **);**  
+**int cp_sorted_hash_rdlock(cp_sorted_hash *** *table* **);**  
+**int cp_sorted_hash_wrlock(cp_sorted_hash *** *table* **);**  
+**int cp_sorted_hash_unlock(cp_sorted_hash *** *table* **);**
+
+## Description
+
+**cp_sorted_hash_lock** locks the table for reading if *type* is **COLLECTION_LOCK_READ** or for writing if *type* is **COLLECTION_LOCK_WRITE** . The table mode may not have **COLLECTION_MODE_NOSYNC** set prior to locking. Explicit locking isn't required for single table operations (insertion, retrieval, deletion) which perform locking on their own but rather for transaction-like operations. To prevent other threads from accessing the table while performing a series of mapping insertion, removal and lookup operations, the table must be explicitly locked first. Tree operation functions will not attempt locking if the current thread owns the table lock. This prevents deadlocks but leaves the responsibility for using the correct kind of locking with the application: if there's any possibility the application could change the table structure in the transaction, the table must be write locked. Actions which change the table structure are insertion and deletion, and, in the case of splay tables, lookups as well. The cp_sorted_hash_callback functions however scan the table structure without changing mapping ordering and could be read-locked.
+
+Calls to **cp_sorted_hash_lock** must be coupled with calls to **cp_sorted_hash_unlock** after the operation is completed.
+
+**cp_sorted_hash_rdlock(table)** is a synonym for cp_sorted_hash_lock(table, COLLECTION_LOCK_READ).  
+**cp_sorted_hash_wrlock(table)** is a synonym for cp_sorted_hash_lock(table, COLLECTION_LOCK_WRITE).
+
+## Return Value
+
+**cp_sorted_hash_lock** , **cp_sorted_hash_rdlock** and **cp_sorted_hash_wrlock** return 0 on success, EINVAL if COLLECTION_MODE_NOSYNC is set or -1 if locking fails.  
+**cp_sorted_hash_unlock** returns 0 on success or -1 if unlocking fails.
+
+## See Also
+
+***[cp_hashtable](https://linux.die.net/man/3/cp_hashtable)** (3)* , ***[cp_sorted_hash_create](https://linux.die.net/man/3/cp_sorted_hash_create)** (3)* , ***[cp_sorted_hash_insert](https://linux.die.net/man/3/cp_sorted_hash_insert)** (3)* , ***[cp_sorted_hash_set_mode](https://linux.die.net/man/3/cp_sorted_hash_set_mode)** (3)*
+
+## Referenced By
+
+**[cp_sorted_hash](https://linux.die.net/man/3/cp_sorted_hash)** (3), **[cp_sorted_hash_count](https://linux.die.net/man/3/cp_sorted_hash_count)** (3), **[cp_sorted_hash_destroy](https://linux.die.net/man/3/cp_sorted_hash_destroy)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVsWsL8Q0jRRX1oAkxIeGaqYqQll94pGhRWhyrxnH4SNE-om-frB7xgk3_jOpewbe82NTiifh-lBgb7mEYQ76GjfhuHmzQjl8mTNDIc4gY8JtEpSCzjzVrhqiKUb5QYEquZBMUEXyBddMe6VRuTG7Ecer_zdVeX-1T9haq3EdG8s8kpTu9OgG9SCUlZsyPr0Emn334yGHVqw1SQx-lFq2yV0fXm8I7-Bssww9g8K3UmcM7eaO-vXxDUtpxcolzLX5vuYnqhjX9folEYXsCd26pxpNN8mW8rCn1VUC9Q2UvG1YEC1_bPl2QSHVLZcWzHMWLhLmjSRLD-aT2_0UW2C6WsTzXmrEeH2J3A0s8oJ7LKqwlxgD2tmxkzGal7zYTMh_2nNq8GXdgpcSj9wS1MXlsZRLigiQ1LhGJUrwR4fv0deQOY99U2Yxi7Xs76yVjp8xz8ncxtXdbqwUGm0ldI6tu85tsg-TdNwdibFz-l5jfuT567EjaSP-2z8gAC-Dbd11AG28H0vUSTlhTTRmJrCV9WdTRdRf7Oqf4Z-mdLc6HX8ByCpI6tTumiFaE3OnJMBHJ7fhXXDdu2tUMNGTrJXTyUAP1s5sPZk6jQCS-Yd7egVzbZjMEIOXEA-OPRKc_yXpC6kxUWuqULbvzwg-3CjMXkGRKGw10aDMikIx7Jrr9a99doL9DwBY5JasLpvyy8zaZk8van8YHrx-9bsc2DQ218IA5jUZ-n5ZuScrfR3oFcgJTWwmWzK2OB9-mKkKFT0vJ9LTp3R-FlpHyNFh6cyQ6rK5AVNX2eR3F1lHiZjAvdQvcHAnXPgC-jN3im-6qIBeyC_aUEJvt3_V3N1FhbMINMvt3VncQ06DeIgQM04dprWDTloAqbvZImouA2HneM1prmTzIWUAeGyiLbs3YlxDM6Rf-gqrldinI3bUmoF95c_dM0z2UC1wMDoSZj7GIqpSDZvNtyuTVDx0EqrQACpQT164rUSKfpmrk_RwqSliE7Vb6n-yFEDeAk76mOvn4DCqNrJYJDE7O9yS4Fx2RxilD5e3o6YY4Az1xSBFboPNqNXu6MaCIBsTR2UuXGCPrXXF7brcbK1OIO6NtRb4QHXoR43o9n6z6o8StYJjEtOFKBA25EHQqVHaK0iHEladixx3syRuGsZdRMG6PRCZ4nS1Jlrs2vVIifJ0sH-A4Xhmn6GtO4i8Wx65bMaYIgQcTmgR-YzvCi7TwV_JR3fjmkJyb8HRPgjVWkZI2o8e3bKkvpKTprrKEB843Zf_KMeWCNcrHIW3BB94MqglwI3mb5dU3vEy5MwtSZswIAZIwvN7KqSDVANgNJ7Ojj5i_0fyVS3BM58fxicO8VijlYJ1tjz406xWxNNJP9kaQmwlGuJsSFPXls-Be-WFzToCIq3HuWiABS_-JFztDJhAnFvmhPIpkirWDXFgBZxzLFdeA5p96NbqFWoKWiuFR-4mfAou-f9pP7o-l3lKR5qOWem4B_NP_KdMIfvt4R_4bZCqulUKw3Io1UJQKME3T6qK0kYZm-qpDX3Z63A-IPR1OqGGDl-soATuyyZyCOzwH8vdCB-pvtv3WDIkyrhhMCBizCq6bFbOY4k2jhHkCxx1gPVvBE9xbfvF9xYcuQaxjhZZtDjXbi5stYu5TLvr3-AAEo5Bm-Q17nuLyvfw7N058veO0FnPr9HqfLXtdmSAnCgSXlOF2-iiuvZ3B8JoX1aDYf8Yp454b8CpcdptiggUwX4EVJkHHuH3Glfy_O6Vj-CIvEdM1RpXbNJddafv26fMtjGOdABZlsl3jdOwyG38a_aqTz0HbU36Iuf2Xd_mYlhKUYTVRU9eP7Eo8Tq9oI6a5aPpp7W6gCVlOm-gF1CaXxopAQR5pseRYuPyLHxnEdxE9Ov7qip7mTVRXjS33j4eOuXAeCm_YhW_sWQj-mDUP3nj5nKyHMN81D8gbmh1mrO4Y1boy_VCNp_OMIK8QjftzkgIh6swe-2SjkBn5KwGZmO1lBef82FWXWkKZeZxrk4aDX3gOaihePTaE1q91j2k8F5_5jpHeIw3MHxzZtTvero7DnNOOv2Eh9REPd8KwHUiThXxRuJgloWZT4rC8r0gDIIX6DZCSLNCac__Gto-UZLdQAD9Ua1IHJhpg81_8RsJbgy-KPQ30OyoPuZMfA_x2lXaoFAZp7s1o6tv-AYQp6L0tu-vDm2cdTVs4Dpnpk768aC_2BZdRxkWUN9o8Me0Q6plcuZ5asNuBAD7k7qQdKyB46yVUgQd6GNZypLY0uC5kWyVx_pwSCOUfsN2jElBwnREu0sqeJMIblvkgtgPzpn9eNpxe8n24Wuv9dTHQ6chbVjrqhPtqPrHq69-4EVAsc3B3UkV4n72gTn_FsmtW4FCXeUlE6FMhVeg6BA2XCTyv3tr3ND3iMD19UAHdOZ-rZdOYMTQeiDVWachiMfPmzEsV3MlUrFJFoW_YJAW9Y-qemNlaA28nSLWKeqda3E_QLcUA1n5Q7o6av13GXezH4&opi=122715837)Learn moreReplayLearn more

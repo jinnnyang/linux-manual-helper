@@ -1,0 +1,43 @@
+---
+title: "dpns_endtrans(3): end transaction mode - Linux man page"
+source: "https://linux.die.net/man/3/dpns_endtrans"
+---
+
+# dpns_endtrans(3) - Linux man page
+
+## Name
+
+dpns_endtrans - end transaction mode
+
+## Synopsis
+
+**#include <[sys/types.h](https://linux.die.net/include/sys/types.h)>**  
+**#include "dpns_api.h"**
+
+**int dpns_endtrans (void)**
+
+## Description
+
+**dpns_endtrans** ends transaction mode. If all the DB update operations between **dpns_starttrans** and **dpns_endtrans** are successful, a COMMIT is done. The connection to the Name Server is closed.
+
+## Return Value
+
+This routine returns 0 if the operation was successful or -1 if the operation failed. In the latter case, **serrno** is set appropriately.
+
+## Errors
+
+**SENOSHOST**
+: Host unknown.
+
+**SENOSSERV**
+: Service unknown.
+
+**SECOMERR**
+: Communication error.
+
+**ENSNACT**
+: Name server is not running or is being shutdown.
+
+## See Also
+
+*****[dpns_aborttrans](https://linux.die.net/man/3/dpns_aborttrans)** (3)*** , *****[dpns_starttrans](https://linux.die.net/man/3/dpns_starttrans)** (3)*** [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXuqne2jOqm1o87CBnbcpJks_qfoSqGfTF6MD6XbUrwIfu3CgP9GArgSgvEHSEqrOiLayEG1QPFVoJ9tYnlfYGoDJxGjbLycm8hYE_R4hUfWvkB7X-5js7tdW1nkJI3F0yxFhY-Qjinnyd4UTsPhDPPFTAwA96GAGrShMknUDV0NpUcVvemPGuBp-vf0yeSSho7mLiZgaMNL08v4gBtQvtcTF2ARMAJ89OUA0wKV1N2I9b9Y33Nv3IthwmWyvy8ztoYiS8wj7SB9lkmeIC6FexBUsCzEfkBF5_rinC0LXXdhi9Yu2KWe2xYdx8GVDHMKbOi-F9DBWLM0mfNeEGQ1WlYMSpLn9znRZ7d9xXKkQHzrfme9KkMp6uZq8mGU5QMGl1cCeFEId9vk1vMnK1FRzCGA2J1Ce8gMIW3AOz_P4qmOgIpcOp-xRkFgQaU1WmQr2YO6TwbpOvyqa6WsLtG2YgUAQWgT9kwOBP9fi2ZAjmhp2VWd1rLDvbJ71ZitS2zhODVzPiwZ1Aydasi4d7yl8j_DGMQhuuu5akOsF_FZyUHHlBJyPP-B_jNVEoKYgst0Op0nS4M04QEXKHQfZ07YzbADNSLHfQCtoS7JNF6rxko09PmO6v_0mtRDZClQ8Da0ACsccYNBNpt338yYSGFAL4CbCMD0gtt2aa9AsQRbVBBYecQgdJuM9jmoylgy_Z0Y-dCmzvoJotI3mCTdpJjKjfba3NwGJG5hzW-vmREulrnj8QlzA7UmBzheQaq8MRQl9U8oKLLbcm0jR0dCK-m0OBzItul213jU2rNzbLLu8m7XrA9ISswzG_kCMm5zIj8_BLRiw2LvhKvLRejlILrdykfCSKUmbQUo4CcXZpQ_eyTcT3cT2n5Eeo_lQFmO04_MoWLVIOx7MCIIgwTN6ug5o0Hu85RGmB6sCif9CeXETvVPpp4U7uOIy75CrACimcr9o9lAz6pZxq9tXUl9WidIUyKGtPqepJCsXSJFselpM1lGwDPcd1KwFx85Hp6zWgs8zUkucxpDw_lx9Azm5LYNS5_tPt1S4yGG_oRq7pWPCGwIOydUCOldGImM1rnEmmVdSCtouwBWJREU9IWb5fsTnQvXZfz69gvi8qUBqqlx527zF0WcKs6oNBeA-IDNFTDcGO3RkstKk_NMC_8y0vcmzEYmy1zP6CY_ooIldRLrcZGBU6Fa8fbqTHSfvBpAGT0kek_Xh1yQPEBD1Rx5kCChLYb9NHqVHsA0TY_EAyISXZyrbmd0RJUz7D8GxOkOnkxe4t_lk6wgthMK58nRly90ewC2tWIZvdP0em01iB2C6RxYGvTqLY0M5YPJ4CFQef2VmmVYpcRYWa_U-Hx-TGYhNmGUSMKhgLAlztOPfYZTyxNoIsLhj_ePzHD3JEy6xZkzAOMBHg0dLKBwifa14jOoT6fgKd46B_VQxiHGBXDoPj5pWke3MJFliKqCsSG8RZ92dJhb4CFyDWR9IbnlyV2fTLpCr2OiAHPSzt0nEa_VPkCiR7itzJpxpcqkrOgxmvQVA_9j-9CezlJileF6LM2-_aE-G6rdl3AAEarmNVpmBKNBskeOyVTBP44Cxt0q91w4H3E2q9awMwzqxI3706B_NxOd-cUX8uw02pVemQcRTZ5Dj8aRlFVNl_NrWZafLyUEscmB-oGq35GNgCpAFMYP_H1qf43A3JU7y_j7RnRWnoQWc8G3x9OEuqTAktqTcXaMJ5C2ejLqXb0Mz6E9Q5iEEd8GOetQ-Bo8LBpGjrkn7gviaI1wbDFF2DoEgJL24I_YBC4O4MC6Rz20fV_WobLVbgVyV71sILeyYcSba9ANv6jZr76NUxXLp_3HPnZuWL-Uf5T19mCpwPYBIt3iyZ91jHwCocqJILIbx4KZ0EJqdwhN1jWaWQYEh1hlsDGKjUMzNw06A3XYd6gnY8i7WtFL95Jc7tAhe3mpHAFt5GULmMqBsmDW4oXUu9vam_KLNUC1xEwzln0j9PTTjucEm8dZUiv3y4bT37Cth3k37RmYYZUOBwJt08Vf4Yxm3awYkFfNMh7l2BsEInwPefIOYmQXy-C7542qTCwoHDbp_r2deAoh1akDDvqO4IcqOu04CQiuziBXurM8yeQH3HZN-ETrayQ6ll7pRHrqeqXzJ1T91stIAd0MQIwgynBIaaaaldEopya3G6yOZcgQkg1VZOXQS-LGD4XmNwjKZlcozcTYfinuimpO_SDyCC_NToqGkVrbKDUEWyDv7ASFb2POSI0L2zAb_7DM_UyQQGLS1_1nCjaYnMcddpn2I5t7O1ARKJNncmMia90sGhDxuSE0QU3sD8wk6sVziCZtgFxyIXVdlnm0lKuSNMicRRGmaTTOrOmhv_124HbE82no2gRwYlISHWt9WGtdWEKA2WINOXp95QNsX1bVwJEUWEQEWHPldSoGztGPHvru_RGhYtfOdIyc-4DGC2N8kOgt-FMdWwbmlMxxAIncnq4jhmxxNWrTdnxbvC1tUByxM86J6HI6o8&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ2GC0u7noHshVwJ2L7rIWvtr6eJTQDCB-USm2HnC5frGgbKLusNGD3WpHHmtrHdF9Xm9FN-Ym3LnwpUMTFBn1VCreVqA)

@@ -1,0 +1,45 @@
+---
+title: wcshead(1) - Linux man page
+source: "https://linux.die.net/man/1/wcshead"
+---
+
+# wcshead(1) - Linux man page
+
+## Name
+
+wcshead - Print WCS part of FITS or IRAF image header
+
+## Synopsis
+
+wcshead [-hrtvsz] FITS or IRAF **file** (s)
+
+## Description
+
+*wcshead* is a utility for printing the world coordinate system information in IRAF and FITS image headers. It converts IRAF .imh image headers to FITS format before extracting the information. For IRAF files, the image dimensions and the object name are set from the binary portion of the header.
+
+## Options
+
+**-h**
+: Print CRVALs as hh:mm:ss and dd:mm:ss instead of degrees
+
+**-r**
+: Print first dimension as rest wavelength limiting values
+
+**-t**
+: Print tab-separated table output, with headers
+
+**-v**
+: Print more intermediate information for debugging
+
+**-w**
+: Print only first dimension limiting values (wavelength for spectra)
+
+**-z**
+: 
+  Use AIPS classic projections
+  
+  instead of WCSLIB
+
+## Author
+
+Doug Mink, SAO ([dmink@cfa.harvard.edu](mailto:dmink@cfa.harvard.edu)) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXeDL-belYH5kKN_mjHC-blwI_rj7nvETf9k5Joev_HOFOtHflR7jq_Bc-aRHD6jpQNG-ui-Vf6-TR8s9V9F-On7aONUigozm_YSnDOkSvSkYBmD2nSdeSSLSEZnkl4G1gutvASsovdZ3G1EJe672QrufFo8yDyZ8fxfGNldlG3HinFo-KTdg5CqziPgeQZm47lTomt5bNgw0OS00dj0syZ8Ffszn88S2atAoskYOBWXB5-C7xM9DblSCH2eCXZqtKCktSGkt9ltjve2H0kC3H7mBeDetkoespYWySOdkiIqQy_B5XdcrEAKLJEs-_jduGQzx45a3yzH6oT4hQAJJk9fUZf8b3ma5-WKNQ8SolAD1CPBFvKUnIom-73oI7vfWzxJarOM_g9h57BXVmEDU9N1UgJ3c8WHk3RtJMezQiYPU3IqDEPp3l6g-JL02cZ-r8ZjhkonlGudPlzZ6R-puBr5DZhXp_U-W1-k1JPfY3B-UNLMY2kez0LyVdjhVgwLz_2PktvzgTZyjxpC62gJymm8WHfMucEulqs44_jSMKbb3R7EMJpwKKCt5OfKzIbAp_kHqoE2_03QIq6rAL9_DhkPDW7z1z4WWIzRBW6lzkgBbiQbZ7OXMbYoAHAAaj_JRMKU5mx1Rb8a_mE01yDeh6uPLcVU9BTfw5lX5ZEayOOXxPnPywu4dpbRNxCXTOZfocpN8lzcrs7YIwfwyYSIVZ6Hqr9Zdjs8QWgFWKbFwRSYnIq6trLEnvqgINfZFtSajwi_pp8I4CadVOlyB20jF2139eBrktpOrU6a5GKRUAkxPIVF50XVQvyo8mbkCFgb-vuIZhaIWKkUoT90e1nHb1MA0kmwE133ldBYryxU9DQDT3p9WVGJ86JOflAsUY-qC2DyO_UKCxKv8KWaiQP-3GEsN1C_YUe4seYRyiulNGt9eG5Xl0AXQHqBsX_gzJWADNgXCW7H514q80E9TSmxHCIEY3KGZR2KvCmnxlUS0IImkM1mSerXqWue_JJrhCXbekyT6NPV4e8f1W2J1eZwIpAH_NV1oKRGykF9KUkDrtcmiJUKeCODhxxbDvwMjZMLY3SBWnxJ2T6L341yKrsdrJBK0DqHeCUwKnHL8EM2O_8j1ytGhtEHPcA1uOidxlKafBouIO2C3HU2uTs1f7X0TnXrcao4zPo010nfb5NDNyUvf82YCSXJJEwLJGOaOnaHPznb03BiPvHdUfBWSKu01vlr7iYHIMn2z0NoHc64P69gcosLDeLjK9-YUFv-sR1GWQTmblJo1jxF5UmEMc5PjsFO4D0BZcaY8Pzel2fXK6hxMJ6D7ordHMuN8rovkTOiaSFSkyPnglxItKarjj3pjbjCQh3OvTIv1W1-dI22YRgzEBznt4fZpFch5_KfIZMatHPuzrUjOKqb4K4fYaDQG792ZjPNKukU68PmRqd0rQ92VvNqYfr3M6wtEthVbjJVCkaFYLcmXW5CBKmK0326R31EdJMi2PNgPPQ9KYgsjYH4dhPzTCm9ZKzYii5O8VAgMjZ6APWa4VVKmlrD_nEjD47lQA3ChgO8KYff30YKHyog_dSa9Vg4wpYDtYZuHHrikaIi0HXAYTxh5l8AE_78iEtvhrFWhBMfB5CloyF-QOfF8O8xPl9PORAPMSIcbwlFqLBQSA5le4vRuPNJtBHPvPx0xfvfrvaJHdt3qwE2Gkst8Hkqq3vCZYOmOdv4orqylN_i_6Ti1jew-XffMWoCt1FdcKzhxV3LCg7THCkNCCJgzbFY6vBQ2PgEr0reL8R1QWLe3DLbH_lhE9kKbQyfZcKMX3uuarT1Qx93wg5rROhe_NPIVbJB633awDWBcs3JkIP-rodCEkyU4zPomQQAgYQnk4sqf_mxsNhkRtmqBeMYcV6NqwwafnPzkzXWXFrf-C1xxZicQOXfTef4gahDLfY-mrU8M7b3sF-FOEY5yzsaPPG-lzkQOaQqHXnw-RhGJFxfD8cEqoXDV_QyaBqg1ut3xaWgeURJMVYqfPmJ5Xk8yIg1rs7V3PlcVXCt2NbKX10eec8klSip6sPr3qdREARkBEMnnHJ_1K5mo6J9DfDKkBOvJLgpyhJ8Sa50YjOC_H7GbQGe4N4Pm4G53WpV9Wi1Y3fLqMR7oHsN_-CjqWQPDGkFK3u-CoWXsFq7NGOrB5DZymQ3S7aV1VTJ5NYdAzOyjZHJ6RCLsfLeiBRAlF6wNR0tZfE1-JupzgPgWGq3aMkmUSad5z0lPljwXplwM4UQrM72tnE1o_kniT5iP9fLXeF_QV2RUfUzznzOFXnBDqN2nneG0k7ND7uZGA7CxvN86S4O1qFaQYR09JBVh-Qmt30wtdJv_MVvj965UTB4ythd9oKzwbB5P6x-i1_-l10d9aOvStOW0leSfcdGsipU9otsq93bFrXcqbJ3C9LYQo4MioRzA5rxf57NGISZb-kEffQ_cWUPQGWulngXZF6JDKOvh_hRCogY1NQBEHfRhYKWZDKGaiZNhykDCfCV4EVHngu0UBI-RuC&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTUUojOGcVn-FIElpI7ckM8bq6oHMNnQpzJfuXTBFOnGYd899XXSQ1N2UVJ4NXrMOxaqiJbORf59YH4XAJ9yEMuQNu0og)

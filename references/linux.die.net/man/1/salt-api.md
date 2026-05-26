@@ -1,0 +1,45 @@
+---
+title: "salt-api(1): salt-api - Linux man page"
+source: "https://linux.die.net/man/1/salt-api"
+---
+
+# salt-api(1) - Linux man page
+
+## Name
+
+salt-api - salt-api
+
+Start interfaces used to remotely connect to the salt master
+
+## Synopsis
+
+```
+salt-api
+```
+
+## Description
+
+The Salt API system manages network api connectors for the Salt Matser
+
+## Options
+
+**-h, --help**
+
+: Print a usage message briefly summarizing these command-line options.
+
+**-C CONFIG, --config=CONFIG**
+: Specify an alternative location for the salt master configuration file.
+
+## See Also
+
+***[salt-api](https://linux.die.net/man/7/salt-api)** (7) **[salt](https://linux.die.net/man/7/salt)** (7) **[salt-master](https://linux.die.net/man/1/salt-master)** (1)*
+
+## Author
+
+Thomas S. Hatch <[thatch45@gmail.com](mailto:thatch45@gmail.com)> and many others, please see the Authors file
+
+## Copyright
+
+2012, Thomas S. Hatch
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXyeqpFVaH1kpspJ19-Pv2UpaIGiCcBOwASyPnK-1ijkDpC3wpB6qcvOavooul9qP4H4CL2XGOuQAFUqgynwuyDFjvF-tIR4dJvyxTqUWbMWKUQz9AWw0D7YqevERYNXhGy0wyBICWJ_VE5Z1UM1gE6Lk_zhvqu5Nn_5FX9Vb9vuWPx4Gf5fosJXhxOq_uJxB5ZtFSFW7JdAJYfb5VsJLqa260t0hucV88iAvcsNqvgXNkCsNYLlC9VEzZR8asCNbWMwgUKe6HiqefzsPsUGfecIaP5q_N3PSUsPO1Kc8JDMSwhtO3NavxwZoHnabqLhir26egCPWj2NjS-wpvgCzk5JOEVB75GBjj-jnLbHnbAq2jUwXPNQC2_lUVANKEG6bAEyc7VI-Gr7kpi2_8k0Teo1ypa5YvrYuOnZ-z83M6OfeckC7gOQCHtAvw2yLxxZgRpu9ghf6xXKoQOAIOlPF91YAwnvdaEzFY_hDsO3hqQF4YXQN6abX6BnHI0oLxJzjgcbwy3_lKz7zZ3rA9LDwlLhGm9K2t8b9WveyUkdiAE1L8DbV_RF2F-5nTjn81ot3KOXD4vrxhTQRQUL_LQIpTP4LWcwJDLymoaWwjgF6zUSpWZ7UVPJMmpf7N3opOLtiFokJqO_IFM8P0xT_iUD6Zb_H_X7cNIUdq5D4ohJuh6SgeiZMvhrfhZaWyt6cwRtqQP-KW7RWYP34d4uZs3VIz0qe4sg_Y2vuj0MJcxsG8iSL_dAdj2PXgwc2TcHcODVseNVR6U5VN2YH-sE8jrDGpIbF1EloY5iLxpT57zKC7Am9eHb79NMaWbFPHS-19A42r2rArKGi93esGD3TYpWvfjburrG_dAboo0JporzWUgyT9k20SPx8EjHPV1NPsP8O1zHx6Th_jdArC6HL6mAH1X01-rOC9KJfcrweW25FFI9Fg1FU1hg830MnWvt6Z6An7NQNOCDyQa4TohH3nrLN_TDU3Tl_ToZkIiLZsYzSQcYqs3X-osskBhKgklesM4q6SFBzfHvMqYjiH8fylyroVcHT7GqT0Dcx4nyAoMtU1eA6wrQNB08oQ_kTnWHpYEZBI7XaCfsWwE8q2s7-DAh8kPSvX04E2xYYefjsffA-zruBXNyocUQwsxD4uNBEze2vnojqMMBq4DV5nssu4u-PkQH-SRuN2zaiLY5t17ETaO3K7d7gkoWdMl1kN9DmMLa62EI1SmvpcP0wMHG0GjDrZdImotfbXtT9BB7-gVeGiLXDgEgnahxYfnNAZ_bHjGgRWf6ID9eIp-8pmdCGtDDQtkPHKZ6aPzeo3t14p8O9inctIgfNjtJ_GKpSipQYwAqJMtpwpKbYGc9rqqul3-y1Mih4gGIYAkiylzYCaofnLhHVlRXyNlE_0gzNyf4aPKwOA7cEiUYtLlopsnHCRvTLA8hWTRpv467Cccwsd0kzxCaRERCi-WGpDnG5U4mXJeoVyIAJNUTfMalxAJHKf11gYY4weMqRpryC1hCTZ-lDIFoW8f8CMj8waGOmsbNRdqMIEF2YhaRAQjIQLYcoUiHSintCXZS5VvvkSFMICdygyd2keufQ5Yz2Z-U1hgpXNKzLtm-UFjodvtGR4N8HNnsOVheu3lyoDk2U1xHO6_wX9Q3s61N_dKn_BrkTmGIcSoJZNDqKjd23fV5qkxWbAZTX4tyDzpehXwSSMeTl90nuMqt5bR7ZzrnqeEG4dp2k9VOzWCO5aKlLuuluNidGVGe3jtRB1xOikm8d_BrIxlN-pAZsVqCSWB5FbYs7xBvVmD1qpttyk5VH56ZhNGzVXmcmoK0lLmcxv3mZ-W9mROSlf35tfFF_izXye_NyLNDdxBvRK-WQNKtGP-NzauO3AkApKqcW3skBTd7JRcsX9jNVJFMya2-PsjTS6U8swFDAkKS7ByhLfVmdTWDZyFaiFZE32jVxMs4frQZPZiJTeCvfNGbFGRR4QAh2GfjLbszQY2vACyIOLsVdROaFvpuVHmmTmErqkt2G-FLVaEUTKlXo5pVHMPRFDdol_OqYwmbXZuWnVTA47ooswXUVsTempNXjIQ_xpeGUDDF2vPu9MFbdi3nNVA3xrLdx58Hpay-vflhAPNBT2oZq2Bjmx6q_OizS2y97qzFzF1BzcDJH7TypFWquuqDYkvJJpeD7NuSfY96Yh_oKC6uUJyGmtvVn6ydn7_gmtbn2rhmUUgDWpIxPhZinnIWAe7jO8r66ArPsD8sLm9n0Sgvli3msCS1qNgy08sFB3qcB0eknFM3X6nvaR0PfRUt9sWSW3n5QH4e7M5oDLSRu9aGKJgVEbcVuZFiNWVCd3pMcLoComJpvtFHW0SaNRGr28ZOJXBOI_ZRHJ0ccd6gRevhqYaU045MBu14-3d8Q0BBFU_2DnSsyh-Sqg-_vdWQ0kBxD_ETtQn4Hhpq-eFbk2CNgWsvzlwcTrTQjDdRVvk-DCyIIYsbfR3Q3q1r7nZixtKXLrtRVSqM0beIKyKFGueSzhOQsHwwvXtgxhDzaiq9Ibzjrb91kjVH6qSujqfo4jYcpl0uN39al4irHKfYSus5jIvAS_XQ6aoGvVXTLnPaOE9yWdTZAfFTDXgfDKAnvgNXaXo3INiU58gmtqIe8io6o9WgB5JYbKLmAlzWigjwTi__f4GuqvS9cjr1UNpgJ-3CJy_Y94hu_nROcE4mxN9u2ROmgDyh3x9GB6iLEIIUbMeUme4E7lIRKr1NTxAIV0nbZhdiN7SNMqDdLOzapLVtNgdwrmQx3QYrZE4JAZqPAGg-4e9vZqdBnji880r7LaRf-K0_DgOwZ-4kHRvke3fP9gTUuzX-8TmSymOy0ZA2SK8wfT3k1mLyB5q&opi=122715837)Learn moreReplayLearn more

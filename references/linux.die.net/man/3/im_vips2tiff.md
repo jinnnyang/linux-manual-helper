@@ -1,0 +1,133 @@
+---
+title: im_vips2tiff(3) - Linux man page
+source: "https://linux.die.net/man/3/im_vips2tiff"
+---
+
+# im_vips2tiff(3) - Linux man page
+
+## Name
+
+im_tiff2vips, im_tiff2vips_header, im_tiff2vips - convert TIFF images to and from VIPS format
+
+## Synopsis
+
+#include <vips/vips.h>
+
+int im_tiff2vips( const char *filename, IMAGE *out )
+
+int im_tiff2vips_header( const char *filename, IMAGE *out )
+
+int im_vips2tiff( IMAGE *in, const char *filename )
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNKZjc2TkdldHBRREZlUW9SQWdkdkM0RVlRGAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAES-RAK6hBodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanNzdldYUFdpbEFWRnAtVGZaVXlMNWVKRDI3V2NwLTFDbHdqR19YUG9sMDBxOGpvN2c5ekJtZ2ZXWHlUY19vRW9wZ0lLM3pGOGJaUWEtNndSWlVBXzBMQ1h4SkZWYUtBY1BTeFhWTEJEbkVyb1VxT0x2RWZrR1BTQVdPOWdjdEMxOHd0VUlCYzZRY2xtNldUVzluTmx0UVJJNGx1RC1QdzMzaDk4YUJ6MHlibXU2Wld3THFSWVdfMjlUa05JTVIxNWhsQjh4MUNGdzkwNzFub1ZwdmdrQXBybVZDVWJ3ajVrS3Y5NWVKS0M0cFF1NzVycFNjY05CcDlTZDNkQnNvck0tUmVZRnB0X2xVbUw5U3hiQzMtb3B4QTJRT3ZkYmVtYWZYY0t1YUt3N3J1VTVxNHRFWnVmb3B4ZlQ1QTJQQXo3b2d4SzZ5b0VjVXVleUx1cE51LXFEUG9mNDVOd3AzendvZUt0X016TlpfTmZaVTkySEJqc0hndDk1eml2TVd2d1ZIdjNSWllpakdFdU0zWEd0UHJabnFkZXJrdWtBY1dyVlhRNFBPd2dHaXBJbzBySzU4QTM5NVJqWHZib0FZcTAzQ1RQRWd4OVo3ekZDU3lDNU9jeUZ0Q2VsaTZWS0hwWVBQQnlYaFJ2WDhVWkUtUk5IRC1Qa3NYdnE5d2t4cHJCemNsSG5xaWhpOWdIYTBFMGx2ZjlXcm9kQUR6WGtQWlFBSWFBTU81V0lfOUN3YzZ2S21MX3NDdTNTTzlRVGNEdHRmQWJ5cmtCME1NbmJSRUt3Vzk2NlZOc3RxRl9rVF9Cc0prT21naGFkTlFpbTdESGh5dENINkRLVmlZS1hjZnA0QUVxTTZyaG1JaVdqeXQydE81RF9mZWRheGtJcnl2VDBkaWwzS2tXclZ2bHhDeTB0Mm9BbUxTTUNmYkxONzZoVmVNU1VsNGc0WlRVWkYxSXhNR3V6OVpzTjdVakFJaTExWi1sVEdzU0lLT0R4SXd1ckFJaU5nRWlfb2Ztc0dtZk5CbkZFX0IyanNVcWR5TVNKOUtTOG80Zy1Xa29rOExoOFMzLU1UMTF6bDlGS2FqRlVWdjdBZHN4anlZSGtpdkQzdy1jY0V6MGNvQzFHLUFRSXR2NktkU0dXaWVnRW9ud2gzT0J6WjlkVklwVkVlVGtUV2lRTmhZMzRBdW9Kb180LTBmSnlBdHVjalZBTEE0QXZvY1Bka1ppT1NVUEQtMVVhcC1ka1hBd0pRSENyVVladUhzRWIwaEE4Q2lMSC04cDZhUld3bHpyVnhTNVVvMTBiWlpkWGdvZ20yZHRfQVM1cUE2NVpVOUJQVTlKSFE4Rm9QNWZuXzhEMFZwT2tDT0RoTkJtZlgxSm5ES0gxcFMteEh4SFJ3T0Q0ZjgwY0hfYzF1cTcwT0VoTmhoTjZzRmxpX3JWdDVaeEViVnlCZzdQcE5CSXc2ZHpvTGtTRENRam42NUEwYUhJNGdqX1FVb0pTX2V1cXU5QjZIX2R4NGVPSFFXTjlqV1N3Q1B3SDVoMUN3LTFxWWhzSEludmxQUUM2VlpfYWY1Nzc5UXNLQm1WR19GMEpmY00xQlI4UjhINU9OaEhUTmp2blZLalBPVDkxbTB6a3V3N1IxVkNLNGVNYjVCNHoyRmNBbkFwb3oyS3RZTDhVaW90OWVJeWZwN1BIZ0g5MWNfR2FrZ3lrNUlWNUw2VmttbTVFc2tJLUVUcGRRbzdqRVh4YlNndE5ZNTdOQkJiREUxcnZoVUlsUDR4RThCazB0VVluMDE0ZjVXbllpN3dJMnFOX204RUR2YXBic0UwdjhpM192YklSV243d2NRbU9oZGY4dTgzSnQ5TTZiTnVRanljY205SnQwYTFhQTBLZyZzYWk9QU1mbC1ZUXdVdjlidnBzS0JCZGNSaS1pS0FKZFpwSjNZcnFYUmdYSG0wNzZOTTh1NlhOdXZBcVRDdjExSTFwZ3B5MGJoWGtDeGFJbVNHSUN1LTZ3b0tSVzZxQ0RxOHZmVGZEc2xPWTYzRTExdW1JT0pZMV84MGkxbmFJZFFkbFdxZzZoTXhpREt5WTlPT25IU1VOVmFRdHNLTjgyR2c3TnV0TllTYUZNX3VnS3FzVzdyMjNBNXF0by1IVFJ1LTBMTGZPdUcteFBLQVFKN1lqSlZWVC10eENMcGxNc1Z1cUdMNXl3WUdtM3VvbHFjeURhRDFIckxVaWtGa3JrUEJzVXFwbFdzaGpUQWdQWlhZMFhVMm5Fa1FzcUtFTGZlT2l3X3RyVnlWQVdUdmV6WUdiWVNqUjFwbFFub21qNXNqS09GXzZIeGNCbHhMbEo5TjJDVlk5LVZQczFaZFVNODlJJnNpZz1DZzBBcktKU3pDX2diV2pVV3VTOEVBRSZjaWQ9Q0FRUzBnRUFCYXVnZlo3NFJ4WmZtajBfZFlWYmVLbHF3a1A3VldVQlVvYXpxSERFU282b2xNcXNITEwwTFBGNnNjT19MenFkdTJDN2VhQkMwVm1JVjlrRXFYNTl4bFQ4ZEswVi1zR2VqcmIwM3pEeDhBUFlRX0FpYzVOaVVGdzFYMzQxMUVTXzd4VWkwZmg4OU9fWXFzejZiSWtRbEsxZ194dU1XTmdMRy1YSS1SZVEzR3lXQ0QxRmtOdXhSNXliSjdwVktkdjRTYnB5ZFEtbWNoOXpyMVFXRFRwLTREbTY1NG9NU05tUHYwZWtFM3AwSlB6X2VNbld0enQxM3pXclczRjlyMXVmX0lBLThVZTY1T1hRaXRaZW8xMWhlLVlZQVESABoAIAEoADAEOAAaHgoaQ0pmNzZOR2V0cFFERmVRb1JBZ2R2QzRFWVEQBQ" data-ifc="[[["10, 10, 10, 10",null,null,2]]]" id="square" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[上天翼云息壤,快速部署安全隔离版OpenClaw,独立  
+隔离运行环境,守住数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxckoCWsEatdS5NGQ8g-83ZCIBp7hys6GAZnKqZnFFe_hjo8MEAEgh4n1AWCdwd6B2AWgAZz8mNZCyAEJqQIRWcPdj8ODPqgDAcgDywSqBOgBT9Dkq04WlFFuFu3QqVK-FHnK06jOsy-A6kmHCm7U0tDc7u1TfoabYXC9Xh5R_ze_1rOYAv41Nmo-oU_F64MkKO2YNi_VyzQeJQoijz0Ndhp5NsXv5XEgsuS0A6NvsMrVbKX2V4Y7-2QQRhZTbyB-S0AO5rwkiM08mSL6Fmh8LqCPL7_2yZvoqYOyrBddsXiLg8Iigj2Su5jNe8gbANw-RrVRkOZdhn3mjw7-USGHK6hxihSBUnjg0KthT-2IykokIj3l7NOcPZQCldTFJriWWywhyacKnORhriaIZDHE5z25ItILfE9fyMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNPY6NGetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCLuA6dGetpQDFeQoRAgdvC4EYfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE&num=1&cid=CAQS0gEABaugfZ74RxZfmj0_dYVbeKlqwkP7VWUBUoazqHDESo6olMqsHLL0LPF6scO_Lzqdu2C7eaBC0VmIV9kEqX59xlT8dK0V-sGejrb03zDx8APYQ_Aic5NiUFw1X3411ES_7xUi0fh89O_Yqsz6bIkQlK1g_xuMWNgLG-XI-ReQ3GyWCD1FkNuxR5ybJ7pVKdv4SbpydQ-mch9zr1QWDTp-4Dm654oMSNmPv0ekE3p0JPz_eMnWtzt13zWrW3F9r1uf_IA-8Ue65OXQitZeo11he-YYAQ&sig=AOD64_3yBdry94BAOXm81h2lqU4xxGC-dg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIl_vo0Z62lAMV5ChECB28LgRhEAEYASAAEgKpq_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWJVczcifCEKRcDZCJOKwe76OgC_ey844cOHplFSwf6eZAiWkbdG_4nKqYRb8gIqza69HJ0ymGxhfzLA96IwdHkKwil0FyBM20WqSbVyxOeARuyzqqLJqQ2M-juWEhB3eqZTdPohfyxg1gSLFSkfqmOBVWDT7u7pXdZ8AznTtWsU-en0zaSK9ypSFL5m4odiLE69PZOwJFOFqRrr2WL5hlIJs0LV5x8xtBZpu6dBbsPmHBSAElHUlQQT28e35RHggMmFP3vHLLb7PxHJwhSTQ4N5NMiQ-inVbdOGMsEHzQnxD6Z4sIFdF1PbeMtkl5iTh3wJpIJC3WsfuzxGI9OpcCuqMqIxdtjDhMWOyb-eklqwc0Oe92KnbW3gd__xuE7Ojp3auEHgXgr3xlvib-ZLWsOJsv4tpd9I7pwQfzXGleHX6Fxc9Lgy8nx6gYn7L3V48hsSZwjrIuXodx9MR2KWngx4-1mpBFdozaP2QGJpA-o0p2MW03dUTunRWzW2cXTiQdKzGSz2AICV9EF5JVbYA2LsxjLXJE_Jl5MjWfmK1D9_D4BET3fkS_lmhkqG-O7YJWvfouoEqYvJ5ZE4QP4lcF7wEuScVGEEgBGwAXy5sP-KGUJSi46dUeJYOX4DAJxV4v9GJLtTJlAFfZXdUCQoAO2e9aKhXI-iIGGQM4Ytz7IEawUBGbSa9VkhqQvW-uCwJPkfeXkBGnQfzJAjAhU3CrxEsNkxR2T7PoI9OKIChAzdVEU-MJJpQNazpxN1qV7SVWljvIIRAgAX8cuL3mMZbSijYbcg7_MMtAb5NCKe8yqqMSVwdmw9X1dNGZh29rzoRNcB5ev1yxfBISF17A6OUKVvR72ADOuTg3o6OA4QiGks1A95mKLv0XoQOjJ_HifhJKyIk7r_x9ixB8b4iHslE-cYU7Qu462-DcWC5Ewx029GIEPMrv7h681I_ztyA3IJPSYJTB3y9vIk76A7Xru-sNzpWxxWCd0PqavdZLf2BUGn5r-4_sDVjELG4KoqPP72JcZnl_bnR1tYSlIJr6VoDHSsUYD0JBgqTSVd_KnkZCxVqfADQq5iQpHaLaCJXlR8EUxh_3igpfbT767KzXmPCeki6RvfPe10KFp5-dZJySBw1VGpdIQXpOqmyPF_hAanmEbSf9aL5uKZXihi66QWQrjIHHwvmokAtfyOlocOQnom4fW-acA4zBnPAvNiajUMYr3hGF_lk285EUFM-wXonuzpFMRRl0TNuGE6YHVIzFj_r4cjtk4KVZ3p9HKqVKxE84B0ju4BJ2QNxgJN3nFN7zO-SmhqM_lLsb535MakL96fE8BWB3LnRLhiAu4avRFspJbCcfJtd0DB-EzS4fmA_cOtQMt6VjwoWMs5xcVn9Jb8vC7cLHY5FoVufZp7jQO6LwM7kU5UyLQr6rTNyKy0R1FXpOrk77yiPZoSFecFYdRqwSTnCpr4r6xNGllybgMcyTuuXy5q2VUvFpfyS5axkbZR6eVZbEmaY6mm5GjUV6qRyjdLVfl7m3yriiO7Elq-Gb0_oY-O8OonzSeQTXG4JRMcWWixQm1r88AMYYc1lcoCR2WduCOMqoJH7TkigAOUPWrfwBeetkeg0Dh0TmiJp574IW7nErIpRBJ31buhIcTcrLAiamdkDSJTJkXvvAQPGU7LsgiXnDtQcdeLDMlS_fhq44oGNz_B4he5DbDGzaO4y-E0CjvoWRXpaI0yVRXsWQ6yyjxN8umbcu3YRXSEtEbw0kGoaz7xL7uUql1XIq0gjiIDbL7A-63H6SnmvoMgFpd7EbqB2QSy7EZp2JkeLmVLDxb8DuRmYmK5UVXfRwck0iLSADsjDBYsBmBvQDjhZYAowD-3EucqFzwlV623jd105KuDw2bcjYYlCnoohBliWJQ6vw6uNOzydKZig6g1eHXPQgpNMCuLAi1ISCdcJaBz2TF2TQ4Q9IvYaZNqlr48vrg6jcZygekJg0LWVrxhTeDdbw5eanLZq2wLBgFTzuKgfVGlEsg8vlGNGI0O3CPgkTnaX_pgfQ3jgnUebA3cyKj-LCLfdVDNUS8mxfuDCqmy0d16JihjJeYkXxTNnwxe8zbQmjrR7cHfAob0vAWbJTOgEBvURfjSSLC1jmzUTONOI4gndfL5lx0WDDERJPDv6sbDemBwglw3D7JKOzYVHxulggYHb_DxsOuOPWxqm048VnKlesn6ARZe36AR9HNq0421nW5tSnoR-QXLZeMFvWigf8O816MgI83Mb9Qn9AXl5raXYh87rsLIcWL1LlMNlFwHYpyaQMUFIPyqBS6T0ibVpDJBP88Z8qXDGznhOT18n_gdvlpCiDB4SWUCyvAZJHGYydCO3RqJ39wlI7IuR7OgBhrPtChR4WMYbXyFmwsZucww09sSW3DnD5ODzNDvBjmn_Si4DdkyrSRg0GOpIW7UbypP09r&opi=122715837) *****im_tiff2vips** (3)*** reads the tiff image in filename, and writes the image out in VIPS format. It is a full baseline TIFF 6 reader, with extensions for tiled images, multipage images, LAB colour space, pyramidal images and JPEG compression.
+
+You can embed options in the filename. They have the form:
+
+filename.tif:<page-number>
+
+**page-number** lets you read a particular page out of a multipage TIFF file. For example:
+
+"fred.tif:12"
+
+will read page 12 (numbering from page zero) from the TIFF image.
+
+Use *****[im_istifftiled](https://linux.die.net/man/3/im_istifftiled)** (3)*** and *****im_istiffpyramid** (3)*** to find the TIFF image type before calling.
+
+*****im_tiff2vips_header** (3)*** reads just the header information from the TIFF file. You can't read any pixels!
+
+*****im_vips2tiff** (3)*** reads the image in and writes a TIFF file to the specified filename. The filename may include an optional mode string, following a ':' character. For example, "fred.tif" would write a default TIFF file (flat, strips, no compression). Writing to "fred.tif:deflate,tile:64x64" would write a ZIP-coded image, split into 64 by 64 pixel tiles.
+
+The mode string has the following syntax:
+
+<compression>,<layout>,<multi-res>,<format>,<resolution>,<icc>
+
+where <compression> is one of:
+
+"none" - no compression  
+"jpeg" - JPEG compression  
+"deflate" - ZIP (deflate) compression  
+"packbits" - TIFF packbits compression  
+"ccittfax4" - CCITT Group 4 fax encoding  
+"lzw" - Lempel-Ziv compression
+
+"jpeg" compression can be followed by a ":" character and a JPEG quality level; "lzw" and "deflate" can be followed by a ":" and predictor value. The default compression type is "none", the default JPEG quality factor is 75.
+
+Predictor is not set by default. There are three predictor values recognised at the moment (2007, July): 1 is no prediction, 2 is a horizontal differencing and 3 is a floating point predictor. Refer to the libtiff specifications for further discussion of various predictors. In short, predictor helps to better compress image, especially in case of digital photos or scanned images and bit depths > 8. Try it to find whether it works for your images.  
+JPEG compression is a good lossy compressor for photographs, packbits is good for 1-bit images, and deflate is the best lossless compression TIFF can do. LZW has patent problems and is no longer recommended.
+
+<layout> is one of:
+
+"strip" - strip layout  
+"tile" - tiled layout
+
+"tile" layout can be followed by a ":" character and the horizontal and vertical tile size, separated by a "x" character. The default layout is "strip", and the default tile size is 128 by 128 pixels.
+
+<multi-res> is one of:
+
+"flat" - single image  
+"pyramid" - many images arranged in a pyramid
+
+The default multi-res mode is "flat".
+
+<format> is one of:
+
+"manybit" - don't bit-reduce images  
+"onebit" - one band 8 bit images are saved as 1 bit
+
+The default format is "multibit".
+
+<resolution> is one of:
+
+"res_cm" - output resolution unit is pixels per centimetre  
+"res_inch" - output resolution unit is pixels per inch
+
+The default format is "res_cm". The unit can optionally be followed by a ":" character and the horizontal and vertical resolution, separated by a "x" character. You can have a single number with no "x" and set the horizontal and vertical resolutions together. The default unit is cm, and the default resolution is taken from the VIPS header.
+
+<icc> is the filename of an ICC
+
+profile to embed in the TIFF file
+
+The TIFF reader and writer are based on Sam Leffler's TIFF library, and the IJG JPEG coder.
+
+## Examples
+
+The call:
+
+im_vips2tiff fred.v fred.tif
+
+Writes a striped, uncompressed TIFF image. Almost anything should be able to read this.
+
+im_vips2tiff fred.v fred.tif:jpeg,tile,pyramid
+
+Writes a tiled JPEG pyramid image. Although VIPS tries to follow the TIFF specification carefully, you may have trouble reading this on any system other than VIPS.
+
+im_vips2tiff fred.v fred.tif:jpeg:25,tile:64x64
+
+Writes a highly compressed JPEG image, with a tile size of 64 by 64 pixels.
+
+im_vips2tiff fred.v fred.tif:,tile
+
+Writes an uncompressed tiled image.
+
+im_vips2tiff fred.v fred.tif:packbits,tile,,onebit
+
+Writes a tiled one bit TIFF image (provided fred.v is a one band 8 bit image) compressed with packbits.
+
+im_vips2tiff fred.v fred.tif:,,,,res_inch:300
+
+Writes fred.v as a tiff file, with the resolution in the tiff header set to 300 dpi.
+
+## See Also
+
+***[im_istiff](https://linux.die.net/man/3/im_istiff)** (3)* , ***[im_istifftiled](https://linux.die.net/man/3/im_istifftiled)** (3)* , ***im_istiffpyramid** (3)*
+
+## Copyright
+
+Hey, you want this? You have it!
+
+## Referenced By
+
+**[batch_crop](https://linux.die.net/man/1/batch_crop)** (1), **[batch_image_convert](https://linux.die.net/man/1/batch_image_convert)** (1), **[im_exr2vips](https://linux.die.net/man/3/im_exr2vips)** (3), **[im_open](https://linux.die.net/man/3/im_open)** (3), **[im_vips2png](https://linux.die.net/man/3/im_vips2png)** (3)

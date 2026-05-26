@@ -1,0 +1,66 @@
+---
+title: spuunmux(1) - Linux man page
+source: "https://linux.die.net/man/1/spuunmux"
+---
+
+# spuunmux(1) - Linux man page
+
+## Name
+
+spuunmux - demultiplexes subtitles from an existing mpeg2 program stream
+
+## Synopsis
+
+**spuunmux** [ ***input file*** ] [ ***input file*** *...* ]
+
+## Description
+
+**spuunmux** demultiplexes subtitles from an existing mpeg2 program stream
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-A6Qvi3xHNCcwe87s6xlR-uW1vZmOLBA2Nfkvh2PBYrqgqhc5or4V8h7WVqWhV6spPcE-q2K6mDYe-rI8QOVLhPIs7gjJAi5o7unmsIxcpKhuVITkk)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsssOX1Azk45mSHxEs1gKyMY2S-JM-_WmwsH1N6nIOTCw4_kDpcd2K6y__QrDStXog0nHNNjcm0cnJepxKCjAz5aE6FmwCcXQsl-k1sFqvrvUiFlgY7CeKipHLDdFwZG6ODXyPWUoO3w3ulHzoj7LoK50blTVko5FtZAG4pjAwWbriM6KLaIBAMa17Drby33bTPOpAn0h88v3GoGMY5TDqMj4A1otrSHrotqpc32TAKuvxQaSTq5qtR444i1nwrG2iQpoBWyUArcWVcRqH5Os7KrKgC1uL2eCU6fRk7m1FMzOC3NMQJk4OZTKlkE02HFIobrbv5F5Yiajqy1ElMMDdANGm4rZStaneykthfvMCA67nA3s4-ikuPaBGGAUhTHvLNEwKcknskj7umu8V5OMbKiremuD7uGp8cDCqxOSp7aF_92VIKGRbsEoU2a4zo119ADotKnfdbcMnAlxv4oEBUJMn4PUjOSL2Z_ZmJHHCRmox8zAbuOadMMvQGcTv247puPvs2UQ8yaSxx7k0NlTYKQOopTcX65gl8M73c9QUUO1YaLvzZPkt2cd1sMdVeDlG4Jy10rGpA_mzY-5VipIdHPIx2JEYQi4ZuEIOT5qgijszdeOAgXCbaGNQSYW5SdFMjsnzS7UcoiAFOQQokHFbKETBxMm_sGyNDjkW1ejd9NgOqyKdNIZAbVGuXdWzCfpmRndHizNQ14Kzdyvurp6y6m-OXSw2c7r4qOgzb4tLhcIPc9hyJN8vnCWiM8tC64Q9-lu4xjeVUeH_KOW6-xVg1l57hfGX1IEWYc07TkVmkxUo8EsQJHma4pvOAuv9uwmbXV3r2_VnAFbQjWQKBhzDB2griemSXX5sFt5_PP5lBJPJ_AYAVEVXJwtKffc4iQm_vbgOVslC-I0_mDxnWF9DlkA0N1IGqa6C86INz47hoQpL0Ro8ttj6E17ZhBJ8nDlvcWCHgPtg7FQHcuJ2xRxJQbUDHCzEyFxk8tb2u3rM3KTioD5NSZXbwlF9ifSaffinYdV6DVKd6k2HbP2jPuBgPvxwRWS5vA2Hr4BNiGWxF__OQcrszazvmHg98YO9CD192hhoYCwe2S60Jm3UG-Hr3tKS1WSaH3B1cz5l4TaUduHtseIp1HU4oUXVrnrdgr3e1cyo2p6FT-WQpy6OkbyWa8KXnc9zwxKgr6PeHQIdOyS_HDtR5GIw4iUxGpE2eJpcEGDDl2aCYf-Tt2HyFDZZhO8EgGcVxW7fj3Y1dCZZ668QgzwkRBpygn7JzZL97hfsIwluYeEAi43vuFcqGHtsTsDS_lxmBgd6uPHTu-iaeEo3NCuDMI_v9Fzlu8TUiMt8ugPJ6Au8s2UTsA7Z19WxB1YU9qxX-pEp7zkaU31fguJvmFtrsS6sN-9ndQO67iE-TydZ5BKP44QEm2MvHO5gPAD4lYovs65r3FO30-nPYPY-9QNnFldOh0BMh1tezaeyJuyEHpsL8PLFXVBCmEX_YUkmxTyqU6HF5vUT8ORNbBUaXtuq8hCKwyjAmjYmN_CCHwRc7UL6ZqfyYUJtEYQ93kTTJP_j9sjxA2guKU0dXyE-Purf5RTe1rfyfb6-jUCVggcExc9kW0j52YqDh-TpcortjF67ZqxZt1LR8X5YtpJ1vECDfwXvpl-37um-m7mGHaxvSEVZ8cIfh4u0_4n1OaoaspN1Lx2dgjZDw&sai=AMfl-YQbk-5w1owtNo0jObzZBc4L_Cv_KHuHduoH2szn3ygUUSPCO7wc38vIfPg7nwIvyVS9hWDZ-nZmMBCfjyQrakmv0lpeBv1tkRrFwAxHW3MFuhqKJgVOfY1wOjVxFhWfgla16bw2kLKrAsVaNWBER9lIO69rUN4Mg-hsCATHmzSMSwFma4lncXmjQHzhLEXpOyLkqfuUQSvV2NlZrj6b9P5Tm2PTSW4i5dCLUpBE_NChK2aVZV_VZSiExudhHisfU2ZjUXCKuWihA8Ef5r0-YnJ4Yy-n4epcU2QCO5qpUSudz-3NC0O-DK4YfJZbSXSCQOQY69EBFC9-L_wMs7xcRkXzsn_nU_pE8ea6hoYU_RP8FCNPK8LK8udKuapcopmiHiW2f7NpCsYIe73EGTpV6S-z8a7lMqPzZc7XMtxphJiLOL5-mzh3ahJsVZvkT1JrvGRSYJhA2_MnRfqgL5JV7j2KfJxORvlM1_aZ8TWWpmt6prJ2P4MpY-_VDNT0KTIJsNkJhkTOFi8sXBFlr2W8CjLfS0NOy7A7KWLutI7IivjOtZvUkj31fgDA1pTRZkUFZwY3fY6bbBG79sLiRWZ3cEA48S_SN5P2do_5nzCE-_kkXg3eEJnCBAm6ch0u_N5j4f0sTj-WGlh4dHGO2KQgeQvc09zYdel81A2lXwBUh3Ce6hgeQy4MeTiMS2GhPMuvUfZpew-CWa1R4F-UPuLwtpGswDZzcSqEqNUcfeu2SMQZ-r2Bk0RkI3Xb&sig=Cg0ArKJSzFqZrJFyhGfH&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVqfDlSwVS7BLf1hw3AP6TvTdBFXY1IGbKd4nS5hscg5H6SwTnyFFSPh1fRVxEnfMsZ7JF6NFZJdDxsMJdG1yoM7UJTVrqOchcmgqCFQKTd-bfnJCNC9t6N6GRGWZwchyrPaQeyJq-7cnHvgz4qqRxZS1WVOoaNJXNS7XyEGdmX7YqFcAeY4nHVQRIZTKqbtYPwJa6kawph5eH9n9mcSnfVYUo3s9ePeTtCo9tNGQZyAzru6cxqXYykz0KtqfjDMbUe33VA1g6-pdqo8201_U5x76XI2LTQEBefnTgkBBQBjvLPWuivO5xWVnf8kxhsHIr7iqoWAg3DA-bL_N8t-sG4zK4xXcU_NFe_ItYq_Ah2-VfqjlgSQXFFkMSIpR8n6lnEc3Ifc7OgKFjxnb4VMtX9FwnCxXSYyyCt2gdavqd_HBjD4qQlr5RVNAAb0sigzEIASSG36rJ4o1jk-OXAVMc7DmKsj3O-udxzFzWDD34Ja0banWdmYgRhIgvkVpnLgJaUOXQXSHDCwq4QPZEq035d07i2iXbWSbpHdN08psfUGfQV0FfA2tysRQGjyf5dkiFQaJU_OmdC8KDf9NEzqH5JZWJXmHPgR6Z3iAlssi6y-FUZa31Gtm2prHFZpeadoqSNhvSdp2xYm6S96DYI1YBw-WeZon9yB3LAtpbmtjZ-aXgGD0Ur1tnGdlcy6XOc1s_yyUPVTyWn3Km5vOJ-kaP4rQfEVX9RyScLT51B5jVQU3_1eCMLeR8r6VzWs0B5juK83Xxi_9e6f_8EO10qF76D1zn2SDQNcce3qPbm8jGcNPz1GHCfjF6GNipVgiweuDFcM4E5F1F6JQAugrU5W3ccBO_PWZuO3af42dndy8dkFG0yiPzl8GJtKU89pDoxgz5YR3SRPT8yCJcq4ddlgXOkbj0XLSBAa2zX9cpb9nd3PrTKrpczhikf7YmGue9KGBBIACkgJctVcUcQhXSbzLWnz7BysN16r0Vg2z2milF0AC5hFQM8iP0z7Yv_7Eu5qvXHp57HwYvM_YPI-j6hOdRrVb4hQpxD_i66JpyTolMrRZFecqL1rm96Cg_FHQcCMz_1IGk2LVbRnwa1BzgPOw2s9mUXxzXXtJoAwtTvFSEVReJMBrHzu9KzBJYlgmndfjuOL6_ssz9CE2EVL1sQR45HSZyj5sjOJpjdjmDXJt61uREVbaV-Zd8zkROv9jGu9U7RB1V6273_XaLmsXxapQmBI_U6y7RnwiWbzW-dYTWT0UtswDaagSGJQmdXK2E0zsiRVAsY7bKtXP22QlmiMmbhi0bt7Ewc5Dy1O0FoKR6KiazFSVPtjW1bClV-0a2lMC66PpGI20J2qJ4TmYtPzJ0mkQT48e0iVrVkU6dEu5UDxn0Pn9vYFiVo0j4_LDDzKVrWdqfnTPmnpxAGYUBoshi2Zblj0VwTm6NGXnjeBS7AVVu_6x0iscF9GHX9b1bQym8CMtT4F4YRRr8EffdZ48UKglgOTCcS_MoJwmFzdKRhONBx1h_VIeEjIo-Buu3kR9-YLw7shnokyCyW7FTL5Gr3Y1EZlmNXlPYtwxNiBVEuDI95bMEGXamD-dGAsLzZwnO8VOqJTrKB7qmE8hPneciglC_fP22wNqw6aJQlxAHEuloya_aAKjrMusp9YhZF_rsV1_yr76sCR0xbIcNRCxwfmu1Oiq9KMYEez_iXj8pspuwDztYrTaQ2YVNMtnz1ChDzYbofRlxXBBvTPE1eQIuny5l-5u3zzmjgKo7CgDr-E-4RPaNiCrXmzwaHxOs0Vpr2j2LvOfDK04lhhH7HiBPRo0aWPWS7EuzhMUbWB56jyQFZNS4YVsygtoAY8MCa6oN8WyBUa9LF6J6cpO-xi5BkleAeTmmq9LSMxE2Tu3-UBWMNcdQdwX_WFk0fD1whVWWLAe8Oc4Cmf98LNkBBrY02l6RnaOJM3FXK3JQKkaEGp8gBKxzVKiuwgC86FQtE7D3Hjy5mGKmxzJQQxTCFIbXRLGIz7_7boy8UYznK6hZFier82SHcSUlzQsT0-kZDSJ3MJA87vOxgaCfPgCBEwcW8sXwKLeK6yst-O689jlV5sTsd5YPDvtALvMsg-IEY3BxUlwzVHzgWmANZCJYayr_MDuYnlKm59b6JrH8UK7U-Buir2HX7a8LkDtGKUBzJfpPwsmVSqhkr1wt4Rd0MrzMDlITu5iLs2KGH7XirD95sshhE7rLUAkGhgMuN_4oWmbXDwx4uAL4inWof40RvAHhzHVfjFQKPcCa2FKxU4KckIZV2-QnEvQvlxJTXB05gQ12kAI2FSpNylkojxHD4JZ0GJViwYjvSJ38eG9pwmrmZ)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTjyGIc5TUQiwgrjOeCoRmJEo_dUae6AtzNz4OpUjoBGthnhUWkUeZRFT31KGKhGhd-wm4z_6ZQ1Y3PlyS6eykNg1MKRQ)
+
+**-o *name***
+: base name for script and images. Defaults to *sub* .
+
+**-v *level***
+: verbosity level. *sub* . Defaults to *0* .
+
+**-f**
+: resize images to full size, which is 720x480 for NTSC, 720x576 for PAL.
+
+**-F PAL|NTSC**
+: specifies the video format, which is used to compute the dimensions of full size for -f.
+
+**-s *stream***
+: number of the substream to extract. Defaults to *0* .
+
+**-p *file***
+: name of file with dvd palette. If palette file ends with .rgb, treated as a RGB else as a YCbCr color
+
+**-h**
+: print this help
+
+**-V**
+: print version number
+
+## Usage
+
+**spuunmux** inputfile1 inputfile2
+
+demultiplexes subtitles from an existing mpeg2 program stream. To use stdin for demultiplexing, use - for the inputfile:
+
+play_cell GoldFinger.iso 1 1 6 | **spuunmux** -
+
+## Caveats
+
+None.
+
+## Bugs
+
+None.
+
+## Author
+
+MarcLeemanThis manual page was written by Marc Leeman <[marc.leeman@gmail.com](mailto:marc.leeman@gmail.com)>, for the Debian GNU/Linux system (but may be used by others).

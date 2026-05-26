@@ -1,0 +1,67 @@
+---
+title: "config_alarms(1): Configure alarm notification - Linux man page"
+source: "https://linux.die.net/man/1/config_alarms"
+---
+
+# config_alarms(1) - Linux man page
+
+## Name
+
+config:alarms - Configure alarm notification.
+
+## Synopsis
+
+config:alarms [options]
+
+## Description
+
+You use the config:alarms command to enable or disable alarm notification, and to resolve active alarms.
+
+## Options
+
+The following options are supported for the config:alarms command:
+
+**notify <on | off>**
+
+Enables (on) or disables (off) the alarm notification feature. When off, alarm messages will not appear in traffic_shell.
+
+**resolve-name <string>**
+
+Specifies the name of the alarm to resolve.
+
+**resolve-number <integer>**
+
+Specifies the alarm to resolve from the show:alarms list.
+
+**resolve-all**
+
+Specifies resolution of all active alarms.
+
+## Examples
+
+**Example 1. Enabling Alarm notification**
+
+```
+traffic_shell> config:alarms notify on
+traffic_shell>
+```
+
+**Example 2. Resolving an alarm by name**
+
+```
+traffic_shell> config:alarms resolve-name MGMT_ALARM_PROXY_PROCESS_DIED
+traffic_shell>
+```
+
+**Example 3. Resolving an alarm by number**
+
+```
+traffic_shell> config:alarms resolve-name 1
+traffic_shell>
+```
+
+## See Also
+
+show:alarms
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXVm85-UUI7xVXpN4mpBZ3Bq0Qi68o4JYRYZ66prdPdYgVfiDPPJ5Qu3m20t9sTyV6_CwTPd_H7ttI7PHYdw04xCsx1nW7GnctTHC0I_QTLCTJW49XScYYNgK3OYpqzP5_1Ftr0vf8uFxdqeTOw47JO_54ggm0l-L3tYPEhtcrBMqSrBTl7zLSuwc4w9c2qm0MYLwnv4hnRG9W6ZFkoFc9z38qx0U8VId-Plwg09Ef4ljhi9gaonwOuQE9Kq2oApFk34mjCDC-Bdi9ukwHl2zDvf6l1zFhsg3SMCOflMPrJwovwKynNbilR2oc5afCC5VZPAH_37pbUcp7UMCbJdh6FkWSgP2mNf3_lcKDHyS2CndXR8tWLn0SZ6BBCEw4uUDSHaYBEiE3nOsOwWyJ5URu_MD40YMz2ZqPMa7fvFVdp1K1cKdddhRPe7iEny7fF6ThavrscVXCEYr87I8ZwMZknoyzda1FAeOUu2ijPNeRt4lIxPTFR9gPQuw84iZSh2Spivba3AgQU0Tm-t54fcjCdk2k-bxCUq7B4om80XKDYNrxu12j1ld_6tFtXJhepihwHs7GzCJhV470LR7DITkWkTYe62O9TVIR6aMUPhW7otOZLAiiUIkWVUY6rMOdZ1F-tNesB1OSdmW4mcKweLGZJ48tFYmIqqirPt45TnfnIrDK4W1iuoJyFqjF9QT3kOASNJ-VoJDDsap6n0fpnd97kUQBuAuh90KGBfM_QoCE-ivlfHRnv_6nchDHMOZBBQVnuDTE-AF8ejsNyAMM__zYZz5D2A2IGexdKjxiA2P9gouS8IyhN8BS-0j2EfbkXPI_Mcv-Gp8-cr4ZyRH8-KIcyN25NAVy1lr8Bn353MtFraQWMBLlqBoOP24KunJsraB2ndi38WyOO8tA8_ktG6HLC2rdXgckJvln9DE0SwtbxEujX638S7SOtmh24ItK6y3e_jTj1Q1euQabhviK8F0Q03FBU6Q8SysamLFaWOhUqXIdFrOjCBHd7Aa1qE3cMCTC7dLmsDZADH5QLIGawloAhXl2pT2FbDx3XuzARbgP4AaaEaiqqZHtZmqPsumKv0WLhPBdkNeeCZOmhOnfXi-QHt4AjhovuXpIihcEroUsuzZxhzd7EtMgyKLfW1gWCIV3r_VQlVFLHb3XQec9XdriNoYBGIl93R6eoExr_h4kBGlI3o1wNdLMUjsJ_IYlq-ca5KTVbcA4tDxhQ0HNIV2O0Mn2BB7giaGyY59asmU1i0W4LNPgqVRdJHcXJf8rpkKxr56I7C0M7nMqvt7VJt_sbJh2bvTiMyCrT9yaqlccgw4mnSsh5W86iGCUK4qkaRDGu2cLWQnRlt16ybSZJ2swpiIUKMmUNY4K9IxKxQEzJSIIrEaE27I690XvvFOqkVj7KUvmPN7vOwmcGhlUhm6GIy5seJcVOI8LJa84K74ZoU017NuH3pmgghbsiH8vFBZulef7yZ_n87LT95N4RGfJCGCP-AgaYniNFx-E7uIWF-5rx_94X1ZV14vFfReMKcYeKN56wlSksxr0BlPSOzoat6KpZWPc7254Q3fHIMNb84qyw9V_Ez09e-x3e4XhBLfCI1edPIOum-tvLC3_sB9YRo4gpi2KGbP5xYGmij8FBjWmGbz6O8U9v5jTdQTEAn7-TRGFBoV7qdJ4yhSc73n64Oh7XctJJxjzOQ7OpjMcQZCUj9JRhIymmaT2L2yhUJmX3f4wNvRLEqFkkx9TJNSyHTGeesHLIq2RZASjVHjvv2DUQPUMKP7lY9DiVVnUPey396N6KeBqtoSo51vaPTsImzSLGo5eVCnv6SglspicEM6Hiu1RdUYswXg1GRfbwvdERH4UdxGV_9ffAaB-V0RsfcnIZN5IIXlSj2LmHzlHC6g5Z5u2Q0dmd_q7bDrOJJO8kNxY9yg-2wfxbWZtbZNPcbicybCMz43p9Nsp1jyJlIJzYlLUuzAu9_j-oeqBRowd1foDSwoW4sotthEg0VwSCzbLlSVXPyJQMdX_jgYlDmTC8xwtepM0E7EC1AgRrhaAsbh2jiNNZSmCi3dDgoP-FF2DZ18idpgd_cqMFjUwP82WkW_02Uj9GSTz_VxHx9eOkLdLX2kNfbn_swuwR0uQjhQngZNsnTsq9tBSK4AcT5CCV__AbR-lF08AQVn8UY7IB9XDEfk28DFq5uHIVokq7V1hBa5l-CEFTL86MEn9wO0paeTPStKSloHIsSBdrocr2wDMKujUDxwOsBUnnYQEaGctr5GEpCCG1QY4r9HWIyNEbUnvTsUw4kRaHE6Y89fz2unoSxgMZQiEF9-wPfyNWl9AyjkLm4dCxOeBpymkrSMe_o5-IP3el85cD1KQffsgcMclHqERlqUV6R9inwHsALewLuElWTko-Lw2ZUd4EgUc-rNyKPRgu8kjc7cbsB67rEPzf1xv_xijGDo66fnHM7hujlmsTcC_BnW1oYog&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQGyD-SduQyVnsYOzsoGsSBHeXr2L8zvAfLA4gb1DShzE4uy6c8d7WbTD2Y_BABCRtp67lhNj7v3GKDSv7890r6d1mu8A)

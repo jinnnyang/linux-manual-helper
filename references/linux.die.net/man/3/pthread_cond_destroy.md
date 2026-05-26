@@ -1,0 +1,145 @@
+---
+title: pthread_cond_destroy(3) - Linux man page
+source: "https://linux.die.net/man/3/pthread_cond_destroy"
+---
+
+# pthread_cond_destroy(3) - Linux man page
+
+## Prolog
+
+This manual page is part of the POSIX Programmer's Manual. The Linux implementation of this interface may differ (consult the corresponding Linux manual page for details of Linux behavior), or the interface may not be implemented on Linux.
+
+## Name
+
+pthread_cond_destroy, pthread_cond_init - destroy and initialize condition variables
+
+## Synopsis
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNJdjZoOXlJdHBRREZXOVhDQVFkSXlzNnFRGAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAESyxEKvBFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN0R0xocVFDWVNyRmg1TFIzTUd2YzQtSVd1WFZVU1Ywc3BHQ3JRank0NVg2Zi1lazlHTkhBV1VKYlBLU3VHRlM4VG5GUUtTZVpjdHNsZGllMUdzWGh2OHVVanNvT0xFWm9ubVdqb0FfTmkweDNaN2hWR2lic21EUm5CRW40ZThYNmFjaGxiNjljTE1HQWNvR3NGTEJQRXU1bFVwbm5zVzZDc0NGTFk5b25jdl9DaVVXZkZkVEQ3RzYyemo2LU4tcmZmT3ZnNlhDX3hlS1c2SlQ4d3lKd0RaUmdreXFaSnd0MVF2U0FBRWtaVEJ0RGIwRENvZEJfXzZWZ3lQVk90OVFHYm1sLVVtWktwclZVakpFSTU2S0h5UUE1LU9qS29XeXlnSWJfTHo1XzRudjFqb18wc1Y0Q1liLWxUMkc4RVhDd0phd1JCRGd0NkRKc196U0RqLWlhekh2Vzhoa2E0MDd2RHYwLWNrQ0otQTN4T3pVNloyTEpCVEtuelEyc2tjWmUwQm1VQmJhNXNaNGpMNlk0Mmh2M3pmaEY0UERGZ3BScWFxb0ZQY2ZMdFV5Y0YxdEdsblNHUGJ5Z2hiNXc5NmxyYnB3VjdxSk1LazlyZ05KVlcwaDRZRzhKWTRQM2NoaVB3U0tNVUlHdlBReXN1dndxa0t2RHg1LW02OG51SllTTERDX2x2bGMtOHRFZ0JoelBsMF9mYkk2UGNfckltM3JaUlo0NVNSWkxnZ05Ia2ZZMDE3dlFYV3puVElfQU5ZNXVXRVpLLThXOXhFMG85cVZIZDI0dzFZMFY5YlBqbk5GcG1ocmoydDdBWVRKaGl0RFVIYU1LYWk4aW1BS0RuR3BBb0FEcVdfbWZRTGE5a0xZVjN1Rzd1OWlMdHE2YzhxY1FzX3hleGRHZDJLcTR1RVR4U3dad0VQcmV6b25xWUlPOFJoTE1Id2VjT2d4dDJJakFtdXZocGFqR19tUWxSbXpSNFR6b1V6SEZYTG9odW9vdWRNeUl2WjhZT1o3UGdSRGM5bFk2Mmh2NXZaRVZ3MjZCQmZjZjhuUUNPdTRLTEhZY1BUdmtkdVhtUUZJTW95QWxjUlJoRTNGYWF0ZThEb0RfVnVHQVlKQU0tYTdsNEswXzNHLUp2YmR4MkZ2S1lJN3VST3htMzM2dTJ2ZUcxREhSczl0RGtjc2FvcWh6ek5KTWJnRERVT0hpOTVyUnpUUUo2Qm5URVBLTVZYRlBwbWtuSmN2c1lyaEVUZThnR3Nwanh6RlI4TTJmUWZScWdIalFVeGpzNFNERjlweDZKU1FDSGttTE1wTjNvY1lFcWlKN2p6S3BDbkdPZU1nWW8xYnVXX2xyUFVnV3NHTW1QakQ4YWpPdTFGSEFmYUdYMmFuX1VmM291cEJ2bENSYTd1V0FKWXNWUjdiN1AyS0FfN0dzNmxXV19IY0pYMktMbzBCWnhOckUwdE1HelRaYmNyZGlrVkEta2RJU2M4NzdMcFl0Zms5VWJ6VXZzWmdZVmJPRk52enZUYzNxcnVUYXpuNjdiNnIzV1BZOVp4Q3Z6a19VQTZlQnVhWGF0MGpiQ2c3dVBKUjFBQ0VtcDNueThHaXdsbFhraEZPcXE2QUxvQ2k4T3hFMEdxbENDdjNpbzFEdGNCNDBzXy1WSDVyY1ZGQ3dSbHI5c19jQm9mRl9hN0tNTm13WGtlS013M1hPWDM2Q3JhR1l2aVk1V0VyMG5oUWxtS1F5YkF6TmtFX1VQMm9Ub2ZmUkNIQm4xbHE4V2xoZVhSVGNuZDB3QzBheUZVM3J4eEVhNk1NdFJjWXQyZGhvcnBCdmg2NFVFanJSdGpSTmxGZkVJeG9DVGM2OEhXY2syWEJIV2tEV0xyMFF2Wk93eFg0cGMxa3kweXBvVnhxdzJzelU0b1BnM2xucFBSb3pVVUFRJnNhaT1BTWZsLVlSZk82LTZWZFExeWtZYUZjN0NLODZPSVJhUm8xM082anZDeVVEZWExTm5WaS0tV1lsNkx6OHQ2by1fRkI3WUNod05rSzhvUnYyb3lqOWRqZHU0ZkQtb0F3N2NQMTNMSHdKdzhIdWtSU3JreVlYc1VIT2NDRzl6NFpPZ0pSeHh2R29nbHpvS0xPU0tsOE9hcTB0U3ZyWldMNjEyekNrbVQ0a3R0YjBmVTRBRmp4cmdoaEdJTzV0RGo1UEFNYUFGb3VVR1NFQWJwUGxWTGQwLXBreGtXTzZ3RzdTdWFKQ2Uxa3BIZ3lzSUhRQ1ZmOUtwYkR6QUZDVmVWOXg3N0hsLUhaemFmdUo2QnVnSWNTQk5mekRCY2IwUlJfdjNVU3l2ZnZfT2c5WXBnVUpzdUtxTnRQWTRnS3pNaFotOXJDamJmUWlMZDFwR1dVamlrY3FlWlRJR1FIVF95bTZqSkJaUHRxeGYzTHR6ak5MUGZDTFdtUTFzJnNpZz1DZzBBcktKU3pNRC1pSVZZLVJiREVBRSZjaWQ9Q0FRUzVRRUFCYXVnZmRsRHZPdFB1SEdmRUZFTnh4cmtGSjdoYnhtZ1Qwc0Y1MnlOMmRBZjZUd2JYRUJNN2YwSk9DMkVOZWI1MlhQZEVPbnR5R0ZDXzJfZk1jZjA5Wlo2T3JFdVZZTk5lSERaTmNMTzJad29jdXlUcm1TcHFEUmJYclBRLTFMOXNvZm9YalhEbUJQa0ZGb3lXVWZRbG1uV3BNYUVEWWlYc1VGZ2hpREFsLXU1dnpzc0tEVFBoUWNpa1N6Q2dhdWNiellXektWX3EzcFdxTmJyT0RKTnlFd3pCdjZHQXN2dDFZVDBnWGZxdHNvSEpQRlBTR0xibDlkYWhFa3ZDTUtyLWZmUW0tRGVObHNkUDhOTThxVnVpaGhxalNJbGhvWXBNbk4yTVc5ZzNQSHlRejhZR0FFEgAaACABKAAwBDgAGh4KGkNJdjZoOXlJdHBRREZXOVhDQVFkSXlzNnFREAU" data-ifc="[[["10, 10, 10, 10",null,null,2]]]" id="square" lang="zh-cn" data-creative-load-listener="">[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[OpenClaw云服务器 低至8.8元/月](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[天翼云AI云电脑OpenClaw体验版,开箱即用,AI云电脑  
+秒变您的"7x24小时全能AI助理".](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[天翼云](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[查看详情](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[](https://adclick.g.doubleclick.net/aclk?sa=l&ai=CyP0NDFQEaovEN--uodAPo9boyQqe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE7AFP0OaYWye2d8m8Ct3rJYrdvZFWffk2I98Q2AYswDVstApcDxdfIV2SiX0vkpniM4FffeX4Khps6pkPBbRNBnoCfEhyBOGei_u1HPjryZQiLqikqDH6iCSGbW-hPU7Bsab-g3FyFVoRwDth7NeTiLbUIB1RBl0mNac6bqfV5O0aA5NPkYnf2k4_E7qGngtp_1EmbGyhzx1PPr_hkAnnCPJUDXStpB0TkoaXJpTbsweQ0BLWkJJcTPdbywvnF4T43b2v3zODmDL17sCuTlf_4WCW0aVMJhQCQ59e0aMx2s6ej_bZbxbSsSE2SPAPK8AE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIveh9yItpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaIMDCoKCgiO37ECleKxAqoNAkNOyA0B6g0TCKr-h9yItpQDFW9XCAQdIys6qfANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE&num=1&cid=CAQS5QEABaugfdlDvOtPuHGfEFENxxrkFJ7hbxmgT0sF52yN2dAf6TwbXEBM7f0JOC2ENeb52XPdEOntyGFC_2_fMcf09ZZ6OrEuVYNNeHDZNcLO2ZwocuyTrmSpqDRbXrPQ-1L9sofoXjXDmBPkFFoyWUfQlmnWpMaEDYiXsUFghiDAl-u5vzssKDTPhQcikSzCgaucbzYWzKV_q3pWqNbrODJNyEwzBv6GAsvt1YT0gXfqtsoHJPFPSGLbl9dahEkvCMKr-ffQm-DeNlsdP8NM8qVuihhqjSIlhoYpMnN2MW9g3PHyQz8YGAE&sig=AOD64_3shTVd1vkMMS4w71JS2puS65PM2w&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIi_qH3Ii2lAMVb1cIBB0jKzqpEAEYASAAEgITgfD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUIJ0tfm5fo2nMMXgXa065sMbL6qp-_zsHYFK4wP1H3VwJnXl8A2hMCQC_KPvll4MnuXVQ9wP7tqaCx0mpB7jmhBFHCrZn8E1g8G5evSQDuT0amdnL_sBFI2TFsxT7dT1cEzfdh9i_oNenGDNaNd1_JRGNOlsgfAZgplDQlMJlmDOM_ry3nK4bU6ottWiQD5xTJJYWnLuDQF49_oz3eJ3YwTIgsTooBFLUrz70Fe6lzHgQAF29Z1gGtMS9uCWTDTWxkfj6tVNmC1u31OLukIgAJ86-eD1VK9jiNNrTCpIAW_KA163Pn_JwvMq2VwScqNpMEmTA-CsjG1oNM4d3al4iyjURjUAp1PTZB2PvGBkdOVgGviNBaHPXVNOYo438wYYQpJuVkUDxZjWHT1VCpWrWpG3bLcmCwGaSeJ_LRaHfk2SzerFwfQIxVJd17kZzo4oRgbAwrlecbFkz1kt9XC8UipT0cuEK8ll7yhgmKul6gQxbtHpDRqptGnFH3qWu6iA4w2gplAsOu4854xY5IG5_LE2ceAFyWjJFehyH5f4eF5ugsjeILg4ZImLDKUjMy88dwqu9BzZFjfr32DQVeaG8fXFMJ1H1dfP6aN4xMgf0Tb2kSSSx57U0GhNAUy0QhCChaGEETuUiLrJMuZ1XwglsMfWe3nrh9ol38IlP-jXWzI32-iJhAWc2xNK1k8VsrFo2O1yg16S79n3Owr6G-yTYZyst-jo2rScXc76B-T6WPs21nNdCzZhwqslqqCugdynCJPBxnncWa0zyqi3nhDvcMCjnYlsPcP5jqaSxb5Wo_-luOcD2cYjpZyxRbYZUFTsv8Gsgdv95MaKy-1zjrJK1KBasEi_dIAT8Qm7HtigbhsWGRmxBbos0HMri2073mxvUSYLf7fEqe1GJBP1eTK-qCzzmeUVJIIaLkzYOu52cflC3UgeaWJ6fLrwQojH8jMf4r_TEQjPJWceLyavw-jfXba-o7C82wPNWLNG4RKuZtSNNMA7N23_IjGry5Smspe52wWegk5gjnbQ2O7sEM-zyMKjSMGY4tDZWJ9xKdshuFuoN7tC2cT9KOtMByDfMKMslZvZP8OnZ04B1KXzqa3eDERdG5W-oO1nNubDW6boxgsmcPATVoDqwyU2KlYkP-WCWU2YaYCUVvvew5HcnzzMxNG5-BWTWi1t1KmUwo3ISGlSIiNa_9m_CY0bJ4b7JRzrgy-EF2RfWDiYif37Q-C8r1OgkA-PBddlV201WrXZvSPfTLN53yqQ7glPjRVP7xbE72gvTzqyeULw1KyiVCBCpAwgXMXaczh4Z9CXAWjwDszHTWoLBmLPfCVRBZjTyuptQpBS2ODViTNjrDQNKA3NTH-sb2wkMk-f6NcLfbYSMphZtHgJxWIZlPGe5zAPTd8YsQc4huQzMWpZkDAbJs9sH6vbeuzl_DSFlyO5_3eaLn6d8GXxvjucGN20VIB_lhCtHbY3pV3xDxnWfZRluDixg2n2dWLTIgR1dMyAQCWXJMrqPxtbocbK0ltWrWQVgfZs3S4j8xy5TwXVEH9J0ylZF-Gamxb9F3z5l5BU5GWKW_1bLNvPT5ldnSBxtL_-XBnjLytUL0LrsOvnvnmOQbS2qMWPOi4uhJkxLO6bGOr_CyFVF0ELCkDDJ_03FxGCRJw82JvA6tAvsQoXCfT28VIZUc3ydIt1_104AUqvAHIalkTK8M8h7pAAqDnAlyuUfWQV8BaDsjg4J62eG0F2G2Hjwmdfm2LemFeCYR8CRnR84659ZAQFV3YaaV8ZMbklDdNSF8Vxa37ynFRZBKz09h27m8dNwaEJGr6F2vj2GJqsD5xD8mSvLK00OOi3uCHlGH-rwGkcXlwO2AqnTQFzl7YmzmoHFN3RfiR8RXKczg980Jn1RcEOBgrj_rTroVFty3FIyGoHM2ESajufHuGSaThr1zowTGcL_yPvnvRpK44GGrR7LxjC9IzUliNgpC2-ooYDLCgpkVycAlj9AtYeThIeElAGimM3jOxUJjlZG8-EywxCKCH9UKUYC4Ylvfq4TKdfSbrB6LjcMoNDIFxhLcXQLoW2F0tTj7XKD4-U4tp489rnlRn90dYWUYbtdBaR8krH-gt8Alc_EGgClj27E-7naCZyCXOIZ3V-wG6sxk5zfGNA2JTXv8lbB3P6Lh0hHnIoJqYpmx2bcnz2drYNDBy6hD10RSCNeDLwwz5MWkpaJ-TYWbORZcj8uXY6K1HWmJUwr2RDiyfdlHQuIA0QFGyys_TBU1JPS-C6JjQdGiFyL3BVWQ3w8xLHqBHF-gV5lGbVqneYPTN0Mgepz51UeqFloerbVpadn5EU_iwxQKI2ZoN7Y_1L5_KTB3IpZxi-HajFqOFGJl3OLA_UiAnEGGtlUGV3_1a0yr66GwIzGnPpz5tyn1FxOUNURImq1ZxZTUb08zXFyu3eon1MKkn-t9BFL93CbCr2IOndDhvgNWX0nLekpgXVfWXNOmhJspKfE_y5ayrOThc-zbrWn6h_z69Thf15HK8TozlDtQzIYPnmnqCVZjy-bp7pA9sOhoSJepouq-nw-NUGufJRYWrW26cvByAwUYvJkXlkOZZszSMr3yG9loAJdNXI5tT4heJdZJLG364qzYA3fG0mwFkN5TadB8uqMwLbkeqAvZbMAc7Mll8S-ovz0pXAJMbm7EkED7Gcsb-K7J5_63U5cwvqPx25hiPTmaFOoYYXrgj7D7BKOg8b2psmNR9hSLiK38kCqVQq0e6vowKvRDHpk5U6Tf6CvQjFifHuoBiPU7d_SGl-80hPqA1ASCLzgg4chVCWlnNUnWTMk6ZdPMiNs&opi=122715837)
+
+**#include <[pthread.h](https://linux.die.net/include/pthread.h)>  
+**
+
+int pthread_cond_destroy(pthread_cond_t * *cond* **);  
+** int pthread_cond_init(pthread_cond_t *restrict *cond* **,  
+** const pthread_condattr_t *restrict *attr* **);  
+** pthread_cond_t *cond* **= PTHREAD_COND_INITIALIZER;  
+**
+
+## Description
+
+The *pthread_cond_destroy* () function shall destroy the given condition variable specified by *cond* ; the object becomes, in effect, uninitialized. An implementation may cause *pthread_cond_destroy* () to set the object referenced by *cond* to an invalid value. A destroyed condition variable object can be reinitialized using *pthread_cond_init* (); the results of otherwise referencing the object after it has been destroyed are undefined.
+
+It shall be safe to destroy an initialized condition variable upon which no threads are currently blocked. Attempting to destroy a condition variable upon which other threads are currently blocked results in undefined behavior.
+
+The *pthread_cond_init* () function shall initialize the condition variable referenced by *cond* with attributes referenced by *attr* . If *attr* is NULL, the default condition variable attributes shall be used; the effect is the same as passing the address of a default condition variable attributes object. Upon successful initialization, the state of the condition variable shall become initialized.
+
+Only *cond* itself may be used for performing synchronization. The result of referring to copies of *cond* in calls to *pthread_cond_wait* (), *pthread_cond_timedwait* (), *pthread_cond_signal* (), *pthread_cond_broadcast* (), and *pthread_cond_destroy* () is undefined.
+
+Attempting to initialize an already initialized condition variable results in undefined behavior.
+
+In cases where default condition variable attributes are appropriate, the macro PTHREAD_COND_INITIALIZER can be used to initialize condition variables that are statically allocated. The effect shall be equivalent to dynamic initialization by a call to *pthread_cond_init* () with parameter *attr* specified as NULL, except that no error checks are performed.
+
+## Return Value
+
+If successful, the *pthread_cond_destroy* () and *pthread_cond_init* () functions shall return zero; otherwise, an error number shall be returned to indicate the error.
+
+The [EBUSY] and [EINVAL] error checks, if implemented, shall act as if they were performed immediately at the beginning of processing for the function and caused an error return prior to modifying the state of the condition variable specified by *cond* .
+
+## Errors
+
+The *pthread_cond_destroy* () function may fail if:
+
+**EBUSY**
+: The implementation has detected an attempt to destroy the object referenced by *cond* while it is referenced (for example, while being used in a *pthread_cond_wait* () or *pthread_cond_timedwait* ()) by another thread.
+
+**EINVAL**
+: The value specified by *cond* is invalid.
+
+The *pthread_cond_init* () function shall fail if:
+
+**EAGAIN**
+: The system lacked the necessary resources (other than memory) to initialize another condition variable.
+
+**ENOMEM**
+: Insufficient memory exists to initialize the condition variable.
+
+The *pthread_cond_init* () function may fail if:
+
+**EBUSY**
+: The implementation has detected an attempt to reinitialize the object referenced by *cond* , a previously initialized, but not yet destroyed, condition variable.
+
+**EINVAL**
+: The value specified by *attr* is invalid.
+
+These functions shall not return an error code of [EINTR].
+
+*The following sections are informative.*
+
+## Examples
+
+A condition variable can be destroyed immediately after all the threads that are blocked on it are awakened. For example, consider the following code:
+
+> ```
+> struct list {
+>     pthread_mutex_t lm;
+>     ...
+> }
+> 
+> struct elt {
+>     key k;
+>     int busy;
+>     pthread_cond_t notbusy;
+>     ...
+> }
+> 
+> /* Find a list element and reserve it. */
+> struct elt *
+> list_find(struct list *lp, key k)
+> {
+>     struct elt *ep;
+> 
+>     pthread_mutex_lock(&lp->lm);
+>     while ((ep = find_elt(l, k) != NULL) && ep->busy)
+>         pthread_cond_wait(&ep->notbusy, &lp->lm);
+>     if (ep != NULL)
+>         ep->busy = 1;
+>     pthread_mutex_unlock(&lp->lm);
+>     return(ep);
+> }
+> 
+> delete_elt(struct list *lp, struct elt *ep)
+> {
+>     pthread_mutex_lock(&lp->lm);
+>     assert(ep->busy);
+>     ... remove ep from list ...
+>     ep->busy = 0;  /* Paranoid. */
+> (A) pthread_cond_broadcast(&ep->notbusy);
+>     pthread_mutex_unlock(&lp->lm);
+> (B) pthread_cond_destroy(&rp->notbusy);
+>     free(ep);
+> }
+> ```
+
+In this example, the condition variable and its list element may be freed (line B) immediately after all threads waiting for it are awakened (line A), since the mutex and the code ensure that no other thread can touch the element to be deleted.
+
+## Application Usage
+
+None.
+
+## Rationale
+
+See *pthread_mutex_init* (); a similar rationale applies to condition variables.
+
+## Future Directions
+
+None.
+
+## See Also
+
+*pthread_cond_broadcast* (), *pthread_cond_signal* (), *pthread_cond_timedwait* (), the Base Definitions volume of IEEE Std 1003.1-2001, *<[pthread.h](https://linux.die.net/include/pthread.h)>*
+
+## Copyright
+
+Portions of this text are reprinted and reproduced in electronic form from IEEE Std 1003.1, 2003 Edition, Standard for Information Technology -- Portable Operating System Interface (POSIX), The Open Group Base Specifications Issue 6, Copyright © 2001-2003 by the Institute of Electrical and Electronics Engineers, Inc and The Open Group. In the event of any discrepancy between this version and the original IEEE and The Open Group Standard, the original IEEE and The Open Group Standard is the referee document. The original Standard can be obtained online at [http://www.opengroup.org/unix/online.html](http://www.opengroup.org/unix/online.html) .

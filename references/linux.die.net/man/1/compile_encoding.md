@@ -1,0 +1,38 @@
+---
+title: compile_encoding(1) - Linux man page
+source: "https://linux.die.net/man/1/compile_encoding"
+---
+
+# compile_encoding(1) - Linux man page
+
+## Name
+
+compile_encoding - compile XML encmap into a binary encoded file for XML::Parser
+
+## Synopsis
+
+**compile_encoding** [ **-h** ] [ **-o** *output_file* ] *input_file*
+
+## Description
+
+**compile_encoding** compiles an input XML encmap file into a binary encoded file usable by XML::Parser.
+
+## Options
+
+**-o** *output_file*
+
+: Put compiled binary into given output file. By default, a file that has the same basename as the input file, but with an extension of *.enc* is output.
+
+**-h**
+
+Print usage information.
+
+## See Also
+
+**[make_encmap](https://linux.die.net/man/1/make_encmap)** (1), *XML::Encoding* (3pm), *XML::Parser* (3pm)
+
+## Authors
+
+This manual page was written by Daniel Leidert <[daniel.leidert@wgdd.de](mailto:daniel.leidert@wgdd.de)> for the Debian project (but may be used by others).
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXErNTdAa6FOUKXjcRivVfLpMsm0E0_PepxtfSUamO6ZjxWkEUirhkajkr2fd3E1NRSk_Ow8zQS42b5bE6VX76tWaizORRwnwDK9OwBuGVTCnPFkgc8HA02GZDHGFXz1TPhbZrF_kgw5QDtVNkb0ZbKrg7YXVOklD4aBMRz1vB6EkVGQuT-C5Yy6OFc0gd2vukMTLINOfUZBgJXsb50DcMqLAyz_hkvTchcBGfjVw2wmM0TDwlk68gSZ813mH5ovgXHKxBWbBvvUAvfJGy4TX_C53vkuZ3IB3vWQpXxB_Q6irR9lHzY558XaIRb8JOimAiWkY2NA6N_Oe3xFkhOU-knyBxa6ClHCNzB3fCKGjXoGIjN28ZUk955lDfbd62oOqf-6F37--_L6rMA5SzQ2vzLW2zdv4pvcpoVngCaeBrbZ1Qm1VreZ579PvikBYusG4W-ozcRJkNcpVYx4QlDEjJRQfe-5yTIUrcnrxQovqQUG6bxx-wjdQqZMv8u-u5-DO1jJJDKnOxGwHDwNw7OvJKIs1rY_lvtZosHtH9rCYB6YSsTJeaxucO20H-jr4NCQqhh82Qi-3E2uEWPPD6428xfRum4N3LhUmiRic3RIBuA2tuzTkbGsvqAgbNtDHnUKzac5wTXHsSQjzaV5GcjoNsmwRfAAfN19Qa_8wqidrzB181zD-K9b7oarH5OdEKMwEWD-7MpintknGAI54tFp1ukvdUOD2JQ9nyK_I-DlMgIMba06Q-bZx4vJzylrs3qqYbBreomXbQWzZhc5eXSztkPUbyccl7UmP7NsNGs_jxwyrAlzAic5FN_o1WHCBKo5UyCX_Tm01twnTzLpeNnEzAfR4jmK7cb5RJcnpm2lg5Q7CuSC3PVeyLsNQPvN96FcZnyipj5bopI8cTWmHsuoaAP1fKtjQcWNYQnCTSKd6qvkzkNTK2xRlDTRTKj5cWxlXHjzrPoWxDRE0PJNIoEQjeXTWMrj1g9MbGoq3Cz0MWZbDkBuMop-foqgZVDbZGvi0ooejWf8MDHqAPJOSNFQlg3WfsiHtQnCWjNj-PiMvU1mftT5zg0o0WJjbZawMpg8CJgrHzs-0qDt5unv7hZInpwYYlkZkbcMif7x50sVm_gMO7w2sECTCiMKOJNZDnw1AVPvHRcEhPsvuMMTrN3N1hk_f-CZokjjMh6GT54BgEFliE5IazMRtUyn7sUYrk-uMt3DYdd5eLrLbEUyXzMp4GlqG6czZgnbYrrdftNW7d7_7--VajPC9a2mCnrscvr8UeYf-rsEl-wzlMj9kpn1rGjQPklHmmJ7AdTDw7IPw1y-sxEyrHoV8yr7GPmcd47HBFUcWRFuvqM9GF0Flh-PjuuSSrvJkU9qUiEIVUFVslIgiA-RdOPyPnT78gUstrULlIAPVP_ayVzZBz9Zhszy8pfswdZsUWkB0uc7_OoFxpc0EPARcpcBHeUyl8s7gt8e8M5tf7rNnfHnjwmsELb3wwjbBoS1n5jSf7e9dxnizKlGFXyB4j3K8LifZoYu8MCo94n1zeAdxPWSKxI24VXi8j3vbZ5FYszznNzSsuJjo_zUIOeSjtrkQJXbXOnfB5jK-Wa5U4gXt7nvnXRIqI2Hnhk-di5ucgSXFrZbUFjMT75xKwNBDA0qkl_AKQ7BRQJb-XbD3Gz4-23ISGaRIgW4xSzxn5J6JNZWmRZ1Xr5Ly3fHUwIJE8VwRz9K1IXI-dhzzrXX0J3weRfkE6wkrwSmVZSN-GxeWcV-J7aNIr2LywPDy6Cy_xvxe2NNfGuvfoTJ9HwJSivuVgsz1zhmPXhUC3-7jYWYS05_GCccMNtPG9Anc-6mojtSjrLYu2hLz3f-brFcJrDw8IxwbxNElBakLvYBZ4onFdvVeWOT4oX4WjViZoqGNzdI2I02ge2uB7DsZpQ7KgkN4iqoIyIh9DefSMmiwIssynKwKIDraXUi3bXDPX-kIUAIfBdGFHonGj5eXzbJAMZ5Gv7wjbieGuEnL2h8E28rZZuGQAaRt5UijGmFHSWaqDrpUR5c4otWBI2lS1lvD04GXDCVvW9y0FXjqI6S9JrBqw5qsD_ioOnkSvurCZP7Sj8tmvDa7PLaAtkIKNVbroYzm5Udn9t_-HaQgsL28O2L_NmAbPHHNkgm_CaTX1nI7B5uKNgZFD-gyIlVyfMtHVC-mnrZwZul6_evXeSmUHQGAFQgBeOPsrn7sYYVjWmbUvQRq7hPjdQJPvyPLxgHAqFf5_ldeenn8xImqrT37trREM5BqgwLKKQJmnLGdwyp6Y1MoPXIiB_LyYT-NrCWgZ6lhtd6PKpmcNYFL5xdGdsb1_bCZjmmIDD8SatWQLgYjh5ygXMlO7FyFJYkCknK6OLXmBywuf2VYs27yKepYRrddlt9NOqWqupEitp-NHyUoj0mXI0zfYxvj_bFxtCz-PwQK1c98BJWnjk_zx8-XrYtan_XezqCZzOPQhDttjRAhv8AuxMFd6t0rW1-m4tYW4oE8WSIkfCHSeMfzkI26n1Gdg_0XPqD2YY&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaStPN8u1MRs85jfJsL2f8Md0EyeIwRoYNOuez3oZUD4wMfpw2Y4RIiTjCYIo-oRXCzFtxqKuYlXxK5FYDhq5_DHfb9wkw)

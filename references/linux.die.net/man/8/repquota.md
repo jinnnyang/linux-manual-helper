@@ -1,0 +1,95 @@
+---
+title: "repquota(8): summarize quotas for filesystem - Linux man page"
+source: "https://linux.die.net/man/8/repquota"
+---
+
+# repquota(8) - Linux man page
+
+## Name
+
+repquota - summarize quotas for a filesystem
+
+## Synopsis
+
+**/usr/sbin/repquota** [ **-vspiug** ] [ **-c** | **-C** ] [ **-t** | **-n** ] [ **-F** *format-name* ] *filesystem* ...
+
+**/usr/sbin/repquota** [ **-avtpsiug** ] [ **-c** | **-C** ] [ **-t** | **-n** ] [ **-F** *format-name* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNOcVRyX2FldHBRREZaUXhSQWdkQVVFS1F3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAESzhEKvxFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN2d283SExHS0RfSnEtMGlYSUhQOGJxM09zQ3R5MmtVS3I0UExOREFiUi02eU5PM0NpVXFra2dPRlp5dTRWekpodzd4Q0ZCeFRocVJ0eDFldk5ONTd6dEx6eEtMSU1ET3pMTy1WRW1uM21odThyeXU1aTc1R19Pa1ZPQ3NEVmVTZXA2RXZzbDE2UkFHOXQ5ZzNXVjNzYk84aXA2ZjJrYjVlT0VxMDE3Mm9JdkZ5M1RMNzJfd3BkbXpNNDloMmZ5S2pmelJRWmxyZnVpc2ZOU3ZPVVpCVjJhVk5pbUlkN2g4ZDBHSG9pejBXZFZNeWMySjhkLThLMDlHa1NyTGhVUUNqVVdGVE9ORVRQaTZDV2Rzc3pfbUtWb1lYVUpDUDRYbTFWd212SFVYSWV5a29tdUVIekxRWmRpRFJNdE5leGtoX3RWYm9xZm03T19xQzZKeFJtVU1GY0s5ZU5HeEV5ejhCMS1OMFNseHI3ZENNUjhLcExKcERBSVdINnRHbHBKenotWm5YalpGdktidEFpVnZ3R2c1enRvMThaUkIxaUo5c1d3bUptTEJzbXdsRzVFMVNqYWFNaWNITVFaQ1JhM29Mb05nVzlNYnd4RFV1ZEhYNXBKcEstbVhUelgzN25BSUktSWs1RWN0TjlPNmxKZXBkc1VBWl9XNGJtWk5ENHh5VjFhSEljcXUzQ2ZEMm1LdGtGN29IcnE0bjdpNC02WEhiQUZjbFBEZkRiLXFkZ2ZCNzZpcS1SdUpteWdyVHlwaEVCeDJGa0ZoUHJCcGNuNGpMTF9uZU0zMmxKa1V5OVBKOXZ6YU5NbzJaM3lGTzA4U18xWlBxTnBXTkR6cllQYjlLMHU4YzM4X3dHU0hENTRmanN0RHhhNVNhVk02cy1zMzh6bjV6TmlBdmdHeVNZNldIQ1dhYjFKMkxqX0NXWExMM25tYTgya1AybjhBbFI1WjNiSHAwekVheGdHelN2TGVYQ0pYWmZtckJXMW1RSGM3V1hfckQwcmQxRDlCaVV0cDRJWW9ETzJZMktXaXRvVm9ESEJkM0EyOEpEbTliSDhDSTVXYWNXMUtWZEMtNmRoMUI3VE41bVpQYUFYajk0eUFHRHlRbFB6YWhtRDZXb05Gd0lURVhYbUtLSG1HOUJkMXJFTU0wQktCNU1odFJ2ZWtuOVJIVWF4aUFwTkdmM0dqVXd2Z0lRTmN0dWJwQjdBdGxVaHc5UWdNaDdLcVVZazFERXpRdlJLOWxFZzlWb3dlNzlPMXBWWVhFLXpfbUlWUWxOUkVBNGlNcHVfLWJhdkxwckx5eXExelhsYlJDRzNlelVYSDVOSkNSeU9OZGpLbmVFVWpYZkp3NjhIbWxiT3FkeE9ET1dlZ1ZfVmlHb2tZQllDNGc0MkdzaHhad3ZKMzc3bFNQc3NkRW9pUU5LR1FlcGR6NFBScG1WdzlzNWZmck16UVlMSGQyNlJvMV9ldXVfRXMxT3lyYnBVOWQ4Tko0c3EtbGpRY0VwS1g4WHRlOER5dEdZUlRqMXB2NEtPbFYzdGRhcVBhcDY3eEFhVUdZb1kzRk91YU1Na3lUSmJGSHBHT1F3czhlUmM3UGxtVVN5M0FPUjZYSVFSRjg3c244OFlXYmtXZEt4ekplSEZOSGsxbjNFNDFjS1F6LVNlU1hsZ0VHRFV0UWxHWkZia09JWXJMbTg3ZnJHQ0JGdW5SMUxiMW5fZGgwTnZ1U28tb3NNNGNkdG5CV05pa0l3MnQ1QkRnU3duR1BZaGhBYTNTRTlwbEQxNzhJbXNkNk1IcURVdGdxTERiUE5xVkl3Yk94Nk4zYzhpdDMyc1JtNkVQM1pXdjhnYWI3eExfS2xTR3o4RjJabjYtTUR4aVEmc2FpPUFNZmwtWVM4SGJrMV9RZ1g5bFVRUTNrZVBVVlZWcDQ1VDgxVFpqVkppNG9zQmV1MmRkTGhMZ3NjaVRrTnhxcGNsNzFCaFFwQnNCbFVsWU1XOWFMT214bUplMl9TbTBLVWhRMGE3aGU0N1A2cEZVNHlXWGEyNlVuc3A4MjQ4VzMyYXR6cWt2UWwxbmZKVVhqMGxBRE5VeWFrajJFazhiSGR0ME9zY3FSQnhSM19uelF2T2I4dG5uWWdvNW9yNmt0RGFEOG1JdlI2elF1Y2p3dnRCXzMzV1dTVkdCLXhXUlhJblZOV05kOEtlSHR2U2M4VVB6YVpWSVRtNnFzbEpYY2JTLW9tSWh3SVRfRms4dTY3QjBZcWFybVNKRW5teWZndzIybGlOUThBZGN0Qi1USVlLRzItcGo2Z1JESnItTkpSZUVlRDVvRkJOVjZ6d0RqSGhySU0wUV9tOWp3aEFuS1UzVG5QOFZuN2NJSlVoTWh2a2VBV1NUbnZvLVRONXk3TG1Fek8xWFY2cWpOUGxRJnNpZz1DZzBBcktKU3pKUDJDMkZhTTlLckVBRSZjaWQ9Q0FRUzlRRUFCYXVnZmFzTld2MkRWNlpBckxsd2hMZWdjZld2ZDBCLURyMkJVS0Y1UTZPaVp5OU03TEZtWE8tR01GbUE2X3dTaGpUU1VYdXJUNGFzb1JERnA1dkJ6d3NKZFdqa0NFLWwtb0FtT255M1FXOUFUaGZYX3hnQzRMakdDZk12QTVrc2Z5ZXRiSF9iZTJvTDhXelRwZk9LSUZadWF6cDN1XzdGMUtxQjg5eF9WbzdEenFIdmZqdTNTb3Y0RU5WWXVaOXNUcHpvN3NRS3dlaGx5blhsX1hScGxmaDV1UVFPRkZUV3k4dUh3bkdhVkVxeHYxSzA1bnhHRzdvbEJxa29zV19pYU9hTnBlM2xtN3A2b01KTkM1Qi1rTUdydjRWb1gtZWZNMkR2MEJyMlY2V0lrbDc5Vi04ZURFMDkxb2l2SklOc253MVA5aGdCEgAaACABKAAwBDgAGh4KGkNOcVRyX2FldHBRREZaUXhSQWdkQVVFS1F3EAU" data-ifc="[[["10,10,10,10",null,null,2]]]" id="square191" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-wlgVWsEapqVKJTjkPIPgYKpmASe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlk-ffCiw4M-qAMByAPLBKoE4AFP0JK9G-2qq8CbZZ6htwUKs6OD87DqsSvMIEiq0tw-XNkO-4iy9Hk7KKvOZkbsnXHX_arUi4_NKLBXK0fr2vaZmgxi-yEGpzI6kMfWCHcZIwIPTfr_XaK5CY0TSpsy9RW1OO4ByRd_0-b9pLBKoP-MGRgKp92Relvc75A_cb0ZtnEkjRUE8-p82Pt6llKnlufs7d9xilS5xz-2c5Uz7fCT-uQA4mzFZ1m3XVvtZtAzGhgvS9YfTFCFNN1lo0XbmcXyjGkHQMyZ2e5MB9zImlzoQ_3DkEob5mCIl1GPcfYkEMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJn1rvaetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCMSZr_aetpQDFZQxRAgdAUEKQ_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE&num=1&cid=CAQS9QEABaugfasNWv2DV6ZArLlwhLegcfWvd0B-Dr2BUKF5Q6OiZy9M7LFmXO-GMFmA6_wShjTSUXurT4asoRDFp5vBzwsJdWjkCE-l-oAmOny3QW9AThfX_xgC4LjGCfMvA5ksfyetbH_be2oL8WzTpfOKIFZuazp3u_7F1KqB89x_Vo7DzqHvfju3Sov4ENVYuZ9sTpzo7sQKwehlynXl_XRplfh5uQQOFFTWy8uHwnGaVEqxv1K05nxGG7olBqkosW_iaOaNpe3lm7p6oMJNC5B-kMGrv4VoX-efM2Dv0Br2V6WIkl79V-8eDE091oivJINsnw1P9hgB&sig=AOD64_2R-I5Jd3MdPqadwC_T3_YbeuL6Rg&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-wlgVWsEapqVKJTjkPIPgYKpmASe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlk-ffCiw4M-qAMByAPLBKoE4AFP0JK9G-2qq8CbZZ6htwUKs6OD87DqsSvMIEiq0tw-XNkO-4iy9Hk7KKvOZkbsnXHX_arUi4_NKLBXK0fr2vaZmgxi-yEGpzI6kMfWCHcZIwIPTfr_XaK5CY0TSpsy9RW1OO4ByRd_0-b9pLBKoP-MGRgKp92Relvc75A_cb0ZtnEkjRUE8-p82Pt6llKnlufs7d9xilS5xz-2c5Uz7fCT-uQA4mzFZ1m3XVvtZtAzGhgvS9YfTFCFNN1lo0XbmcXyjGkHQMyZ2e5MB9zImlzoQ_3DkEob5mCIl1GPcfYkEMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJn1rvaetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCMSZr_aetpQDFZQxRAgdAUEKQ_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE&num=1&cid=CAQS9QEABaugfasNWv2DV6ZArLlwhLegcfWvd0B-Dr2BUKF5Q6OiZy9M7LFmXO-GMFmA6_wShjTSUXurT4asoRDFp5vBzwsJdWjkCE-l-oAmOny3QW9AThfX_xgC4LjGCfMvA5ksfyetbH_be2oL8WzTpfOKIFZuazp3u_7F1KqB89x_Vo7DzqHvfju3Sov4ENVYuZ9sTpzo7sQKwehlynXl_XRplfh5uQQOFFTWy8uHwnGaVEqxv1K05nxGG7olBqkosW_iaOaNpe3lm7p6oMJNC5B-kMGrv4VoX-efM2Dv0Br2V6WIkl79V-8eDE091oivJINsnw1P9hgB&sig=AOD64_2R-I5Jd3MdPqadwC_T3_YbeuL6Rg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-wlgVWsEapqVKJTjkPIPgYKpmASe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlk-ffCiw4M-qAMByAPLBKoE4AFP0JK9G-2qq8CbZZ6htwUKs6OD87DqsSvMIEiq0tw-XNkO-4iy9Hk7KKvOZkbsnXHX_arUi4_NKLBXK0fr2vaZmgxi-yEGpzI6kMfWCHcZIwIPTfr_XaK5CY0TSpsy9RW1OO4ByRd_0-b9pLBKoP-MGRgKp92Relvc75A_cb0ZtnEkjRUE8-p82Pt6llKnlufs7d9xilS5xz-2c5Uz7fCT-uQA4mzFZ1m3XVvtZtAzGhgvS9YfTFCFNN1lo0XbmcXyjGkHQMyZ2e5MB9zImlzoQ_3DkEob5mCIl1GPcfYkEMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJn1rvaetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCMSZr_aetpQDFZQxRAgdAUEKQ_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE&num=1&cid=CAQS9QEABaugfasNWv2DV6ZArLlwhLegcfWvd0B-Dr2BUKF5Q6OiZy9M7LFmXO-GMFmA6_wShjTSUXurT4asoRDFp5vBzwsJdWjkCE-l-oAmOny3QW9AThfX_xgC4LjGCfMvA5ksfyetbH_be2oL8WzTpfOKIFZuazp3u_7F1KqB89x_Vo7DzqHvfju3Sov4ENVYuZ9sTpzo7sQKwehlynXl_XRplfh5uQQOFFTWy8uHwnGaVEqxv1K05nxGG7olBqkosW_iaOaNpe3lm7p6oMJNC5B-kMGrv4VoX-efM2Dv0Br2V6WIkl79V-8eDE091oivJINsnw1P9hgB&sig=AOD64_2R-I5Jd3MdPqadwC_T3_YbeuL6Rg&client=ca-pub-5823754184406795&rf=1&nb=19&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住  
+数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-wlgVWsEapqVKJTjkPIPgYKpmASe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlk-ffCiw4M-qAMByAPLBKoE4AFP0JK9G-2qq8CbZZ6htwUKs6OD87DqsSvMIEiq0tw-XNkO-4iy9Hk7KKvOZkbsnXHX_arUi4_NKLBXK0fr2vaZmgxi-yEGpzI6kMfWCHcZIwIPTfr_XaK5CY0TSpsy9RW1OO4ByRd_0-b9pLBKoP-MGRgKp92Relvc75A_cb0ZtnEkjRUE8-p82Pt6llKnlufs7d9xilS5xz-2c5Uz7fCT-uQA4mzFZ1m3XVvtZtAzGhgvS9YfTFCFNN1lo0XbmcXyjGkHQMyZ2e5MB9zImlzoQ_3DkEob5mCIl1GPcfYkEMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJn1rvaetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCMSZr_aetpQDFZQxRAgdAUEKQ_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE&num=1&cid=CAQS9QEABaugfasNWv2DV6ZArLlwhLegcfWvd0B-Dr2BUKF5Q6OiZy9M7LFmXO-GMFmA6_wShjTSUXurT4asoRDFp5vBzwsJdWjkCE-l-oAmOny3QW9AThfX_xgC4LjGCfMvA5ksfyetbH_be2oL8WzTpfOKIFZuazp3u_7F1KqB89x_Vo7DzqHvfju3Sov4ENVYuZ9sTpzo7sQKwehlynXl_XRplfh5uQQOFFTWy8uHwnGaVEqxv1K05nxGG7olBqkosW_iaOaNpe3lm7p6oMJNC5B-kMGrv4VoX-efM2Dv0Br2V6WIkl79V-8eDE091oivJINsnw1P9hgB&sig=AOD64_2R-I5Jd3MdPqadwC_T3_YbeuL6Rg&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=C-wlgVWsEapqVKJTjkPIPgYKpmASe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAlk-ffCiw4M-qAMByAPLBKoE4AFP0JK9G-2qq8CbZZ6htwUKs6OD87DqsSvMIEiq0tw-XNkO-4iy9Hk7KKvOZkbsnXHX_arUi4_NKLBXK0fr2vaZmgxi-yEGpzI6kMfWCHcZIwIPTfr_XaK5CY0TSpsy9RW1OO4ByRd_0-b9pLBKoP-MGRgKp92Relvc75A_cb0ZtnEkjRUE8-p82Pt6llKnlufs7d9xilS5xz-2c5Uz7fCT-uQA4mzFZ1m3XVvtZtAzGhgvS9YfTFCFNN1lo0XbmcXyjGkHQMyZ2e5MB9zImlzoQ_3DkEob5mCIl1GPcfYkEMAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WJn1rvaetpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCMSZr_aetpQDFZQxRAgdAUEKQ_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE&num=1&cid=CAQS9QEABaugfasNWv2DV6ZArLlwhLegcfWvd0B-Dr2BUKF5Q6OiZy9M7LFmXO-GMFmA6_wShjTSUXurT4asoRDFp5vBzwsJdWjkCE-l-oAmOny3QW9AThfX_xgC4LjGCfMvA5ksfyetbH_be2oL8WzTpfOKIFZuazp3u_7F1KqB89x_Vo7DzqHvfju3Sov4ENVYuZ9sTpzo7sQKwehlynXl_XRplfh5uQQOFFTWy8uHwnGaVEqxv1K05nxGG7olBqkosW_iaOaNpe3lm7p6oMJNC5B-kMGrv4VoX-efM2Dv0Br2V6WIkl79V-8eDE091oivJINsnw1P9hgB&sig=AOD64_2R-I5Jd3MdPqadwC_T3_YbeuL6Rg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI2pOv9p62lAMVlDFECB0BQQpDEAEYASAAEgIgHvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUQXHqUazN2Ay7lYgnH0F-1B5u7zxy_VLXWSImGv85ZlvTCmjLT3zZlWDmQcZR8e8NYgKewlf6rsBV5P7ICXt0OuDTbvIfY7bvBNmN5SG3L9oWoBJmwq9BHxw7cm8XCKz5UVId2NQEjYZdcfuui0tq-QLlHrqeipn9VuZxEODVewNGFosElmfLdQbCS7_f3cOAHdC-48Kdvh4hHCtZnGbObe3G15Q1guygNPeDR2mE5vWBpjyrGMVP1qbSDy-xqIrX7FZQ8Sl4Ep3IuEt6O23YtEpwsMCOEqmJRGpFOEPlVQAfvAqb3QoDNHAqDvFubDTTBQTiaCNayKON1Agc11hKzfGW4x0sjXylY40Ho2jEXdQjHtuHOKBJq4BcknUibSgVxzY4dchTSJxbdgnGDHbdihRr5D8f52vs44mhPTnCoBsZTAqybWzDjNek1o70I79Xg-fHqiLXaM75rfQCZ8kYzBG-40Gienm4daWd4G2lmbdVCEC-R5FVQ0yFE60cf_TcBd3WzifnVRdd4VatrmuNjoWInxxt2cSLCcSKjhvjFMnMxfAKIrFZUaK76mRCniUt1RZUum3NCB5yGBU6wwKglrAV706ozwfJ2OxtCWjC83Z9E5IeVQ2j8ReCgtPHCHcZ1awPYzZmljuT-RIWj96gKGF-FFPAnqvtXz6lripS6-bAZAKu6vG0syNQP2Lg5MyrTTkgvrjAzM5MkMCv71942P1jgbhTGrJNucFsiIQt4TWV7FTKrO3wZ9o7DuBkQYs-_jcx5W6MqLDLgcsLv_37Usy-eMN8H7q0o3N1QoVeoiYAcDuHz6l4cTXrz30vXh5BJT4xMhDBAbnrrvK1aZsJAJt6FukR3Ctoi_NGks8FUveIbNdWB0FbtozAr3ED3OLD2daO9ywmnlJj2zpi69p1WJIoyQX-Dvqpgw3Efmu7VgETEYO_247Gv6t2ChMf-G28ucSHBDM69o-xJ9GtU7jWUFU9MoK3wOTasQJT-i25Sfziw2zuStyy_LfAnPhrB16BxozogrIrzLRvGYyA7GhgusIUBGuakhGuCCGA3Poj0kpFx5ymq97lvDTrO3wFfiEsQOCckEtZhP3q-Ypt_7MqfQ4l3_XOglrbV06jGLoOWx3cXK7kIvbZ_UG4wICE64G9upg8_QFG_XanlZ6P9BuLf7kK2PHeCtrcOYNkOQ8Bi3TpoWpmOFmwoM4eEEuXIDYrmpGNOfStcWQ76ocR0I-HmO4ydqsp9kTCbF3exrnfh8V5RsAnGInoY0lsvrGvGbg0G_Jh9ilIG8uJsyaCAJlGyMBisIdQYlLzxYanPbcrxqZklNin--zS8L7co8YJ2KEhIPbZDUr2JUeu1GiNJ2ETOBoCJEtpMteiZJsrXkrLOMCAOdQAtrXgCNBKtdxIZCXKWhajJh9jC0XfNjIen8gyJcp1nmSdmBYB5mSSp4UJPUsv9i4cgYEwEQkzDZYO7hCsadORmdjErhLlWquK8kvwVYwgP7eaDapbZa9uRyI0kmxedVMxjflOJXUnKQ405V3MjjO-d6T3dJErLK2U2H-tuC5tVG9mig1fhHX53ve2b2FK7dBjj6BeK2YqeBWL6uVpiAEP160GnD9SP_6yP_CETZIygT8QGTRlxI60DvMs54wJbuy77l9ufZhTxdRvfGZX2CAjSodZCalFmJyijydZDU0DWQUPrOfDYPCTWdpRZb3loKCaBtAx8QlxzLGhGp-qg2gpoKpezP3KbT0teqfjEsvDHvLLVjPNYUECvBMp6Cd0M5kpMFLT75apzgv-TzN0iHgHKyM3dZZ-KqgCJfglBj4wBUL81KyYUT2RtuUZm1wwW6xnL9bbURwofoheYaPXm5SlGzWVsfXHWXOnbMWUIiADn-CrauzflsDVJY5MhyNx1wW_dnWCfOmj-KWsLlY5mrE6fKKaAW0qqZz_xGDGPGnnq61g5UXhN3TzKhQ66BkZ3Ohh3sawgNCa8PVJ6yV2IbJiauffuyPHDdlR1oXt2_DcgpLSEslolwAH5T_IFXyltqICurqvF0dh63hZcqc4qx5WXJwT86rVoOeryMoDOvvbQ_W-SJuHJNEOpOHxmbRn0xNvVB6IEet7FR_4uAkD4UeLRHGmPNj2MrAxi2ZhTf3bVGQje-_w_ucSlGfyQEiZTtFpcAf55tlcguVzjKQFjJdgC7KdWISRKuwOyV5DswpMWlSU3_U5XuVn9dqxNA4mPPnh9EDbymuECKl93C-61Ejc5BauaR_09ZCjVFNwZcUdlYzGJUksh_stBkx37IVDGyEUpJr9UpvbOcxPrkp6Vmq3URZD8GbU8lOr_5NoQgkV-X-NDW6i0glN9Ryzp0iwfh2oO1W38EcOXWWZsrKjsu8RKhUIZLRo5bQDFOX9WocxjM28WbRAEJYaYKA6olhceV5Usrdqzo9LE8BI0b4J2oq69EYAtb1X0i2IOmaNDh7NZC_oRRJDPYH_nWzC3I-ABII7jqzg7IkJR4uD8Dg&opi=122715837)
+
+**repquota** prints a summary of the disc usage and quotas for the specified file systems. For each user the current number of files and amount of space (in kilobytes) is printed, along with any quotas created with **[edquota](https://linux.die.net/man/8/edquota)** (8). As **repquota** has to translate ids of all users/groups to names (unless option **-n** was specified) it may take a while to print all the information. To make translating as fast as possible **repquota** tries to detect (by reading **/etc/nsswitch.conf** ) whether entries are stored in standard plain text file or in database and either translates chunks of 1024 names or each name individually. You can override this autodetection by **-c** or **-C** options.
+
+## Options
+
+**-a, --all**
+
+: Report on all filesystems indicated in **/etc/mtab** to be read-write with quotas.
+
+**-v, --verbose**
+: Report all quotas, even if there is no usage. Be also more verbose about quotafile information.
+
+**-c, --batch-translation**
+: Cache entries to report and translate uids/gids to names in big chunks by scanning all users (default). This is good (fast) behaviour when using /etc/passwd file.
+
+**-C, --no-batch-translation**
+: Translate individual entries. This is faster when you have users stored in database.
+
+**-t, --truncate-names**
+: Truncate user/group names longer than 9 characters. This results in nicer output when there are such names.
+
+**-n, --no-names**
+: Don't resolve UIDs/GIDs to names. This can speedup printing a lot.
+
+**-s, --human-readable**
+: Try to report used space, number of used inodes and limits in more appropriate units than the default ones.
+
+**-p, --raw-grace**
+: When user is in grace period, report time in seconds since epoch when his grace time runs out (or has run out). Field is '0' when no grace time is in effect. This is especially useful when parsing output by a script.
+
+**-i, --no-autofs**
+: Ignore mountpoints mounted by automounter.
+
+**-F, --format=** *format-name*
+: Report quota for specified format (ie. don't perform format autodetection). Possible format names are: **vfsold** Original quota format with 16-bit UIDs / GIDs, **vfsv0** Quota format with 32-bit UIDs / GIDs, 64-bit space usage, 32-bit inode usage and limits, **vfsv1** Quota format with 64-bit quota limits and usage, **xfs** (quota on XFS filesystem)
+
+**-g, --group**
+: Report quotas for groups.
+
+**-u, --user**
+: Report quotas for users. This is the default.
+
+Only the super-user may view quotas which are not their own.
+
+## Files
+
+**aquota.user** or **aquota.group**
+
+quota file at the filesystem root (version 2 quota, non-XFS filesystems)
+
+**quota.user** or **quota.group**
+
+quota file at the filesystem root (version 1 quota, non-XFS filesystems)
+
+**/etc/mtab**
+
+default filesystems
+
+**/etc/passwd**
+
+default set of users
+
+**/etc/group**
+
+default set of groups
+
+## See Also
+
+**[quota](https://linux.die.net/man/1/quota)** (1), **[quotactl](https://linux.die.net/man/2/quotactl)** (2), **[edquota](https://linux.die.net/man/8/edquota)** (8), **[quotacheck](https://linux.die.net/man/8/quotacheck)** (8), **[quotaon](https://linux.die.net/man/8/quotaon)** (8), **[quota_nld](https://linux.die.net/man/8/quota_nld)** (8), **[setquota](https://linux.die.net/man/8/setquota)** (8), **[warnquota](https://linux.die.net/man/8/warnquota)** (8)
+
+## Referenced By
+
+**[convertquota](https://linux.die.net/man/8/convertquota)** (8)

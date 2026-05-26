@@ -1,0 +1,82 @@
+---
+title: fdupes(1) - Linux man page
+source: "https://linux.die.net/man/1/fdupes"
+---
+
+# fdupes(1) - Linux man page
+
+## Name
+
+fdupes - finds duplicate files in a given set of directories
+
+## Synopsis
+
+**fdupes** [ *options* ] *DIRECTORY* ...
+
+## Description
+
+Searches the given path for duplicate files. Such files are found by comparing file sizes and MD5 signatures, followed by a byte-by-byte comparison.
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[一键部署,开箱即  
+用,玩转OpenClaw](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CuhIAKp0Bavb4K8f70PEP876-6AWe4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjXhxKEswIM-qAMByAPLBKoE3gFP0EFsGBC5l1YS5IHKYetQGLXAazg1MDzUjM2eLkaiS9v852WoesIY_eF5RcAdlLrIA5PuP8LWfpivUv01GPulc9E27p69i3MIILYXxGRKSoe_QErQjzNgO7Ieqtg0Uj3uuSMvmiBFaBQtzs5HKhyIKnXLFikHRhT5e5rgCzHIYrJ-pdOhz8cx9xwAWmJI7js0SPA4jwBUfB3CgfJQe03_6TwGw3rDrnMCSR7eIs_4O72JNLOQxaZJqBkKSPAYwYESk5oHCe5zn6Ocw9GVgluXRylPmnqbV8yVsMjC14XABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljdr7CD8rCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwixvLSD8rCUAxXHPTQIHXOfD13wDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE&num=1&cid=CAQS0gEABaugfYU8DuJX_dmEd0Gl8eSyNdhM8UJcO28S8bs40Y76su4Mxz2nnDb17iJNLCWZC4GA4F-Dy7av6lmVQPgWX3WBqxkFnCEs24Vj7njI8thrLzrFSLJ8GGUJDCqoOXcbQueJMUc7aUgZ7GoWeiS2B9QcYOWBbmXjaO5iyD_AD2-gobOMM7yuXeygB8Ec-J2VeoUcr6uu3BaQUBSxBoR1MIzwXjcER4uS754xCwSwBYltv7XsmNerJLCJYfgSQjkCV9vGwqb110SE4GSYZdyaZy0YAQ&sig=AOD64_2qir1v3u-u-yVczEGfw36kDKjLdw&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住数据  
+安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CuhIAKp0Bavb4K8f70PEP876-6AWe4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjXhxKEswIM-qAMByAPLBKoE3gFP0EFsGBC5l1YS5IHKYetQGLXAazg1MDzUjM2eLkaiS9v852WoesIY_eF5RcAdlLrIA5PuP8LWfpivUv01GPulc9E27p69i3MIILYXxGRKSoe_QErQjzNgO7Ieqtg0Uj3uuSMvmiBFaBQtzs5HKhyIKnXLFikHRhT5e5rgCzHIYrJ-pdOhz8cx9xwAWmJI7js0SPA4jwBUfB3CgfJQe03_6TwGw3rDrnMCSR7eIs_4O72JNLOQxaZJqBkKSPAYwYESk5oHCe5zn6Ocw9GVgluXRylPmnqbV8yVsMjC14XABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljdr7CD8rCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwixvLSD8rCUAxXHPTQIHXOfD13wDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE&num=1&cid=CAQS0gEABaugfYU8DuJX_dmEd0Gl8eSyNdhM8UJcO28S8bs40Y76su4Mxz2nnDb17iJNLCWZC4GA4F-Dy7av6lmVQPgWX3WBqxkFnCEs24Vj7njI8thrLzrFSLJ8GGUJDCqoOXcbQueJMUc7aUgZ7GoWeiS2B9QcYOWBbmXjaO5iyD_AD2-gobOMM7yuXeygB8Ec-J2VeoUcr6uu3BaQUBSxBoR1MIzwXjcER4uS754xCwSwBYltv7XsmNerJLCJYfgSQjkCV9vGwqb110SE4GSYZdyaZy0YAQ&sig=AOD64_2qir1v3u-u-yVczEGfw36kDKjLdw&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CuhIAKp0Bavb4K8f70PEP876-6AWe4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjXhxKEswIM-qAMByAPLBKoE3gFP0EFsGBC5l1YS5IHKYetQGLXAazg1MDzUjM2eLkaiS9v852WoesIY_eF5RcAdlLrIA5PuP8LWfpivUv01GPulc9E27p69i3MIILYXxGRKSoe_QErQjzNgO7Ieqtg0Uj3uuSMvmiBFaBQtzs5HKhyIKnXLFikHRhT5e5rgCzHIYrJ-pdOhz8cx9xwAWmJI7js0SPA4jwBUfB3CgfJQe03_6TwGw3rDrnMCSR7eIs_4O72JNLOQxaZJqBkKSPAYwYESk5oHCe5zn6Ocw9GVgluXRylPmnqbV8yVsMjC14XABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljdr7CD8rCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwixvLSD8rCUAxXHPTQIHXOfD13wDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE&num=1&cid=CAQS0gEABaugfYU8DuJX_dmEd0Gl8eSyNdhM8UJcO28S8bs40Y76su4Mxz2nnDb17iJNLCWZC4GA4F-Dy7av6lmVQPgWX3WBqxkFnCEs24Vj7njI8thrLzrFSLJ8GGUJDCqoOXcbQueJMUc7aUgZ7GoWeiS2B9QcYOWBbmXjaO5iyD_AD2-gobOMM7yuXeygB8Ec-J2VeoUcr6uu3BaQUBSxBoR1MIzwXjcER4uS754xCwSwBYltv7XsmNerJLCJYfgSQjkCV9vGwqb110SE4GSYZdyaZy0YAQ&sig=AOD64_2qir1v3u-u-yVczEGfw36kDKjLdw&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE)[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CuhIAKp0Bavb4K8f70PEP876-6AWe4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjXhxKEswIM-qAMByAPLBKoE3gFP0EFsGBC5l1YS5IHKYetQGLXAazg1MDzUjM2eLkaiS9v852WoesIY_eF5RcAdlLrIA5PuP8LWfpivUv01GPulc9E27p69i3MIILYXxGRKSoe_QErQjzNgO7Ieqtg0Uj3uuSMvmiBFaBQtzs5HKhyIKnXLFikHRhT5e5rgCzHIYrJ-pdOhz8cx9xwAWmJI7js0SPA4jwBUfB3CgfJQe03_6TwGw3rDrnMCSR7eIs_4O72JNLOQxaZJqBkKSPAYwYESk5oHCe5zn6Ocw9GVgluXRylPmnqbV8yVsMjC14XABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljdr7CD8rCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwixvLSD8rCUAxXHPTQIHXOfD13wDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE&num=1&cid=CAQS0gEABaugfYU8DuJX_dmEd0Gl8eSyNdhM8UJcO28S8bs40Y76su4Mxz2nnDb17iJNLCWZC4GA4F-Dy7av6lmVQPgWX3WBqxkFnCEs24Vj7njI8thrLzrFSLJ8GGUJDCqoOXcbQueJMUc7aUgZ7GoWeiS2B9QcYOWBbmXjaO5iyD_AD2-gobOMM7yuXeygB8Ec-J2VeoUcr6uu3BaQUBSxBoR1MIzwXjcER4uS754xCwSwBYltv7XsmNerJLCJYfgSQjkCV9vGwqb110SE4GSYZdyaZy0YAQ&sig=AOD64_2qir1v3u-u-yVczEGfw36kDKjLdw&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI9rW0g_KwlAMVxz00CB1znw9dEAEYASAAEgKeY_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX-wtjAnAnRERrAag83ng1ujL_nBL2--RYyhWAYXQLvC_U2aIYtJfoerrPlXd7uKmV2T4K1AqYSWiNCzaTKdpQykiQ8s4t1uxM7b--wBnHfEwAWc6GSth_juWp4qWsO-1XTjUdwsYv5Y8PrRZZWCOJl0Axo6bkeDu6wp3ABGWFcPInyVfC5UvWi_IfVk7v7UoJP7wPbGGCOD72WBh3nzU6lqyYrU8INF_nT82ylrWu1AP1L3KZD7nikoAZZ50YcHPcaM3UXlCEBePl0oGERuzCB8CQVsBSZM4l95ymrqkqMtjkPEX6TXx_g3E-X8v6Wybiv2T1iNLT58a3xQzCy2p4ycLJNe5YolUeELT4vn4R4u0SmDfWGR-vLxkEpipxE2CZ5YqlplKAqB-6i0qFTyBvJzgp4YWNZjN5kCgHdo33RTYVWGhgDELI_JzSatrn_0qrVpO7wZSfLnRbEKtJJCJraeXhBIHs24VwqArC4sgYgM1Sp9Ikj_C_dyJftjACmskeALA1f9AjKbMBxOGv7jLfW1eC-i2fS2rWouXrvuN1E6i0-U05tdj_Bg_ETTVRO6bhXBiFw_zIcjFmQSee4Kinn0QeNffEq9ifX0NMNiMJmdfgY_1RAIdBaqmoZObs_Szy4LssJSyq_QfsTHHnw_YGsSXWJqGRyWLpFL3xIWSWkEqMFdGLZDLRHPj2UlSZpwrECrhK8o2hn2X7J_aqH2dkrPwvJtPk5YGIr7ZeS97UFJqDN_CSBPsSMkbFU3EGJXFdCoAmanwRw93WclnO2ryVe0rYsO4DXwsEeRUiNS2hikUq0aFzkkgtcUI1N5u3HrrWP0k5SN1--bzSMb9YqZWiMTjRIjMIgMtz3T4L5i5MkgVYw5US0GwQs1FLkN6_IJsQ0OQ6caPxb2XoHV3b7jZ9NWdRkgvElqUKNm0zGGdxb-j3JR1cRAjFTl-JVUL-YrTn8Q0K6P_tMIXM2wHSOThXD9pwPWZH0xmRJaKcwo0uWXnipaVGgck3IG9eDOozDlgMkWj23DpfyqdLVulfsvM7y-gWJJy59d31UeBZCCh0OvZd2Di4C4GrdwUnA-0CSZ6R_mMK9LhKIyp8jnXHzV0NR2yL5G69beLq0tOV3BE81o7TpEHC5IBJ-VzZKFMMX36p6XUnWE1fOq9OK4R9NHjhX6ZnpAWxNgYGIaBZ7-gKG9-9NeMevWssn9Ipv-WpRrDC5Pp7eOGrt8sXoe_PHCh9gbdR3wAzMWbTGIaV346Hk8aaxla960bzc_x-Tnj4rQHC67ffAFnziD_GlP3QcpnVWfTB1Q7S-15tvLMDragkjGarjMpILjEQsqcOQnKwJFSNR3XVt9b_5CXpi9KsWX2yqE5a2ctZANTPhjGR7NDUfoHvqt0YKQyD-MxCcMGUrJZOmh7h_inlvxkRg_K7Jcnl_BVDHRt8BJJOqZt0c9o_1ndKgOpWNA9fY3heUyZw_mIGGpf7bIM1mnlReQkH_d-IQV3Uxpe7bnf4tCS4Y1r9v6LXnWhJLddUCELaVBCOPNYvpqdQrFwF-aT5SgVbly6E3frZoOe4U9Ze3ejvK4gKt3b1CGvaqhg-C1IkIOlWZvYqc1sIiavwAf8Dlpr4O-QxvRXlsreHocL6hl8F9up6AlzR0gvH8XQKxLgWhBUTv9e-RFjp95dmypIsR4KOTlE96htIs7zxqDcLm-bfwYNCD0mvUEpjYtvcmxpClb3SrZUuk0M9Ih8yJDU_DXiEuVUuUOsmESpJgvm-sdAIe2EZplrJ_lCkbHUTNmNC7AGFktAQEcY0j5Xbmq-8R_iKgYluD6YEeJMV4AZU-znn6aw5shkbVO10scp2wSJLHUxm-heuuExqslKmbBB0ujFX9xlxGLD5KYxZS4nunzInu7Rzo7xx8xNSuBkXXRT_mCCl2kCCUIKWNOdHvQ_hOjB21K1qkSyUR8lqyWN8UJO5xN2btC35zmPsnS3EVWUgubtaP8onkNuK_KQ3drq195nZ5y0chvUwlZb2ovLfB-inOz7_EfGu1q_tRWaqwxSjHJqt8deVGj9Yk6vLY8rZ-pJk7QxQ0fq36NK0pYRA76VsBvd7R1UR19cxdsl2xRehZ8814-9ODuy5tw7pPcHRfvxiPacddRTLzsg_NtfToqMA1jiFHxP89TvBV4_VmiKUZwAuxbgYSp6Shl2sEBvVXE0eDAK0AYIf6ojJmDPs8j-7tG7EW2JNEk5DVCqJuQJjXdNqm3rIPHfA18XUPvXPNH92Y8_wmrDpTBSHhuzYjXLH_fSQmlSrLh8L-sjVCaYBwmLCWRx98zEPDLw3ZKFwbK1u-4KPIDltRj58Dq3dkkhnOVFBOYy4e13ErH5fjr78K7h6QPuE0qpcNY0LayR_GH1H4dExQNBq17HatP7Uk9faAQ9XPvw&opi=122715837)
+
+**-r --recurse**
+: include files residing in subdirectories
+
+**-s --symlinks**
+: follow symlinked directories
+
+**-H --hardlinks**
+: normally, when two or more files point to the same disk area they are treated as non-duplicates; this option will change this behavior
+
+**-n --noempty**
+: exclude zero-length files from consideration
+
+**-f --omitfirst**
+: omit the first file in each set of matches
+
+**-1 --sameline**
+: list each set of matches on a single line
+
+**-S --size**
+: show size of duplicate files
+
+**-q --quiet**
+: hide progress indicator
+
+**-d --delete**
+: prompt user for files to preserve, deleting all others (see **CAVEATS** below)
+
+**-v --version**
+: display fdupes version
+
+**-h --help**
+: displays help
+
+## See Also
+
+***[md5sum](https://linux.die.net/man/1/md5sum)** (1)*
+
+## Notes
+
+Unless **-1** or **--sameline** is specified, duplicate files are listed together in groups, each file displayed on a separate line. The groups are then separated from each other by blank lines.
+
+When **-1** or **--sameline** is specified, spaces and backslash characters ( **\** ) appearing in a filename are preceded by a backslash character.
+
+## Caveats
+
+If fdupes returns with an error message such as **fdupes: error invoking md5sum** it means the program has been compiled to use an external program to calculate MD5 signatures (otherwise, fdupes uses interal routines for this purpose), and an error has occurred while attempting to execute it. If this is the case, the specified program should be properly installed prior to running fdupes.
+
+When using **-d** or **--delete** , care should be taken to insure against accidental data loss.
+
+When used together with options **-s** or **--symlink** , a user could accidentally preserve a symlink while deleting the file it points to.
+
+Furthermore, when specifying a particular directory more than once, all files within that directory will be listed as their own duplicates, leading to data loss should a user preserve a file without its "duplicate" (the file itself!).
+
+## Author
+
+Adrian Lopez <[adrian2@caribe.net](mailto:adrian2@caribe.net)>

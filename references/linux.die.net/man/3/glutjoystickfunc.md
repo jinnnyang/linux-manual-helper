@@ -1,0 +1,43 @@
+---
+title: glutjoystickfunc(3) - Linux man page
+source: "https://linux.die.net/man/3/glutjoystickfunc"
+---
+
+# glutjoystickfunc(3) - Linux man page
+
+## Name
+
+**glutJoystickFunc** - Reports joystick state for the current window.
+
+## Library
+
+OpenGLUT - input
+
+## Synopsis
+
+**#include <openglut.h>**
+
+*void*
+
+**glutJoystickFunc** ( *void( *callback )( unsigned int buttons* , *int xaxis* , *int yaxis* , *int zaxis )* , *int pollInterval* );
+
+: 
+  ## Parameters
+
+*callback* Client function for joystick events
+
+*pollInterval* Approximate (minimum) millisecond interval
+
+## Description
+
+The callback is called roughly every **pollinterval** milliseconds, and will give the joystick status.
+
+The **buttons** bitmask is a bit-wise **OR** of: - GLUT_JOYSTICK_BUTTON_A - GLUT_JOYSTICK_BUTTON_B - GLUT_JOYSTICK_BUTTON_C - GLUT_JOYSTICK_BUTTON_D
+
+The axis values are in the range [-1000,1000].
+
+BSD Epoch BSD
+
+## Referenced By
+
+**[glutforcejoystickfunc](https://linux.die.net/man/3/glutforcejoystickfunc)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVR9xTQALpcD73qA6SGxRek3C-jmRAlpUn-nlW_QJ0UB7tTAhJ1dn17YOPENJj7h_WdOZvpIw8zepaABatNe8AAOhunV8rv_GeG6yGREaz8JZ0As5cwG90HHcYWTlMAP_Nq6-dJRfaDUnieRmf-6ySWAhd-yVwHbiQLAgH7OqRGKPP3DWgwZsU0Pc-y8bJvq9CbZHtUiiTY6ElG3ISQ_czc_64_DeGnpJgo01UiYyJqSeLmkT9I2j9lfkY7n1amtMGPhAlYhKe1l6yoGvTAts3UzGVnyvcqCCiAHidTHzNjEscKgd0kVhiAF1VcsjMNHtVun9XilriECG7KY91Kzesjv0P4dP6hO5ZE6XTIsV0j-3VwQsyfS_3WV1SGE22zRmBjC59L-CQ-6NsLXRsQ9t9-jfbhuY3iEp2hjdQK2yru-UMgRAk56QzTv9_Za5ZvxwU0kWfpVEM3qfRLFcPejOzGm3q6wDJ0n1NFTUcQrXxJsv5MviUq6wPsrPu7X7RE7eyxn7o2SXTtvDW8E4etRYO2hwOwFqCHlmURc40UMHwzpd2ldzI0cFLqYeiH2ocg6iNJl36qqKKCgi7MhlpxVZ7sINn8cszI_WKJTfz_2M4vExv4wxTsA5Nf1OcxD4drlD6ItPlwBevZYyZOGvtLupeU7GKUuQ8YlUZloV2DOiqJ7A7CBGwREyUpIrHatF_ggy1G8YqsNoyjuIzcTN_5IUkMoizEyYg4Rq3PKHbcwFPzMSsO0JzAxH-joWEubz6xhsz9C9VWd8uiQhh6SaVtO5u4S6-n-0Je2wpoqmHCy40WEYBqYmF7g5VLPiLq-d83KzREWyFCbn9-Edl0awhoYxgK4QzRFT-rA7c0XQNSA2rHjGkN7z5hMB473HKnUk9hSQ0M9w5zi38g1QF5RtJGJSLpQyq4o3SJO4OPawd3OAUwnEKN3NmHMjir1lE6aq3gGaMmGbgfk5Tr5qCiKgW3nIU5cLaOKR6f4Epi4bpNHGnMwda5rQalYa3S49mIyl4H6hJlSaCIrhXGlpJjwMzxtNJTWPC9co7-gB_vAq3juI1P2-p18Yf3vNOs9ep5Cdqwxch0tu9u9gXzwUDXl74BxX68QZ_XNUi0I8Bi1b5s4S81y-5yZwYH7S4wdVtp6iG5qPe613_Ne-M-BsR9JeP3Kgj89nyElC0RwPwtPr51QYzeVqo_e3xAInpx1HnqMbXq4bd7FUSspYKL4VUG9yJdm4wpTED0TS2xRIgKmIxaAzGhhhB432_MpENovnB_4mK9tJ28mSN7ZG5k7260P_DtqaFwFc8XONDeWL3v2q0xT-022sDQS7aa1Rf41tIbVRybmhVu1Fj2YDI8AHenvqqGQJxKeNmQpAVXhQXGZf3lwZatKmieDxUQAGg_45OqABHQMiyAqwvpdM7vSxVsSXO4PIakdmkIxCwMvpjQY1j6oGIUMvMtzJnN1YWgjClbMthg7QGMUouJGBBAp4DeJb-YGM07h-tQuCE0gVOvFES9c8mXvWsnzvaTSgp-RdDs8iVG3W99iORafMZzxHoP8PtW-w-8FgE-50qZkcXKtDycI0Byg45NvHzAkERXtK5hREFNXzbOgI9iEPon_04Wgyg5A2V8FQYq0RsM54VhurDmK15ZXHw-sj-O9B_rA9w8DuVNatZxa64Shooz-DAZlndXAcvkNHRR2uxpBnliG6R8i6Mlr9vQ43SWViCImLWLLoUOL2eWLZeBBP9kCVRrfNqexcV9t6R8zvb6ZbcmaNrU_aPpJKeN16VIEWxzH7rG6kGcm2AYnAdjrkKI5QH19IfkgPngNS7S5uH_xpHsaFO03WKTzPU3dFOiDynjV8eswKQc0ViWEMrfkB2WGtvYSPb8vthznYyf2-SGTwaqcd-wNkGQ7lfzu-rsi8kqmYIk5A_TWAfLFii_JIlN4Gj2fjM6xYaMvyPLJLKEWgb1wwSFYh9pZ5Ah2vu4z3JLow35N6UDb8lwTI7JiBkxO32_VrLoQJ7kWaQZjfmvGA-Xn0-wLtzqqINm1E5rwAIJYmD-FFIhYmy4JpTo_DhcByyLooe7Pb6buHUQT1ZJ77_tpv3X-R6qhI08HnAuaMR6nJG7kT10aIPtus4sXYs-_K6J3GhmtlBkKATCWDRu9EJ3RskUSqbREvD9eMScQIaZTP7zhatCPvTZeLk4zBlgNhqtSWjg4uNIMacgctyMwutdmX3HuxMJVsnQcWUdiXO1R309Ic0mt3pdMb5UcqAURmlGpE37-RkJ02BICsOZCMrvAZot6JzgmHsYYaTkFvLrCivcme2Y5r9zDYNL243oeJnYUf4vlUgaAHj4OcO6Mbye672INCMaEolPHd3hFjQvZFta2HSyRC2eNFlbZ9bbFPw9fZr7sh65aTIHM0mETUwTfiRlusgGQr-VWe-gY3Bp2iPjtzNyf5qJpXmse47eSIcXs7F9MxV1NIkZ_swIaawVfntAaF-HXofAHzyMv-yYfj57hA13bpoAfK3KAK088aI&opi=122715837)Learn moreReplayLearn more

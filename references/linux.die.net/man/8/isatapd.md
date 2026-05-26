@@ -1,0 +1,105 @@
+---
+title: isatapd(8) - Linux man page
+source: "https://linux.die.net/man/8/isatapd"
+---
+
+# isatapd(8) - Linux man page
+
+## Name
+
+isatapd - userland ISATAP pseudo-tunnel daemon
+
+## Synopsis
+
+**isatapd** [ **-c config_file** ] [ **-f** ] [ **-u user** ] [ **-t chrootdir** ] [ **router IPv4 address** ]
+
+## Descripton
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpoBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNQXzNuOVNFczVRREZTbGQzUUlkTGZnV3RBGAEiJgjsEBDVnQEYs6A9IPiOtAQoAjACOAFdzcxMPeoBCAhkGB4gCigFKLfy8fX7_____wEwt_Lx9QM4AUABSABQARL2EArnEGh0dHBzOi8vcGFnZWFkMi5nb29nbGVzeW5kaWNhdGlvbi5jb20vcGNzL2FjdGl2ZXZpZXc_eGFpPUFLQU9qc3UzTC1LZVFCSjNMSW5FaE4yTGxHRGtpTndIVVlGaTNHN3RZMU9hVG0tZkFpcjBadTBlcFNZMkRPVG01LVVJeTFLZmtiM3o2MkZvVFZ0SF8tZkR0aTl6UFVpdGJMNC1NRE5PSEY0QVRGejhLa0NFRy1nS1p3UURyTWhGbGIxYWY0TjZMX3UzMFgweGxaV19wb3QzZlExYUZBem1Pcl9KZTlrUGw0MWNfaVIwbzhJU3lWeU1XYzRKcGNmd1Y4S1pNNzJQSm1rWUc3LWszRnlJYnBTS1BhQW4xbWpPb2prYXgxcHNFX0FWQ1VseXBtUEg4akR5ZXZzcDZzSzFQXzAweUNmSFFBZkZEUExXWWVBdlJaVURuVzIxam1wV0hSR2RJV1lPcTdrTGM0cUU1WUtLZjNScE9sYnpJYUlJNzV5ZzE3UUtPSXZHZTNJcm1UYy1DR2VuZHFsRC0zNnFaa2JtQlVESkxBWGExR3hudjFtTGpOdTFxNjItTGp4bW1UOS1RRE1fT2FuRGN1SmpQbjVYNy0tOURqYXdLeFFSbHVZVkdpWTBEbUFDZDFCVTA1MUtqc1d0WUd3SEVmZFIySjdqSVdUSnVJTDBPaGc3RkxXN0lLWTZTMmQ1bEswSkhNNUVQWXR3dDhTYkYyY3hWSlJEYm9DNTM0Qng0Y0dXNHlQZ3V3bXBPZkdjckczSjFLS2xXWkJtUjN1TGtuQzBfclVXeXJYUWloY29RVHg5ZEVUR0tuOGlRZE82M241UmJkMktwOHJCbjJrS0ZOR3NrQmc4MGdOYWhJOTloeW9WbTRKLVMwZ00tMkxrQXY2M2dFX0Nzak1vUjhJdEZKYTZGNWZlbWlHYUFwSDJmdlliNXBKZWV3OEFQVnJmTThOY1pzeG1SdkRaVWFTQ0s4Mmw2aXdxNVh5NXNfSUtsWGtlcTloenFKRjI5NHFqZFdaak5kVmNiVVVxY2FCTWlxT00zZDFvU2owU2UwQThQWWZEaG9DeFNQOU5URVRPNnZkbnRvLXRNQm04T3F5eDV0YjdLZnpQaklsbWVuZ002aWdDVktMOXJQRXI5bGJmYUIwQ1hiZ2xZZl9SeWVpSGlIU0o2SnBQa3lfNTUzMU94WHpyazJiSmpoYkRJQVNnZnpPVm95WkhWNFVvMnpucWFhYjJoN3N4OUs4VXEzbXBBT1VkMUZNbXJTUF80WU5xRERJVHR1dTdPQXZDZjAtTzJOaUpzLXN1SXMtdjZueDFOaWtHNDdGRVJmeGU4NkwwTkhiWUxQN1FRdVBGbEdneFFnaEpKSUxvMDlVUFkxMVdUcWdKbkE3bDgweEdfTHZfSnduYUdCOXNEUVpnVXl6dV8yLWExUFAzSUlXU1FWakVqZXAtcUY0aXFJV0ZqM2dVWFJHV01CZ1BuVW9qNl92UFJTMENLTV9TemhyTXliZ01kd0dPOFA0My1JRm51VW56UzFxY0RqZ3k4RjJfNXJOWmJKLUN4d2JvMEUzdjZXb0hHdUpLTkc2a3RmMkNZQ0lqTEJvWWtmbW1oX0dNUmtHTVA5TWZTVVFHT1luMzN4SWNjektNelVYT0NjQm1HYzlnUXlXaFA0dl9fTDBOR2RCZW1uMnBoRFFpLW1VVlN3M3NleGZqQ1EyNzlodGFGYkx5SFZQdEMzUGlPNWlnTUtTUk5ySWhvWEROVFhRSk9uVXlhdV91Z1RsNzIwZ0Q0TmE2eWxoYnhpT3Q0UHY3Vko1ZzVzbTBNcmdLNXJiNVNSZmRhX1hBWGFJaUYxc1dTQkZqbFotR2N2eEZXZUpXd2NHVEdJbVowb19qMnh1Q0ZxNGdRalQ1ek5ZS3NOWUV1VDJ2Z0Yyb2lNNG5lVU9tRVU5cTB5VjJpYlUtTkI0JnNhaT1BTWZsLVlRSVJ5YXowYURzNUVyZE5lNEI0TVJLelBSbWdzSFBMZlpyQnZoZFp4U1VZeExnbjlNQjJCZEdsOWw2V053bENycFdYTklSRnhNMXY5Rkx2TnhCUm40dGVhb1lKRTEzelIzUjhoUnlTUzJjeW45dmkzeks5N0tkc2Q2aTVmOUZwVVN3QTJkajQyVTZfS3pRSFBmWjAtbS1Hb1NOcmwtWnFCZ1Y2NUhvdEh4RmJqSnh3dlJId01yR3B2Qi00SEZwbmlHbXVMVXJONWpfdVMxQ2lGODAtVDA4N3V0WU1HYTNXWUZ5ZjVBdklmbmloeWIyNmc1SENjN25zVVFTSTYwWV9RbTV1SENIVmVCMFgyUHlUby1PcTN3amowWENZbTBPVFBjOWF2NUFDTlZaYldWemVtOUw2WHBZMkVrb1FVY2FvWWpnX2hoek9ZMVNwakFZa1FRem9IQWx1ZU0mc2lnPUNnMEFyS0pTekZpUDZQTnpYcmhmRUFFJmNpZD1DQVFTMGdFQUJhdWdmYnNGZXZPZlVPMUZaZDVfUWlnZ3Q5U3NWek9VYkh5TDl0NnkxZU1hNkFaVWVlcW5WaTJ3ZWZ5b2lmRkZqSHB1elQxN1BnMHVmblNWTXJsUDd6MWRBRFByR1dkaFU1RVhESjAzSV8xUTlqR2ZmUDlMbksyZGVzMlVSTUExZ0xDU0lrdWkwQm1tM2NTSjBkNjNhSE04NkZsQkJXclQtVXVHOEE2VUQ3SWNTLS1GcXpoM3ptVi1zelM2M2lBNGd0Z184U1ZFLXJJR2UtYXh2dHlYNHpZNm45RE9VM3JqMkplSFMzMm9tNG41RzFRTlZCejJGalFOOUhyUDAzMm1XN0QzamJEcmthOFQ4X00zQlRzREs5TVlBURIAGgAgASgAMAQ4ABoeChpDUF8zbjlTRXM1UURGU2xkM1FJZExmZ1d0QRAF" data-ifc="[[["5,5,5,5",null,null,2]]]" id="square-editorial" lang="zh-cn" data-creative-load-listener="">天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cepe-I70Car_aIqm69cYPrfDboAuf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3gFP0L_Xn7u8yxJr9v2g4MpQq0r6-5QkCyX3qpTB9_9eO0wsiTIqOVXSa_Fd5jTUHoOXhc3OBZndznuIybqFcYuX1lrrKw1DGyKNqczi-ks6zOf3LRVZROGC3_3PgTMV22Fy6o29uZq6tdxUclTiKRvJ4j42ta9HqJ_XgfVHOuz_iAV9Zc2u9pOj2kCGjck4euH8vyq8cT1OLkd-lmGrCjT_kuIenNOIziDxshY41DHNW4zufi-Rs0K69pXPfNKCZpBzcMWeck_XXIz-4_MCJ97U94ovA6kWlUj1FBoMTbDABMH0pcflBYgFuszL4ViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOli2n5zUhLOUA7EJCwUgJBVzo_-ACgGYCwHICwGiDAwqCgoIjt-xApXisQKqDQJDTsgNAeoNEwiU-5_UhLOUAxUpXd0CHS34FrTwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE&num=1&cid=CAQS0gEABaugfbsFevOfUO1FZd5_Qiggt9SsVzOUbHyL9t6y1eMa6AZUeeqnVi2wefyoifFFjHpuzT17Pg0ufnSVMrlP7z1dADPrGWdhU5EXDJ03I_1Q9jGffP9LnK2des2URMA1gLCSIkui0Bmm3cSJ0d63aHM86FlBBWrT-UuG8A6UD7IcS--Fqzh3zmV-szS63iA4gtg_8SVE-rIGe-axvtyX4zY6n9DOU3rj2JeHS32om4n5G1QNVBz2FjQN9HrP032mW7D3jbDrka8T8_M3BTsDK9MYAQ&sig=AOD64_2tBEEaCcngMZxxcc_PY_B5TeIWIA&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE)[9.9元囤算力，  
+Token一站式  
+调用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cepe-I70Car_aIqm69cYPrfDboAuf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3gFP0L_Xn7u8yxJr9v2g4MpQq0r6-5QkCyX3qpTB9_9eO0wsiTIqOVXSa_Fd5jTUHoOXhc3OBZndznuIybqFcYuX1lrrKw1DGyKNqczi-ks6zOf3LRVZROGC3_3PgTMV22Fy6o29uZq6tdxUclTiKRvJ4j42ta9HqJ_XgfVHOuz_iAV9Zc2u9pOj2kCGjck4euH8vyq8cT1OLkd-lmGrCjT_kuIenNOIziDxshY41DHNW4zufi-Rs0K69pXPfNKCZpBzcMWeck_XXIz-4_MCJ97U94ovA6kWlUj1FBoMTbDABMH0pcflBYgFuszL4ViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOli2n5zUhLOUA7EJCwUgJBVzo_-ACgGYCwHICwGiDAwqCgoIjt-xApXisQKqDQJDTsgNAeoNEwiU-5_UhLOUAxUpXd0CHS34FrTwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE&num=1&cid=CAQS0gEABaugfbsFevOfUO1FZd5_Qiggt9SsVzOUbHyL9t6y1eMa6AZUeeqnVi2wefyoifFFjHpuzT17Pg0ufnSVMrlP7z1dADPrGWdhU5EXDJ03I_1Q9jGffP9LnK2des2URMA1gLCSIkui0Bmm3cSJ0d63aHM86FlBBWrT-UuG8A6UD7IcS--Fqzh3zmV-szS63iA4gtg_8SVE-rIGe-axvtyX4zY6n9DOU3rj2JeHS32om4n5G1QNVBz2FjQN9HrP032mW7D3jbDrka8T8_M3BTsDK9MYAQ&sig=AOD64_2tBEEaCcngMZxxcc_PY_B5TeIWIA&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE)[打开](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cepe-I70Car_aIqm69cYPrfDboAuf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3gFP0L_Xn7u8yxJr9v2g4MpQq0r6-5QkCyX3qpTB9_9eO0wsiTIqOVXSa_Fd5jTUHoOXhc3OBZndznuIybqFcYuX1lrrKw1DGyKNqczi-ks6zOf3LRVZROGC3_3PgTMV22Fy6o29uZq6tdxUclTiKRvJ4j42ta9HqJ_XgfVHOuz_iAV9Zc2u9pOj2kCGjck4euH8vyq8cT1OLkd-lmGrCjT_kuIenNOIziDxshY41DHNW4zufi-Rs0K69pXPfNKCZpBzcMWeck_XXIz-4_MCJ97U94ovA6kWlUj1FBoMTbDABMH0pcflBYgFuszL4ViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOli2n5zUhLOUA7EJCwUgJBVzo_-ACgGYCwHICwGiDAwqCgoIjt-xApXisQKqDQJDTsgNAeoNEwiU-5_UhLOUAxUpXd0CHS34FrTwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE&num=1&cid=CAQS0gEABaugfbsFevOfUO1FZd5_Qiggt9SsVzOUbHyL9t6y1eMa6AZUeeqnVi2wefyoifFFjHpuzT17Pg0ufnSVMrlP7z1dADPrGWdhU5EXDJ03I_1Q9jGffP9LnK2des2URMA1gLCSIkui0Bmm3cSJ0d63aHM86FlBBWrT-UuG8A6UD7IcS--Fqzh3zmV-szS63iA4gtg_8SVE-rIGe-axvtyX4zY6n9DOU3rj2JeHS32om4n5G1QNVBz2FjQN9HrP032mW7D3jbDrka8T8_M3BTsDK9MYAQ&sig=AOD64_2tBEEaCcngMZxxcc_PY_B5TeIWIA&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cepe-I70Car_aIqm69cYPrfDboAuf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3gFP0L_Xn7u8yxJr9v2g4MpQq0r6-5QkCyX3qpTB9_9eO0wsiTIqOVXSa_Fd5jTUHoOXhc3OBZndznuIybqFcYuX1lrrKw1DGyKNqczi-ks6zOf3LRVZROGC3_3PgTMV22Fy6o29uZq6tdxUclTiKRvJ4j42ta9HqJ_XgfVHOuz_iAV9Zc2u9pOj2kCGjck4euH8vyq8cT1OLkd-lmGrCjT_kuIenNOIziDxshY41DHNW4zufi-Rs0K69pXPfNKCZpBzcMWeck_XXIz-4_MCJ97U94ovA6kWlUj1FBoMTbDABMH0pcflBYgFuszL4ViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOli2n5zUhLOUA7EJCwUgJBVzo_-ACgGYCwHICwGiDAwqCgoIjt-xApXisQKqDQJDTsgNAeoNEwiU-5_UhLOUAxUpXd0CHS34FrTwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE&num=1&cid=CAQS0gEABaugfbsFevOfUO1FZd5_Qiggt9SsVzOUbHyL9t6y1eMa6AZUeeqnVi2wefyoifFFjHpuzT17Pg0ufnSVMrlP7z1dADPrGWdhU5EXDJ03I_1Q9jGffP9LnK2des2URMA1gLCSIkui0Bmm3cSJ0d63aHM86FlBBWrT-UuG8A6UD7IcS--Fqzh3zmV-szS63iA4gtg_8SVE-rIGe-axvtyX4zY6n9DOU3rj2JeHS32om4n5G1QNVBz2FjQN9HrP032mW7D3jbDrka8T8_M3BTsDK9MYAQ&sig=AOD64_2tBEEaCcngMZxxcc_PY_B5TeIWIA&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cepe-I70Car_aIqm69cYPrfDboAuf5qD-hgHUhZby7xXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAjR4PPjpv4M-qAMByAPLBKoE3gFP0L_Xn7u8yxJr9v2g4MpQq0r6-5QkCyX3qpTB9_9eO0wsiTIqOVXSa_Fd5jTUHoOXhc3OBZndznuIybqFcYuX1lrrKw1DGyKNqczi-ks6zOf3LRVZROGC3_3PgTMV22Fy6o29uZq6tdxUclTiKRvJ4j42ta9HqJ_XgfVHOuz_iAV9Zc2u9pOj2kCGjck4euH8vyq8cT1OLkd-lmGrCjT_kuIenNOIziDxshY41DHNW4zufi-Rs0K69pXPfNKCZpBzcMWeck_XXIz-4_MCJ97U94ovA6kWlUj1FBoMTbDABMH0pcflBYgFuszL4ViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOli2n5zUhLOUA7EJCwUgJBVzo_-ACgGYCwHICwGiDAwqCgoIjt-xApXisQKqDQJDTsgNAeoNEwiU-5_UhLOUAxUpXd0CHS34FrTwDQKIDgnYEwPQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE&num=1&cid=CAQS0gEABaugfbsFevOfUO1FZd5_Qiggt9SsVzOUbHyL9t6y1eMa6AZUeeqnVi2wefyoifFFjHpuzT17Pg0ufnSVMrlP7z1dADPrGWdhU5EXDJ03I_1Q9jGffP9LnK2des2URMA1gLCSIkui0Bmm3cSJ0d63aHM86FlBBWrT-UuG8A6UD7IcS--Fqzh3zmV-szS63iA4gtg_8SVE-rIGe-axvtyX4zY6n9DOU3rj2JeHS32om4n5G1QNVBz2FjQN9HrP032mW7D3jbDrka8T8_M3BTsDK9MYAQ&sig=AOD64_2tBEEaCcngMZxxcc_PY_B5TeIWIA&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI__ef1ISzlAMVKV3dAh0t-Ba0EAEYASAAEgJYYvD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXZvfe8XB8Qtw4Y_7_V6IowIPo6o0yU_DdrhRbOT6Eu1hCGpuy2HaTwKdfbUWo2zU9tSFp9tS7hovwmmka_chRCR-GFHbzibeuwkK__hiN337ftk7ZpJWesH8tl_hBfMlZiHlMBiuzjtxAyIXoB7oXLBTrxVYBr1Fa8SJmIvQBljpPeQl9f6jfYhP645m69wJzCjCXOImoeqku7TeOux5UjdYgEyKkVwFFwj-QHbK02au0kb367JLoJXvNY1tsHrLmLbk61i-6kvn0VUzA07hq07i-Aa2F3D3p7YB0bR-9YAGgguIk2-3xNJd92IgXflzytTPVDmt14a2RkqaRoOzcbrFbOhDjXZaEhAyDCdXAQtmdcFpSm4a3RmxOV4sX0c8ypEi4AKhH38MEi2M7jCX46tI8FsdAttUfEsOEXIVG-GAHgUO-X0oZPnij0PCNf1Gvfjjr71-vwXCSPmDd1QzE9LU4cjRhM7kravrv7Kv4wbP_ITwwWm9pqvX6gfQ3Ek_UQKmgvFRflxxvnasDbchWmZ4jf5yCpcoT4JRJxyH0OBKQuMi4O8fb4i1F-dPo_kogK5MmLRNuiDohNEKfXKjKoIocjLV1HMHoW79B9tOqOT_Tt2PX2n5a2hOncFU4X1vGcdBJVlNCbBtlO3LPExxDNHiLmWnGJgfEfzQZgvaFRCW70ipye-JjSfuPLcCDOR2f0INCmev6KeNvwYr4GqX6-cOSopj9-hgZA4zQZ-aVs2NGp5yoyaL9ORft2dZS2fonTXF-UPhqUI0h0kwZsNRrP6KdEfcEYIqoHSQ19qXWLCwT_QZp05GrX5yPSuWHDdaUAaMff4QtW91436bDssw1jEJO25s-b1WxGcOqJ3Ogl0c7TLtLCjEoWTFnCaPpsS2DSctTyWYZgtmzfIL5vNs3GiJpautQjVfy8r2R2_G3qT_b8fYLd5EyCs0uGiXjzPxuiVrNfsiQTYmPaPvNPdjQnNRvkanCb90bROBLKthHhi_asbnJd3p0yigKAMBBAJ2edp7b1dZr0fljCAbjlvaQxE5S50zeLovVrucsnaDJ-nXvCwtFM2Woe4Lx6tI5MAaitG6yDjBJg603ViavNGkSXDQ8Rj5HOtjPSzHvR10klMBgspvxdV6CmrL_HtaKjimcn9FPrT9wKKyzX2vGKbetwYhWOZVXltAm2ll8LKtjdG5x4GMurSCbr32fcW7tvm4oy7LbND0vYtiqXVIYNInLAQg-pYdkX88oJpCNjpxS9Mz4SyQI84K1s0uw2v1fYDep4MaUAoHCMwk4cTsKVIeXMDBLN6FiJkf_2Egpa_Z73LXYHhPyLsk9C4Z_4QNqezBfI9qAaLypTxSBh7TC5NWk7RBpLGRIwMLUKj8kd0qmW578jVHZqsQQpqhJVSCo70xO82YbQuDl3Hm8E2S6zPEF_xs9p5xBIC-JfBaXjxm3h-59SRA4nyofEv9ytvoCkTHdOR0TpqsMoGdMasnH9jQq7F0gIHqUvm6Jdb0RwbAzTNtl_Olno4tbPCjTXiKlrfKp-lS_OSPUsrdJfkCsRGEdND5gAeSnYivre2Vhle-PEUk1QPaqkqc7TGlMU7FVOczbkydl957FEMYKiMUhfLD9MNIJ5Y_mciTD_XXszCRjOvW4gx-WPryH9pGWex_R86Ux08omtrA9UrGKrj5vH6DK9BA5lP1mp1GfJVDoWA-FP1UhRoi2w8vwALzW0_9S3BcHk-DkcHbLEE-J8flFqVEryLif93oVzp4TWlvBVXNRfxLTrnIPVsJDl6U_wxlaltEyvjpUh6Jrfar5iKrlo0R23tRWY0K-XUsARZGNTZE7YAnO6EBIvqASLDLNho44lP_C5k7uu7NeB3wqnER9mrWvLU3Xl9FEy4VVEBBT4BG_1njATGwr4fWUuTsvaLk8eN8mkWebO6-fn0cf2d2bzoS06lwhLzSRJWJavK22-vK_xrqsSICY8urS2yPzUj84_xASsJOAhqN-rihORN0uWmSGwnJlpLMmO_VkKy6OL_0waUuNzeIArfH-ARglnqVtNfTFy4xULayvKZ1QNY5iYGGTDQfPzS2FF0w_8QYeOXF556rDJ5kmLEDjei3TZhEKIzyJvzrG8RUiLQIyMtmMZecq4FxxFdLrKgSwHs3EogYt4cHjnY9O1azIXyi9TwLMwhiVtkT-rYQP9-K6mbRYu2ob1C_kr4_lW955mbr0JYJXzeJIBNXHcz5zBir1I41CgeAPgl7QoZdGWNB0kgqDwinh0sokOWuAU0M-mcwVMRTwUpasdnr3C4VHQaA1BVf7xxBJFQ5DiGLwmbQFQCFmN2Fj_J78T4aUwfUhXfhcXjv3XOKO1Q6mpjkT7tfOwo-JirEmgbLgQVDH9l-1Vg5ZWcKjITRHKgwXTUbOFoq6iZRPJkL-FbVhRuUmGcrJbw5xxOF0&opi=122715837)
+
+**ISATAPd** is a daemon program providing an ISATAP pseudo-tunnel interface in userland, compatible with the "Intra-Site Automatic Tunnel Addressing Protocol" Internet experimental protocol (RFC 4214).
+
+This is mostly useful to provide IPv6 connectivity to dual-stack nodes on a IPv4 network.
+
+If used as a ISATAP router, you will also most likely want to run radvd on the tunnel interface, to provide autoconf services to other nodes.
+
+## Options
+
+**-c config_file** or **--config config_file**
+
+: Specify an alternate configuration file for ISATAPd instead of the default, */etc/isatapd.conf* .
+
+**-f** or **--foreground**
+: Do not detach from the console. Run the program in the foreground.
+
+**-h** or **--help**
+: Display some help and exit.
+
+**-t** or **--chrootdir**
+: Specify a directory to use as a root after initialization is completed. When used as a Teredo client, the hostname resolver library files must be present in the chroot. The directory can safely be left empty for a Teredo relay.
+
+**-u username** or **--user username**
+: Override the user that the program will run as. By default, it runs as **nobody** .
+
+**-V** or **--version**
+: Display program version and license and exit.
+
+## Diagnostics
+
+The ISATAP router sends duplicated packets or none at all.
+
+: If there is another IPv6-over-IPv4 (pseudo)tunnel running on the same router, make sure it is bound **explicitly** to another IPv4 address. In particular, you cannot use the sit0 tunnel device on Linux while running isatapd, since you cannot bind sit0 to a specific IPv4 address.
+
+Dead loop on virtual device XXX, fix it urgently!
+: Your routing table is probably incomplete or stalled. Keep in mind you must always configure network interfaces explicitly on IPv6 routers, including the ISATAP virtual interface.
+
+Router advertisements are not sent to clients.
+: ISATAP does not support multicast. You must configure the Router Advertisement daemon to send **unicast** advertisements only. With radvd, this is done by specifying
+
+ISATAP clients loose their autoconfigured addresses after a while.
+: Linux (and possibly other IPv6 stacks) only try autoconfiguration when the network interface link state changes. For isatapd, that means only at startup. Therefore, you must ensure that the Router Advertisements specify lifetimes that are longer than the longest possible continuous uptime of isatapd on any ISATAP client. If this is not feasible, do not use autoconfiguration, do not use isatapd, or force manual periodic router solicitations with rdisc6 (from the ndisc6 package).
+
+## Bugs
+
+It would not be very complicated to implement support for ISATAP within the existing IPv6-over-IPv4 tunnel framework that exists in the Linux and BSD kernels. This has even been implemented before, but these implementation never entered the official kernels, and eventually got withdrawn, because of a patent claim. In the mean time, the patent's holder has defined its policy as *No License Required for Implementers* , so we will hopefully see in-kernel implementations back soon.
+
+ISATAPd only provide limited support for ISATAP client at the moment. Only one router can be used (Potential Routers List is not properly implemented).
+
+Also, because of a limitation in the tunnel driver interface provided by the Linux and BSD IPv6 stacks, some packets may be unduely sent to the ISATAP router instead of another client on same ISATAP virtual network segment. That being noted, it would be much worse if you used a plain point-to-point tunnel to connect to an ISATAP network. More generally, gateway addresses in the routing table are ignored.
+
+## Security
+
+**ISATAPd** requires *root* privileges to create its IPv6 tunneling network interface, to set it up properly, and also to open a raw IPv6-over-IPv4 socket. Once its initialization is complete, it will *setgid* , *chroot* into an empty directory and ultimately *setuid* (see option *-u* ), so as to decrease the system's exposure to potential security issues.
+
+**Extreme care** must be taken to ensure that ISATAP packets cannot cross the network edge. Otherwise, it might be possible for IPv4 outsiders to pretend to be part of the local IPv6 network segment. Blocking incoming and outgoing IPv6-over-IPv4 (proto-41) packets crossing the border firewall should address this issue.
+
+## Signals
+
+**SIGHUP** Force a reload of the daemon.
+
+**SIGINT** , **SIGTERM** Shutdown the daemon.
+
+**SIGUSR1** , **SIGUSR2** Do nothing, might be used in future versions.
+
+## Files
+
+*/etc/isatapd.conf*
+
+: The default configuration file.
+
+*/var/run/isatapd.pid*
+: The process-id file.
+
+## See Also
+
+**[isatapd.conf](https://linux.die.net/man/5/isatapd.conf)** (5), **[ipv6](https://linux.die.net/man/7/ipv6)** (7), **[radvd](https://linux.die.net/man/8/radvd)** (8), **[rdisc6](https://linux.die.net/man/8/rdisc6)** (8)
+
+## Author
+
+Rémi Denis-Courmont <rdenis at simphalempin.com>
+
+$Id: isatapd.8-in 1849 2006-12-15 16:17:05Z remi $
+
+http://www.simphalempin.com/dev/miredo/

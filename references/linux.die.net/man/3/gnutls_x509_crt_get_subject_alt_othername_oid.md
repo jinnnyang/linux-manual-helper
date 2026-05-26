@@ -1,0 +1,59 @@
+---
+title: gnutls_x509_crt_get_subject_alt_othername_oid(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_crt_get_subject_alt_othername_oid"
+---
+
+# gnutls_x509_crt_get_subject_alt_othername_oid(3) - Linux man page
+
+## Name
+
+gnutls_x509_crt_get_subject_alt_othername_oid - Get SAN otherName OID
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**int gnutls_x509_crt_get_subject_alt_othername_oid(gnutls_x509_crt_t** *cert* **, unsigned int** *seq* **, void *** *ret* **, size_t *** *ret_size* **);**
+
+## Arguments
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-C2kWXSmUdM3_x7fHs6p6z5FpvRakETZhb0G_iV8P1gPK-EcM5YyVfgIKwCYj0IHvsHUAU-hNxT8kECYDVqmPGJb1n1sUs3W4d_9V5meEpAfmJ6lqE)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssUqU4MNH9BUlusM8oMgxUdFqcjW3r6Jtcs0TSJvbtOA3XVBWwM6NuQ7NIhlT9Hnl1r8QSaI7OijzLgZ_38SGMscjU1_wJuu4hS7UFqDo0yWzeV7oryHItq_en5B0ybRjMqRSNvd188Khlk1TQseFn8f_p0ixfnOqDUbFnwGarqFhOaPrfK3GtK1vi1YAFbQzr7-cXIL-_yAHBcbR8nRfU_SJ3_tP0g6IuY1MhI_KUJkhA01MF-Gk8jcj20uR_JASszz-9auJzKVaTrOt61WFeq3B7bUBawV4coF5KCnz97kzQvWt2BRPe9iJLvT8nLYpbAs-JVYu_nQeKy1-MmeGNpz_Z5WpDgmOQFPVjJemHmNY-QcY4seRzYROuayCbETF__7uxwodxVLKcXRXfOSQvYhP7qUkDw93gOGwSXRDHxfIogG3V2KwlwEOSW08--XvXNwsVcFuH_6O_M73LUwI1MPKbT7VWNPPRPjkpOv8VQddTEBGg2EGUflYNC60OxlMjZLkMlb3ioq11oVbQkqAewRY_6pcDmU-UMr97BcQQFnOHSlW6h7upRh_qsxamhwrNuWtYMAY6SZg7Ami8z1mPMP-L80UiDYjHRCaPpQfaxHZrULu4ieS5-WLwrQVCSbHhWv2Ay78-cfGcjaTNg3vU52BCGcgfEaP3UEkTA5EUldqhafG17nm-lbNMuprD2Rz9CeVsLSyEoYachIzZu7j0MM61UOP4-nFtbl_laO82EEt_X1FyDKmo6hbb1vVmMUA8sgI1LPWYZb7azORh-Ri5Pq9sFb6tSuhStSIU4SKmRJv0GUMGG2Rh3N0n2m7jV7s8kAdbZ3Oex6qzeQIwnnpbP793hmmQfggLvaEp0VeQIrguGaUomwf-mcBt2vLc4QEWcOXN2JXrJ_xSgOaIrUEHqF3HMFk_052EO7MjrJkUbuyLHJESK7COEIy_PRsKO3N3d2sILph8pNYloC9Qdm59ZdDC9IcOWRG_--Ugs7KJ4Hacazgsx8iWBaFVVmOhTwgjsJDVnUWmTzn6ZYYZzkmCOs-boPs89NhUxQqKbLO6ZylxHQVNjNqGTQM4XoJpFTOxtE1HstuAb5J4tUTxRQJrpreEg049mWJldFgRdQ_ow9iNW-ksoEumFWu1GJIhI5bUe20aW0nlSemCY05F_MSIL8SBfvVPD4qDVd3z-b_0ngXAhEaGnueaNF0kSEOpl4uXgjSStKXtC9GVtR5mUVbzcup5RlitWlwkA_5L85eASOyVwGlhWKaw6OMlHccM5laIdolMxXKA9WQex-YY6uXGp6EKhL9UgjCISGFzInVhZtwxeRHd_YJD-bPIZB8Q8HcX9KTBQu97deH9NMgu62P9WcenPaUlBAOj5dmW_AVvPtVB8O4pjiZuPjXekgcMKrFstcqxJHklHynFWvbUpZunsGBXFgeKXnRl2nRyZELhCaWKhO3EDkdpZOggwJHg2DBmtfIC9WXX1EOf71AFMeYRdSNqBnvJBT2bTXyEqLZ0q8vDMQo37aCHKmCyF2P4-yZsm9S3IHYEWmQwf7IXgFf-bhaeRu-LW0Z_xDH9gS8YnwbDsJl_05pohCju0V9jmO2vf8H_uvP333qhaLdgreVgHa1vhmTACmF6v71jODFGCLeb7reTuvj9G9DMtNtQmCv79wAiFyDP7zPQdPG6RXlDGhgE8dnPlw_Zi3wewduzszUrsp94drvS3rbVJ4h7pEG9LOGe821P0SO-PZ4ts9gmkJg&sai=AMfl-YQ3eRgQrAgh7Vw7QEcGQnv9-ZPlEy6FRxj6QAkFPK3rs6ZRmEfztFCio3CTsV_QBETIfjYV8Cq8AX2iEzTlrltGt5ugwHAx54lSD5QAtAKKVomcuzdgRKFYhdABPhWv4qZLsfGWTM65V26SKclZasrZZYvxyXE-TgGp4dVsYamDp-rCZTdr-0G37mmC4uqQc0jxbUlFTodNiqi1v1LqrVxxGvzo256Imfg1JqgoGL_sIuPQOuNOnbcQEMo4MyVOrVNJdcS9p50ugV1ul45eAam920CYXzAkfUSH3r3-ZFnS-0MV1fRhJzAwZ-vb5VrQHRUwZZcpLfIqGtB78O8X_eTvO-oQW_gVvGodo1tuBPzAFsNNSNxwy9c25YIPa79pl4zTYZ4p6_TkBZmm9uMzneIVhn-VSEeFSWmkKB10tXJWvyQ5mNOlryh1zmW3pYAbv_NgBh9JZugnZ_7KBko5uFYUwMBiMR4yU2G3wwYonfUiRg9mfToYZVwIAeGtiddHVpK618jaXeu3VzQcfdU76RY0r9jiPdOX2EKK8ut3SpnwwZlq0YUV90BVsd_ZEu2fKkfm9GzKLBKFMSldK-EY-RQA_tf56kTk-1APiaAQ9ZsM348ApbXHMLplVR-vjOeriFrb-5uv_T7_OgMtQ74kEZWYf2V3qH4DYAq23hU6fy4yI3uDTwiTWrdDH8e2aro5J1WaXi0dQjsVg0zYicmsa601R3Mp5ov80JQoqyRkgFqRgdZWYgR0ihDbN8T3ZpXjJU5k0geqGyQpWmh77l4dQdJldy9-rkXoRzuOg06Gpkgbx98ghWofFxfrAu5z_yLexX0_77HnpSbck6p99Viwk2txBx2VrXhW6zP7EMm_Dano0Pl4gjolOzdAaiN-LhJxLG0ZCd8MpmlpPF5jVI-8dekHVPl5grrsUzULGyk&sig=Cg0ArKJSzLi-h3GT7O6K&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUhHqTlfVaDOUquYd21VgtGflhfcYDpbSEb0an2Sxbh74sQ_xr7DzrlPTGTlLDmOoqnN-NQK0s7CX-Mu3mPqRunWgMvB89MDgA7BmMNXJBWy1KmPLIqbDj4FztpA_9Eylz0YMSWmo3AtPzzPSjtTcVct_8tIB7nx6d9aHOCOMoGrhOxLCoZB_xGK4XshFOVMVAYKHGIXkphInbCQi8sF0x3xbQgH6NSQie5s79nCScPavS0kS28Ev0o-JvRqqS2ZZli9IcdY-PRBtldr5SkXuLaLJ2MfNFMZ9RGNjtJIqtredbTUuvVhKfmWR5FwuwLmRppt5ay7WR8zJR3a-BxJIPUE6SK04YxkbYLpF4Lpw-4YsuVdIRJte-imiwS19kvMOG-K4d9PVJtZhhbBBQPbk7v4vk2JxS1vshxCrUPR57UAakT56mmMz9X9Nf_Esj4mW76TB3SdjVIic9g9dYL_i224e-qHsAWJYXecPY3qS43Wp3-9S8_w3nod9qHRUFjTsJNdwfSrqACKzzI0Mxq1ykQKeJ3L9ygDJZ7vM43wRVjqTPhbXhSz8mA7CNhLuKANJMY_lpcv005SJZU7Ebv1WDVDHvNejTnFlwkLKeCwDGIWdfPJsmy8UAgfYFVhs_rEshpcjH8rYZtVrjj0NUeJjIJe75pVc9zaeEwMb5-4deWvnTU_ePhRAWLt8o4_4eKJHRFufWRjM-LJaqwxdXDn_DjcGUTs_VxuXX4ppstz2m9tVD0wUdnZOhPXzwIyKCGq30bIc3mtfdHG7w5M5370H8jBMTj93TKry_DDA1s-QuZUdPtii-rPxGMI1jRrAyAyUgRNuDYkqWWqcS81Tsa8TgHfhf0kuhWEJMJR1OljUV9w8g_bI0iJ3jwYQ5sDAYMNGYPZrtxzDm6PXP1PGWMe8bU8xoDvwm2nEH6os6hFhQuh0K88LCzqkiPur8Cxct_L8r7d5NHvQBDKajehdq5tMh3_sxvHzt41Hv181_MKGGDRUoY8CBaevDF_sy_LoGooMHm2VF1zJTqZQ-Lzv7Vi-8si_pSbEetAnmLxabj87mIl9LuX97uIWu86t2imWpjlb-0--00o1ImxDNd7KesTOLA7TfU0oAadAduVMRB8uoE0Ls3DugJpzDD76Wvfr8BtYmYEI7vdfJ8VLtmm9Dhg6A_N7b6F371aWYB-uM74tR3nMYby5VBLyoUtRfhVioeVQ54GueFIhIGNZ5aDGSXdbXYLPiju32EuDaAyWCIMOLUaFjwkLZ5oXR54fydTZ_e3aKPv_fD4u_4U90Wc5k_VINJ3raOqztybh-nfbS1kkr7r7nfg_bzX2wJlPmL8CFi6ToxR7P3odn-fZimYKnDovWHUTHwyT9A1bkfwxHMorVjlFLT4UjdB8wj8feVxtuRhvO9xR1AMAixgt4ILIfmloEGj3MbQhpYqEmslIh3PBfjBWaGDJleKDQEUiuQMfs2Qaocw7Y1FqzLtdKORvaW4s57cHzE_-weZoZvW59b-YolSez7qSoVYaxxDPDgjhmO6gIDRBvDJEwfSovCzh43nwWx2G3iIpDpy5LW4MqMb1CTmQMM1bLrmgRdB4JjTcoiL3tIW03I7z6HmCQOhOCbcm3cJ9c0wcCZbJ5tigzYGKqiNGHfSHpSPGXjFB4tFCtr0kGN-lbm1o6Tf97Rhh8wHb4UqzrXEEhUl1Bkhf4dvJY7l1_hb_QU6Rwr55q5ul78V1YCs0XY_8VVsajudHaEjc7Lrr-r1AaRTD6MU1a9UwFMfY-CcdMBToVQRWSwdCdPjw6XlJLRlsz1qVVCp_AHbBYYoEFwekKSSi-gXjbuFjZ4k1hJ3sWxLzOK5GsOzR2QKn_clMgm5JRPxZMZ4A7qHDSJ9S8RGLuePduhCGssL7jzkQ9Z5Hiem2uJ2_3YDyPiDbbQTkzJw3I_GcO4Ye8bATimj6mXLH9tRzgPcRt6RPinsE1m4BXRS9tisjnQ0bpnkfnmEpZlzhteA25AfLpJjO6uSXoKi1B8MfKXcsyU-xxNdlLoncQmlPkKtz13YOPeh4t4uH0V-_laU5qHzlHoshc_q07i1lMdmHiUGpLdfRLmvjjVuw5R9oGm2_6OMbKRrK1kiHQd1Ppok6MpCImUESu9w4a3w8AfqRewkEwCxCk8JVgo_Ato_qTn4yNxi3Rw7uTXRYt-eGSmTD4nja-JxuksqumxixnfIN1lklQslsSoidWbP-4nAybO4xBhkcFs3lUg8UqTpY-kWBcG-9s65WUoUexj-BnMVgbBpxkphEc_lqZxVtBtNcjt6__Cm0UNQhJqjZuuPdOzzui87sBeIcUYW0CnzbvQthwl3uY4GYT4fpPT1D5gP42J2coe_FgMewvVYiMvqr2J0lPvFCxZ3PahgI399eiyk6WJuZkRqsbbDL9H7xBOodf4wzXSfUI6yOwEALnY6weAPY5MJ6aX0cYiYccTFMVBYbKTAxjHtOf3f3OA7OV4SxyryWDY9tlD8mrP7TOA5AKBLxP-jcI)
+
+gnutls_x509_crt_t cert
+: should contain a **gnutls_x509_crt_t** structure
+
+unsigned int seq
+: specifies the sequence number of the alt name (0 for the first one, 1 for the second etc.)
+
+void * ret
+: is the place where the otherName OID will be copied to
+
+size_t * ret_size
+: holds the size of ret.
+
+## Description
+
+This function will extract the type OID of an otherName Subject Alternative Name, contained in the given certificate, and return the type as an enumerated element.
+
+This function is only useful if **gnutls_x509_crt_get_subject_alt_name()** returned **GNUTLS_SAN_OTHERNAME** .
+
+## Returns
+
+the alternative subject name type on success, one of the enumerated gnutls_x509_subject_alt_name_t. For supported OIDs, it will return one of the virtual (GNUTLS_SAN_OTHERNAME_*) types, e.g. **GNUTLS_SAN_OTHERNAME_XMPP** , and **GNUTLS_SAN_OTHERNAME** for unknown OIDs. It will return **GNUTLS_E_SHORT_MEMORY_BUFFER** if *ret_size* is not large enough to hold the value. In that case *ret_size* will be updated with the required size. If the certificate does not have an Alternative name with the specified sequence number and with the otherName type then **GNUTLS_E_REQUESTED_DATA_NOT_AVAILABLE** is returned.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.

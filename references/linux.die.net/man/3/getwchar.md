@@ -1,0 +1,45 @@
+---
+title: "getwchar(3): read wide char from stdin - Linux man page"
+source: "https://linux.die.net/man/3/getwchar"
+---
+
+# getwchar(3) - Linux man page
+
+## Name
+
+getwchar - read a wide character from standard input
+
+## Synopsis
+
+```
+#include <wchar.h>
+wint_t getwchar(void);
+```
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy)[![Draper Average Guard Costs for a 1500 SqFt Home](https://imagesnep.admaster.cc/ML/1dea8a67f728ce0b3b478714106ded5e__scv1__622x368.webp)### Draper Average Guard Costs for a 1500 SqFt HomeHomeBuddy](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=c148ac8e1e1e83d68ed4458083ddc8c2&acid=21238&data=A-SODgtz8s0Lw07pKoWb5iJ7xiWPL4lbWMJs0pZhhKhQNN46iDXHsODewk-ZnjRX_Ogx47evyGpiEpsLp42GB0TWMfp7GjyfcKndK3EiMDE3rbE6BFODAP25vlux6Jy_cu8Lg05I3V6fsKaZFNpbxJBKlTVWBDJTrm_tqzOlbyNVKo56WH3TntoGPYhmOX8HLkBtphjgH7QiaxpjHN18Zuhc5M7pvUyuddJOmSjgtnVlxBhcnw-7G23Y5EwR1wTRgVkgjgi9AvfkleqMYzC_-Pd-BpBLAhR57vPFN8KrLaw3495VJKYAzd64zGc2R-CBpGgrFOBqvzSK1wblFWCJaHblfOkxuazDowtHpwZRKk8mldRyPmj0_RXsO-dFSUYwlj4qgV7lEfeZFkJ8RJH7BiFOHert0ma5qDEW422iocM0gpDwESgUmufmYrCLf96l9TJrMZUjzvYVZjaNnvmQW0OmWFoukSUtB7HCusnroREPChKdys3-6wI1RMbVOAwvDNVK3rJKnVTHAe8q0dG3WUxdcfb7wBCqm0dmhERGgSi-oEjiUrniKtFAxYwk6iS0V7RBqNIhkjVLCjh3zzJJlWDb9HepDaY-XG2qcZvbB2SMwlvOy2xtcNcQ4e_A3FCoFuKJenvxDoG7YGS5SJdZkcqfUQ1BNy9kp93JQvCnd-kbJydQXiZRlwywNKPSIyZvAvneDJF4EcbnnAWxSeQmMVRELwfwoxipqfhJYqv13es4GpVL6TrQIqeX2SgOyVm6ikD1qaUqpMOXi9YcwPxgcLwG_V7bfXq_eABf6D1gtR3WAmknlv3hSvU1NP3vo6swTdbsN7vmiFjPC5tTbx1mMf6Vbs9791zi0_i8WKCPWAXgpFYhNLxZrxuY_2VE8hKhFDwdcVoVlq6BUnkcJ_EaX67ELJBCcwNHoUJP5hCrJSKzk_zQhJ3sQOikEtCRYsb3BTN0gZ8c9kDi1BSriiKIBW_o1EBaA4luFpt7oenazXvfJJ9UwPEkwuJZ4WMCM4QJs-4483iPusIwyBTzOWDb84R5fbdItUwtU05XpOTuK6y1_nlmztS3WZxAafj-0p3u6bbFOl7DBm0aFf2WMkeMTJyVzwr8JeWm47HNnd-6UdotEwFXwkLqkdPzNB5_OUdVg739reaKbTxyz6bB8mVdOPvjCCe87o9V5Hs8hPku2fuQxu4AL82cnmj-1FWqB8xvDO3lJVhENmeg4jFjkW2ULkl55cv-uL4sUZDjWKo-YI4LuvXcFLzXVsUqb6Ed1RvYT_qYhb-VnUOpSZJSqvxK3hOzPL-kUPl5ci58jHutqFDdQAUTdm5JRMxXei3AEz06_3ErbgVcQ_16VtWjhSah0YCXm-sDybhN6XVSh6NaubXcc0_mKDUoMxnJoJbSO7BI2BocjsTSUkLkDhcQfykaqsw9UDapeW_0itMLQCJd4nyadNe2s8R89VHANqcwOZNQBwELZxEr6V917hdL5iIqvXtGW1ruUKk5PCKdrzLZpZdJgNcIhnavMnVdHOVBQzeeGJckMOP1GN8l-G9FqA3yRFVsKq0Np7ac-mgubNNHsRGrFAQ9uDY2lNt6ZT1eXuZfzQskD22qMCqytPBI0GMLjaFar_kl7t0kxlEt7PeGPZb2ZlED0kt30vMFt53q7Ebkdq7OYdeddj_nD96FOoqGYzzbu4naPsVoo8RHhjFihLom7NYK7TYpTm_9e84jwvdl7PObnYpuNukFfByfJ_Tx_2wy58x57z5Sx8OIFBjd1TFZxgu5qFGwCj2wenZOv_a6JNRTZPw47Slatkgvc61oyQBHU50F4C3518o6viRlFPJWrH9oOwne1TtHl5fgIrtBf5SWch2MpKZr_CBH08DzpapV9yFHWYNmDxGGsjmSjXl72dIZxdEGqRj4XgyNZgTVAj7OW2_jX6XK5lqcCJD-Iu2_RcZJPSkYpw2cKTduI-btEdLGKR-WFSa9ziUdKFjVN5xbhaDtWIX1sbkyMmeJlG77QuRCdXiWnpWQPwvnP3Ao8D1rSxITXdTmfIUtGzw23DW3qvRcgL6b1iUPz4NhGTTtCwIDa9C3ZCvrcupBAco&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.029947&tid=82&gprice=LmewnloqKle3GHljeQdJRSkG8eisDp36pgKtqmN8MfQ&campaignid=5079861&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCgKKu334Carj3Fcy-odAPxv2kuAmltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgTOAU_QHlCXa4ELi6RM9NFy3zk4mGMyrKgc257nzF-bjNhDvfYaV335IIglaTq3zP0zv22EudsWDhChJ-Mi_71_lCJJR5cEN9R2-WmLIjdCsCs1PgW3orhYDtal70_Qbl1nUWNsnUVpRzDGFDINpKcpjBTosAYrmlZNbcQ0wDbDr0KedB_7jTa3fkzd7Rtsbf_OV0RMyFz3Bhq8sYEmhei2RU8KumFo3GZd4DDM75O5CUQElV7Hcb7YT4_K6ZKH-fBw5GxPh_Gc4BKYpNDtUWZ_gAbwxK6ah6zt7UOgBiGoB5PYsQKoB5TYsQKoB5XYsQKoB6a-G6gHltgbqAeqm7ECqAf_nrECqAffn7ECqAetvrECqAe_07EC2AcA0gguCIBhEAEyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDkBBIvf3BOljSya6jybKUA_oLAggBgAwBqg0CVVPqDRMIxuiuo8mylAMVTF8IBB3GPgmXiA4J0BUBgBcBshcQGAwqCjE4NjI3Nzk2NDJQAaoYFwmxcmiRBajWQBIKMTg2Mjc3OTY0MhgB%26num%3D1%26sig%3DAOD64_3agHVjPnxkKVrFeFGxsSjE2IMgoA%26client%3Dca-pub-5823754184406795%26adurl%3D)![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=c148ac8e1e1e83d68ed4458083ddc8c2&acid=21238&data=tzLrOYnX2rKGwM0HZelzqbwBKF1ftZTFhgpb0P0UfGkm94NDzpVcxYdfasi7_xpoEyrgBrmk7e4K5ntKVlORCAV3MhtoRosYaAER2906c9tzCsAF-Py3kk4aytgx6kPTN3R0myYx79UamGsSlg9z4St74e868ipAe97RdRqajpO0f76P4cjxh57XNOB3ObShtnUoJSfgfcd8-Y1hJek-D5WDWgtE310pAygw7sdtgbvHFZY1EZT94bQoLJutw2Fvr9oSCT2-NpOhRDWa0Ul6IQhfbH5mvnpqFHfUJZMqYVn755WwGGT15hxZYNplE3t1M07c3BG3GrINfAxCp9y373NWGqak2NALSrHj5gzVnlnIJyoyzF0TAB8s9gvHDl0u7sKoW1FBGPNlslioQlJe2EA4t77UkjOLPDEp1Svty5a24rdNCzEBvmXChmzl0plvqueqgmN_8lxegGdjcy-OBB0sVigiYsaI54UdM5Fx1kdD235pB9Qqy3eLtf15HXq7MhXbxkF3hEov4KPsvJ1xPVlqkRd-avJRL80qtXSSVZr7IvRsFaMRv6vl8MWAXItIQ9PRu7xlGxeRrXyOzQFgGnn5ch4mNW2ynJzjpWOYJn_yyQ2irMYkbn3QlTU74wL_ORa_KSGnRznkI6asOUDGwlLQr0riK_eoq85NjPCSFkStuOfle9wEKc-hg-K-J0vWf0ozt7Pdx6UJJFJEe6z6xsdkVra4tQrhEQYrXXY0nEbDwYg6ZMrSiKoRgNiSmBTCujppU8-bSd6jAoSJRTJmBQi1HGx8v7jsaNhgKeRzDGNypRpEmmxE0m8xWyKyn0YMqKUTqHaLswY530tbjrvSiNQEb_PEHTtpgWwu0xz12MipCvJKLmTqyVHV8VgOqFNyv4ljEsVBOr8O246aLIdUwB5Nwqhn0qGdX3-_zlSwhiS8DdLdUP5AcDPFxsYUp5QcxpoJSklOKZpjfaFq4eSYygva9p-_WKop6aQapcwOjQqLMdoFYT0zsQlMwtub1sxoctYCtHEnapJdyhexxrtfwS7HALmb04r1GfeBjP2l9U40tnftGFxI7NIRak_V6w2QKBSlMwtq3IGLOj_xfIUSijQrvs5Y09Vzkgv8a4AETcm0e-P-mMGgnGffdEftwWY2Np5dujGASD4wGPyeqcBqw8ATzM80E0M3KgWqQlYSrTp_Y_XObq7umwVf2btWA0c4cgQ6oNTZRpV9PpH1vEYKx2ruWJxpBf8e2_pH_yfiSa29cNkD87VhGUJ9dcyCkbKHLrIqOpvsjA-bWR2_cGHuLJsJFUaBhu8xoOpiPW3eHCsqYVQz6Yt_bPL7MUJuJTl80OHhWt3GmAjpYfBbJbWeo57jAUegp9YPHq8tychl2VtZjMJpFfIQIDrxfRpKyjskhByxJQAMf9o8ev8TI8ugtNA4RshReA1BfXE8621pZOmbYxRm38lpXUr41Yesd_eCtRxBc5R18W2PawLpwcW-obAlgqHDB9koJjI-2JGMbsaW6hznZJXdt6ApDKSrZ_ci70m2OjRlDTkQD_DtnNeFj_ofZUe3GdadNMiiIkhlVmn__sPLv8TgmFHeuOQ3NKAeZOziNEWmOVwSguOTxH9ofUrH25HOBlv7ts2M1v9-JVQG268rzuyCOu1Qh0hrD7cIvG_d8mi87I2LoEO97ENcK9U7GyBUUbk_eFwo9jcfa-oqu2zFoxyNfOO9G2Kc2gKbvcDrW_5rXqAviN2zY_nPGw&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.029947&tid=82&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQZFzBP-IK4mrMtkbm99YinhZQ80DgQKsY46FJnzANVoCj6D0juCyGmw8apgocQ3kFSFJXhzDMtEnLSPjyDRPdDW5oCTw) The **getwchar** () function is the wide-character equivalent of the ***[getchar](https://linux.die.net/man/3/getchar)** (3)* function. It reads a wide character from *stdin* and returns it. If the end of stream is reached, or if *ferror(stdin)* becomes true, it returns **WEOF** . If a wide-character conversion error occurs, it sets *errno* to **EILSEQ** and returns **WEOF** .
+
+For a nonlocking counterpart, see ***[unlocked_stdio](https://linux.die.net/man/3/unlocked_stdio)** (3)* .
+
+## Return Value
+
+The **getwchar** () function returns the next wide-character from standard input, or **WEOF** .
+
+## Conforming to
+
+C99.
+
+## Notes
+
+The behavior of **getwchar** () depends on the **LC_CTYPE** category of the current locale.
+
+It is reasonable to expect that **getwchar** () will actually read a multibyte sequence from standard input and then convert it to a wide character.
+
+## See Also
+
+***[fgetwc](https://linux.die.net/man/3/fgetwc)** (3)* , ***[unlocked_stdio](https://linux.die.net/man/3/unlocked_stdio)** (3)*
+
+## Referenced By
+
+**[fgets](https://linux.die.net/man/3/fgets)** (3)

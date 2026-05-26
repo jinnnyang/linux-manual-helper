@@ -1,0 +1,24 @@
+---
+title: excolmap(3) - Linux man pagetemu
+source: "https://linux.die.net/man/3/excolmap"
+---
+
+# excolmap(3) - Linux man page
+
+## Name
+
+excolmap - Creating graphical effects with color mapping tables. Allegro game programming library.
+
+## Synopsis
+
+**#include <allegro.h>**
+
+**Example excolmap**
+
+## Description
+
+This program demonstrates how to create custom graphic effects with the create_color_table function. Allegro drawing routines are affected by any color table you might have set up. In the first part of this example, a greyscale color table is set. The result is that a simple rectfill call, instead of drawing a rectangle with color zero, uses the already drawn pixels to determine the pixel to be drawn (read the comment of return_grey_color() for a precise description of the algorithm). In the second part of the test, the color table is changed to be an inverse table, meaning that any pixel drawn will be shown as its color values had been inverted.
+
+## See Also
+
+***[bitmap](https://linux.die.net/man/3/bitmap)** (3)* , ***[color_map](https://linux.die.net/man/3/color_map)** (3)* , ***[end_of_main](https://linux.die.net/man/3/end_of_main)** (3)* , ***[palette](https://linux.die.net/man/3/palette)** (3)* , ***[rgb](https://linux.die.net/man/3/rgb)** (3)* , ***[rgb_map](https://linux.die.net/man/3/rgb_map)** (3)* , ***[screen_h](https://linux.die.net/man/3/screen_h)** (3)* , ***[screen_w](https://linux.die.net/man/3/screen_w)** (3)* , ***[allegro_error](https://linux.die.net/man/3/allegro_error)** (3)* , ***[allegro_init](https://linux.die.net/man/3/allegro_init)** (3)* , ***[allegro_message](https://linux.die.net/man/3/allegro_message)** (3)* , ***[blit](https://linux.die.net/man/3/blit)** (3)* , ***[circlefill](https://linux.die.net/man/3/circlefill)** (3)* , ***[clear_keybuf](https://linux.die.net/man/3/clear_keybuf)** (3)* , ***[color_map](https://linux.die.net/man/3/color_map)** (3)* , ***[create_bitmap](https://linux.die.net/man/3/create_bitmap)** (3)* , ***[create_color_table](https://linux.die.net/man/3/create_color_table)** (3)* , ***[create_rgb_table](https://linux.die.net/man/3/create_rgb_table)** (3)* , ***[destroy_bitmap](https://linux.die.net/man/3/destroy_bitmap)** (3)* , ***[drawing_mode](https://linux.die.net/man/3/drawing_mode)** (3)* , ***[font](https://linux.die.net/man/3/font)** (3)* , ***[generate_332_palette](https://linux.die.net/man/3/generate_332_palette)** (3)* , ***[install_keyboard](https://linux.die.net/man/3/install_keyboard)** (3)* , ***[keypressed](https://linux.die.net/man/3/keypressed)** (3)* , ***[makecol](https://linux.die.net/man/3/makecol)** (3)* , ***[rectfill](https://linux.die.net/man/3/rectfill)** (3)* , ***[rgb_map](https://linux.die.net/man/3/rgb_map)** (3)* , ***[screen](https://linux.die.net/man/3/screen)** (3)* , ***[set_gfx_mode](https://linux.die.net/man/3/set_gfx_mode)** (3)* , ***[set_palette](https://linux.die.net/man/3/set_palette)** (3)* , ***[textout_centre_ex](https://linux.die.net/man/3/textout_centre_ex)** (3)* , ***[vsync](https://linux.die.net/man/3/vsync)** (3)* '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&temu ![](https://www.temu.com/api/adx/cm/pixel-google?google_gid=CAESEH04KQ1tWAUBTj8B9iG-ZrE&pixel=true) ![https://img.kwcdn.com/product/637900a2/344274e5-4d39-49f6-b504-eaa2ecb6522d/d7d70d31da89d31caf9e99a2c81bd7ed.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/637900a2/344274e5-4d39-49f6-b504-eaa2ecb6522d/d7d70d31da89d31caf9e99a2c81bd7ed.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/open/2024-09-03/1725348962877-3088dcfb607b475d8545c52166d6e058-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/open/2024-09-03/1725348962877-3088dcfb607b475d8545c52166d6e058-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/open/eee281798acc4c1fb6d70ffaadee2ecc-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/open/eee281798acc4c1fb6d70ffaadee2ecc-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1) ![https://img.kwcdn.com/product/fancy/efcf5c35-4b37-4c96-82a6-8ee27b493a8e.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/fancy/efcf5c35-4b37-4c96-82a6-8ee27b493a8e.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQQmD6xCvBy-V3XfywLkW8LVHrTS11vcsVMXq-NqVipaZn9dkD-blXNB2KuoWvfSpwmojCMWBusl_w_PJyym3awkfWChQ)

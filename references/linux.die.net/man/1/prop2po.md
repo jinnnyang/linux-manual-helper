@@ -1,0 +1,59 @@
+---
+title: prop2po(1) - Linux man page
+source: "https://linux.die.net/man/1/prop2po"
+---
+
+# prop2po(1) - Linux man page
+
+## Name
+
+prop2po - convert Java/Mozilla .properties files to Gettext PO localization files
+
+## Synopsis
+
+**prop2po** [--version] [-h|--help] [--manpage] [--progress *PROGRESS* ] [--errorlevel *ERRORLEVEL* ] [-i|--input] *INPUT* [-x|--exclude *EXCLUDE* ] [-o|--output] *OUTPUT* [-t|--template *TEMPLATE* ] [-P|--pot] [--personality *TYPE* ] [--encoding *ENCODING* ] [--duplicates *DUPLICATESTYLE* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-AX1gKWh0siXU0LRCSN0OFZ9YH16o7791X6VJQflMxvrQM908xyoPzSvTtpVyqqcvRtvjWcs53P--JR4wlwD4hjnHpnzKh5erW14FqIG90x2vH6QP4)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstOt0Qx1dxh36hMGk0eyvy6RK_in_S0MY672T3mrEmxsaDzmS0C4ZUVPKGeB_9WzV8-EB1RLYujwnz5dv7NnL6LHuPRSrQieyFk2mYJ01vlf5dJNPW3_ZUN4ouGechxz2fWT1hnCB_UHI0Hg4spfxWhvhxdh9p5CxjSAprA0cniDwAL_zW1pC3oKh0TGhNy7iuMtsK8XjwQfT68iV9xAs8PCujfAvUQCNakA-Tu-UV1Pg-F-IMVq67EHF3b0zKb9K1IXxW4nM8uDgGQwDJOrVlHw-R0D2h8x8sSW3t3c7ikoROMsi8JQCU15tJQ-r8GDfbrphqj7jFSZFyJSxP-kOqtgbLSigqqD86Gyp0r_EfW9Uw5ALfX1fUqmy4E_lHZ4CMXaxHwjvkQIJlIpi1gAJKfYiZZaLO_wzDqX9XFxx6qry573v9UPAIWY6dMejQxv1kvqvIZ_z_0U6g41F-lFiuONrlmwUXzrWOiIDYLbXEqjJrg7L13fB5nAuR0915bsPo4HT4FRfwPvag7waNAD_-HWoAQ5zmHP03wIi-cIeqYlAf-KZ17sQ9rT_Jlujc60C7CtF_KnlHpnQuDC8LBa9_CghGHjhhoIH-LpoiodxI_w1X7FO-Z8hCmFCcUwExS0sNErnwVvLE2EnLZWQz7ptkVoygSe7m03qYPaKQDHxQ9nW3TPtUapQyAulIAN8797y2eTaGwejt2qfHi_dlxMPqmVhDE4O78Jsq-LYQwOqY5ghR7YJONkzothDSodYno65bSlVZtENp0aBMUT5xYZ_nEWApKoGLi9wqBDVTRXIj5zmfl70zDRLOYU6LD87Ap8BiIoVtVR9g95QGniKH1yf_P_pShfNZG4dN7uo7GAK5iTOwlbTDQVQ9P68zsVNfsEeF4m99DYfqqA5glVdGdJodOjtXX3yczGGxSFVr9hhx6uQTSEW52KNm6iB1rM8gmxq9mjT6K2DrI9XsVIomqYKdMsyKd3LYrJx5OwEzxkLhoSzLeGOBSaMD1zUdPjuUC0NNiBrzD3xAPUXhqtjXQyvZPhnGU41DR4vwNxAX1V3_NBSXFLBTE9wT_YyN7YDCxzZxkzUuW1mpGCSIN8VqvXYQAa-y9zGKbWaqdkVvWRoQRM_heAPIumIlBBD5Jy7sfqFXVbGFXbjmeRMURDql03SKHEFYjhf-8W03ubh14ecHtszIn335OvTnvb_QC8IvaFj95Toy_MRy0jphiizqzuwEWsve5e6XUgbtqStHN_vMPChylrEJY-3SSMdMpaMNIMyZPNW5Egt9fKA6i09JzTWuVzsbvVDNKFYZ-D0PE9UKqhzKvR4nm5gD4mZwQthcl9hgUCH-Hi5tULWO2307WQ26S6D9FslJY0-huEqGbGwPOeRu9yEIhD-G6V_VDHBm-1JXb4YFho07LtYpX_BNwDgba3OSBOX9iiibqJ6cyb_DAQmhCuYcQIK6YH8hIHp98nT0gpcKW6xvEi9gGQwEySVrs17d6Co4k2LGXQm8UqZK0hdfQQECfd8O1bPnfOf5bdbEN0-4X2691t1mJPIEOH1ttyJfSbG7ydvXhL7sB0jpYAljFlQCs0dUc4VeMfs4Yb2Op1betAgQSc2ysAaLIvr2puQIUCEFP5l4mls0UPkyE_FloxdautA6C4NXfShx1RnWIKlshHhB8iqCwfp6gL3-JeZ2uDqx8becISRMzDewuF18&sai=AMfl-YRU2l3mgSV3uxoPe5aLN7d1xyRmj2cN0zVNEO_ssciZwkXeSohHKpM3QjrCGBpTFdYneReYg0dOxt_JZ4MOKfWWpvk63Ut-X5MyC2h6Nx2VCHWR0bvJyvtQV0whOVBcap7yu_MqiK0Uv9fnhyezSiD54KjaJKXbgbefy-opmyvpCWsr3OwHFdQUyHHEj9w-VmmXkVxRkS728Jo2lBhRxNbT9qcnlQ2AHylGwVMWPBpoGP4SgWqht_L1zeaBk8GTu2l6JUKOwSmgn9HtoSi3lB_vAhADGIjdTwWUdnNg4ltjJ9n6ULHO_dxjfAt1MlHXAoUMMfvryzl-qjD_qFSXFtIYBkR_M2oYBN8HPIAqwHwAc6Lcs2uF0bJPczIhcGLfYwBQROb2oQdhqDxBQc_pvEaoAOhKP6CVS3LAwwTk9EJFEUdV4LDuq-1cfrKP1PYBbwDGOChXsgNYTH7ec4zk02qL4q8-7EU217-MZFC9bWWgRrigVE3EBrpJvp0scwEmUwHkMNr0ilQGRLYdfb4FaNarNecWgsqkY3UKUUt4Xsit8swB9zkgRg9BFNR1Vl82hb25dgxMqvGrpchUe6FtfJ6u-JusPnl3buKH8r3pYzqGin4fUibL4JvSOqo9-6HKELLrp47CXRr4S22oZ77hFalHad_QZNIg08lfS55Zp2RmkSkORV2q1TXNZH0voko094NJBA6sU9RL4gc4R-q14GlaLPqm_82UyzXcZNSJI88HPPe3FrB0O57yDPq0zEw&sig=Cg0ArKJSzIF-ad1teHYI&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU_Ci_FPC8QX0adcXUzLQrRhi0R82sHFv3W2QTgtM3AyhZtY8Xcdfc6lXinmdj6oC4-scXdQCZLTXJo7A7aF2h8es9CmXeGqQ4TlNZNwXDXsMT-Rk7nr4HUG843VdJmmZXBTOljh5hvjjWWS-APUaFpKKsY_ljnwwbbJbbhHjmgDNEmOLo5wHNEniIi8XQVQggBzAEYSFoSSqTa3IbCwvdNmHqROictiQWiouq3-0XgqUo3iyXJntV6r32g4TCFD3bqEBedqfG5OR3fzoJxxzoWcGcqqaclLnY0Ftmk_cKiXcN4EKMFCHA47AovIrVC-kTY-c1R0v-JobvrkQbJv214bGG6Dy82C488qHkm8ITUp8PoQHyVkddiji6B-sPPC1Ytk-mKX6YUrddJBAxprTgLS7_PlsROJWhGp_57GUG9ZB71fjULjdJ1FvrrDLWtuXn0_nlLsdABPDAOBPyDq44gfv7G-RMZv-IpGjlOngMWgqgvcn-arpFrDCxoSTaXkFGIn-2_BRgFrtx-XNlEuYvHVOrOc2jVy2Y3NQUARW-mZLRlfiiWCs6Ts-XhEci4TCUwkNmjW-FtBpPjc0ETr6wkPQmEXqjLQEFGbsXuLvBS3bDdxXByGrmUS8Qn2atiIaAK_zy7-xPGUKFxcUAevyhIPJBIrFUl64RdFc3j2FBfsyrjgH9w7ciEb1iu0R7lYpnia9m-mj7kyANKOJbX_qtqjGPy5kSxqvtaiquMpXOHRRuFqPTnipAahAEI5FOV3Rco1iBYldcmIg1j_j6R_H287fyHDxm4qKTVhlX4_mpzsWRYdobwOkRiqa1CAwEyf6u14krdczK10AuPNj-LwG8gT-SfGqv4qYRFkwgVF-_zqjxoLgbrXxOQqcaBFrxw1dA3aysmNS4PP-Ao126bcm-P-92EQgs4SUFCwDQi--xSvIAerdkMpEZ1SbiNZfK96iMu2ON87ojeMoWyx8R-a9PCIlqJG6Fa2M8AmBC3Cf5FG0DTA7j3czmfPVJ8IhzS2_rI_j06xc_YGe5Brx_Ga7Kj0ZjtCZ4eAzzyxflcdwjZY43dM5uY2egQrH8Dqb6nDveifHsk-ahTit8EBqtqyiHmSCPRLHcrw1xTXyoGmVrGykbhgbzwvEAtMR3IeapSH9v-VeEEPxTEhreUEIpSXzuWpqRyaPfH6ztQRhXCzBWqoqKFSv69B3iK1CJkOA6mMStFSVlGPdqmEhiQLcV9bCKvWvoITcd7AXZ4klMVzqF7R4q0Q4I6ijOkekVCdv9N0iXkHy361VjZIsNtxfNatOqu_vMe-LjICM0mRY5-0QD8xb17w-LGEqYaJ7DN8Ln0OXr50zApuSlCF7lYXmeSxXib_yW1mivl-OgtxR5XE4lY3kI-yEypac1ETKRgOKpfNO_BI3wQo6wfiQrNnq8FLqZzWwuHtNdX7D7i94eOsU5P4WPVL9MlsGJz8fMaaMMuct7-hU0aljf09RbrPI58XsdO4TSHgKUnEQAVx8_q7_HCpn518tkCC3hLj5q5s3IWgxzCfcfxYnKtzEGzU3DDey35rlyGYPr9kxapJCv6eWnYhtCmYhwJvvAV63_J1ErVmRRqWbA_76Hzny1IcczKOb8dapP3N4kcLFZQZNYFX9ywz3O3ETgv3bjK_n6HCaV99yuKycrSS_-4ajRLYWSNIUgeqlNWaMD_jS10hrG9wNsoxHJkttUF78qV4KoezakfReL7TAlTDIbeYNGbMAyJxqYtWJx2F01x621FSoyaV89OWyKrcoUgg2iY0XH1Bi5Crhjwcmm1D1INMFVDEeXkRYzyrIwDOKWvD1T1JkkNPyeM6PcbGoO0AVX8-QJICY4K_12ejH0JR74Z-0idlESDcuST2GQf-qHayloP3sD5Hu5Lg6RkxeXz11WdO_qplfSpr6_-lTkQ-qM-AOGt-_1lwRf0PIfXbDOvQ8sRABzA7xsLIHjGF7ygo-8bU-KGD6KEW-XZvtcne43k0Ej5q5vTh1WkbhBKbtSbnNQEjTRUNAVEAyrv6wm9X8WLi4NqrtTtidQvk_WogvamplnbNd7HNXysJk4JRatH8NqFXEJXKwR618XPdIJMUogWPvP2dLL1IB5AKrkcheTofYDjMM25inouk0OwrImX9SgnntL4m9wEOsGP_OrFLqPNmQC-85yDl9EJbl0KmIbMUNueDHHt2SeYq403YIxAO2RSvKb5t1BvTl8883jEXso3Goh4HrYLAf16M81bq1QeYq4mN2gWqQUbcSSgAsL1fdHdGgM-E5PJfcDpI_3c1EnZ8goFb14NZJkm0OasoW3Le28rdxpfG_ZTs9Om-N8UM4yMeusYJK-f0heAbU-sO1aGe0GifRcTNeK044jA)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQFC9YvXDfoQeoaGvP3nSaM1JBp-J-j67gxqBAAoeqCtDVu8ZBvAJCcqzum1zAKW9rsSyzziscyjn3CM-sCXoFTsEqTBw) See: [http://translate.sourceforge.net/wiki/toolkit/prop2po](http://translate.sourceforge.net/wiki/toolkit/prop2po) for examples and usage instructions
+
+## Options
+
+--version
+: show program's version number and exit
+
+-h/--help
+: show this help message and exit
+
+--manpage
+: output a manpage based on the help
+
+--progress
+: show progress as: dots, none, bar, names, verbose
+
+--errorlevel
+: show errorlevel as: none, message, exception, traceback
+
+-i/--input
+: read from INPUT in lang, strings, properties formats
+
+-x/--exclude
+: exclude names matching EXCLUDE from input paths
+
+-o/--output
+: write to OUTPUT in po, pot formats
+
+-t/--template
+: read from TEMPLATE in lang, strings, properties formats
+
+-P/--pot
+: output PO Templates (.pot) rather than PO files (.po)
+
+--personality
+: override the input file format: flex, java, mozilla, java-utf8, skype, strings (for .properties files, default: java)
+
+--encoding
+: override the encoding set by the personality
+
+--duplicates
+: what to do with duplicate strings (identical source text): merge, msgctxt (default: 'msgctxt')

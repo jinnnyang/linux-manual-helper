@@ -1,0 +1,43 @@
+---
+title: "idle(2): make process 0 idle - Linux man page"
+source: "https://linux.die.net/man/2/idle"
+---
+
+# idle(2) - Linux man page
+
+## Name
+
+idle - make process 0 idle
+
+## Synopsis
+
+**#include <[unistd.h](https://linux.die.net/include/unistd.h)>**
+
+**int idle(void);**
+
+## Description
+
+**idle** () is an internal system call used during bootstrap. It marks the process's pages as swappable, lowers its priority, and enters the main scheduling loop. **idle** () never returns.
+
+Only process 0 may call **idle** (). Any user process, even a process with superuser permission, will receive **EPERM** .
+
+## Return Value
+
+**idle** () never returns for process 0, and always returns -1 for a user process.
+
+## Errors
+
+**EPERM**
+: Always, for a user process.
+
+## Versions
+
+Since Linux 2.3.13, this system call does not exist anymore.
+
+## Conforming to
+
+This function is Linux-specific, and should not be used in programs intended to be portable.
+
+## Referenced By
+
+**[syscalls](https://linux.die.net/man/2/syscalls)** (2) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXwXyTWkNplW7vJ98nrMKMRURE9CNa0R8eu_8JOHwij6__N4DlCPcW6cyqCXG7571TItlMTmCtsV2PI_3Ru3ED6JshZaktYOkm6hel1tpkK1v9PYW3hhOJ3iR3BUv44AhhvSfJZoSXd6fx-nO_2siolrHdr3lgNvrBB9qWOJmi_1lihMtq2aswhvNZlNXDvvrKOHCYXKRGdgCl9rpXeLcHGq_u2Py74wPTjG2Zn6ksADRbQXm6MvZjZpVKFeS5H2UQJ3oPFHVEB2WPSFOgcIf9ThyDSCpuQrBcI2lsPniVJkNS38JgbONmcBt1QLOANm5bw8C2TQaSUHqp_avsKLGb-kYNGqbEMXFvfwbDAYixPxNN9lkrW1bMq1eDEw8rZo3WUPoA356lRUmsasLs3CS9CYxH_R6roH7pFRNpL3J9UnE4reKdZbk85MSMrp0PdRwfOQYYbv3wXIH_XF6JXZc5T0Ta-YwUwPmVR4EzUpomvzQ_YEpO_4-SRp7KYaDS8k5ZmOqkhcnfOGL7ewsrW47f3uzUlQlHAUWd1h1WzKPJguA7_4vwkmCFnK4fkZxAfmvwWYy9EpP2Qq6Hxbj7otc8vqNB5J9K_tL6AOlHt1Lwffl0IzizgMLiyB9rtSgFOsIsk2EPP7KI6C7Kb2l8YUsSsEo63hd0WyAbQDj_jLylIlSOEUnNuSYI_kUgWT8_bOBSS2fUD4Cp659Wm6MPzQU4mBGsDYMb_s_ES8kaGNZvhRzBQJhNMp8nhsgrfA5ngr6oM0_YzmV0KyNTeZT5AXy6_wDe6KxyxzQhoydLPj370oquFW8veQ4Hqpl1fvaOj1XwSebA7TBE3WHJAmv5J-PWeUYHUNfKp_7REhW8LIY_xJG_WXS8Ni7XQfjjusf8DJpPPRFUBbtjGhoNncKt8xupAwNzZRbEOtnC2HDcqeHsCUVwcxAUTx2--BhI397SWo-fVsD7Zc15jeXSfhDv4AC5etL9EBqU206NT7ahmvLqOCuCmht4opPP7f18FrUsFIgr4KChOCsniwRT6agkIWZ1zrZ1dOuCNzE0urkVuABB7kL5K5BS7uHfF6OOLCd7M_QTq9dw_x7ScN1WpkP28mY90Xt0J01GHZHtoJRTpDszlwgYncYruOicN8k3TVgPYqwa1rnO3jg3hCVvNy1FuqHK-zEM_7Tg2QYURonl1InibPioNkNOtZtldzfoS89ii1UhdvKFiICbw8D4yPfOGjVn43L2A5cz7_7oeNpM6CnEP8VbTAL1cKO1oQLPPkBHN0QRdb7Qomnm2qnoTwgVGFyrzPl4fd5EMuzgJpFaphmcDBwXChVjnGuXqZDtgk8HWK8MdpU_ptCNppKDJ7FeP-2I2vI5sOn_cwpdPcANhejphESZadG7pCaHH0dQAqH8zUUcB8N96mE0_68eaM6TUR89mVN7nLQiJBVJfwD-zF9pur2mbNCJ5PDKr__cXjFtu2A5F26KlOE7ZE79RbqhVmmtjIZjfIWhhKK4zYEV-X4K5ynW7C0BPrhiDEpGmjh_6XTEQeNpViMnCcQrQA0iQuzW5dxn6-WoMYuLpDIISCeOMiiQV1_4s5Y4BOIgHy0LA1zCX7PTOoLJ3svEqoigXIOPLUm3wO1I6akRubVvGDLpDooU-ZlYct4_QBcyeXC98mMVGq9M2yMwm_99Q_r5CYoVCVI1DJTb7kBFTPCmpxaZltWxKQbAThbIg2xxRixbvE9rf47e9DtIkeyTD2nB_N_MEOJqlE_7feoBFUN24sEXPVwmk98SOyMF9h6SFjeG3gGutJQDY2em479tOdAouJ7u4X4AZ0B3sb2CTbgHkPeGXy6eU0CI7ClUYcfRO0U_jYBfTojdO9hjQssziDkHhO3N4eqQbc6R64mEYNnZttQf6ilD7LFjS_EahVf3ZnT34HbAlUBpuWeRFheEG9pL9eq-vZfacNRoEGEgmOuvwY6LF-bzNX0rXsXPcIZ8U0HJ13_eIhgtchlr9yBzhn_33N5IaoZF0_8FlTe8HhYfIO5Hc_PJJo6Mj4zw67YeeteQk8T0FCLichXR8gvbmwTfkpWKKQk_z6hEZzz-9nCOCbz4zRRy8BsyLXzX_KyKXZRwag3KZwAZfg502A56n1SqeJhBpd_rGxpyf06auCDtc3MknTtnZIleJbbVGafOa6Ri8jKA0j0Ze5isl6BHuDSh9iUN_QQORx3hhhmkQ0zQ0LP5HvzgXa86SHefapS9jXVB7QIK5P7dNTxc6wA8uD77l_IdYWgycHq_a6rfBS5lpu0R0g4eSCLdGZkGes6Thvk6yRebtYJo4lPSNSl3pLNlHM4fiU6x36WB27uA5p-LQVt26vOZu4248RCxoE6vVL1KHaldJTJYxXss1r9EfN14aUi9lLrPiirLgbA5kyakFavSpOpUMmC_2iK4LJ5t8Smd-KjhRY9uyahlGOWwWZhRtjgxRy-pbFwN9WNJLUcQhBsxDSX0xzbEFx6EAMS-uDUs0VVZ5Yam0dLpCQOyVPLpcWc4S61eWVw&opi=122715837)Learn moreReplayLearn more

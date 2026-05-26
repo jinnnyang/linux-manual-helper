@@ -1,0 +1,50 @@
+---
+title: hinotes(1) - Linux man page
+source: "https://linux.die.net/man/1/hinotes"
+---
+
+# hinotes(1) - Linux man page
+
+## Name
+
+**hinotes** - Syncronize your Hi-Notes database with your desktop machine. Hi-Notes must be installed on your Palm handheld (and at least one entry must exist within Hi-Notes).
+
+## Synopsis
+
+**hinotes** [ **-p** < *port* >] [ *options* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-BUp16GY1FSWtuSGmXWMxB3AbUfy3dNXG3to0PWnZgbNsAeYvsMnoCCGeOWDYtAF6M5xxfHdry-EBbkTUhCM5dxGrYkHG6UxjYXkKead34wu8CJtIE)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsueUjVYwVWSqhiKc8ZN8iWWrYYv83wr4J698QPXu6ahVlkf4sZY2tRFdnmZOPX3eagFjVmEeQlxbEekT7nknqmrSCnlY2SedckH95C1x-Rr1O2g6bFXdhZ0Pwsk2N9Hy7rIGxNH8e5_1UAgQNe699ZMtyL9aAGhaxdeRpvdzFet5gs8pFHxh2xXcVAdjNA0u8hdx12pYGuX2HoEvwjZSI6M8iVLmMJsvpPg5049uxyhgeCx_eM8m9mtfn85FCGYFO3g-zwT_4jUENosSdSxBR7lLize81qaA40KUElukz6Jc3E-CeZMkruc30nWDMcJqpOZByJaZd-jDMDj2C9pBLkvlZoM78xNF1HSpuljN4w-mQyIbgnwWb12BevNHwd3_ie_-Glh3MOwNiZwKRZFQhDvgrf3v7FIyJvs2D8Qi2ReIPQJLWRw8DD5c5u9HLsCUakqDvh1m-euBUyn9rD2Un12tcn5BVZwO_y_I1Ai9TUJH_Rfo1tGyT6mxDOOgcLCSkgoB6Ob92cgYGD_jna8OZYnYq2TMVYItMugqjbnHTUQydsaHYAsERP90WJebde9xMB_brj1gdSXMtfHA9BhBkHG-D0_VZ0cQK0H-N0QcHKBOIAeIMl884SD41NJMSOKnqSYZBcVQ2sIU49IHvkZ87ynFYJLGlyZ7eFloV0xab9BVJHaZJ7Jb1NmfVzDIjb85Jo2r6IQjnmHTPqCsRGDALNJZbQTp9Za4jWhyxIBfaH_6kPBN_XrfrtmrJJFs-Y4lEZOvmWDm0ZkOmMzuE6gao63agd81DssOW7-xwMET2I1Gk-z2N1RwZsits4STRqYpuSlmN7MQ5Saigk3HsTRN962oDXrTqlWgAvHtBsY1s-oGKO-caOW9XKRtvdDgis0VR_jrNM5sfKdUhmNop9iSOliXD98w72yu1pgJkJf3hwbnI9bTVO4VY4ipvvCiffg7AoBuf8Fohtzf4kM1mh7Hl7C65Q81VKlpoLNyvNc-ywuzyU3DHDH40GYUVijCSYapvYY1FODSF6ykxJX6deYqD6_lbq90GtJF9MC8nwkIK7zrdMfbzcuIh3uEHmB71u-c9cU05IyYjqoiczpLGg3o2PVHEYk2UzpdAA6_wwmoLGm5GyZji7IMtyBgccm5uCrLRlrOrkx9Vgk08AN2a9pBP_Sa3PdtCjXMJzNEFmJ2o041QdRyFRrL2eDyljrUVlO91lN9yrKGDYivvhFbHYvRpbNUmV4hRjiZIQ8tnxwgUV0XiMS7Wb0l-JXysM6ILTlcX7nv-UqQ2lFMHzaNhtvBDbMBOH4meRGYazZt_WLNzY2U_-yC0P6602c1FnE6i0S9Eog2egb87HCdYg16Od6wrJWvLnXNMsHrZERnWHOeEUJL5U4XA0F689hjHg22M-eHPWK4P4VVCX7-0PDFpmoE4MdO_sXf0NnxBGhDRdUcdHDEKrUkkX63Tz2jEgRvINo17TgcSglGH8OvEJ_zwGxSAT8-2E4IibPDIobtwhnMfrtFBJTshwXm8YzzwbPhS8UVJIp6oE-txO9_XcC3kp7QFIaZ-ibZua6L_6Cc-Wu_-6q4yWJwKvrCKJInDLA9WQssA1P-jePdhYoZ1sYM6hTex1qsp82xmAtg3N2fvl4Zf9nj4Owv2J3BvF7WEBRLNr8cYSwAsZP_T6sC_YaBfF59raWwvDMakvGS0Jmfqr0288iGhzmLo0_-D9t8g9MUpplJ9RR8al3FIoZmnZ0sOmjG-3v9Txp-Tpx63nCV0ao&sai=AMfl-YQMNcqum1nZ_IMuemq_sAHTwUA5N5BOW8qMETBDQR10chMHbVkzd0IrhaEvyD75hxsf-YHafF_LpTxEg3Gq0ytMt7WCx_p1j0c_em7CC1Nl8wZYVhVGCSr0vSaHeAkTqAJH-vt5dd0XdiVatFzR0M-dsj0DraFsmCnLGfoGgnOMsZenxgWuWt2GkLD1NJ0sz8DGipwjcqeDtM53QH5XT7Wr_fqWR7e2KivEt1S57lV8ynYgMPLjl7yKX8pB90O7Vc0gt8OI__jRw4FH96GCJILJbdrMPb4UGsz8CEDZ0nKY7b3OnvNvfGURCn3zq8xwGamsA9jKsJd9Wy1ExEfCmLi_t_Ggmv4naE1E8IMreyE8pxfOfxQJJMeX0zL0bC85KzIcpG285sT3xefIVU_WthJTZMJxd8XLudOKkGnw45GfTnQnUkpRp9G9zL32PjT-yztpeEVmrVaXWsA6z3nD0daFScgFTMB_epTmgOOplMEL_aeL7U-ksvQhlUgMYH9jzZ6_2W8KZeHQkDCemKx7-N_0NiPZH2seC2ktWY3q2mDXrXjBKS4Rn8s6wZ0IItm_X6PlKigVUj6JCn3SHuI1XpMcqZVvpAw7OsgDNhQhU2ZK5IOXnnCxv6MnG7yT4CXcHzlQltfjgE_30uu_KbgzjXaUcwyOw89qzMi1_9oQFNj8fC11LxPiDk2LwwrvagdDQlAWmBV9sQnjDZO0_GFGvyrafKenXjhvS3p8Hd38GHo9bPpNSPClzTITlrgidRazG-OrReCKfra85LWQ0ykdjkN_uWPgu9PW87_lHvll6hXg58BAzkGqlIkEgUwIleZMOzFdySx8XI5X9Ql_doDYcz13nlN28lPMo3OLkP_x&sig=Cg0ArKJSzDHjnfe5jid0&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVqZVwQrwuxATWJiWxTMEpFdA1mAYAWxfTJJNb8LLJxxT5hl1XhagUy0ZJSdXRa_hg3zrfSuLFOrbPBNR48Kj2NcsdBctkEjFI6TWAwzDrcEbfzP1p4Tdixkvx3lS7vPqqBCcn_jI3IqHh0m5dpdtF9M-gitNRGkkb-IGieewdDL2iOGDnE0x-Syg54nmkDcXfIOILz0q9jvSqoaSpCrdTzC0Vu-U1r1b3Yp6YT3pjiM6Vb2nR7o13PHhiAogretlRPlVI6Uqs5h_fmLAAFhNE7L2aRhDGOmNg4xTNpKRfDlUpy9ghEdDoL9yBwTvj5oB8p7rBDbpSddLXfe-bGJUEPcgMMND8-go_4CPGgsahQmZKbHpKPamj1szfwaD7qppUXipPIiU5GGsIJ6_WpPdQRi6g8nilXK_90Jecn-5gEBsgmydVGY-TVHfU_H3aF8xWGwVQtQ7r1lC7f2IsWpumhJ41v6X1GWPGPdY4F-Z2Kjr9qPE9Cim6p9lhqro9zvR_s1zosWtS_5vqzaXW_6ZvcneER1bcMTLhkBi9glbJZMH4-0wKjaqvC6s-biF0KLlI09fjGQOLsxKKZrwCfIZY0vuWzRp-Uiy_s_FYaYar2wmECeDGI_vrVTp677Y9wO2foJcXXDSEYZXEw38e1xHP375COr_80I8q8t1mfyf4hh7ebhCV7UxiAggXTYFY-7QhFsWshmV8CdCSiVlcGZpu2kh3GkaVxhKIIJC4NN8qF3ItfBNqh5G2Fx09TJvvgOGTFUsCvS9TytK7j4VgcytgskvjUNlbyfzPDDQB1vlg1cRUcqrmQx3_3kfIAVx339AHpwr_NTxjw1Vhz0r_Yy4mMULKxLsjM3q_iSpg3W0vGfABKmicKwQDWKIUpw8ub-We92vmf6m5jb-ZY9h0AnuQl1wudCDV0Gb4mHamXvjBdt7ReMKUG2IPqRnbmjAQGru6eMW3zxwt9YcRvqXrb5I2savfYodHyQZHe3xbWpa97MoziDygANkGDmP1G06Iz6AkZxBk62QxrK3WAyTv4NBTmVPsG19uMKls4oLqhV_mmft_GIxpxhh2VF1b25qKe1sOmEiQajmCGcfhXzO6FcKWxrwkm8hNvtxzPnhXvKiwI9OL895TlctJdP3W4kG1Kwsd8Kf67IKKvWOYX1mZl3sgchQpW9izM0IA69lOknSZg812DfPxelA4fKEn9dCT9X7AqekMBLscUHQTts_0Yt1eBo8ADA_Vk4GxpcxqxMgZ4REtuS-O3xL97Y4Cqog17AB7aZ-5ZYCdaf3yU6aCKiwmUTs_ReQyCuiHOA9hhc8rnS8UiEXMprkrSQzfLeHpXDRh0k3QmbR05rmJmXyA2UA3XxBOsa_P2OpSFepKKc6S4gQ6jqwUik7z8FcdG3Gcn78tYktLKUjoS6xKzqEXAfgqUbAvxCOdbczOl_1yKOU3dZO5e52QgZRCoqHj3Er0pBuIe3eYd4VZx-GiTAxfDELMlkWCsaU1tkoBDGf-Mhi2fZddl66k10r1pPX6XwIt_u_QjOI0zXtz0re9XgLwtyYn9gbU0DwbfJWtLkgzzI6y2l0rD0ug7Ld22LS6WODdNjcs93Wa_mcL_I7_aLvJGb9DFqyKfYmk3ZcvAQrlYSHP65rj_ZJtEgjqG-Xo-SuLqoxBeoNse5z_MRkazMjhknMt8ND-vHB-Dkky4wog9Yt7pzRlnRX6Cax_IPzxcZH-gEvBqogD9LjfqQA13C2oO5tzZ1elGMpF-cVtM9F-cfGuwwGJJp-pue6tNgfNHixgV-HN6zgmvDRTHpXkutQfwr2XTdqr9--blnrlj7TGxnH3AhcGH7co1TR4BkPEMxP_APE_u-nYMRkEYALZJSgzVvO-qGoiGxghKzoyd0WeLlxaeefgs5FBsF2zDt5Q4V2EX3-v54B4mlpxwP_HlTl4-4yBZ1GMDqt6aickF3VX6GPEgqcU_MpfUcrQjEHwh0SJpGn-2i5QV38qhyP91PYL8FZTEC0E0DyEqi0YNcPwL6W_1uTttIhIhp3LFxw1itBwcKd3ZrCTEpwZxHiXvo4t-AasdoSFcpz-pL9YYeL5q2gZ0PE-ZPvtkAQ9pfSGVW17brHbswTzQrtSO4kPChgy2Zy0Vht3Z2Zww0MxYWqB39GZ4E2pjSXet2xbd5tCu0URGxykFBaLqHcATa8Ryy6U3zk5SD91EZRlR-1rAkLV1tgCfPEHy51pju5TEEHGxCDOyjYAJr1oLftQwMrtArfSArsgKQT4M59qeZeWLOWqeCVgqVMDU7XOCsSu9qPLAw6IC4aIc7PhTOclFfxBM2dxxwjPI4C0kfzE64D_ZPx1NqhOCUVquQOucUWur-gh66EbEHSGuQZYZDX2ApRI-1jT6tEPIDUkU40qhTAKaAyw3YyL4upqDiW0au-L0eK4qF1w28uHV8YEOc5KnVpMn-QAvdt5eMhU3A-s4XdaZY2qof99VUw)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSOHmvFCKkjZPrww3W_x9Z3fd9MsRBczaodQk67gcS7hIi3i3YHm0mU2P09-MK14nvsbcLdv6dj5VMZvzxoDfgllQtsTQ) By default, the contents of your Palm's Hi-Notes database (Hi-NoteDB.pdb) will be written to STDOUT as a standard Unix mailbox (in mbox-format) file, with each memo as a separate message. The subject of each message will be set as the category.
+
+## Options
+
+**-d** < *dir* >
+: 
+  Stores the Hi-Note entries in subdirectories of < *dir* >. Each subdirectory will contain the name of a category on the Palm where the record was stored, and will contain the memos found in that category.
+  
+  Each memo's filename will be the first line (up to the first 40 characters) of the memo. Control characters, slashes, and equal signs ('=') that would otherwise appear in filenames are converted using the correct MIME's quoted-printable encoding methods.
+
+## Usage
+
+The program will dump your MemoPad database (MemoDB.pdb) from the Palm and output format suitable for the *Hi-Notes* application to use.
+
+Please see [http://www.cyclos.com/](http://www.cyclos.com/) for more information on Hi-Note.
+
+## Bugs
+
+**KNOWN BUGS**
+
+**hinotes** has no known bugs at this time.
+
+**REPORTING BUGS**
+
+Report bugs at http://bugs.pilot\-link.org/
+
+## Author
+
+**hinotes** was originally written by Kenneth Albanowski, based on code by Bill Goodman < *[bgoodman@cyclos.com](mailto:bgoodman@cyclos.com)* > and modified by Michael Bravo < *[mbravo@kronverk.spb.su](mailto:mbravo@kronverk.spb.su)* >
+
+## Referenced By
+
+**[install-hinote](https://linux.die.net/man/1/install-hinote)** (1), **[pilot-install-hinote](https://linux.die.net/man/1/pilot-install-hinote)** (1)

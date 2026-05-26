@@ -1,0 +1,42 @@
+---
+title: im_dif_std(3) - Linux man page
+source: "https://linux.die.net/man/3/im_dif_std"
+---
+
+# im_dif_std(3) - Linux man page
+
+## Name
+
+im_dif_std - calculate the mean and the standard deviation of the difference image for a given displacement vector
+
+## Synopsis
+
+**#include <vips/vips.h>**
+
+int im_dif_std(im, xp, yp, xs, ys, dx, dy, mean, std)  
+**IMAGE *im;**  
+**int xp, yp, xs, ys;**  
+**int dx, dy;**  
+**double *mean, *std;**
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Ayyqdy_Gndbuw70RmdSblols2XN-w6WKWXpFkwBNnT87yZY7h0vbvrsMGkInKyEo0mPLfT9uFHcYRnTZtbQLBRoljrlGoaFp-hB0vDxUWVtnN3R1U)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsvweZ9_l53c1f-JKHaM1DlrhAiVrsT-o8gZuyNJf4_U2HsC4E4kjbtfPBNvyOHJOne-lmdw3HwlSmz1sdw5xh2PFH43s_MNugNzePyW4vZt19jSGixuY1VNvyVjTm-Tn3Cu-USCyhY3tH_4F7U76CYPUBNRck4mYy8KGhhAhOzIHRLWhiCfptnlfSEJPsKBeMLc9dwaxUx9MSDuc1sMthsLA8CpBeFHxb4wYhmB77mbyMSeVT6AgWUpT-HoqKYKHR0jF9_lyaldn9o2RDNfwZojQ9U0aJmXPduNP5YqvteQEoPlnyMyIbKLzVXYVCjHlTqW00oneBAydVr6W2enDN8HkQSRZHNxfbyXuprzMGAW_iK4TxsyMhdWgdofb-TkrplXmDhsSR49cqgbf0uTULVpLSOjZ23HgLJ1PkNzP67tci-fnZeMne8ARdnsO2LRCJyZeTpK9kWStcHvbQ8QMZdKmsT9EG-DburzoqCXQkx0hPbRceGQLex3b6ukgWPjARKzsn9y8Q0gpOWgZArXjeegc7RgUJoRRclAnbAZeTCKQLlv_TBZNPgmBADVwGa1oECMaoMqJI7mXBcIvvx6rll3erxtjtCKsPGl15K__PEK86Gu57cpGBEjJijLK1ABN9HCnFPuDVIqZN7eOEfYL4KvdP3L_OppyrPAeq4ZcGWZq4BE-rBp1zHA9dmNWexImG5RB-V9o0Wnjs87rWYzY2zZyhfp87BUZmj_lh2T6u4r7BmAkLTBQok596gsFrbWWMY7x__Gqwho4UjVeBS6BPFHSQ30AurHDpMwCI-5m-Wl_3zDtnoUeO_N0vXRNFPgyZXBcJ3Z1pRjnGGV7t2xngJcIWpHhyrndqsguN6lSCEaFYEvL4nVeD6b-mpDpU-daARga7ZZS-dzTelt5l7V5Xut5KpgA-kA2J7b8kEGvVJ08hfDvMEytPI3HxD2VaZohnOA17pRi-z_PIGW7B2Q3N_wydem1zTY05Lx1iBdQJhknHqqfw-5NDV2WNtpI51E7lyOYDYtjnLGT0kU4NseEGBwONm4eiuUeycZPd-qqRr0xfTWMEz8cqo22znLpEate5HZC25XrjuW9wQ97P-DKSXPFq4CiVKzp8fwSFvBZVCNzU8YfzU4uo8kzjvisRcE6COmwbE16XWjVScUN40d-XKse2BSaas3qvn00njMCxj8HQH2JFGetIRT_yH7Z88JcSWKrQrWiN6XmeK3me5NV2K5Fco5rLqNRGSPC1ldaf7HUNUyV4fKV-w2Mdp_K-h67zwRPI1-Bsv-aS3_OEhzVCU7dv9ADy4A64bSt8AjcN27Hci1G8ILPVe_tsUiUgspIw1Uf_gn9sD0zultCFvtG-Nj1dPaYw-gWx71C5ONqX8mLZe5c15PAXtMHPUz__PhkK9bhMeomnt5kushn9wSpLehKu0nMWPP-P8EpAvmNtZu8_84w0cGtrc8a-vy7I3vrR3oHLpSDqu1mI2IO08N_1TFRwl1qBTuB8hSKwpgU7jmjgUTUsSq_Z4IL6qHK_eUusJ9t3dK3QsC4jD3EiEs7vFqd9uT1h6P8hhNyMNzOKBJAaCF1pbu1HIqQIy27oBupapKfRnbeL5jb6BSu7XsRkVW4tjjVbxnFM53K3Hwqz7hn55ng3GyGZYjkql7_0bSqQmDbE7-IgOQKL_TcVOnWg1A7QbBx2K4mN8JHhganiQZkQ&sai=AMfl-YRty0IsTKTz5vMLnN2vqE_g_vugC8s7-cC0XsjaofgN5Nz_mzWofiBKzbFg63W5maEpje-EwiWcAtTJPvtvo-ZchPTbEYzIE7QrjPNZpP8c9c3XhcOh5e99hbRgGkXrJgp_AsOc5gxQ_oe5eAEH2LLb_ouUx3U2TYdlSVdJ1Aa3ZglhkKS3Z-afUbVBXJr9eVIS5wRmJbWV5M7TGDMybBuPkDSsuNyd8m-J4-D5CKYFc7dBYTP92k1nI2JRSyrvJXuuY3bIGzfHhNSG22wWtnwJrFSC3bJQpHXF_OSe6KJ9YwhsXHRQ3mYrIc49QdSi4Aaa9YMnQHa7NDrjk5CHQqVEvI2Cp8fHCPySgOmSJGitaRsQ1KHIJmCOBabsNdgkCzz6MpXgo-H3eSITgmAZiRbz1G-lm0GCrVr7DVTMgddu3Q3yjhhPx6JDG4FKnykQpSO6hwT0PnTJanhaA6jLFtc693Ots-gZXci-Y7xkdALLjmwSQ-56i46RuQ25mbygnVSz6bqJ8Qm8qTTwEt1yHeGdHfhGCok_uWVQDf0dMZEx2HqvH6wuchsWgNGDuEIEyVtwWJXs4h1Fat78Z5J-yMGzRlRzkBrT_ffLsDbHPZLIFcHsuH34Rol2hzk_p-BV5Ki57prWNyqHNoT9m9WsgCpFnUf0lm22_V42QW5GpvOkV53YmxefPFefUPdlALNNUprlSx8Qfyxbw-73DWXXniAb3AdLM1-vnpQsKU_e5KFJIhVt0mScjR7jZE1-pKU&sig=Cg0ArKJSzD-zXuEwSRQY&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX2ODUMwbTuXn5bc5fckYlm5n6WhnrI4fguCo2ehHJnBlxlaCAd1mY8OwcX-6dsqlrX3bokzL-iTX58HkB7pViTXdfFM7RziZ15U0MQ0yYTbrcvSdV1jXU_h2r7-Ybw3-qNU9xBpKZYabwKPWgMMKw_08viJrWz9SZpo_-Kmslw0lReZtQwv0vlNhgWGVqbTZdmnvJz4TPzR23HnHtIh-iC2HP-l_PmqNSUPm2u8qpLXkjY5apzOltPHP63W-8l7z1m6BszA1EnIfB9XsmdAJ67x91vaYiX81AQ8FmI6WGJH_WXhoVBDyFc65HwUEvQCTgAGXLY2mNecYDgo9Gg-QRvUyZwJ5ME0aYlrpEq-vnW_4IORszztXXYq47AT1tz6XYVxTvXXf6QM9KWfWDL0i3qERQKewngMkDAuIACO0HDv9h44I8PiX7G32K7atBM0FAqhGnuIghdC058vnZj5h3RyAb4XOqNqWB0zf07gZv3oSH1HN2qLQE381OkpjkYkf6tmmqIirVQjOu2UtFJQnbXbLjG_7uvoYeu1ZwzjGkyw4IUZWJebC0v6jL2Yp7nHd4w5BeuES2ejN8dUNqf9_S3ov_8s424FiKIg_qyczsN0UCZ_MYX11fATGvaWq-RdfUwMnKhvRkWGC51j4FmgOgg7Rt6nsgxir2HXtfOglRLSqm1LUnuXcb0JN8U0NGBVzXGuUQ91WS1Po_hsl8LBmEUhJw9IpBpr5YHNa5p58HgdZQuKYf3jcS2Z6kTOCGV3zwPNKoYgFlfDDa9EIKFIBtLhH-uqAiLhxKBvMrLA4mqOfaD4N1uxeYj4Nm06x4nAz_0ZgCrOwUS0hYsIpHQsmiVrg-Aya6oitHjiT3XXz5GyAejNLHQLdnYljMlqXK2WxXkSo-T6QaHH_X06-NXEZQ4NOoNTV2gX3JM07B4roKTZCpSfhvdT7_NX9L-9vpBnqd8GTIX9uimQ8ACcZYe7vjSkQePC_DDNTtZoVT11zQPxZdHGsnVvU9b4Uh-JG8qLjb3f6plrzwcDwVV0ug69ovCiojUoJoHSq3T1BQOmP69R9-i2g90nN9GhJd-RowvVSDhq8mDtibzMG7ln1ZLoMld6U9b1XTMJNL44O9DgQKpEmb5XzPazVmvMuNSZWbzSQYz0eTRRQMJIEDBa-FAfE6pSJMYxZo16VmEBvOgneUr0723oWkOyxxr_7Lse7vegIv2estv7E3wllYpE4_bGLqSi--3xc9GvTWJTlWVUOUeT-RfhWPFgRQKam1_x2Ej-hYMz9IMgO0kvzbGazhtZ4dgrr2q8Ki8U4FFuONa6VpKgEXJp9FZfsJHCyJiNBeZjpgWKbQYFWMwpLtxaHC6Se8Nx0kZbAYJrVZeSz9IDWWgUTBsS7_ZjGWVKbm986U9WBVCZqr_I6eSqRmxbAgO7HpT5gYHCLWM9wMQnft8pbPFARuPL596YobQKyKEyvqFcUKW4mjExOWPfVKhBXMTmveY5YwV6J_fDiMiFWPf2ZEYv6oMdIfhy9SF7vQxNMVQ3-bj00qOSgJI8AaVi7jLUXZV_EOn-Pmkk5hTgUXWmGGSMONIkDJo9jJ6uYW7Jfab84VCD5ZfOqmHXYwxYFpoZDPKWiYLR0EH-DwZA5KGFAZVvU98FunbdJ1gzWI29ydfojV54RrO1IopllRECaE3AhVolBFq3ZfqRFI8SntQDxi1Wl7sBJ_P6NxFYBe-qXVMG7JA1zqzd1e2WRtGEk0lpiTl2d3fxtl9tu5UVR_LZZOq66eH-DMsebNpjnRx0b6hzo3cpauP3uqLNdAJNG6ZX4Jl10Xl9hRzM52NiS7bkGjNUy4mde0awE1RAX0V3sAOqm3kwh_t_2Smta9sWH32qg2S-9XDuwNxadiYML8kcw9xNIbOvdlVhOR8Ywf5dTEldfmBvibQY0sBor_t_aZLJnzPOCfIYXY05FSL6-oreax8Dhf9JZdOEBEIF-cTW_6RWsGTtCOZga8FH73iBaqtbNOLP25PlvMgRk0z3CnuwDPhIMDOcnbBUOdHLG_9dTxtm4InNbNze7dAaH9AWQUAfG69B-SFrEfB5njBDNn1ZY_XiAFZtMsj7JE0CBnfJvYYJ6BdE9CKgmYPQBpa87fPeWxjqPskXWXB50GZPSzaW-qWr17_e9GfjxTd4ctAspj3wIu0RQNmiievwUTYopn0mSeZDsrQbS1wdyd7waeRj54kem5MwaPTP4bxZi6AP8pQTBJzM1exnUrMAH-AXuzfQRpQCDJ_LAcmsoyWig4F7HVIzBX_5OgV3UwKBgY3zciEBBjGeibULkwdTUS_tH0FbXWoEBoLf_uFffH2m77cNBKjDulYoqHoVkNlWqfAfwjztLzDQzwlEA)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTioO3EL0zWfpSAETB6PBJSlaOW8dqDVNS_eDWKVTnKfIAGhobqH-A1HZ91m0WMk4RNwRzxTB1ctgiimygKA3ETn3Uf-Q) **im_dif_std()** calculates the mean and the standard deviation of the difference image created by the displacement vector (dx,dy) on the box (xp,yp;xs,ys) defined on the image pointed by im. More specifically the difference image is of an image given the dispacement vector (dx, dy) is defined as follows: For each point of the original image, the start of the vector (dx,dy) is set on that point. The difference image at this point is defined as the difference of the values pointed by the vector (end value - start value). The function returns the mean and the standard deviation of the difference images measured on the area (xp,yp;xs,ys) of im.
+
+Input im should be one band unsigned char image and it should have been set by a call to ***[im_mmapin](https://linux.die.net/man/3/im_mmapin)** (3)* or ***[im_setbuf](https://linux.die.net/man/3/im_setbuf)** (3)* .
+
+## Returned ***Values** (3)*
+
+The function returns 0 on success and -1 on error.
+
+## See Also
+
+***[im_cooc_matrix](https://linux.die.net/man/3/im_cooc_matrix)** (3)* , ***[im_glds_matrix](https://linux.die.net/man/3/im_glds_matrix)** (3)*
+
+## Copyright
+
+N. Dessipris
+
+## Author
+
+N. Dessipris - 10/05/1991

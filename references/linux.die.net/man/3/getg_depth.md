@@ -1,0 +1,40 @@
+---
+title: getg_depth(3) - Linux man page
+source: "https://linux.die.net/man/3/getg_depth"
+---
+
+# getg_depth(3) - Linux man page
+
+## Name
+
+getr_depth, getg_depth, getb_depth, geta_depth - Extract a color component from a color in a specified pixel format. Allegro game programming library.
+
+## Synopsis
+
+**#include <allegro.h>**
+
+**int getr_depth(int color_depth, int c);**
+
+**int getg_depth(int color_depth, int c);**
+
+**int getb_depth(int color_depth, int c);**
+
+**int geta_depth(int color_depth, int c);**
+
+## Description
+
+Given a color in the format being used by the specified color depth, these functions extract one of the red, green, blue, or alpha components (ranging 0-255). The alpha part is only meaningful for 32-bit pixels. Example:
+
+```
+int r, g, b, color_value, bpp;
+
+bpp = bitmap_color_depth(bitmap);
+color_value = getpixel(bitmap, 100, 100);
+r = getr_depth(bpp, color_value);
+g = getg_depth(bpp, color_value);
+b = getb_depth(bpp, color_value);
+```
+
+## See Also
+
+***[getr](https://linux.die.net/man/3/getr)** (3)* , ***[getr8](https://linux.die.net/man/3/getr8)** (3)* , ***[geta32](https://linux.die.net/man/3/geta32)** (3)* , ***[makecol](https://linux.die.net/man/3/makecol)** (3)* , ***[set_color_depth](https://linux.die.net/man/3/set_color_depth)** (3)* , ***[exlights](https://linux.die.net/man/3/exlights)** (3)* '9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">[](https://www.admaster.cc/privacy "ad")[Draper Average Guard Costs for a 1500 SqFt Home](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=f92cfc9789a539aece2117da4fde878f&acid=21238&data=NFniIgPBfr114ILxM_6zUNO6RhtOpijwfWyc-RNpelV3YtUxr5irtkVaeJg57TyPvEym0AphizqLP3GXTUZRIUGJA9D1t06WXEW24EdId4_YfTpbmGLf1hnD2cY4Gng7Szd-gIRDmiG-vQjdJGhX7PBHSFzks54mmu0g0K6bueAz7ZYOW-JP8y40m5MTR05tClzcnZCjNLc1ED85-3XA8_pGgWF_HfB08QU9HtWBhu38lCGisvAQk1pKJiTelV078r3jp-F241dS6BJQh7GSTVAMLyMZ7-gAsvkqUcrUThn8JDKQpFq6NaTSrPQ65A6iFflFhAkKSYhIJDFI4QCUnwJMJvGMvT-ZczOAmMCviI2m3igB11HxyTtGbCWCkt-ZZTMmdlKo7_JmvvadE4-o-5gloNesxUw0_rrko3V7eAr0yIwzPhfKOiZTGSdqa6VYfjAFqDoMEzwR1K6S3JLT5dtAM1-TcXA10wXTAHJYko5lXt-89CzffsgB1rc6VwvsnyuTArHmKCvdyHSADLcgCP8U5nHtY5Q9AiUm1aESXiFE9_pkAc0i2OCdZC142n4-OPTS2dG4QkwX1IgiG2xLCgqDaeQ6BVXP4Dkjqe6DlRbuiyKpkEsVRLtRaYz1n_0M_nApvwAjF52LdBaaJRWKx_fg_bafbSWrwBM19nWEKeOLEssEYv3DGM_x3rHKD9xHLXeBwn66IW84drVnud-3ozSyl74cOqWakBLN2aZKpkzAVxZPb2-5F4L-q97JYd-KANPflCC7udiQYfDNoudPaTugMzhv5zeHKJzlPzUWbFzPWkRZ-ElrLeI7Yv3SnqgTo2Go78x_VEPY8u3EyapR1GnU3ggQ4g_C1Pc2mxs1VhD40gPWRSPQvfD-74r5Whk_5lHnKSe7xT_5q8xkSrCOGJPxriNNClvVsVWczELM4t0bSi2qhVrN7xpQQyJNVXhwX_PkbDABABzK8GRUG3DOZAvCCv-Ubkmj_CFze5OciwDfiSLIuBudLTs5tomO0C5h3vm2GjHxymiCoF-0kWopVlehHTYia0NWBbWayvOC0TSFzTuoa50cMziODHK_Tk7aeDx9FoBWiI3l5G_kWdud4b8_Jz1lhoENJAPiGSbQEB8L8VNiVHzG2pPfrq4jxyRqAwS7ucJQG6fyBdaZ4u3SyWbDn4T2l_iO7agqVJKVUgqbz8zJfxVDF5cHGEvvqENGe0VX5O1WWSkwvkPqe980tFHG8kk2-222d1yZKq5EmcQyiFoNHkpUbUROe6DViRhsYwhZ5o_TVL4g_cRnONXdZru08yZDAUhRy5D8veyZSgeu_OArBOUhRiDLOCdwUmteJP4Ls6e3Sgg8QLdP2-wwSjxs4GTlJJLtm-z81VnZjVQnEDedYfP2sRaLQywTYlzdrgdIpjAraKGdJKBz6hwid0PNO2fKVUsQcxofVZ4O-3vYCF7x7W3UUo-ByQu_QilneMOo_Tt4g80XXI2JYeWgGqp784D3WH-ODwSwbl71WPypPyW7qB6o6SvMNMoVm5kbUqHgcZHP2Kxk6NmILgo3cHyPvjNJ9cwA85sGfLbEPb7JqcouiEzzy7CKrh2UJxseGCOe3xYYMf2CSGig9ip_yMwu1wjFkigLkYIefYQMNCweKznTXWXLmqM_lRYSDkO__8p2vjtRt4NCYNQuIHPNjSi1NUGfuEhovfdn45oUD-5JgOBJ-PgwUco6Y2_oLhG5mJMwOIJEa9N2OEnZSoc1loFWGXp3zoH6A33yaYGsjDzZl_ubPlBrDUEyWZRIqac1L0aX2sA8j5luF_XrfxJV_aOgCVvuN9JEPW78sCJJHrq43LvOaJJHCUp6MlX_NPEQUzUP32eTABjoNkSaQ2-20Tok0LCTEsgrrA43329BmrkKhZV3Ym-dq6gpf6epvzHUl9lZ1OoboW5SiuhvqPqmVscpblxHFv01gggiEh7Ti0muKonOKXD_lmbM5_uM5HAMt4GZPNOdQ3CdNMocc4flTVDQJFSxcGYlkSop5D1yXJVzR64x3oAwLvSYPfrCKxUjyrpiMb2LMAYU2wC_Aq4U8nPb7zP3qZFIPJHgjqmQ5B_sSm3TYw8E84RhIY7Cgi63&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.065926&tid=102&gprice=i45e9rxvn5BuHW_RKUj9ApI71scQir8YhSikkjOmiNg&campaignid=5079861&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCEmIf5XsCauH8I4qvvMcP5ZKMuQqltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgSAAk_QFH1uziuSid5sSOgBjBzyrO-MxyOmnWYpL9TucC07GCVt0UBk1VQo1tDmi9IIlrOh2CewgpxztTRBhhrFfu_0lYXH7QRwXhVUjC-Dqfvz0E7Xh4LJ6wIcqCi0-Poi44YzWmTji62AVgSQ5rzC9OmUTMTTTqal3Zg71W_4g1jgOkqryTG44vmXmKeRc4brIM8PWyb_L3Z6vKGWRbn_AZVhg9N4jy9aCXLb_P6qSUGWl4j2aI75IYWbcfx_MuRJQm7U6-pNdsSSoF7NrMQj-MTqH9IDKvTPPfbLqoyL2erzAy27iG9rk8FFyzZLz4qybybeXU_ttRAUKxTQhYMy_3KABoyqoujz54XSvAGgBiGoB5PYsQKoB5TYsQKoB5XYsQKoB6a-G6gHltgbqAeqm7ECqAf_nrECqAffn7ECqAetvrECqAe_07EC2AcA0gguCIBhEAEyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDkBBIvf3BOliX64-4xrKUA_oLAggBgAwBqg0CVVPqDRMIv4mQuMaylAMVihfvAh1lCSOniA4J0BUBgBcBshcQGAwqCjkyNDY0NDU2NDRQAaoYFwnYo3A9BmTpQBIKOTI0NjQ0NTY0NBgB%26num%3D1%26sig%3DAOD64_1wUl5JNZAAa6zKMzca6pdnjyAINA%26client%3Dca-pub-5823754184406795%26adurl%3D "Draper Average Guard Costs for a 1500 SqFt Home")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=f92cfc9789a539aece2117da4fde878f&acid=21238&data=SdgqdJ99B92xDy_NBodNcdQqITsHnZJ4pAzeB1W_kZEIg62pItVp3jWKBHSJtqSuWEamzPzH6FNj4rxkAgviZCRr9KfWw2waZrbV4djJMsX5Q9lPuiBjgQS3bjAmVU3XShM3JyOSKTREl6TirIzTgg5RJd5xqlg_d9zL02REmW42D64qmUDSueTLHsSCcoQ-6rIIad7iX7n4ylxEbQ20Hkq25nEwi96lLFvuB9BeWum3q3YNV6VenWWTE0qQiJUBOAMdEG2LC6QATk09SALKrAu5FU9myCsSPat3lL0jNworsgLZSgVVyIDjNCl6ei00B0B5vq436iCsfHxaKu7b0b9J9MclDAcPwfqhg9iw8NmfrihTzlXmfDYR7e1OPZ9srKUkM_oDBOI2r8E7uiOQwiKi6t0bTHobXj3ztpuhuP2j1l2-1SQVxZdV0XHdMOVPygNtPucuaNndh3Yqf1as_F1LzmIV5VAoWVdr-6umIuTSmUp5pT84QNozsWTItLWiRWHrPsqOMgcm-DwKvmtpQIg8u3qS5jpLT4yUqwdItCG7421YCgFLI0uoDeVp4TheSbotUzIEduy9tDmScaaPCshGCP8G7iM-f5-keYMSSh43Myip7zAEJNCocTe0yYUIlDePnyjunk01-8jZaPl2Jd3md9GfqkrS_ZQqkO_xGwYKWYl7Nwtkp3njttDCQGrXJ3-tRsTa2z8MntNQvSq3MHnUtp-qA62Vf72gK6pZFP10ZR8aG246E_VKbo5WsZ_oaCty9ZUP7VES_F1JKPXTHfsZ2U1y3UKDWSRlxf22TmlEAFHu1EJI1VtYUNZPH5lcxOZl7dT-akkTfUKCzVfb9-xZrd2p8t_GZ0bG6wYXIwZ59JmmpAa0AenYYnIdeoRMAD0KbH9OhNhn0HMADaqdFYv3YAsU-jsY18Jo9zVuqgsy8mYZ1mz5hktW49zMyX2XvPo0OWEDx_Tla4gDXUxa6k5INFzAr7E7R-lT-ASo45ZfjyPXEfsq8t4i0XPfipEUBwwv0m0R2njOiuzEh-xhM7SiNLeL3jsbJA3GFB1jarqF9C6P06-5vitUWSoAN803SFdqf-9nIhxtP2LEnOErwV6dVv3mT_muxM34vsSVJ5piQ_YT1KoIWhbEU3aL5dLKNi4rnA3YFX_VEn0X6MxcT4YuB7SU2KsSbaiweSlpk3O65rv2zTTi3O-8imiAqBGJskA7DjE5SIXTvSs_lil3o6IoZET6Df7w2Cv12Xox1R5plUTXzR1JRQPcPiwLYcuglNNrgtG-wW9sykSsmf7iEDzBCmLykgU-gkHbbqTR12MzmIukb8q9-K3OMaVn8NkdgI47Msz2g_lrH1p5O6tA10lxQHncBd1axMwPpBd31JHxPi71GLzPSnPHkysvBHQWcp04omyoxjofxDHNFt6BBQ_-0rA8-aqSXo_c_vHX2QDuNLClOACidT3GlRSNnePeZ5NmTpB8Xuy7WBoRzfwwkVy7nv9cEJkzkC8jvaqLnXvE7xXfOTBn6LZ5zUIevcj2DFUXwjymvJyztwH-ALkN_4U0F28hkatPlFOL0lfcAiLeJwlEFrJaN0GizFgVOV3q9nJAnbc8gX1L1_MjjvZa-eMEdyjawkQX5ekjEsqBUdLALJzVjetgKC7NGmtEOtIQni6SPs_xylAW9wTB3wtp7Fzo8uAfpY4WK-SYwCsh5iBPcZotAPVL2eMyA6invIRDrF-i1IAXd1jaJOk3tSG7lg&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.065926&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTN5o3HKc__IIiCRISNROBsDBlq59lGqQ2D5r3iuhhgIyKwCjxiUI7S51rda2o8Sjx1mXwBJCZ3VyY95TdLmxd0u02fBw)

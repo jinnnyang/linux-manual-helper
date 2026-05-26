@@ -1,0 +1,18 @@
+---
+title: "compopt(1): bash built-in commands, see bash - Linux man page"
+source: "https://linux.die.net/man/1/compopt"
+---
+
+# compopt(1) - Linux man page
+
+## Name
+
+bash, :, ., [, alias, bg, bind, break, builtin, caller, cd, command, compgen, complete, compopt, continue, declare, dirs, disown, echo, enable, eval, exec, exit, export, false, fc, fg, getopts, hash, help, history, jobs, kill, let, local, logout, mapfile, popd, printf, pushd, pwd, read, readonly, return, set, shift, shopt, source, suspend, test, times, trap, true, type, typeset, ulimit, umask, unalias, unset, wait - bash built-in commands, see **[bash](https://linux.die.net/man/1/bash)** (1)
+
+## Bash Builtin Commands
+
+## See Also
+
+**[bash](https://linux.die.net/man/1/bash)** (1), **[sh](https://linux.die.net/man/1/sh)** (1)
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUs1WmIlaaEn5oYLLaX0jgoiq-BLMoiCpq1PNqWzvIXKxGAlrnWZYhjSWRe5cT6gktj2I9n7PUZclbzxwZ916ZJF8ijp74D3299Uwf_diKuFLoL-E5WGbS3xtqBd1HPGZmsyRSG2TDtY8TXhZ6Mp3a9BKn5fl75q0Kfpk57NP22F6t-KniIxgBGD-pr2iN8UOufA2NqlqKYM6bRp7HPNzNsPVx-jb-im7K6D-wrJRcY9oIOa4zMb-XFth82_LLmWC9EF3l6QJdnfcVvP_tC66pqFKtULKBC0glfAXixcaUrf3CgdyPlZqUOWNzKVMQfSHHaI1nIRGfoDdjICsXhKC633Hcod9dsbkOGnXLMljOJt-25gqHPz8cejuI7DJNH5VM_DA00IJose30HSYf1hYuollKPS8RhyllAGQj7vXr1Qq7OHZwN_90m0B8l9KCuXW-TmoYsnuv_paet3H8aJkKK2xnkUh66qgS_9KbdVVrz04_B6ShApEbPvwLVdXubYA19GaKZAPf33CEyIT7XZ8suU3aXbEzP5ntLxxrGZ1yU5z1vWXvHTpA_6oG6Y7rfuUbfBme2tC0t-Wgw4n83RyQ1BpqeUvYrHdBYCc8o-yFJca8Dmz-_RrFiOxcxh6pD3d6lHRNonAkMX5sqa68Na4uZD5A1sHEl41gs0X-jEsxPZO1TdBQ8bo_LcXqGUoIvcgpS2hXVD9aBbfIpv2UfZnpxWlhWQgMfaCwtY3JlMxyDv-gKO99F-PfRJxZOfH3P0nb_ZSoisjNcRjciNhjkzbZJjeb-z-Qor5g22nhNlAO-BU9W0UMuWo6TgJxq7VmZkYRPUisXmn1xXeioRYfnjygYOuv0Xyi-lZ9bh3BoJSObrnXjmRbaUEfPiBSlEnjn7AY5IByM18tFtabNQSeVnIi2KZ7KU98xmJJZm6dbV2heWdeaANxC56AdKEXRTkeMLr5EQbvKfzuYno9rZEv4QaYefzCWsKabTZ7seX2DuBjWbUDzjFiNb02d_Y0wgHq4bWI-FjUDMUvCcErrHdg7vCl4AshuHZ7NwBbBBnaRJqdcLx3EbHdf0U4ynP9kZ19NCunSzlIrLC1-0s_eDtRNk-BALfcZSeRibmv7NFR6TV_cw0bB01ikzhCPITDfU5yiiUCFSKNk0ovS06PUDorRJu41XrOUt1jJf83KZTvWtVxn08eEroMvk_pRjdmG22lWdnv4uXcSCplw6e4DAkKbbjmW3Ut4nUenCFz1Ca6BGNKWaeN6G96wYXQNe7bqgUFIK2TkTULi5cp0ZAilG5zV2XDDI8KZqVZv3xDA4JQomkI6AN17Ei4-eMn0oVMPPI3wYf6-KilOvf6aDC8CwTPyEDKWZ1CCbf3iOjKZanunU2WN-UDZFrkvf0i5r4K4NV6omaflnhOfooyH5RxQZw9JLw9Et00DnEeXtjujbuR2Y9_Owe4n-hQIrc1j23H0g2PUApmrAWXpfiEcR3rIF42dDL1Us03Nkw2zfddqYVZcVVlu-x7ccKsOHr6HaykLj7SOSEqK_4WladQUy0Ij5op6unTX25NakNoSMXdCTrzbgU0YI-33LnZ9t5r6l77c-vozO7TAt1UY4MaUo1VvPU2g4W5-VmXoWaEVRZchMypukbnTeWNQFQ5QVvyMCKXEeyqWtRpJA1a6pDdXJqrKFDauNXa4QmjNQjj2mnu0RoLT0EOdOQnfOPF37rsxyGL0FcaCFp7q-BLljczgQAUkDJdj5DSo2k4UTqht502iPa0HGa77qlSdZhhhccGnO0kM-1KHTzUOyVPjXmjqtB20cBDXu_vkRnr6lzG-2Dtm7gGhjO1pvawt8wU6UX1OfP9LN6JSX2ymF6Q3r8338RTmwMPMngXfUyadWVo22O2PWMcbREsJxhupvzso5UX1RaoB29xBsYd4ddD5pH9ShOjBtoxqsjrrOoIMfOxNJfaQogaGHZMp-JB9FYvY0TI7LWLBmav_K4g4HXAbS3sUK4M0LGIyLqgj_eBmVZFUdNFDv9vy9WmgFJXCqHFe7a6YGeyl3bdAYsWSBNpSC7TGKoQ_YrdeH0Attml8wCl3qXsp--2gjnar_29zOKCftsXh0wrDVSALQaNcOzwXMWq_j2INafxa_IQPJ-C1YemZR5DimVUhzF375eVbt1QDjVt4oe2navTkb_D_MzeGtGZbgyQLP8LuiGYjR-yZJJIljIN3aTi5JXT_3j-UqT3uaPmfEda4DrVt73z2nLpL0A_zvdMk6Pi8JFy_d0gGdgIcDhix-vP6C9OwmwDWl_NlPWUOMJtFGqQE_kZpqtRJ8sj4blEYzouTd1qyspxajaDIIYHj40lY1R6fLW8R-LrSYv9Y_ppAy8RQ1zWlk_R6UVruHMRZF0D4InRF-xbNN-IbGGmoCG6fXcpmp_Wvp8wOn5QXhcfuvjfpevizETRRfGrNJdYTEYwV9-wlsJYpbpJY_vHp7oM1BHE&opi=122715837)Learn moreReplayLearn more

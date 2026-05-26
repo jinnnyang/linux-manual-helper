@@ -1,0 +1,48 @@
+---
+title: "lis_solver_get_status(3): status from solver - Linux man page"
+source: "https://linux.die.net/man/3/lis_solver_get_status"
+---
+
+# lis_solver_get_status(3) - Linux man page
+
+## Name
+
+lis_solver_get_status - get the status from the solver
+
+## Synopsis
+
+#include "lis.h"
+
+**LIS_INT lis_solver_get_status** ( **LIS_SOLVER solver** , **LIS_INT *status** );
+
+## Description
+
+Get the status from the solver.
+
+## Input
+
+**solver**
+: The solver
+
+## Output
+
+**status**
+: The status
+
+## Exit Status
+
+The following exit values are returned:
+
+0
+: The process is normally terminated
+
+unspecified
+: An error occurred
+
+## See Also
+
+***[lis](https://linux.die.net/man/3/lis)** (3)*
+
+[http://www.ssisc.org/lis/](http://www.ssisc.org/lis/)
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXh55A_Jis-EbnjKMfc9u1_4GjhjxFVJueuHUIkOEeWqVgp6yVeav3YhDtfIsSO9dihNi9Xqzer7RvivKAk0W3SxM9qNZUdbydxVui-w-d7myPKW98tm24KMd-6hxEK-mvIXJ0BpTU7Iyk9RzKeoWoOdMADpQkZrka78QirmYePnpO30kvX96BeC8PC_DXdi3dx9rMaBlnSJLdUqzWnMoplZfZAsJ_lKzMEWkp2NU0tCJydB-bZGWddiuX-t6_2DAZlOfBlawWlViWL0Wuxm9KscAqWJYG-yYGkRur49ZlU0upRJRgG9c1ur9g8NrgkFd4JH4d_tPnRkaEvx91rSjlq6gI3JyROBBD6Ky2Dt8rU-QCGprw2FxIiSkpwuFe6Kud_F_EnRAZPIGyqxpQs3SR3t0fbnwm03Cm0JFir2yXdJm8KXeXt6_r9ozDM1sSPxF6Iuef1vSNEvkIBY_7niBreAtjGbd4fbxSkLokGtt8DLaiivhkfcFFxsVRpmggV7OCgbxsc-vPEn5lmHoTsbEikq3dp83eZRH12Ce5ofzxddqk7vUhR27wyaWRgJdlKnaRQn5pFxSzrp5y-1NCGrk5fZoprOMbSEWyOiOxPVLy2jtf0E8EetQoe4eUneiTwhi4WySZ-hBtUhJWNstgq5bFaYXtFauw8F3BriBPeAPZsGJtfnuQp5QeJkO1Ahd2F0-HMAD2mYWvAn6KwivKcrbfYVfo105ovrQ64bE7pw50ECmUPuycb-B2QsKAh-CzkIYpx-x5qU8qcjeg_VsJUMxkcRkaY61wCMPJLcNR3i-Tw-4RZmlZrCD4801NQCDDpXTr3eB-CauU6Q8jJ-4Vy95fIYXk6_L32hGBgGlhCrlJaGhlR5BMD6oSp5OYp1ntcUcXEL-01l57Xz2JgiviagNH_U_fpemgaKodkNsO1qCOPXVu_gpwTvhlWY5pfltqrspP7IFKhpvO4L9e0ohs3NLGaYR5XbNdVxG1ng6ndenbnXneanc88H0Z__cgV-FWdr3rrBwmViHigR3X6ptjEKaWg9EUJVja9JY5Q2yiYSXxujwMsOCwXt9qcqqh5ofLiNWvkSj6CxX4tB1al_d5e2MzAwMmcQZ4PCMMydzvA-gVWH8wkwYakkHeqj76jOjqmz_v9hSCrlCT31qLONQIujER_jugLVTzd5YhGkTxgLrlh578xEZMgKDR7gP7Und6LMlzhpZcXX71EHJesioY3hnkPcR4rEteLCryLyb96F3RvRVOKl8uQbrcAR0UZBI2I47GChdlGkgo48ZeL8X9Oi-kilMvZD0K3i2gi9K4YiEGfxzsMapWtrrPGTNCWVVodn1u3JSRAdYZtBz5FqNQrXR8Y3IT3tu2FvmLd9DNISW6-DqkIzM4sK6UDry8B6lOAyEUZPyWgCzKJW7oh9BFBDsUb7EVPdNKdLZY1v9Ld7rodljZGpBfaqb4Gg2652gGTr2ukSX48-W2pr6CK2p9s-u_VasbSFXWuj04n0PCdIYsNq8rZc0K55-_pGNFAuAYGO7O_ii_C5FErYwuBCtjzfUkSpu_x8d3twR_Ylmep5u4SgIMAWj2DD6bSHNwBnnjQYqiGYMC6S-itpudsjlZsbPkyVRnKbDPpjKClcepAC3LE2PzKYybLw5iNpaithOoU9FbRP1IjKMOHmyuGsPG_hsb-8UbgjiJFaQdwSNkQuVWRsugGDqhDyJuHhtDFz9VfDlaS_LixdQwGZbvsYmDFar2AxDWT5b6OgJqL0w8jKSina-cjH9vsZ99KUf8YD5tEtLlaiYi7jNq4RVTmOR_ypvVPSbvthWPlKdxOLGjDEuDUtEoG7TlcpM5e3LPbGkaQw8XVhDuR6shFTlzDeBGfIod49BYBQ17Mx-K8kcykQKu66IUyKkQbYKznjo6umjvBamw-Ma6QDF1Es83pMxLKe8JPBt3X3b8wwiXasbOM0Le8eqvehalCr_PHEwBROTSW05YrzW9gEMXtq6rGrfznE7xvqhJ1Podmc2dJdVY_jXzvBp9EzRCjzZDMOQS7y_DhWSFrAUbDn1UuvKWVUlNCIC6Tdtqte7cDbTQM4dycpYqy_6Ipw9Lbp4Xct4HuGJJqCERaKkIF7_zUFlK6QnZrqjlhhSj4eCPycdayGmOc16uz7qcfq33zLq1p_W291tbiYYSjci-9Cw37ZUdh9ulL0E9jsMCdCq2vIpT5IuujIh6D2BqPse2UIQkI-PpGkLk1ThxHJjUbmCbdaxufiNsPjPltDNfshP2b2LIQEq9ixtLcVaBLQf62h28lUFeAPCJhVB0k3weNHoaJt4UKpIF-z4ZPH8cTeiDMK1QDrqgPeXvsltd_DQFWuvA6YrzHxtnLVOTg7qVlJjykfM1YDlAdgg9GE7LgZrPhBIX5O-eoBLhGjK-Xq5oSUjc0c2E-v1yDv_1x3EmQ37oq1rWuVeteuiixBxzoz-s_VnnYd5s-UoT6g5rP1MEo8w6d3tPtd7RTIi0_ouzFlvosRUCjRQ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSQ_X5w0e7PrnZfnwxgF7_sO3DMtAfBmhnUVLRkF9uiH8LhhankYCygJnMPB6xhFR8C4ACP_TK0wucoMDjwIzO4gREEAw)

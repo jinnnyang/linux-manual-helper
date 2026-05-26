@@ -1,0 +1,47 @@
+---
+title: gnutls_psk_set_params_function(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_psk_set_params_function"
+---
+
+# gnutls_psk_set_params_function(3) - Linux man page
+
+## Name
+
+gnutls_psk_set_params_function - set the DH or RSA parameters callback
+
+## Synopsis
+
+**#include <gnutls/gnutls.h>**
+
+**void gnutls_psk_set_params_function(gnutls_psk_server_credentials_t** *res* **, gnutls_params_function *** *func* **);**
+
+## Arguments
+
+gnutls_psk_server_credentials_t res
+: is a gnutls_psk_server_credentials_t structure
+
+gnutls_params_function * func
+: is the function to be called
+
+## Description
+
+This function will set a callback in order for the server to get the Diffie-Hellman or RSA parameters for psk authentication. The callback should return zero on success.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXSnHDGe561ZCcHj7xi-y1SBpL2prY-XepQAewX7ER1Qli_Q77_kroKJMw4OzsSgROaBqDbtCZohl5zPIywdH5071WXQmiY2165B0QSDQyNQBCRuq7Xoxac0i2wprHrquqVa0SesF6zdje0PRmrvopjOtdYSWCOzagvp2ta4C1bo6Orqx4SCCc3XG5XblkfhA1M6vx4usBrYK8Zb0UFo3QOeGiSS2TqiiWwJ-wmnIq9MzTmVzPClRxiVn8zDaRWs8WfPtfEoMMAdpjRi9sfiRP-uwjoMXrvyB8KfGLobzFBz2URs3aQ4c5yhBJ0mNr1g-QHTOWJ5LGj3qIf0r6kgG8zAF2prM3PBY0z1mRn_E7NYNw8PoK5lzdpxQyQ86wpFwEwjXfjY0T10MRcuIIq6JnKLTU1Gn_xMunwN-VooelyBpVdxsBP6O3uiD8YiWvoKuEfSXbjJTa2N6EWtWJxM-eXiR7Q2N5lIOSouJcCGatMnRc6-NFNqrNvJ947vd65GP1i8JnGH0JpmvmAfYx9fi1AvXsP2SjeiCxGwWQYZhqJzhfojifpvIEctYLyT8s5M7_P-ztwDYbYxvXoOCWQXEYpxQVeOKQMuJjvDtQinXvNq2gQnOhiKYDjBQB5OSgd2Rvaz6xjxeFt7i8cIkCdw58IEqCOcW27B0kVMTGBDezHLDWio6CyfFCBPEU1W0vMNOBK8Wklg9R5XRg0T_sT6WLa8f23fqxQ8TxXcjmAIMk3jn4QWiCDtc57I88yUp4k69mCKop2xn-FeV-acl_sT5FK9XLhykdDtqlj21AxFLiZTI-ID9Yn722Ut9KQ7Apy_iuVDNeOBz69_5DiAUMPZpWEW2jH6jU0C4C4WyIF2qymGbE-_vN4YZvja-1kNQDyOWIo_YAhDFswl8FJungKF4K4u5tM0j7EfqlfR0C_fRURUaY5AD7XW4s4T0d1MgnrCOUntpvX8dWbp5ivTG_DABjjFcs_hA3KCmDjU0NI-969nJvay4yugMkWcz4LvH4ZCh6WqQj_t4hOsan-s4aacWYABIslaAJFRiCT34YGU_8NX8ov-r7vlfYwdeNd6hF0kIrXnEE5xee6LRrH_lmi4a-edBUdjO_NmuJl9hUA4C7rFFRt18kIpALc_VFpJKGF8n7zGuTd7w13BqSjnuK98W2TXKF9LOJ87I73CDYLxc5xJikLChX70le99lZ0bat4cujOWEwh0xp1TxOUxUZNm6zsPFZghXDi-0bqvm7p4G7geb0E5leAGoGXORWLkFz2DiVdrTGhaaCPxPBQKMIxNbdD_5VkCFUlZJR3F-xvC4beZnNBo-Gz3eST4XizyudoNKwrccyXeViep5_iNac2SJJ3dlvycCs0Ssq8ZoU8cxUJORait60_FwOxx3xiIJL6LzOmzLuNcG6IpvHrR_945YIsM_D87XAwy1rylVVDy-DN_ZzY5uvS8HdnGos7PnXFbrgcMyrPuaTHW0L5-NzTMSzyo4cJ8bKv-6_hlpy0Vyx-EJ88wPsV3RdkFGmJViYfQq66vwrwMy4MALeqZr61sicfTxKXwTMNBRO9Uis1JO2UJHX-QPvRzRPw_eeJvB0AnGHWC4zNsnNIleCTfZiTpU8MV6P7rgqKswKyaFh207nWxc8qQ_JEvO58oGCyJxTvfI1jnQMfRfz-arI93hiF3s8fzoKSAEk96IK1Olvu1xm-GulgxZeF6da23GMRouzim7tbcmpgjKozELpTeaY3sQTxB1nfCBFPIiX6yVqb9dF9MZMy0zzjSbhslS-Mv4KVittQDfCQqceKfyDhbt7TrF19OdB8OGTe2ZF8j3zn83TFHpmWrYts9AGa5VYjcgW_0HPI4tLZsIY5HxcjpCCUupJUq0P5RnUUVPXaZXTpgprFajAh6IesGb0YWzqMjTZm2ufmx4tHgxvawevGOQvn3uj11YddamJZDypM8xoRMyE2cSZdnw3b9aNv3z0iwNZ6llY7PO9TB-1R6kqCXbo0llS4HX6ZXg07_BYFGaHhRSFK6bzQKmiiTHZKUZNj79a58_LtPIwzvM2g8mPZ7FfaE03pQN3qRGtAOsW7pLyhDpNd5RBb6-YHbEUt4Iv2dxIfxFPYikkOJAwC5MvtUU0o3mdY97y0BTpIGG4wImeVnhCwzqoAzqadiuA5IFV_ySkQpDrrBxdt_jujZrh3bKn9adJU1G8v0XPqIYb5X3rXOKgtwAeeELIiwjI9Q04KOxRatQHNgOorcQWRnYHwsucgk92IGdMkMsGbNbQuVmVe7r1viP8XgkZxQR-57B5MIFkxDqHodgjvVq1AkgVVncHQDcQNrcK0YIyoIynQ3LstXqW2o3J3N2gI7n5RYHlV7GW3n5LBBlJutrqlJ3lW_EgZsnW46Z9rlN1afJEcIkxxu88PbBF8V0yzkOTjGGAZCrYXb3zon03cEAfDUdWXkhqucHszLwt4Fjgg9kwBe2SvJXaM-TqAX_xaWjo3zb94gUIBrEIaSOq1TzKCaao&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ4VhsUhLKu7oPEDYKhTeNHtv02DuxYremWPcvWUqjfTre-5J6ZoImqbV94dgNStT5Cr2SrACedno3uq9LzpmaGL-kTxA)

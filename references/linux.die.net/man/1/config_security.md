@@ -1,0 +1,53 @@
+---
+title: config_security(1) - Linux man page
+source: "https://linux.die.net/man/1/config_security"
+---
+
+# config_security(1) - Linux man page
+
+## Name
+
+config:security - This command enables you to apply Traffic Server and Traffic Manager access configuration file settings to Traffic Server.
+
+## Synopsis
+
+config:security [ip-allow | mgmt-allow | admin] [url-config-file]
+
+## Description
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX3t96xRvvMKHh5ypSQd-exk5RyQj6pXFMccE3KXJt-ZWaLa_Kl9PyxGxRnMlzGWm7C1-DhnoJuiIExmleH1uyEALRqkG8bdq_i7xumipxZXZGoASJKPgKsNvD9LCSeRa53x-L8z5CrLaI5-FhtyAUqeiS-cADNYeW6hwbtRZGz36evhBGBSmVKw3EcjtIZyl9iKvqDL2aM2LaOQD9rBInH_ZEPoMcPP8uZL7dHSXC5mrLPwnLIk8rSakkL9prtapKrsybL_mgKBsiSeAKIKTswFg_tVPzBfDJYUmthM6ejxgtsHpG-SeB_djzvGjtJbWZsbce0OAb6aEVxKFnHmeubOAynE7Ic2AWMSTBy5plyTVsIJtmUzB2GBk5jCp1fRZ8hCmC2mjpQml1hHav7aSigeTPgJFl0fr-kF7R6r_TMUE9q4HsoVP2DNuTJc8qxk3UiJZl3L1Fs0Aj6qxCrs2cy_9Gx1U2Kr-jAZPKnmh0SPfRNRRklf7Ag7F_0za1T2mzuV2aChbH8n8CQmrWRn3H1xQtQhtTmWkQdLsJgb_s3Za0wz36h_QU6Rd4K7Bwx63nB4oBIZWghC4jOa7GkvP64OVuySaW_hTsHIFLHFaObEJJBzrOoaOza6xINQMIkDI_cuB9wtZBk9f9IWfZdXzFktMUBSHQxLu1zlc6RxHynlIwjRRDERkv_W8CmZoPt-UBwtWimKyRFkHj1rAhDMRIM8DjssZBmWyzXLIt6PIIbLnZRUrpz-XgNBqpxpLz7SS_kWVhgrCV_u7uQLheNicd6WcdGpM3piKQ2UquTUfnW0DntPDdUEpS86rTKsdtLNiBx6HAR3foJDOZdymwRDmY9RQ_tnSG4LAeGlC2kf0jt_ItzHzzGWB3K2GgRqIQTV-FrTF9eGsIxYN26B3sgNj_ebMhwsx_s1wYQxlLgABNG_ySR61UmnnvafUa2ctauXlkCfLj64MgpmOhy6D3GBhWbT029VCh3FksvVKTv37dPX8QH2oDUf_wDFpgZdNvkvZy0oRIoLW4WyPrqmetiEzD_ig5MfhUXhRkxvuW5ohcKK2l_BCVtcYEgDxnXbapOM-pbHZp5rIycndnR5X6wVTfTWn6V_aVcOF2RIG231S3l1EcqF1-J9VOVdSM6wzpwGneLKhdpVaBfiaQC_ZtQQJF-QX5Cqf92E7T-R-ef2EWuWFXJ1OSHF6wnTHnonku16jPOl8il79GQHYsMLPNUvSSooXK8R9ocUShmNNUMRTxSifeVwo1W_PgKf1MA_FTnqV3be4HUI5-pcMuX0hrLPMSg3DyyRhn7JRDHR-N7aMKpH2QGVMroFZ4pyMpUWTJfC5YYbgBk2lSIS0Zdu--vhxT2o1V9FnqQEhCPGeSi6dF51azSildPD3Vlnp3YY_vQ6oLAhB6TiU4Aa-93bEoHpyj7knz9Rm4OwtcsNWbpy0peKH1P1v7cXGWNpsByWxPYX9dWygrARMwVET1B4tWID8kX--SMssb3icQstJ116vSu0fpR8fyOFtjfJ9-6EYKNkZYY2fdowRF3sLeYqELbusp9WK3jGFg7rngBmPPmzJ_UfU2oI2yOCxClM2GXpDy0ZenQ68h6K9AOmsjRuBw-s4nKuYG9ewE09gFAnYbk8aj7ZiEkvHHQ1UTWeUsQ77ZWFzFf2_3q4TKy6gVRJyJkzpJiFjOHrNAzpAs-6yNdnycGmmlK8HdKU-ucHc9wuTQD6QijLa1LZe9ORoq9g2lSk7dxWd4gpvUTTEuxHOD4VqMNdzBAjWFIxihY11CRdsfyiMBgKCTkiJYZ53BX8n9EYkok0w0hDGbpS7ndUjgHfBcpi0sQ0r0ltP_ik4MHdWh8xqVKGNpM6B6-puUta7QlS8v8w7SJ6eUcCjHT18vcyy3p3L1qYLQv_xEyo4clNie8b29kpYdyYriSsahxPAQGJNjpBrJqWdjq-dXwEEVTXm6PYdMTJS3-sBkpoCLs9EWq9BjzpGKVDRl79mT6EZU7Sb2NILaf4Cci78GTmFtp-jq2YVbC4YSS9SDHE0WCe3YHipyzT5eCiZdbV2tNzku2UL8W21CDdRY2qEd8K_3TaAHhHXuYHQZzc6bWBVCWg-fkGNxIL9VIaMA-c9bGH2MwOQcfw9gq2DNM7gkS6BjkzXPiU_g2fJqHXdR5ebMKS1620iI6dYI0_2c4gJ3oHYxHVG82htlgaFi5BMK3l6DNQFkzgqLE4HNPRbHsA8NI_9xU2w95BGdCOueEU4BXajNywqSzBUX0M1uOM7CRL5i-HBaNtjEsHMTgHv_6-OMx_Ftx1rzW6wQ9UrD9LDw-bCtvMJMWm8A5TIhR7_8HWzBaHR5c1PxS_CsA7ULdHEabZiQNvrFSlWodMv8fByiM1faNtchD9M1nbtS-CINYlnyoN5Rl08bu2FzBOj6QBLFYxMwjEjVWbYGr8hMVVDFJS8qHu7DxdivRNovwUAL5QtO6n-Q&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQZAvtCYYdqS5ph9Hb8V0LIVOqDv2MIaNHW44jo-4MOi2wP1s1bzzHwI8PDWHPUrezxh4xqqDZTCs5dvItRXVgj6iPAOg)
+
+The config:security command enables you to indicate from what URL Traffic Server should retrieve the configuration file (IP_allow) that controls client access to the Traffic Server proxy cache. The command also enables you to indicate from what URL Traffic Server should retrieve the configuration file (mgmt_allow) that controls remote host access to the Traffic Manager UI. Finally, the config:security command enables you to indicate from what URL Traffic Server should retrieve the configuration file (admin) (password) that controls administrator access to Traffic Manager activities.
+
+## Options
+
+The following options are supported for the config:security command:
+
+**ip-allow <url>**
+
+Specifies the configuration file that controls client access to the Traffic Server proxy cache.
+
+**mgmt-allow <url>**
+
+Specifies the configuration file that controls remote host access to the Traffic Manager UI.
+
+**admin <url>**
+
+Specifies the configuration file that controls administrator access to Traffic Manager activities.
+
+**password <string>**
+
+Specifies the administrator password that the administrator must use to access the Traffic Manager UI.
+
+## Examples
+
+**Example 1. Locating the access file to specify client access**
+
+```
+traffic_shell> config:security ip-allow http://something.com/ip_allow.config
+traffic_shell>
+```
+
+## See Also
+
+show:security

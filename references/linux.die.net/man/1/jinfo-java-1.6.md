@@ -1,0 +1,86 @@
+---
+title: "jinfo-java-1.6.0-openjdk(1): config Info - Linux man page"
+source: "https://linux.die.net/man/1/jinfo-java-1.6.0-openjdk"
+---
+
+# jinfo-java-1.6.0-openjdk(1) - Linux man page
+
+## Name
+
+jinfo - Configuration Info
+
+## Synopsis
+
+```
+jinfo  [ option ] pid
+ jinfo  [ option ] executable core
+ jinfo  [ option ] [server-id@]remote-hostname-or-IP
+```
+
+## Parameters
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CJrNN4zr0cwGcpYWKf4JBf3nd1pBx3-zfoW64zzO8apWZ_jKpKXP3bqt-egJIC-7dForuUGLoF7CcNa-7R2wrSWIBvrUGUM6m62VFboQh26iIoxlI)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsuYMy73fCFx3-C8AvbDkKegMPsSZXqdQIlS495ubLVvh5XydgmaurcFp7qmu6HsliPW3-Qe7jSdVb1rSHf7BaR7__bMpCDsr_fnn88w8mutSGTBCL6Nn9Sy1KKWX9-Aw5Ga39QvEPK_fbdBzdpLcQkw_UtRz9vYFkZCt0RI3UjVb_Hy9NoV904hXRd-5-0VeE__ZFzXq-9vzSMj9ZOZmKtO78rBw2jwiJrbtx0vRWALYCBf_A4nkfmmUn8gJ6V30LAhe5PIl9HdniY68TZlWLIt35IHu87aAMGa2jJl4vijhBcjHPqLIevb_Mc39ub7qn5SngguW7VzacWIZHB1Kq0bknsiEC4UveuU44_VEY35auSyFh4zSWMqlb39DqPw66kNJd_SXjaMum9pqdwJK7gGJVZZE0J1naHuY19K0rSlD3Ly8uf97IABsIK6QEPtQXeDcc08zOJ9jwU8_n09m2QCurBzaHeOqlWvy7DTYp0DyvGY1iAF0O_C4qG1LOBgBAn4r5IvY_aDzu-tGNYVcztw9rBjG3bqZGX8RHh_K2a_HkigJcuijTxJw7dAU12ApEl9hxv-bRwEplHPT3l72vZsejAeu_5ukqUb4eEICylnY6Fh6Nlf8fPHsYU2sEOivgcyNtLAeq31z4JZnervkEAnQHhoH-7e7nYT95dB3ENrqy51E3Ifd3eaZ9S6imJjxDf9ymsaf75TaQmIjxIbSf7kk38mdh5-SZPq0Ecy5QYO4sGkkZJt1n22FpCIe6tso8inYhopOiaKgQ4H6crfTeNftH-RFigzWVfnChUad1kBamLFNwA0narjpb83MvyVme-SX_KpONm4wjMtGyDh1CYalb07b07NAv175yZ0cVhXJt6Fig_BCIrwch5og9FRHuF6__cZsALHe5vhgsMxaLQ6CwriZ7oftHjqYlcg6d3D2r2g3SVEqYWwrnn7UACytlvtfYlftTDmUQOOMmSfeZgA8A3b9cjZAfv2PFxcZ4fHcbI3e8hA8V4Cspn4-YgjHBJWMvcdXsjwafjZLMbO_pRRICF7Fz3taPAaUu6z4Plq2EPTOC57Xil81gLVqOQb8jgqH9cwbsLELynngyJ4kihe_xa7NaKneE68E-h-oTQkTFBtmLd-ehOMVMuanUOJ1ooAZeTMB_3jRhTSIu29k4sLS4gFzeTMvbi7ebf9NRvMDvXJ_6FLFi66bkdxVlnP2zKpqY0gXrPRcL2LfEEFFu9yAPCok6dMWLLSPZzfP4quvInQlZ2LiwGFyx053xRSfTlb5TTHbyj6CT3nxcAopJK-xO8PqDWMOHbyvXgkNmnARbJ_JZFa5m-GBFMRkXM084Ll9gE9iDmP0zfZDgG4cc9iVT077WG-Id0mGIxIWos0rDU7XBSUKZ8fkrtz_7j_n9KZUBg6H6s2YieGc71NSrYEXHs7uY8f2usOUkNa34go9J1agmF4FOCGGGj-GTH6WUJIIeErOpwI2AdGKvz8irvbkJtVVglQhWMHSX0C4FSTCTPEVSSNS89v72RV1DJq6_y67BTUz1nNb_zqpY8OK0E4ISU6pu_yx3FJT8aydaxLTBNyCrCAfnMZ_bd37n7EMIxbA9TnQA8Xh-54l91kOvpj1HXaf-UzQBYpoYd1k0Jawe6dBpqhOaaHhjvz3poQZKIiKoFluiSnRLylxFDbrn-y-KyytA42q2bLRDIM-9maeiE7CE085YHt-IwB2GClsJMhvdZ5k8w&sai=AMfl-YTypLBtSmFZUocEaC8PcrNB81QdBfzT-TLkOx0jngqSkaxy_LeaIC1mDEecjMsY8luAGkvKeQT57AMnjZ21hH2Dgjkx_f07sOoj-jeQqo852ZA83XDHV92yUWn-ox496sqzts-G70kE27OOEeMHeQKyTiqeSuie8_eF0jdo8_U_v-nIUIY9HI7YvLQMnrHbeLAWHyKL5414ivOPPDj3P50tQ2PVDYodb8fhjjy9LC9HUXep4-9jn0WzROWRTWtmwJqo0rMDExRq1rR9WHSWl7LLGvEJkteoJvNt44YhiQ0jUVEiw6djf7HkaN8gNRmHrj3sfkMlTgPAGvcIZI3MlsVr6tdP25qxFvsXUgxSJbQejuMl8X_itNiBN4YoHu8LghnzG5Q4HgTNJumWUT7PgBP2sWBZMHAkPBmnStkoSuGE2sdKRPrl4GWdQdCFYPjqtOtSLig5dBvErTsZH1MaiIFfgjXJ-LYg2VmH3t0GKSuuee06EykdjP2-UK4KHf6592vAZSH4CB47_iAIVZaxrR4kSGlSL_ubBuDUIVN_gxQKUY3lI61rrniiasUDnYJcskinUsl-305HGS_URlldjT3to6OMWlSnTj6_dUjjlz5kCBn6JhzaTi8PpfCid38-FKBc0FYB_pNpvUvljJAxeKUbnWcBZQB3Jj9aVNhrKunXjBYp2ho2kGImff8yPmuwEiohGQ9rR4txGXjpxGYKwKbS2vsVlNtM993edRf6OllzAemkQnOoaN5K-dcyFxGsqylMK1B3t5Ib_ohZy0Mnu3n-mCX0rZmPfIOzDFDjrkERUG0CIFAErz2im-8knSigp0P0Gvm9FVKVNjCG6S6lRNehOkCBFDiBEJOQBtGx35CiDIpCIBCt1EVTBnJEUdBuCfBjbGNcv_IAlNShTpu8O5ihEAP7Vk0bJj_HhK6yCY7Uw2wuoIYMpzrgjA&sig=Cg0ArKJSzHKmY_qjtjL-&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVYvVPcwrNZJldbN_x4glemnCYyH_XZbMaJ456hisX-_lIkSEErKGcyQdTQiL6jcKeEOOXtqQqzi29zd0zXhixOQKdOGNg1d4tr3yO1A7X_kp6LDftRlpMuUijea__einhAgXEj6YfFtAp6bGtiaGuJStPC94bgRphg4i-zpeP7YuaW2u9dgVnJAF1f50rugjPsAb9OV64VZsiTaV9yZs2wojydbh-adLfiY8_mProHgTLFk5rOZRymJ6-HrZRu64TuNetrHNsetcVHRnjIf-ZOWea62xn2zsUzTN7bym6EZilZqw9XhAr_n6NlVqch56pa_ymIJtR5ISBxV3ZG86BgrvWziJ_LVeHlfEe0N96l2MTkwLU3y9Gxgs71R2ofqeT6byyhExVYeI_aya4ObCFaN6a72fH0-IOXFQjPT3FvaV_JAcbDC8sXcvmAIjPlnjn-vy7I_-JA5kpn58-yTXGi9nWo-KyzxLZRM1ZFQLdlv69RDLsyxfLhhU7rtqWCQuENKdzZKE_8qJOVMvEVUMtK8cAtd1e1BCL5xP2fBP3UMgp4W2P1hHoM8Qkyg0Rerr3aEXX7RQwH717-NQEqnhEWPGiLBTp8flV9X6na3GAKlHrzsS8UxY4SHx2xWGoOxUOi3CJVsZrRATH_QxsZbrA5RXAXr3qhpePOky6C2PUZvZL3Lp9csxOYk1h9vNxiWvgl7AtFTUA8Cd_C4lSSZBnqB4Wx2-F3m089Tqi9bN2pIYRWQEQT5o9H4laDcVvU7CZj-pDdggO1g4cauzCEJuVkW2KjylnLOac1rcbuLCN5mNYBT3mt4aFP3MH6N9MfyE1jgKFmNkHRHMlgnJs27bavb9spIAayGO9hRJZlhpvcyN1e8UEE_6tGXk80rmXxBr4z8hlA7qc6kmtzr8SJpMKOgT_GxfZBNs6cYfCqCuu3oP468kDAWje-Q1Q3YdwNfKhR7qwnhxIPKGmIWwWAycX0Kx9pu48Id2ZS531el6eK-9sb0VU0eYpJ2fTjdAx2MBCdr7f-xcsBkx7Pn43y8-Vamz9hf_pPXAH4_QlCqBs_fjIU3gaG6kIRomyInw3NeZGDFmFAWij1ylLuA9SHdD0_76jPa8SUXHTeatNVwfRA1g8w4oeeNGz5_FoDzgNb80vVxDDLymZO6tf_yJejw1l4wyc-YwYUzro_LAJaWj1Q6g76b4wGOw1c1knhWXqfPz-qaUIkU_yfMv8uFR26DFz1ugdPgs58X7eTSg1Nic57Nt4-3O4Q4VJm4vVJn2SauwUQmeln3FURTgl49P4BI4MPuH-viOtGxTesFb-nLIKkW00_srWoPTtMpZLAzC2De-RcBrpZ2UirtNWP9nFSCJP3_QdQ4iw35J_Mw-_KdWSxkz_zMNYab9DyttLnR1ye7YBq8qtEbEWsiy-YRyXqtCZta0sHYaQ0LY4LXVHhhlrfUOFnEI_bKNHrnIOzFEQ-QpDgR9UXKFSR22rUrQ1QwXZB7FkAo4ypZB8z0IIOGYetCXnXWVvAgznRMqdM8YPlU2TpUVqHVY6YBTYy3CgQ3OCEjBjd_IjKCTNj6OYXMtIVBgUJuagrlV3bVXtn1pEZipo07ruXrmRjVfwFTIr8GRe2k0xTwlfjutWVcH9Hot8aohnVvZB-0b0XJdjHWFZ3gzcVObD21g4GIU8czhWBi1H2K31jWjLoy4la8SzkRrkprcHwnTjWbZd8dRWdk0BYxWlBzPvuZ__o6ng8aDoF6yXsPjaX0zOwKKz8ooJ08lzmNe0ybb2WkndhB4sukRPgO3Iy9yOsCsaR4Qg1It1Gf_U32TbTtbmlcLzAIHiNqjehyWjklEgHuQZwtSBsWt3qXr86s4tgwVRz_1wRBRGRvA5c3oOkfqxouB8HTGiFrrk2LdYx-5P11qYLK8WRbpgX0IF-Vhd0PB_AvgbVMiK1x29mLV_PLtAtNeTWFTcQxVxwY9znn0uORqezCOM3Uqp_m8JF7rQ-J7gVtE6GlltZZX9UFgO9mGFJZk49lVS7srIJWXsvvrqKOWNCXnXyUycfs_Y6CNHFX0iTzMFtESiUI_SrLh00xakpi-HSqdzjCAX2qOeBxBhvHDOTvUCgcXbep3ylZbMUTegMV9beBOO9Ywip7vFIcAI1RYBjeDVZpAkgPzp_TvJaEU2WYE_2jBoNm1R08kq6OSJ98kl0-h86_Ienaf4uTYWttS83sUgpBPw3A5rUtbH_RDbpH8tZJzhirxXqrmV_y2bz5xPUtrwuDLG7fSb-0sFoehLQkYUwRnaX_d0mpMeFrh0UNPdhZnRzytDON3pKw0-HtJgwcUjgn3QwFAdnQrUdaqiB8UrsGdKPDITubQIBQov87pzdKMH2Y1lAVQNga74hMxihe5or-7ZOmMqMis9IJP7OJazfS2TJDbrW9PKkLFWfAKxDSKrG_JffyfDXGgagmHkQyal_A5cvPH5OM_Pe9hRYnYpsSlasz0RNkD0TtsPzMa4G3RbtS2hhKAK7HWScdx4)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTDiXWPHCAFVb0BHpSlMyvc52aK3ELc7XBfLtno1_5kZvZMRV1qpFFsqSQPzi204w61_KEqAIi-fGf0kIljYfcBAR5mzg)
+
+option
+
+: Options are mutually exclusive. Option, if used, should follow immediately after the command name.
+
+pid
+: process id for which the configuration info is to be printed. The process must be a Java process. To get a list of Java processes running on a machine, jps may be used.
+
+executable
+: Java executable from which the core dump was produced.
+
+core
+: core file for which the configuration info is to be printed.
+
+remote-hostname-or-IP
+: remote debug server's (see jsadebugd) hostname or IP address.
+
+server-id
+: optional unique id, if multiple debug servers are running on the same remote host.
+
+## Description
+
+**jinfo** prints Java configuration information for a given Java process or core file or a remote debug server. Configuration information includes Java System properties and Java virtual machine command line flags. If the given process is running on a 64-bit VM, you may need to specify the *-J-d64* option, e.g.:
+
+jinfo -J-d64 -sysprops pid
+**NOTE - This utility is unsupported and may or may not be available in future versions of the JDK. On Windows, jinfo only supports the -flag option of a running process.**
+
+## Options
+
+<no option>
+
+: prints both command line flags as well as System properties name, value pairs.
+
+-flag name
+: prints the name and value of the given command line flag.
+
+-flag [+|-]name
+: enables or disables the given boolean command line flag.
+
+-flag name=value
+: sets the given command line flag to the specified value.
+
+-flags
+: prints command line flags passed to the JVM. pairs.
+
+-sysprops
+: prints Java System properties as name, value pairs.
+
+-h
+
+prints a help message
+-help
+: prints a help message
+
+## See Also
+
+: 
+  *
+  
+  jps
+  
+  *
+  
+  jsadebugd

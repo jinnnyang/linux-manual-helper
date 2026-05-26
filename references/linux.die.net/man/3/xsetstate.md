@@ -1,0 +1,86 @@
+---
+title: "xsetstate(3): GC convenience routines - Linux man page"
+source: "https://linux.die.net/man/3/xsetstate"
+---
+
+# xsetstate(3) - Linux man page
+
+## Name
+
+XSetState, XSetFunction, XSetPlaneMask, XSetForeground, XSetBackground - GC convenience routines
+
+## Syntax
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CbWIhKdVWqWaa7yWvpebXxZ1BYhaVM9eFVHRTDogsoka3sHwoLq-HK2bk-23uP1DGsxOfV5Ko3HJ8ibetOR5CJlwhNoCFWowI00QrG6lO4v925qKw)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsseOgWLoYKucrWNx9HuCgFpG09xxGm3EIksMKWXwnhTEXyMehLmML04H0NNaUj5u_Vn3zTFEQL1DkpIcmUvsDCp_aHcicFj8b26OeJi80Q2f8nqUdyjh_OMpC5ZAHn3NH5wOQKng6sVfNF0KVnwaAD9FYC_wz4FqLNCzitCPM0uODD9wuMDiQTEDIOwbuxnb4jNNrN5cGyR_yA9PnPKaoY_F1a02KpmwZE0hn0_W0NKQM8FXj475-dOPJ2iP2CgfXpLPtw05G2K0NiHYVG13yrP7S0f-G2jv4CI80f3bkezG6PoLY4vrDPj57OVTj9oLkYCQxaLkL9eS--dg2HSq0UXN8KsHXB59z5dUbA7AIYbS1CxFpE3VBqqyMum_8iDXECftpqf1WlXigQl406zrBIcizGTZkqnk28bdlreG7XCk0_sxqNiys_9my98u19aw702ugn8lKT-YFZOGWWDMYEx_GaCh63xwSm_r0hki2NifAtQIVQO_ke0h5YaN5UuF8FYEp0i9FCp0vRavlZZr5jH3SsVSd3UAvvnzHKoLJux-kJZbgDhkeMwvLSE0H2yskQi03a9NqkdfRxqxnUsFTm0Y5EqHr5oG38RAwI0nBcwsSaqA8XdrJc1wuYYbpoB7DIGhUQuNP1xLhxgdkH4NpbmkMppcX6-WAuAbCBVIyYGquV0M3uKRkRGLQhYKE1u4df0elOf48QRFjZA2YxVkCwmR4S_VeYo2N47be3-zv0EDxLyk-Vtun17LrNa6aS62NKISu1IYvVUxq7H827kkyjL6--KHlVAhL9YbTUJPtn9r1cdBE1jXpGQYa3381CvRpN88-5Fmx8Ob4I7daOWoJch0qaZJwuPKQF0BMgqKT6FDPK_ocie8Mb0kUk20tRfLObnrEk2OePVu6uDAKjLnGOgrjNlqkMRDiL9m2T8IYT7Y2XfQ1VCvlPwbKuEOwfG8vvm8C-aBjAlkx4ctLb4ujmqUk5x106krvv77i8N7ece9C81Fn_iUAOUrFjq0Kr6RYLLG-e3Tszuah5EXa6PNGojqIqHHTXex8B13FNYypT7vf3SrCdxUbsbqXPL5F65tV-gvp5mApwpkV9h4Wvknu8lqbID06UtzeId-EnJJq6VAGhe8P4hSo5kc9pnptGwtLXqLDkHfs9Bi_WXwFbq9wHekVOEEVG9h-gWx1CaFhP7HYkkrLPWpr414ojD4aSkVBcbbMNI-KfgzkyLcpvg20MorKr7nviLt8bm3ULGcuD31JA2OnYz06CNkVyu9eRhowV5s8hP2409wZQMwjjHL-QZAIPO3THEc_1I7JpjGNuzCifm8tVq20VwkYkbKxjzavBJT-DZl86scWMcaUGDP4oNYqYr5srbthkdgxB1OH1LqHrzgnW7kU8A3erS6xGJL14On2hMrCyeQ6J9wGkWb2fqxx398dJEqRX4ZgIxyDsTjWfY3J3a_d94CeykYsSBQQbNkBF12SkJlWDNh3U_jMzCxoCTuW-otJkW0AI54SlU4rG7tvBhaI3P5wkgNVhLADPEDDqO74vfklub63g_1jqnxOtFHJxA2MZRiI_4lLAjjJ7W_I1OH1VTEuGQ_TVIhGvGHWnyl67F2xG31ZLmM-6DFEMDPdxxEWK6-V-DQeyT6pThHDdkA0GNbCc5BCC7i5zTiFb99C1TJaf_uaPcL76bID9CQCfrDwCFnZ2OLN1mueWZGFhp216v&sai=AMfl-YRoAILPkhp7rW_QSggakVbTSVwUA9OwyFn3utczyACnA7MNIjxzomaerUtZ0RDAeVJReySg8N-E_nFkTwWWprIiaIAvjXxQCMIJ3IA2CFMxuIs-5NsG1DWnodgB4HKzdxV9SjWTfpnrkmxb9eQiwZvo7CN8F3wp7KtoXFYmkjZ9nhDTV6twreYrnLT9QUXifBMVWWp-NfUZAj-xIZDS0fMgqaCozeAViFvYrl5TAEyvocu_SNuiCBabE14ZE23WPhDUUODFa_W7PskIjSICIo1pkd-sy2ZXB4sT6cfjrgQ8cCCW9RihXtwQSTHwiTl-qfXdGJ-ZJmrrJFDiN5IXy5eu_iw-qFBk1HYyZ17K54Jbi5cqK1S60Oqir_bNim8SvRlyA73piXhMAkoiCdi4IuSRVWQN06HG9OUQTwc6w5w23hFJ68DmLmFDXrcOtZIF5IO0GZbHHL7lRxzWFYZm46UbOK8bPodnVgwK5VAKLTggJQqk9HhcIo9PmXhypembxG7Kuw1RWwE3XoUSsQQ-rcYNemC5glSMO9q-Qyu_aoPRc9Z8EGylm3tqtGM4y-TV3OTMk5tw0f9V6yD2nkuSQYS_cEWHif4CAJ8xnpsTlqZJhdcuLS6wZDR3gkZxz1dLa4LcKfXG1_49R0fInVw5wrlIJ8drtHV0cgA1QzFDq8iMj2OXvo6sYEn-j45l-ADGLiVPpQmMQ-kHV_csxEnRg2KKji8lszK2kz17s44hnlHmW5VEUEJfKc3EMH37O4uDw54&sig=Cg0ArKJSzFiYwHQcAyjg&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWrPAW6ye2JJauiRlA65MWs7gXc7f9PRFdpJjZgczfXUIW_gjPHNseebG6rSJ8XpHu-j5J0mJRyIgYUUMKJ7untHI-h0KtiNSZn61ogtItbZrmtiGIhS12Eg3qpL-QgyerO_YfONbrX45TSC8tWYNSgZwufIKPmnmWd2QkXwJEcEfGG9kDd0ZihhREGIIlhFuw2tFV1fyD0ThwGQaWiiCOElSNU1ZrDn-l3ffeCyvThPbOZRCaQa0nJZBzuQkjPlXTvvw0waSaWNkNw8SRnyFhpeT2gRL8bWnzsryG24umF9Qw5LClrV6bJMHhNYwpDN1-lUk3KsORgf_CySjxNfCUMxBiH6MpEZxHzkL3vxBVw1iMvGHQCH3vHCnMWXKW6WzgNEe_Z_G1QGVEWP11TUcZq8JSAjSdHuApL1IGSTE4MlOj8gtMJLwzKp5onMej39RMfYAWqpGg8gl0_tWEW3TGemTwShrClOBRzzZ40wTgQZncgoNmpvhKP_f6Uhqm5NVS40PPm6yRXPMOVJUT1GkV_GIR9BJZxqVcU6TMkXAL0bAWTj_H29qw2yAgupk5V3Qjf6ykMqUuPnShy72zstIXu8R6QNKg9__TU0GMAQ38mzYIA4smLUOmbVq7jgkOKyWS-hbZgwDSrx3rxPEEs2LoelEJlnLR6Negi_xkIm_L7XAuGIWO7xg69wEy6eZ0SYYrzNQ3iWh5XP5JKxX__21MnM9B1hstTMvGUyc4ryhpyLj-ZyN8fgzqkpYJK6wyfan8Wl_wSNrAE22o5_GpqTFHhagocvLUNmRcw0Z9-IAgkzoHIOJPSbvTFSAmc59WxeRIYMbe8v5fh86KySrTvLTQFs8AmYJNgp99sxyf1fP0LNOkilT5-n9RM09KeyMpL9D0QgLAHtQaN59Cg5pwk2q969d4FfacLCGvV2eeukAfGYWAO4WI6RIVvphHXTGnInxyW4lLxtkaC-B9mFtUE-EM4M6I-Pn7iYWB-68Z91X63L2Bjqdn9Oxpi35K00MAPey-WrLqr1Si2xV5vEnm2Qe53qMoU8oU8T6NAhGceZA8YBr3dGQGcgQGckDyTEfWt6111zS_otVp9Y_XUBtz0mH13aXoXj3NoveDk6_lY4IHhqoHEl7RvPH2fYn2mxQOr_evmh_p6sHDm6lhBylUEHHtll7dohwUaANin_PJb0MFJpD8PntuHDarWeFOXtzJgVlUx5PuKYLIarlWmn5LGkW8-Nk4lq4YzRB0muPmx6f1-UjkxIr3iu10SO45H4vtwArWwYliWdtOMSGIOFvLkDf59wfbMUkEVBJDbi2hnqTBeWj3nWguc_x8CO29y0w3DngFUjwT0gofdrBVfy8q03PUZ5PLNVbmqCcFltcq87AQoXWUqbyLrQVN2vEImmVDPvNjJagvrg7U0s7eJXA0QfTcPWF0zfyGrY63R5ornzB87LyTgj_25zUcH12qkdtOeHlt9fSxssBic3EEvERixempk1zmMiVfcHfcWEdPias6727illoOy9drFBXCcP6uLO1C1v6InTnFrwqhyHqb77ZtAfcyu7E3HOrpz0rZuFkyokDRouwG2fI7IrDTASCrrf3CVrDRrzyWqrgKl4T38SjnD6vpbW909UMulAzA8y940F4hY_yq0qNa4iU7RCcle8x3ZNoRmWOO7sbeg3REBMdvdp2B1_B4ygdq2uFc8U4QJC6EVnxrsXIt1Fh2t47YSh03cf6aBb4H98v9HLhOED7HN2SgxpJVpaVBL4wyXp8D-ixfpVpKIl4-0jvCVk4kSftErrY5Vnt-DOKgW_DNAVmWgqzhP_3SQKteMaPh07HskXugb7glIjSChUa1sq7nOIv0XUeT-K9jY85-rfFMkwLc1VyQ7JSm09idUJUooNjZTuAnfsGiXxT5L5Kj0D5B-TG4X8xn00tDuczHagvUjYmt-m7prVY4_LA_TjTEw3u_asfU70lWzTXWDXfhWv4aOmt3pi5Zqg50zyuMa-B1sYFJNzpCHGK4aBXOfa0K7_C3KMtmwXM7HJ__D2P82Pl0FiZ8X07BoLmN9oyYrumbH2Dw6zKCHX0TR9CDVLdi2YnFv6_COnkAd41x5TLAtYKGmtX_hc87Jc_4Iz5ACqmnrg2Ii1cMsjm59fM2D2DtsJr7m0hp9ZFiDU0uwIVPyRtN_X22Z1hqMWw4ml_QQNxjZbD_eLwXJIp_ZDpjtHSL9kW2sKWSO4OhMKcZrFVKaOuLcy3tDSbq0jped1r1I-_10mBXnpo1Knv1daJxI-EYnYhkJ8pPStNh6rQQEWng8H2uzVpfpdAx28df-wCk3gRe8N1DThsp1GQEeN3iJBeq8MvSHrZGsOBrCmuE3-_VxBZcRR-ZHp9fPPLfcpGZiJPBeMhc)
+
+int XSetState(Display * *display* , GC *gc* , unsigned long *foreground* , unsigned int *background* , int *function* , unsigned long *plane_mask* );
+
+int XSetFunction(Display * *display* , GC *gc* , int *function* );
+int XSetPlaneMask(Display * *display* , GC *gc* , unsigned long *plane_mask* );
+int XSetForeground(Display * *display* , GC *gc* , unsigned long *foreground* );
+int XSetBackground(Display * *display* , GC *gc* , unsigned long *background* );
+
+## Arguments
+
+*background*
+
+: Specifies the background you want to set for the specified GC.
+
+*display*
+
+Specifies the connection to the X server.
+*foreground*
+: Specifies the foreground you want to set for the specified GC.
+
+*function*
+
+Specifies the function you want to set for the specified GC.
+
+*gc*
+
+Specifies the GC.
+*plane_mask*
+: Specifies the plane mask.
+
+## Description
+
+The *XSetState* function sets the foreground, background, plane mask, and function components for the specified GC.
+
+*XSetState* can generate *BadAlloc* , *BadGC* , and *BadValue* errors.
+
+*XSetFunction* sets a specified value in the specified GC.
+
+*XSetFunction* can generate *BadAlloc* , *BadGC* , and *BadValue* errors.
+
+The *XSetPlaneMask* function sets the plane mask in the specified GC.
+
+*XSetPlaneMask* can generate *BadAlloc* and *BadGC* errors.
+
+The *XSetForeground* function sets the foreground in the specified GC.
+
+*XSetForeground* can generate *BadAlloc* and *BadGC* errors.
+
+The *XSetBackground* function sets the background in the specified GC.
+
+*XSetBackground* can generate *BadAlloc* and *BadGC* errors.
+
+## Diagnostics
+
+*BadAlloc*
+
+The server failed to allocate the requested resource or server memory.
+
+*BadGC*
+
+A value for a GContext argument does not name a defined GContext.
+
+*BadValue*
+
+Some numeric value falls outside the range of values accepted by the request. Unless a specific range is specified for an argument, the full range defined by the argument's type is accepted. Any argument defined as a set of alternatives can generate this error.
+
+## See Also
+
+**[xcreategc](https://linux.die.net/man/3/xcreategc)** (3), **[xquerybestsize](https://linux.die.net/man/3/xquerybestsize)** (3), **[xsetarcmode](https://linux.die.net/man/3/xsetarcmode)** (3), **[xsetcliporigin](https://linux.die.net/man/3/xsetcliporigin)** (3), **[xsetfillstyle](https://linux.die.net/man/3/xsetfillstyle)** (3), **[xsetfont](https://linux.die.net/man/3/xsetfont)** (3), **[xsetlineattributes](https://linux.die.net/man/3/xsetlineattributes)** (3), **[xsettile](https://linux.die.net/man/3/xsettile)** (3) *  
+Xlib - C Language X Interface*
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW-unBYRDwdl4cMpPMM18wVGVBUj-if80NyQjZ3_x6_u_f_YLVmAn6xtngxCv_-IPPdosx8o8MlV3gEE8Cxwatu6Gwb3Fv3qiAFMXX9nTjwCg4NSYdoupAWKcj1w86oPtBb9uf7OvVBTewOtGPFpSLjjchqV4v-8WNo8l-G0Fk4rtkl9WPyDW2J3ljznmOlR8kjheRdm1F9OYhdb83iKlfVeZ7Di0Z9JZtqNtjB6QIQ-8i_vns9gDIWN5agmC1blhi82wUXUD-C7777_NjjFKExLBjI6eLHXdKHW9zRPZ8-nJG6nhH3DR9RZwo_9O0YUj6YtWMXlu2plHmY6I2sWS8M3_XpNey8i3fXZTMzZ0bDJPGbgEF2aHTIKuqs1wIEuLpmYVByWvjE-PCQAugxnnYNd3szBOrjRGifNiAXCndCy_EJ8J6SiXkImtyW4ctwc65rQn6M95TnTgLrjaJlBesAzfNwrxNa7sMGFnZAK6QFpOAI2B56UKG571C-gyOlS9gWBC8XOM2_n-ZjOPaPzChhkk_jlX841QU9woRotKgj9KAOCwpkP-YIUc3APQLoY9AXQZF9W4ZjLppAkIA27qQv8Od3x-ermV_EBC9gGOVMz7moOrH8-MGMMubvU48B6bPQCv-dwoJDmmORrTLAE7mB6koKJ3-_TM2U1AgxWVSIp5xl_NfnF6VniVdUms38DKpkn7E1OcGwuWR4Jq3dC9WPYYtzcy0AZqSm7wTGbpA1caPSe4iPFH-ktBO7LdXof38X1-ZGBiGCqfejh_ow5V2gvnOlSgHaLydvwKOKCdgjCSn6SyaxqGsD1p7y_ZOomrkXVDqdB5g1cq2Ww5kBErQd5FR7Fn1tdxAAfS4UfQ_BL1CGeP6c0Le0eEkdBSZAQtx8J7Ui44nuHBQ4nwekQggUshLH6NNklnhjEWqjKBqK5NKa8GqCAuc54xUpK9Km_xe4W5vlCE3mLMPu7M1iPJlhpm-GMh6to8kvfqlLWbJmxa4ezhjAPvCg174hrWYqtodMeydzvwxSP7-zbUWlGW4IxIMQJUw7XbABONHPTgtDB3-dZCffLLn3ZfhpGfsHtMZ-eh8Mm8apMOBtwyagkaZeJPBhT36OMcflGCuJzPZVr-UJUhPHptKGE3xXYkTHlWEYbPpmjfj3LUoYac0Pqyf8WOB28rttzKBcZosytY_2vbmMzeOSpiqXrUcRJaAEQsK2CZEo7jWuxnDZNGGAs7Bd5VZ-RS-J0c9ZBhXlUowfKXIo-1DU6UXi11LY95w9PycQbr5vf_n8mrITtvp9WNJbnemqsNTgYtCioH60VhcbyucyDSwSCnjVxm9SI0B-pcTKOUGvT34G0TaPP6aRuSyrt8Ii4vyC4L6B63AEHMiHON-iG-72tgyO3vyVtT0w7PmWr1j_QvlsieBzQU-nkfQQkkYrXDzN8F03vapes90b3S9G9fr4N-lGB7nc3aMLO5wEzOJyHRenPnx2odgIwELy-fbG_6xYfTmXXDi6b0ZbgpgYXq0Dtnz4LGzcQ_imcBTMXqo6ZpK9QN6Ss0kibuHOGYG0m0yAs6o8q_vjnJYjoUR0DxZBoH6w7DFB0oC_L7m4nanjYiHOam-hJxAHeCkUJ9BqTBAFGheKGCrd6Z3TMnGalMRuwFSbMY4HAynymOe5lzF5tLma3Fyb3T8cg9FZN8p5YsS5uWGdtETqSZ0aKZXWEBGswSbnCZtxU1C4SJPZGT_ckHJLcadlZ1sKpNBDLcvWE7iFKmFKgYuQ1vpYfGelTlJzENAO9VN7a-MBNK0wYN5Z7WrVIpFMfahUh-IkiVhZcnyteP13yCaz9sQ0pw4jS9QAzAFbvVWj-BgtN2NaseyMVFhMNgtFn7HLvRJMt1a1XKZh1836QpnpotjwkKYY8GqR7rfucJI8J3Og2AYE1PNcgdXtORuGROlT2golkAxORjhBns5MwJnFfRWvlfL_qFdE-Em5T4BXp59tF22g0Fdp4WHvjEGqgEXdFsuFLiyAUlw0SlfQUJV9RG_aL1lGuQiN1HEyNJ6URQU_Z1sYyY0xjphJcuhqOHhKwXItzhQSqr20Q6_-3DT9VNaU3_yNFFNQr-nWW2GpveP2ag2i52ZFLZcJJ8JS5syn9Xpo1iIVpTDgSaJIgTw8QfmOLLnQzeSaeT5mOM74BZnGcmeh58RSPBKxAFQwo0XRcJWWxrYI_tsSAnl0AS2sWdHJ_fNlTy595Q6lq86EtTDLXsZkS59fUPCw8g9zvG11_BBIgb4QmHfsvgTi7ZvrqGd8WhMNYs7gvrouZURkh5jG47FHJlc7TtjQRqQ7YUP8Sb9P4b_0cxBr4CemNezemP65PKF7TeFsK_mwmYrIw28fcZLjKIzt8wvV3bFZHQa3EE58F4fwJiGwCxJinn7hU82yK1CFB6TW5fGNITNCDwTSTptoGnR0KXFfukDWtnAoZDP7WCQmFumbAM_GZgDBnhA6P4iPyUfp9chWefOfccVfWAz7GZjFwKtI8aD1RfiKUspSAQ&opi=122715837)Learn moreReplayLearn more

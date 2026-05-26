@@ -1,0 +1,44 @@
+---
+title: gnutls_psk_free_client_credentials(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_psk_free_client_credentials"
+---
+
+# gnutls_psk_free_client_credentials(3) - Linux man page
+
+## Name
+
+gnutls_psk_free_client_credentials - Used to free an allocated gnutls_psk_client_credentials_t structure
+
+## Synopsis
+
+**#include <gnutls/gnutls.h>**
+
+**void gnutls_psk_free_client_credentials(gnutls_psk_client_credentials_t** *sc* **);**
+
+## Arguments
+
+gnutls_psk_client_credentials_t sc
+: is a **gnutls_psk_client_credentials_t** structure.
+
+## Description
+
+This structure is complex enough to manipulate directly thus this helper function is provided in order to free (deallocate) it.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWr1ISbc76xuVcQWpNUo-tXV0Ik3YQj9O1sA0EOCu_44X1cMir0hrR1qQnViAaPYJXX-DDU5kd4CQANgGDmUq2z5_XtB5Dv9DkW__0CMXkYnCjknkeAW5ZthKTVf9CzCnDwbEFD9hztyRMsEA-dSxVRa_ukci48yPrHKFSULH99Yp3yWy9K6Ivei9dmxB38F_1vDCI1oQsBQj_628-gRVwgdXWpbWQYRhMlELJKaoO-3SjZqB2ywE7v-C-xjt0Y_oUBeadLHOFg-ik7Elhveq06z5yyvV8mho6IPKtu5ekZ3cS1ZP358rHxn7is2m8yWjy9ExXaVdMSbF5atTDaCKV8SO7aDebfSJTDiujUGIwcQCn01A-NTxf_M7sJEurv4m87P91cBWoKU7MfHWGHtfxciR_sv9bLoPAlJMvb5G8qm0sWOscFpIOfvVe7PvCTq7pcRZVYwNUOyhj3Vt7SbA00D4chWtd3DzotCNRPcyATPsn81xvHAA48nYep-to8lTa7kJC26a2c4YSh9QJ4or-Kr695DK_qWKq90uxrW0xHbNoj8BnCDGPx4PVeftxExE1iJIJYB-e9vIqHqLIbTYfd8IFvlzaO0w9UEV4FPpzNkrB8oDJlHFBBMG8aZJ0QEWRzs2DBUUC_sTWxudi5hTBP4HH86Puu74KFWLA3JGGJMSFrTD0bjjUT3Y-4GOnC0zc8HlyX8VncobTNuDpguLCEzv0Wm9fPi4W-QwzpdVjXyALw0IlkZAa02iWPRQHFRm_bQBPqlbuIrUvO4rK1dNyNPt6hDSglPZaXvMX-nsFPuK0mDOgZ0YDDAHclBcYolwuoAo870WRKHSw7PtXQxU1ifDA-tc0nphmcjaoSGHmWEq6Yk3B9Pq9w8boqj-9N2w9ZXAEXYm5a9U32RmS2esDRoBotyxjl7LmlfaXxHacAKaZgfMV2UrpMCdtz6Ik3H5VDIQ0janRl9LQhtdgU8vMvDtnKyCp93bBnlqr11LB-jhjAaE_qQHwVQb0laZHCkoCppVS_1uVIDettSGccMjfjoomwR9wxSdxmQH9fJEjxoGTZyn5pkLX5EPnozdPgPm78oWcLEYTpzlzbn7sbXv86z5OEA8vqO3IhssXRcsDN17ylVYGpBuykpQWp0dmEQn59BBumL31NscnhbmlBf5SrEVPZjDImK724zUV13v1G5yD8jo2T5frTsttSl7t38yUwZtGV8rVauLc4dL5FnmrwxAl7gmBvWC7wSaFrsmW4A-4e_aEad_en_MMc54eWnwVEkGR8Nm0VsXxt48HBrsIhWaKMybJkCla0_37GqRFk_Kr5qYTH5zKQ1wM0RgnRQopsU_H2QQvDH_KtgvhCq58NYWBGbf770ajQeM-BJinXyvPFhp_nlw22_fe8248J08t2hIneDFeaZ9II20A67GT9snhMZQguyAVv07yH5b1B0wS48JH5VwPOHrG1bKNznGpBbhdLByrvLPa8PUiPvxKODenRoh0u8TiCILFqQ-yueV2HOSi2CjeevMkK4BbiHq26X-jkia2sV25GwZJR_XVYxpHVVsEf__9GHP1rBfbyV8DUEBMTqaOOseWfkyheSZbAV5fHVBZ9wuwtQMrqM0rZJ2WtmIVf0wqcu1DpQnO_GdQA-UT9MUpPgfiQ-wYA8QTsp4hcdzTgLkmVXT6Iyq6lvEaP-J4aOR17c7Eb2AivZ1_b7ZH8k9-TmqVhS2RWlq-3i9uSoGzjhMKxQ8DlkOoirdR4m8JQLfLryGbMN_TZoeJUtxpHNxkehPF9I9Gt-pJ3MrwpsPZZ_cKQo20WEw_KsHLPgcIpMffHRoTuJxjYnaQX8TM1z4uE3Y-BMuSLkK_m5ylEm_CCQf8BFOHVJO3RAvIHkPRIC-hz0wVVa_IlPTaDXFERhlO6g9O2h6vJ47c22u_mAbNENKMJI91XrK3LGr2o7VlTPgDsbS5wlDV9i9oz3Z1wprLgv6UPXJRDt16ba-lS92KrvyQiIVcBFE8iGmjwkT-avVl_y4S_kyqlf7OqU6XD_PMWfTXC9BFbkRVdnCmi9HDBSy_DSQS3hnQLWgf5UG1ZLHqltc_8JntUZTNmsX61HahsmnogS2L7HSxgBgOOY9b0Zk1M4xQ2AFOS4t_2IE_F4vZ9uioq1aQhQ0gPz2M_B37o8IzJx7itrytjqpeh_MawfiQC0L_h56Oyzvmho7bK3Ep43vfJPTt32T36r8e69Dsvzzk11uuwk0GvC2hiVBYrhS2WX4JamuF3iS47Xinhh09X4nafV_yWGiPzH0UZw1YXJ8Trt1OZSrmV9n5j52mBF6cOioPVCwQpzef-9hj4r_nzZKHOCVIBnt-qYgDYa3KCpmNEpKL7KaSUxBvxUeSlF1IrYD6K5ahkx8J7k0frUFAVExlIZyGMuRgqwUeeEC-fBa-1wGWFprayvJ_2FaQnqBX5BnbeFHDU1q_wevwQbTw4WNxtwVNkH80s-YcB4Mk2HgGbxBUBSBPVeh_Ro3kA_bg&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSaGEThNpYc7L7DSuVEIa7_w6WTVli3LTrXqS9888WGgVxFYc6VcA0WfCujk8XWZxUbIOF2K7JljdPpLR8LQ_HnzR2kkQ)

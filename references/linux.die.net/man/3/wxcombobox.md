@@ -1,0 +1,148 @@
+---
+title: wxcombobox(3) - Linux man page
+source: "https://linux.die.net/man/3/wxcombobox"
+---
+
+# wxcombobox(3) - Linux man page
+
+## Name
+
+wxComboBox - See external documentation: wxComboBox.
+
+## Description
+
+See external documentation: wxComboBox.
+
+This class is derived (and can use functions) from:  
+**wxControlWithItems**  
+**wxControl**  
+**wxWindow**  
+**wxEvtHandler**
+
+## Data Types
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNPejZvdDJUdHBRREZYWk9DQVFkdjA0NWh3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAES4xAK1BBodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN2elZ2ZUhvMFpRcmJ3RHhaMm9yRGFWNmdKcVRIQVk5MzZ6cVJOWm1wcXZCVkJwaDFKLTU3eGpicmxkWnFza0hUTFAtd25lRERwd3Vyd2FERU5OUmhnWTh3V3E3ZXRnV1BDalgzdnZTYW9SUG8zTTVNRE9SQTQwTENjZGNPSXdmZzNTRW5MaldGYThBUDBCNGVydmV3QzFsRTVmeXZSRnBwNkhxLXFDLWQ5amdUY3ZSWVdaUmdUX012VkFQekRkUkU2MnhtMEpUdzFNTWxXNjdLQ3hTVFIxcUo4YUpzdE5GdVh6YXdTLUFZM3JsN0RnZFVVUmh6WUdJV1RSMzZVM0loZFdBOFgxV1VseWVFN25kWWN6cDRoSTRLMF9NUE9vd19JNkpEa2owLUVJSHhTZ0pDR0FBdVBna1BCcWZNelNydFVfaVBkUlYydUdTZmJRaHd4cmtoTUV1R3BLTnN6alpFc2lxZkRHNUZGcnl5andWc2d6bG5tQ2luRHZxUUxFaGZjbzE1WVJJcUFFaWdmTUhuYkg3NG5fSnZ4b25haXR1XzB5XzlCMFJZR1JFbzdaT0NFYVQwWV9WX3BfV3NnWDZBckpwbjY2RWxCdWRvazhwbWh5d25vZWMyUE4ybzhzcnFTclNrVjRFY3BqaVBEaGhUdDhoWHNJMFZISWFQcmx2NDlYanFQTjB1LUtpaV81cUNremNqcFJrYzVhc2FIY25kbmpPdURsSkJSbjgwU2VBMzNvRnlGdlB5WE5WUTRST25WYnVxTGhUTzNFNmFaN3BnWFRST2RuVTFFbkJiaGVBVTNuMFVTQ3FCZ2Zhd3FQQXRTRkVkUVprWGdQa2VLbERQSUEwQ2I5bDlmeXpjcGMwQ1pNRjJPaXNrZm5ZRG52N25XMjN4c2JqN0RyQ1lFZ0tDQ19hN0YyMzNMLXB4Z0J1N0d0SEd6VmN4eF9IbTVWNHk5WjhRb1YwaXkxQ1lVcmhfSG9HOUJrbkZheDNWM3lfUngwX3hVUGpUbUFfZ19iUlZrNVBFX0ltZ0hiSmFqdWplb25PODdQdGg2TVBkOGVXTTExVjBaZVp1WTd3eUl1S0JpaWdhTjVzUkRfcVBYM0U2cDN5ZUpGMXB1eXBaY2tqYldxeGp4NkRobC12ek94WVpxMndnSHpxVzBWNk9QQ0I2S1JpRDNEZFNFWUo1TEctNjgxX0U1YWpyY1JHNmh3R05uekVTOENSZnFYSER2eGpTbHpJY2VtVzRoU2xSWEl6TjJVNTQzVXlEaDlQM0JQZVFtczZiUm4tcEJ0R3Y0STNDeXBKQ1FEaFlqUHNIV01lMVN2QmRJQUFrNlY0MGxoQURCYU94SlFpcXZWZV9ibGx5NGdBM1RZa1RxMFhFMUd5aFNTeXRjRkNkQnJBM1ZTX1lNeGJvaXFmOUxkNG5Vci1MN3Nzd25GeWNmTDF4YkRra0ljbXJsYmxnWUFIcXl5SUFwd0l2WS1ZdnlrNkF4VUJGQW9PZWtPdnlPU1ZCWXRPUmt5b3FwSmF5RUVsWXRGcHhNTDNVSk9tbVdhRE93NUpXbjF1WjFYeXRNZVlxdVRHVUxvWUNoTVNUWWFvQjVjSUY0SXR1azU4UThLak9HR2hZS0pObVcxa0xSMDhJYV85cFRXU1B0VEt5OWxCcHNFN3F2LWVpMmxCaUNvaGxoS0M5dEplLWU4Mk9Ca1M1eHZpalcyYWYwdVZfelVJYVNWUUpOeVhpZ2trRnNXT0ZLa1hDeXFrYmZ2S2JQd2RqU3BMQzhNcVlJY1A5TVREYzhhaFAtWjlBNU1IX0V4WHRzVktCb3NiOU85SWZxZlN2d1hIcEVmcmRSbFlZQWhPc08tdmxzJnNhaT1BTWZsLVlRSE45SWRHQVFwVXhvN09fT054V1Q2eE1rT2RwUkNTLVIwcjlNcVgwcU1aRU5zMWhCR21VYTN2QjcxZXAyUHpBVloxdXYtSE1WYWtMckNCbTZTb2E4dmZyaEd5NnVNNHhMeHQ0SjJBV2Z2NkNLVEhOV0pKdHNtejhCNHNPYUV6WV93TXFWZjlHXzBfMDJLMVFpM29qdmd1dzlfd1ZBMnZyY2tJUS1CZU9IYzRJU2NKX1FOU194YXk5cHhkbVA5bGpSUUticTl6OVpUNFFTN3MzZ0t4aF9QNW1JZDNzbHQ0Z1BIV2JnX09qV0tWWjdtLW41dzZpeHNwU1hWTC0zSmxPdzlteTRrLWNfN280cThCejBlWVdLc1pHZC1vUWpRNlJlSlY2ZWhNWm91WjRGekluOFpmTW13V3plM0tOaDJUMVJlZEZDR3FRT2lHTHQ3b1FVa0ZjSnl2USZzaWc9Q2cwQXJLSlN6TnR2MTNRQk42aGNFQUUmY2lkPUNBUVMwUUVBQmF1Z2ZWblVEenhmNnJPc1JzcGdLdldVN2ZBR3kyVnI1MWVfNDlmX1VjQ1JHM0duYjNJenk2X0QycTVDaUpGTEl6ZmlmU0VTd2g5ZTVVTG1IV3pPLTJxQUx6Mmp5T0xnZG01RXJoYVNMajFIQ2V4ZHo0alJOVXRuam1kX2IzMDZscExzSFFzMmlQWXdXN3RlN2ljeDliUWlOVFVBLUJBZWlGSWVSZDlrNGhBejQzX1lEcU9XalMyanV5a2NIckxXbTNjbzExTFdXeUlkc21ReGxJczVMbmtmSkpaWnRjR0JOYVlxa1BDTnJicThUN1Z3OWc1TlJlRktaN3FidVFkalNhXzMtSU1WcC00SWRlNGpUaUx6UFJnQhIAGgAgASgAMAQ4ABoeChpDT3o2b3QyVHRwUURGWFpPQ0FRZHYwNDVodxAF" data-ifc="[[["10,10,10,10",null,null,2]]]" id="square191" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKUwzmF8EauzODvacodAPv53luQie4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBCakCOjC0O-TCgz6oAwHIA8sEqgTYAU_QhedsSGnmh2h17IAzQMnNNJrpLkcevP9D9i3rP7dT3Xb-5_XDCLTuj4QMt2PoDHoWSGR2844bmYnvKn3DFKbpXy8Zi6YIKII57H53-5TM8z-B1za3OEvQQNIkcorfLIzzeR_XvCwPngd24UmEtG2TEhr40v62u0SarnGJQv0LF6k1SLnFVVGbnUSLBocOWf0eD5ohczjJIy541P8jmnJGY1FC-YLwsE4g9UnmOVKMZjtRNXfmS85TL2fQCrjsCKYNeO6ywKw08nxn7C72UvlyglbNCQu9mcAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WK_iot2TtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCOiAo92TtpQDFXZOCAQdv045h_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE&num=1&cid=CAQS0QEABaugfVnUDzxf6rOsRspgKvWU7fAGy2Vr51e_49f_UcCRG3Gnb3Izy6_D2q5CiJFLIzfifSESwh9e5ULmHWzO-2qALz2jyOLgdm5ErhaSLj1HCexdz4jRNUtnjmd_b306lpLsHQs2iPYwW7te7icx9bQiNTUA-BAeiFIeRd9k4hAz43_YDqOWjS2juykcHrLWm3co11LWWyIdsmQxlIs5LnkfJJZZtcGBNaYqkPCNrbq8T7Vw9g5NReFKZ7qbuQdjSa_3-IMVp-4Ide4jTiLzPRgB&sig=AOD64_0i4n7xz3D5aTOypsKSKYvULGQv9Q&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKUwzmF8EauzODvacodAPv53luQie4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBCakCOjC0O-TCgz6oAwHIA8sEqgTYAU_QhedsSGnmh2h17IAzQMnNNJrpLkcevP9D9i3rP7dT3Xb-5_XDCLTuj4QMt2PoDHoWSGR2844bmYnvKn3DFKbpXy8Zi6YIKII57H53-5TM8z-B1za3OEvQQNIkcorfLIzzeR_XvCwPngd24UmEtG2TEhr40v62u0SarnGJQv0LF6k1SLnFVVGbnUSLBocOWf0eD5ohczjJIy541P8jmnJGY1FC-YLwsE4g9UnmOVKMZjtRNXfmS85TL2fQCrjsCKYNeO6ywKw08nxn7C72UvlyglbNCQu9mcAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WK_iot2TtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCOiAo92TtpQDFXZOCAQdv045h_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE&num=1&cid=CAQS0QEABaugfVnUDzxf6rOsRspgKvWU7fAGy2Vr51e_49f_UcCRG3Gnb3Izy6_D2q5CiJFLIzfifSESwh9e5ULmHWzO-2qALz2jyOLgdm5ErhaSLj1HCexdz4jRNUtnjmd_b306lpLsHQs2iPYwW7te7icx9bQiNTUA-BAeiFIeRd9k4hAz43_YDqOWjS2juykcHrLWm3co11LWWyIdsmQxlIs5LnkfJJZZtcGBNaYqkPCNrbq8T7Vw9g5NReFKZ7qbuQdjSa_3-IMVp-4Ide4jTiLzPRgB&sig=AOD64_0i4n7xz3D5aTOypsKSKYvULGQv9Q&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKUwzmF8EauzODvacodAPv53luQie4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBCakCOjC0O-TCgz6oAwHIA8sEqgTYAU_QhedsSGnmh2h17IAzQMnNNJrpLkcevP9D9i3rP7dT3Xb-5_XDCLTuj4QMt2PoDHoWSGR2844bmYnvKn3DFKbpXy8Zi6YIKII57H53-5TM8z-B1za3OEvQQNIkcorfLIzzeR_XvCwPngd24UmEtG2TEhr40v62u0SarnGJQv0LF6k1SLnFVVGbnUSLBocOWf0eD5ohczjJIy541P8jmnJGY1FC-YLwsE4g9UnmOVKMZjtRNXfmS85TL2fQCrjsCKYNeO6ywKw08nxn7C72UvlyglbNCQu9mcAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WK_iot2TtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCOiAo92TtpQDFXZOCAQdv045h_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE&num=1&cid=CAQS0QEABaugfVnUDzxf6rOsRspgKvWU7fAGy2Vr51e_49f_UcCRG3Gnb3Izy6_D2q5CiJFLIzfifSESwh9e5ULmHWzO-2qALz2jyOLgdm5ErhaSLj1HCexdz4jRNUtnjmd_b306lpLsHQs2iPYwW7te7icx9bQiNTUA-BAeiFIeRd9k4hAz43_YDqOWjS2juykcHrLWm3co11LWWyIdsmQxlIs5LnkfJJZZtcGBNaYqkPCNrbq8T7Vw9g5NReFKZ7qbuQdjSa_3-IMVp-4Ide4jTiLzPRgB&sig=AOD64_0i4n7xz3D5aTOypsKSKYvULGQv9Q&client=ca-pub-5823754184406795&rf=1&nb=19&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住  
+数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKUwzmF8EauzODvacodAPv53luQie4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBCakCOjC0O-TCgz6oAwHIA8sEqgTYAU_QhedsSGnmh2h17IAzQMnNNJrpLkcevP9D9i3rP7dT3Xb-5_XDCLTuj4QMt2PoDHoWSGR2844bmYnvKn3DFKbpXy8Zi6YIKII57H53-5TM8z-B1za3OEvQQNIkcorfLIzzeR_XvCwPngd24UmEtG2TEhr40v62u0SarnGJQv0LF6k1SLnFVVGbnUSLBocOWf0eD5ohczjJIy541P8jmnJGY1FC-YLwsE4g9UnmOVKMZjtRNXfmS85TL2fQCrjsCKYNeO6ywKw08nxn7C72UvlyglbNCQu9mcAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WK_iot2TtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCOiAo92TtpQDFXZOCAQdv045h_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE&num=1&cid=CAQS0QEABaugfVnUDzxf6rOsRspgKvWU7fAGy2Vr51e_49f_UcCRG3Gnb3Izy6_D2q5CiJFLIzfifSESwh9e5ULmHWzO-2qALz2jyOLgdm5ErhaSLj1HCexdz4jRNUtnjmd_b306lpLsHQs2iPYwW7te7icx9bQiNTUA-BAeiFIeRd9k4hAz43_YDqOWjS2juykcHrLWm3co11LWWyIdsmQxlIs5LnkfJJZZtcGBNaYqkPCNrbq8T7Vw9g5NReFKZ7qbuQdjSa_3-IMVp-4Ide4jTiLzPRgB&sig=AOD64_0i4n7xz3D5aTOypsKSKYvULGQv9Q&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CKUwzmF8EauzODvacodAPv53luQie4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBCakCOjC0O-TCgz6oAwHIA8sEqgTYAU_QhedsSGnmh2h17IAzQMnNNJrpLkcevP9D9i3rP7dT3Xb-5_XDCLTuj4QMt2PoDHoWSGR2844bmYnvKn3DFKbpXy8Zi6YIKII57H53-5TM8z-B1za3OEvQQNIkcorfLIzzeR_XvCwPngd24UmEtG2TEhr40v62u0SarnGJQv0LF6k1SLnFVVGbnUSLBocOWf0eD5ohczjJIy541P8jmnJGY1FC-YLwsE4g9UnmOVKMZjtRNXfmS85TL2fQCrjsCKYNeO6ywKw08nxn7C72UvlyglbNCQu9mcAE8-OL794FiAXt6_uNWKAGLoAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WK_iot2TtpQDsQmVx9MsyMnzR4AKAZgLAcgLAYAMAaoNAkNOyA0B6g0TCOiAo92TtpQDFXZOCAQdv045h_ANAogOCbgT5APYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE&num=1&cid=CAQS0QEABaugfVnUDzxf6rOsRspgKvWU7fAGy2Vr51e_49f_UcCRG3Gnb3Izy6_D2q5CiJFLIzfifSESwh9e5ULmHWzO-2qALz2jyOLgdm5ErhaSLj1HCexdz4jRNUtnjmd_b306lpLsHQs2iPYwW7te7icx9bQiNTUA-BAeiFIeRd9k4hAz43_YDqOWjS2juykcHrLWm3co11LWWyIdsmQxlIs5LnkfJJZZtcGBNaYqkPCNrbq8T7Vw9g5NReFKZ7qbuQdjSa_3-IMVp-4Ide4jTiLzPRgB&sig=AOD64_0i4n7xz3D5aTOypsKSKYvULGQv9Q&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI7Pqi3ZO2lAMVdk4IBB2_TjmHEAEYASAAEgLcC_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW7aQP-sZzT5d2v9USodaR9KLG-qxpF2kqI430mVsRXQ0bIeG9vSnvaaNCgnM8sIaNHI0XaBfiWflns_rDyAIoprPqYfK1XZPem3YiqYciQTn-bNOcOczqWe-6cWtDVeN3CpjXtjqPoDWZUwEdARTJjXPxRhaEaqak_3IAq40YEsqvDzwpUd0inWHrayiA9_ZTPK6aky9t68rcPYGvywVF0olMANq5V-t7keLYGJh8gXSCE1sKJRrZK94GhtNDaAnVKmuIKm6bRc76DFfXM5L650P5XseSWBzV1v01tcs9W4kjU4qiKNY-6jE4yq34S3VdFOtFmFZTwFfRk2_2rut6tUWFIx6lokQLHXs_QcXrGnW17HHeNuF1Ybs7jkoxqQBoj8b-KRVGrClYilYIKWpb2q3vY8iFqLPvRAU9L11fumbmU6rt71ktW1YSCXbUNBCCvQdQ0EMJYyeyKrFvvWpEVH1NnXGYB4gSBifdLb7mlaEfO_JoyhkpTVrAEKwOV74M6XCmXswl6RG7amHP3iLDzfk2HEZo6QK4gWHrsUHYis1nOjblUIZH5ZFy7Z9ZAybCqm1Q_RlTR-V8jPPLKJ53MfAJ_Yun02XNyRJaTC9fYOFuNyVFailLzyslzS3eUkbYVHfieZy5RhomaVW7ibz0ROz0FOxsmV7UoNUM4xMdQuUkBUqJGk3EX8DE8wtcFENzXEKS6oAM5cev4FH-lBgcJciDgnhaMxCKcZok16AMosH97XXLjfXt_OgftnTcPleIDWK3FUvuHGD2TS6SpcNc_OJI6sM71bmCe-h1xiDBkCYVAfnSw35s55MuU269MKpkBbXvelEE4CPHjTFCUjGNceLFtn7AhnVJ2qZXk8vAd87s_IFRS54MLpXZtJ2IZ_zlsXb7B41CSrntgoVFJ1mAhQTtg690uE6EtKS_mS8QHTjP66krMS3tqrQLWobogPQ5LUr7JtwFYGvEODZz-FWPAMpeZAtxES9gGatz582jSOpSpph8zV05zhzmtXVUnCrHBmPnak_cwlcq-wA7qxNe5z9jZSJN6b8QHyv_vqkfLAtSBFUD7Mj_WvtHz2Px6KRbK4GG7wpY1I8av-LYPOjx5D7DZA-evAc8TUxJ8f1ciLJDAHd44lGInvXyzIUwSl4DSZYkz4BcUxDqDiObCNW5oFx3-4i3AT1jkMshnz7Hs3cdpLGTtrGCjyioZM3SI-tlpUEA4J_4-oImQiuQDTycYMnyf3qD3ohYZq8Q0amL6TRh5ZqjMyBh76OJ-ktLIPlJrL2m9xsz87ocKAVD9vfJibrrbdej3OlngqOrhM-kwYikJ8flVzyFJF9LLDCT86HRLYULfnzOsK5B9qtf2pnzoyAZVUuXT5M0JYRb4j427TJz0l_WhCcWvE748ZQ1pkWLjWsJosLcyq521ytIuWVKPkeEAOQ9kcji6AfRR3d_olsLYgej30dQakROYyJePqdGL-pZoLkvscCK5roU3bAWa1Rg7Nqla8VT9VD6N5H7iZUfly2c3s7Qq0bpQe9Wle_sO2-t-SKlkfvXYPw562gxr9PbyaQ4hCrQgWUCdNotky7zgjXKNwYEGx-dgyae0rXZ6RI0jmeUK197BxZoa1BDjJskhHvD5xi4r1hyDc_gf6Uzp0tHv9xUMwWuElk7Kz92BftaIlVj5yxzOHLKqNsae2KvyHK1VxyoZKAG7E1-zojlSZYHyk8oJqWoaQfuLQT3qyQWg6hLNEkXi7sRh9SkmhedqJnyoCTrcYRtCSKTSYuL3iEt7KUN1idxXxIPwUm90QXAMbjkM9r0Is_RkWy1v14TFISEZcnNcut7mjHGHDYOuszZ796oXQtINVgUqL7YDkdJVO_rug6MMvOn-IkHW3sgNuycZ8YicN8yyh5e2kLgtOXtUHoQQwYCrkq8DEnUhLZon1sKrUmCpis33euM4iYa3YiFN9evKL-E5dixzk5n1xJ-XrrDW653RnCWQXh8yQl1LZvCDCvl8ZBJZTmOFoK2FLlgnjvKoReqT9DPu7yx27t0tq1v187UzpAXjoeyVa4Gdf6mAA_g0mO5tbQ2fx1-WwiOL3ah-5alpN4j6qW8Xbnip5h-d1XpMDtZyWzgYdWwzg8dFeaiNZs_HIIjyKVDVIrb5s37ROE_SL89XBb1xif8MgY2dWYY4vIAtwc6IiRZ40VSvNgfH6XGFMAcIrgD8X95g4ZTugDyDOvpOx2yl8D0zNN9SHMG8jSvsJVeCWg9_AEe8I5yqhITmJQZ4ePzhW91Nkzbljg7CGMQtJ-JB4v5ruJRWIAibBO9-VNKp9WptTkk1tlHEXzPx2SGAX73LPT-xp_-3QK4cHj0h7-tW17flE5P12T6JkmwBcl-eZSj4E_VPr6fm21tgXb4wwDSLZfOWhWtPftKQM1630bkbbVbhc60&opi=122715837)
+
+> *wxComboBox()* :
+> 
+> An object reference, The representation is internal and can be changed without notice. It can't be used for comparsion stored on disc or distributed for use on other nodes.
+
+## Exports
+
+new() -> wxComboBox()
+
+> See external documentation.
+
+new(Parent::wxWindow() (see module wxWindow), Id::integer()) -> wxComboBox()
+
+> Equivalent to **new(Parent, Id, [])** .
+
+new(Parent::wxWindow() (see module wxWindow), Id::integer(), Options::[Option]) -> wxComboBox()
+
+> Types:
+> : 
+>   Option = {value, string()} | {pos, {X::integer(), Y::integer()}} | {size, {W::integer(), H::integer()}} | {choices, [[string()]]} | {style, integer()} | {validator, wx() (see module wx)}
+
+> See external documentation.
+
+create(This::wxComboBox(), Parent::wxWindow() (see module wxWindow), Id::integer(), Value::string(), Pos::{X::integer(), Y::integer()}, Size::{W::integer(), H::integer()}, Choices::[[string()]]) -> bool()
+
+> Equivalent to **create(This, Parent, Id, Value, Pos, Size, Choices, [])** .
+
+create(This::wxComboBox(), Parent::wxWindow() (see module wxWindow), Id::integer(), Value::string(), Pos::{X::integer(), Y::integer()}, Size::{W::integer(), H::integer()}, Choices::[[string()]], Options::[Option]) -> bool()
+
+> Types:
+> : 
+>   Option = {style, integer()} | {validator, wx() (see module wx)}
+
+> See external documentation.
+
+canCopy(This::wxComboBox()) -> bool()
+
+> See external documentation.
+
+canCut(This::wxComboBox()) -> bool()
+
+> See external documentation.
+
+canPaste(This::wxComboBox()) -> bool()
+
+> See external documentation.
+
+canRedo(This::wxComboBox()) -> bool()
+
+> See external documentation.
+
+canUndo(This::wxComboBox()) -> bool()
+
+> See external documentation.
+
+copy(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+cut(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+getInsertionPoint(This::wxComboBox()) -> integer()
+
+> See external documentation.
+
+getLastPosition(This::wxComboBox()) -> integer()
+
+> See external documentation.
+
+getValue(This::wxComboBox()) -> string()
+
+> See external documentation.
+
+paste(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+redo(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+replace(This::wxComboBox(), From::integer(), To::integer(), Value::string()) -> ok
+
+> See external documentation.
+
+remove(This::wxComboBox(), From::integer(), To::integer()) -> ok
+
+> See external documentation.
+
+setInsertionPoint(This::wxComboBox(), Pos::integer()) -> ok
+
+> See external documentation.
+
+setInsertionPointEnd(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+setSelection(This::wxComboBox(), N::integer()) -> ok
+
+> See external documentation.
+
+setSelection(This::wxComboBox(), From::integer(), To::integer()) -> ok
+
+> See external documentation.
+
+setValue(This::wxComboBox(), Value::string()) -> ok
+
+> See external documentation.
+
+undo(This::wxComboBox()) -> ok
+
+> See external documentation.
+
+destroy(This::wxComboBox()) -> ok
+
+> Destroys this object, do not use object again
+
+## Authors
+
+<>

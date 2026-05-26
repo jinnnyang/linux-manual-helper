@@ -1,0 +1,71 @@
+---
+title: form_fields(3) - Linux man page
+source: "https://linux.die.net/man/3/form_fields"
+---
+
+# form_fields(3) - Linux man page
+
+## Name
+
+**form_field** - make and break connections between fields and forms
+
+## Synopsis
+
+**#include <form.h>**  
+int set_form_fields(FORM *form, FIELD **fields);  
+FIELD **form_fields(const FORM *form);  
+int field_count(const FORM *form);  
+int move_field(FIELD *field, int frow, int fcol);
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-AjP5UJGSHQMyrYR0HW7xfYLLcuDk4d9mFOLs1phyLEDrClRB_GoOJlupfxZ-9ShLHuCNm7LySLvEwTemo3RfqUCoXAfmP7agAx78joyG10pAZAwIg)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsvLzea7Rg450E9PGgwnL6crq_8qX7YED6vOqFzLdJZ1Kjhr1zc4GJymQqkyRN1kNqFC2-4T9E4PsmJi29X2NhW70nraYlrv-Pna1creZUwUW1uEHE443qr4XLp1Mf1PUFyldRrZxEamHIfkQUb67RMoRFfUEJZ6hNdhYkwAATmiHxDe4oGPXeoy2fDaGpJqP0b0QG1WksF5p8q-Lu3yhsCurkJfoB_sVVJC29uTO_LkXnjs6eF1bYD7wO-HGaMqqUPGpZvvEsbK7t0rbvsNOHk6cEaCKJSUYi2P87QBMsDUDvyXNIS5rF3LIHRkSq2CekHHXDKTcrkcAA13reprWEj790SIYsnvCeqXDy27mgSxy6vBU_wyW_ZosLGhQFvcUc7_vn924u2hVGoxkMv_t4dyewNOhrKGbL30bB2mLo3V3F-nSdl4lVRulSTbgGzJSy-QVjmA9gMXkGbMz4nKt8menyjnyu1ZiGTWVXbaK4j_MHQMrDAaqIAkN76lIrZ9Ge_F5GnABnaC8alIG6xzOmFHykQhNvQMzgFQkumVVH9zhL2HUqzt2bD-jSQZJKMtpiYLouKpC5XqC0GRUgek8TpbqsfiD4PAs-JlD-hYyfv_yjbpSOGZJUHj2Pib3oufhJrcSE8iqg-EpW_hiWz3SOwMetXwQfzw8acM0jJcSEqE9UlXd_8ANAlx22m7L625MmtjiU11J_PjFJ667Bttkk8sYBwGgX0cyC6-TlcXAiLfBplgdBd21objOT2SXr8D4r-PsbnDs0xo3TgvNexLkIGjDr5KB_7vIJp_ofruNA4XNqwdOAzx1oSzgJjNNne9RVpvEbTwLy9n_fWqVkJmIdpQhgvj6YqdUgc8VP5JUCzzr1wcJ1Y_15ogVbDx1Y54cEcGQbI7JIQzVGA2u9Kex45Oef6DmOKInFC8alvKUlvatlqUzyYH0nX8Au47THLYJr4ZcD0zzPSH1lXlac9c52hChKYYgNoVVjtcZtNb9Lqx7iNGWi5mYE1tirLGB20kK8OHAAK1Pi8-m1PMB4-L7a9uxQqCLR9KkSG5WryTLsG52594sZWtmJ5ONEGrD-YEpTZcNPSmmkBkVzV2LISmpJy00EZVISnX4znCn0_FhgGm9xkySCM_tn4LCCO-5nsRE5FcN33P84YNhrkWYTUI0ifmdKrIULM71pTuzV0jjob94C7aR3DDZh40FltFIS4kjeV10taTeajVQP21yr4MJmWAh0w6J_zqyU7So33kmoqJzGKfG0Fr9ByAHKMolB9xIVm_JvsTMZFW0x9P1CGr_LsezRiHSdL-cMNY4wpydH3UteV8QAv7Dg7NRkNFp8ldD28nh4mYQMZ8pmG_Wl5N2w19o_auF19Hndr0AXPNWRmnmDMd6nLC1HxS-2MIBxy_l_YZnGHtatcUGX0BQkfq8RFFVt6ThSnpcLZZFWOBUFpVse0mm5SyObF6o6PR90rFX0aW7NV4ockyWW5omrYkqMj0spTGbFG9h_iStNkeTzedjxpaoRb0sY-xn7p4ECYP6h_JTZMMlNHMFa0lVEq109jj9ywuKNU44zu2lBzfkWkz60OZrQhV_6GN3P702EBGGp5uZH9VYjASbzwkRfk-5nrmW4LiUZAVaugovRltNPqbBEbf7e29JB7KpFHw_yuoouFqLtypBNAf5wln0LQouU0Q7_cwUbF1hCxVtGEqprbGE13z38UQhg&sai=AMfl-YSQv7fu7WJlZk0rJ-8895Jr38i92Ptxd08InmMccvtEZlo5Caznq8b8zVVzoOkR10E4BO-VqwlAOEavnc6obbNGuaCaOHRKUhtbK62cfaMTikbs9B8VdisDBWfxr0XmhrBCqEf-r-bEUwZPQv6aWh52uHBeY-hZluUCUueohOZcyJFT00GdwECb7AnShVcFjvbppiZaLWyYyWCm1Uc79xRcDVwSkiNqR3uCjX7ANGrlBGcsvduQxmrYlr6mfioxrt16OBFxTa8hPYGbKpEss9GC38-MfnqNbc1CP5EOtOYbUXFDoPKu3qxicjkVPDblUNxTvhk5WQYykv7iC46dYXDFyYpfADw4-QS0-tI81X37UhDmKss5s5bDOo54o2UcqtyCLXPWbuOr1VGC7kQLPkoNEdeAEEs4H8SaLQ10af4UGoli_xt-D_w7g6Ck9GHX6xT_70zGXm3nMlqV_gajBL5oD2prcnmK-SOY-9pCGWR38cGIZo4cLEeiRdGJGAidterBilcPVAwOmTQ8Sne431sot1g8NGEr5xZNZO2aSHzQxvnjmurtjH6xCvxue2nbeU23I6MG7uDM6I2rhv0CuKU4nRBWOe5SLYQB7dD2i9ux2BZMyy9flrk6OaprLAaXhUaaFD4u_5BBdBYCtBZyKumKQ8BRXrH06dNWecIq1Py77sSgRfSflS4A8RcYKIhnkmMb4wXOIApDa1f6r1VGJoQbPPNWTw3Fat6Tr-UpPe0Xg1fz7x15cFJ_9pk3CbCqG_9vWZvUJ3ZSROUEPFrnbr_4jSBfRDvXNVlvBUABuHHxD0HK6hfU6dnhOoSVYplhY-FLRCfUwpXSo3zs5Ews2jo1pVP12NfaA49TCEla&sig=Cg0ArKJSzLUu978XB9pE&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskU-doKX6KYoB7S447lw0iBw7mt9CUujk4Jp2XhwO4dmgjkU-VlrUqNWkV8zmenmyL7YE6KgpVqvTmujTlRnj1dCGLi4k4f8ZMLOJIE2vVYxG5njsl8T6LEPOlvrxj3bGtEkltxnLpVzsagw6eu1btWvBTx0mRCMGdJiA8vY1mu3EW3Und9PMcod83UV3iThUBHzVA00knASqOwVAEZLJRAPjOT0J5qE0bJxNkn588GB4RiKMXcV7UkSyFsLBFNeM0E1-oim29TxVlelcipTxvZbL-ZktFvSOd_CRQWLXjGoXvTxg1o5cX9H5xzgOF7smOXIpy2XoJwrKGGQqs0NYAeYmNbe-sAVYJyuqXioKFO_XBFZoN3eMZsypGuE4ZBMoLvc5oPP_Go9UlFhlqwpnbA3_xI40RH2_xWwwoNaHD3uV5QDomSb_HXpUHBCOeZwl43FvKnFI0TejEUJHDLgWicU3B9r2nrM3BbawxeknFP2B6NYxPHHn4hk9Eo1XFDA7IDLW8kzTJpxTRxfAms4vtmJ5miJSyDi-e-DCTup1v6XwfNnTDBdsEYF0smUnNgzWo3dor2VuhnICMnjZS_1HI-sOA6KIdiaK6eeDMyfVxlZ_st1WM2yrzg4ZuilIWtSK_picZ0EFgnDOAhYYduzg1QYiYvZoqdUohECJOYGRVVGbJrRbfug0PzIQiHFiEU7f6qLYIHJYDTp3UZI4GO4mCd6ODZD5xvXkHs5RkZsaikMuPSp6XV3TD1Td4eZxBsCxA3kaKF5zDinKKUMp_KHlsvVMLXU7DIpludpSWVg7qy8Bp2AcTcEtAOv-HRv5VbzuIuLW0fi-DAD_mgFdPF54s2cZ1hyOYLTuIaZfR2F647RXDhN5nMs8qTOFlOvo0ws9ipdfoteMgBZaVO3L7a0E3JliMLJG0Fbete7YVCpq28xaWbBuQ69mgfaami6jouz1ZlFn3BEHsstsyDCdydJKib3skRNQ8g6a8H_Nry21e-xGC2tzdnaXs1RZQUQMhFNCovCVKgIh3jNrLkmWdNnupD0Gqobjk2bxhS437C0Wq1jA_kCNqoN2KWYozjeBriwjbFd9rUzXH8pwLkaAILzhngAzx6tyvGuGy4xu52J5TAWBDpEuf7wPMgyF6FaDj31VT2yYsPhFMYEidarzsSF-pn8jlvBQWKQwAPyda6gI9cd0TG3TPpcDJ67rsJyGQZUpZyvDAwWBCbqKreBJEjAPUWJViFAvsXdNCDncDxmA-RQSrje4yBum49bKRxn3peR8gzevdiPVjtVvk3Ez3xOF5x9NDkZo8iwVSeeehELEGM8euZ7394KOio6InQBT0s35qCfY7QlwBs8NH8fNjWEFZZRaSILC_ncY-ohLSPfTruHj9AaFmXz3NINf_miTOfAq1QQD1RXtgw00UH5zPMD1O-1AsWlqdfHH5RbpzxLX_u93N_d13R7SAYhAthhj-adzgzQkxyZe2jWhJusRbd_1odIP7od6yE7SIWZzmQTUVHDT973__FmHImtp7T5isAwLFv1-ZhV1bSiol14P-RW2Zm04qk5BSaNPw-Zj5xV3ntGH-1lKNyQU7l7bKS9sjW-77rak2pO7YZoi_nQ_ImrUdidYeO04a9Xim8BjYA60fCDkw_Vnpw1ZOC1ZHj4BYM-v6fOPO0JiW2byeX6FeoPAvwwwyxaRQDKLkxViEsJ5IHqdAo4ipLp4AVlTn9RgrU-B4I6A0ZXLdf3fBGxW8_nT7e5r04cNH5HzjbiXhxdN7Of0Ba8V5nf_rPy3qVzcAUE-TIv3cKUiNkoKApnA7gQOcFrsNeCjxrsZ0cWqjOdB8049jqTdBFvRScAAXxRIzJe8UiIWDTyvv3K_kb3yzgsQ6J6_ehPUHA8drcjachgPsF3QZ76TlV1utbflxWrdZCxZhIGVKT872EXstKQ4ssd6FeWPxNUMqx05z64JDAfGmH8Eae58-71z8mnYdOX8hcNZqh7m5bmA1b4Y7ZtOI1Gp9xHNB9J6_rzjwYjOOyzeEjdrnV-HbVd3D4rm10moXsmchmi9tFlKS31RhMOgr-ehJ06X9bvEzesxuNN5V6R6vZ0nrbSyzHRNvbnIFwwyAPBXm5cqrIh4Lny95AW5x3r3sa2mxRwUg1yvZ37SV_GXqiWM7GR72lzvItj4BW5kJkKQkL0qS_tRLHAF2lb0yY2tfH3pQooxEETwY-9hWpjfq7k3ukMcDf1fqBIIpQraUbVK5YXTqroL3TDofDFpnlwEeWPzBLmYUGUwJ_FkYbqgZlbXN0uBI4ETPNXPa4nWLChD6KrJfjgqDdIL62Z7-yxiX3LOlI32gW05PoyhzMSBfxfaOnZSo6O-9zl8kaGeACR1v952VbYzMak2UHOncPu-EvluXocrkdMvDkE4r7tTYnoTjkcmtaR4aDoRe0)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQaKNiewvIDH-yHExbFWliIRjJQyeL7x4eB0OIhVqh-mECECcf-FTwjs0PPgPen2_GwruNVJ-PlP1fVjBxn_oMGJZ7WVg)
+
+The function **set_form_fields** changes the field pointer array of the given *form* . The array must be terminated by a **NULL** .
+
+The function **form_fields** returns the field array of the given form.
+
+The function **field_count** returns the count of fields in *form* .
+
+The function **move_field** moves the given field (which must be disconnected) to a specified location on the screen.
+
+## Return Values
+
+The function **form_fields** returns a pointer (which may be **NULL** ). It does not set errno.
+
+The function **field_count** returns **ERR** if the *form* parameter is **NULL** .
+
+The functions **set_form_fields** and **move_field** return one of the following codes on error:
+
+**E_OK**
+
+The routine succeeded.
+**E_BAD_ARGUMENT**
+: Routine detected an incorrect or out-of-range argument.
+
+**E_CONNECTED**
+: The field is already connected to a form.
+
+**E_POSTED**
+: The form is already posted.
+
+**E_SYSTEM_ERROR**
+: System error occurred (see **errno** ).
+
+## See Also
+
+**curses** (3X), **form** (3X).
+
+## Notes
+
+The header file **<form.h>** automatically includes the header file **<curses.h>** .
+
+## Portability
+
+These routines emulate the System V forms library. They were not supported on Version 7 or BSD versions.
+
+The SVr4 forms library documentation specifies the **field_count** error value as -1 (which is the value of **ERR** ).
+
+## Authors
+
+Juergen Pfeifer. Manual pages and adaptation for new curses by Eric S. Raymond.

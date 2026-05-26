@@ -1,0 +1,39 @@
+---
+title: glclearindex(3) - Linux man page
+source: "https://linux.die.net/man/3/glclearindex"
+---
+
+# glclearindex(3) - Linux man page
+
+## Name
+
+**glClearIndex** - specify the clear value for the color index buffers
+
+## C Specification
+
+void **glClearIndex** ( GLfloat *c* )
+
+## Parameters
+
+*c*
+
+Specifies the index used when the color index buffers are cleared. The initial value is 0.
+
+## Description
+
+**glClearIndex** specifies the index used by **glClear** to clear the color index buffers. *c* is not clamped. Rather, *c* is converted to a fixed-point value with unspecified precision to the right of the binary point. The integer part of this value is then masked with $2 sup m^-^1$, where $m$ is the number of bits in a color index stored in the frame buffer.
+
+## Errors
+
+**GL_INVALID_OPERATION** is generated if **glClearIndex** is executed between the execution of **glBegin** and the corresponding execution of **glEnd** .
+
+## Associated Gets
+
+**glGet** with argument **GL_INDEX_CLEAR_VALUE  
+glGet** with argument **GL_INDEX_BITS**
+
+## See Also
+
+****glClear** (3G)**
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUw-qlGqDqWOfp5UN2InaaMMsFvlxo3CGQ52vZZ_pxFoKzw5Ys04Sd-jYHjQHGR2-YJKN5YMbOp658I9-T3yJtM-29rqTVNwj5bOZ4oyw-E7KL3GGLUDxOMZuYa7Rw55F-tsgQYuimezv8ILDkWk9O0hoAbSfC1vlKHtrMexfNIG5oqjjNlDgTNNMrZygu5gXFINvmHJwo6f59flGTNtjJOD44tfvLX-AiDR5OBO0OMdPbHWUwo4ZJWYkUtLFj9sprndA-0l_WeyUsWwmEWIaHAFSdsdoB9Iaka1_0Rn8rtNR6myZxQ_1v1eBNiryqTaTKV7cJWvzHojCpf5WpI67xzIcOLqyt9fFVjs08Duw4dPQBOv_j1ZjtyDZdt3JbOhRnVckK_6utSB_hDi8SsP9E0LF5noArVHoKHiUeytyfbWwlCX71cfU95TLntms74EvTtCGkn_cuZtZsrA7chY5d0kjVc0fKDPlhQ0zOh9b0WiLuFKh3CUpg9ZcKCjwFOZY08lgY980euILrATLnppn4QjPWqJp3-ajAjd-nOdqew79bTb1St9CseqVfvssegCsy68YjyCRWdR-EvywbX8vSFkehRxLU2_rRK_A9O_inmIgSCFIEr0zoZHLBaqGFDQoZrZlNBTX2jPUsmqIV_1hcTm1RyDdKXSw2y24iJ7B3MQ-8e1HVjO8bSWBoEcvEpkeR8I8UqRfbma9hpNAca1DcNgASY9RtfGYsmbJVJsF-g-auomMOzydID_fQVGIxKFgm2jncS0N09jHHEOxaTXCtYYSQvxMx-2vfn7j80nospsJ71xQKnv0lK-ZKsexxY4zpEaHyGOSwYydfWJ__If9Xo-UCMs_87mm9ylMVxD7hYsp1O4epvAurmSkDpdCQWdIoSj9ssxax21oK3vjizr_t177XG6158p_y6lSas-d8MC3MPOJY46J3qgrcJxygLPpI_ppvY5UYoVOQETgcnJ_v-IxMzm3XXLkmsl-NyLZqGLG16xvuETDmEpojTb3pz1lWs-fhTg-ufOa7tv9bZoGGTtufNBtLfAnAAzzA8OZCxVKKwWt8WFXfv-_cTTqWdGtGc1Kx2NRvEvMPUNq0U8jwvFTGT32XtEJyB94UnGvO5cbwKdvjFKfKwmRIu1kAQHHnfYNp729rrUynHQY8z5hPbQUzT_o1iDuNx3DT83msebj6oE4NGQQeAd9QgmVWSngYOmv1TgsV7D1UdTWoO8JI6PPDKWPvGKRIdbH3XeuXH4OtVXvf-rHOElE3xxlixv3Ao6SedehDQHJ5HMgfGjZ80UxzACNQ0xWqOridQYkzAqc3612ky0wSal4oTA0Hxr2pS_nCdd07tTIOdfmw1TSVR9GSW-NM7u75OsRmO9Bk3msoLhN_HX6MKl1Jq8Vr1IYITRN1DQiyY5WbtSB1hiqKSX_qphlU2OElGvzKLZGrx3srH_tEpvbxUaEy42h0lg9pMeY84Z1OfmXzKBFsSHIfGaZecHGOUjO5iIYmCsBT95NEI3Vum8bb-ckTbvcFDgqQDmctbIfGshTh0qNcN4q_rIJIWvQ4lm0MYB-zZh_x7k__kO3PcLibZMFSyIh7ucLN6-2w3VVPB467choH44hOLNuBD89me3weC5aiagadaBbzqDLnDEYW5z9vKCiE8bHLoVg7efeOhAWsRNHJH3_ufN5v5ErwbjAs1ZFZQYPAvY9q37qj-6jFIfndnuChayevIp8vFukD53VXvGKywWpA120vs3Y2RaY9dZHqBzhSS5UvksxZNdoePnQK08WBQlpMyyz_KhDgVraXcTQ2dDJyq9hGK07XvmUbXYuj0VqGnJK5FlncWf4cU7zyfKXRWq6jWrRyryAZ4NT7BdmvLIuLl07090qUm_aZfTXrTDLKBmP74rat20aOlrVhUpgWmYzcyHMHDzkVoPOMERz4GHTK2qDmHC6F0D2y9Yk1evxbdxUFqpMQUElZMG5ySwB0_hdQtfqvGijBAVPsNUlQPMKnErWU8B5Ai4C60_Ru-v4Jp4MDfRN1kNV1EfYyZIOKTuaSmWPCyWP9vhuOHIM3Tvlatl7DTcDn3qPp8tWY02olCFnzz8PEFbTFq66utMOEX03Gwy9gx_vIYeD6QeYVY1X4rg_dF6LTPXL09os29LiDJ5a8PdSNJXo2oDKF0fwH-kreUu01c7wWN_ewt1DImRtXIQXJ5aMy3YiMAl_hWI_oPgqNPKeBwiJPnAMRONWMxXjCZgOYlsvtCHl7yLR8IjGPg_i_yzWlPypJmOtYd3bSESqajYMgMsDLcVO0s8TGJQ6NiCcWxiGoH5lcC-afqXTafhRj66vS6fM0pYpITcdNldAW-SrKxXQzMVCZyjPEmTcHknPCZzJ48E4XJM_CWeFabOkJcRnn7erGycbkeCFKRjlQVNNzIX8zcmN7LODZ9dcUWKF4TXwOACbNHW1CKwtaJElxYhPDKZmjIO2A4AN1lXUnXOZ_pxA6u8E05DC-rjn_xTH_8wSt_w88n&opi=122715837)Learn moreReplayLearn more

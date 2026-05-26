@@ -1,0 +1,70 @@
+---
+title: microblaze-linux-gnu-ranlib(1) - Linux man page
+source: "https://linux.die.net/man/1/microblaze-linux-gnu-ranlib"
+---
+
+# microblaze-linux-gnu-ranlib(1) - Linux man page
+
+## Name
+
+ranlib - generate index to archive.
+
+## Synopsis
+
+ranlib [ **--plugin** *name* ] [ **-DhHvVt** ] *archive*
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DFN4WAcIoeRQtiatYf2Ky0R5yAkMz4s1Ykr1dqn_cSvu1Y7h0L24BNj6NnNJLAr_lcnTuWY_sRd7IwD3D1FNmBNkGRxm177hUQQ-GRWSgyJgLBAqg)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsvKvhAS_eqzu6FBC0Jyecb2io3jBj9fFdIMTBBJilJgjzFhgmJ_55OmV3OFWSBKDtM6qdusdekINzKGwyLZnWueuvD_Eiz_DdN2rTFSxRDyIusydrVX_HTmluJt3ccAT2d3ZPsM3hxtuRhHXKOumLXlIGQhbipwxNtK4kSuoHP_bj0tJlTuyDJYehNSpLHNvKk3-jVWwgCd0fg5sA0cjAhDEuwVFXzS3FpBcYsTKaVIst1DWy6uGpEg7_QJcOPc6plvTUKcFGTIuNYaSP5NKJJ9Q0H2sInCUN9wyBNkr7KbxbJLaoZOF9HadbToHMbiEJbFgpqyyg7BSj4VOj7MVqsV7rb8h722jlAsu7njXD1h6AaZDMfDpkxHd-314TuLz8wT9huxPwM0TDkQ-6QhJkrQ84yXqHqm-Ha8lkxva65J-Q53iZyGuifSJmMJT3klZLTfdIsUyMWtQ_qeemi8oAI5f6gi8RTzQpPaLRuKqAsUVmvt2B0WrquhCSvace8RIuhYHMZgqWraHacp56fFtju2VzhtXxVpupEVMZMwD8CFXBtT6FveqPUechDyVixOnjNwZZunrZIf18zOIDkDfprAeXwRBFyEkeAzuL3qfIAAkYlbFeOF4uRtN3tKAVaTsD4MK4v8wH3MP5Olmpx7vC165uSsish7CoERsRS3EumOmacuvZ30esq8Cgxv7pe3nQyD0b48nxSRX0TDs3HsyPb0_npJHn7zctYJKdIsbsJElKiAbKWIj6OKzCLmfzSwZICvvuwtE4BxnpHg04aFvAvbLKJImAPeyxWF5zwbUdH2RPh9d5i4S2eUp_oo3nMx7KtzzN7GZJm4klLilHYwlPrTqXmtNBs0sqPb1TeJmiQfYLKx928EMGsbSBxMaGS82rrupCV3lZbR3qNT5onEOOnOMMw1K_DkydBv5NZcTnhec_H0iJmA9NfeN39nRrgpO5Yw_t77AIpGYu4HVgDwRrM_p-uG4prXiMjBbVkIWav9yjxG7GULs21vhw0MHVTmA1tMQluIuWfIvbB4u9c-Re2jnFrL9CVKOTCp0UmgpSmKCdrfBeJQIGYsEuHufzNrS8IkIk8WWaOzjd1_sEST3S091A1BjX256AsaRLGva0ZY_vVz1EY8deRpOTvCyZljQIa2fFnr4_kybQUHquyW8Bjp-vxIvHEZA86TprryRUi2ZMM5ZTbsR-ca1EW92RmGIWAGjWhgKKG9U7BXtNyTP4Kcj0QyeFHnIQqfsvjNQ0EN_OMJ5lm8uexyx9_EANfZzqilkC1vi-SgC566SwYT5x3Czf26U68797HxnLZ4genFc9RXGjZl3X1su269A-A-aLr6_wqEmknvjMDp4a5LvDAbvesf4KOeJ3FiBmw7z_74pwtaBJEHw4a9e3MH44u0HlnUC7xri7fwqgWNgyNDDA5Lq-9kBMDeIs3k-p1DhUF3m_D5d8GRfefgFBHSMtRs3rGgIlxEbQYBJIOXda5c3cO_pAo-4Py8voQvceqDHtgN4TzqZXyt80irScvOTymAArM1M31iBiuiYASe0UzjG2bknCehr7iy7yn_ARbNA4E5MaSWjbvPN8-qBWb6Qdg4K4e_DXGFK7qSgmImf_JYgeknXlXqrbXcdn4moTEQUA1bE6idC4_m7Hug9bnxpR8hQKChskSQ7QKnEDfRRiXe-elG_NXZgKMkX8g8ZZBQ3-rw1SFjF3IwEQ&sai=AMfl-YRpMVMjX2Mv2RmAIaAtUcBAAEA3TkdRXXILCzuoZqGoO00jMUgThDhMUbD6oSSq-WHQmD0FmFzeOa49FQbj9fZhz6mqNmyASdlF4ATMu_GFtEhpiWkaqpu0almBCk2EOXb95BUiHx_-LiUpK2y4f1GgnuK5r7eLiGINuKQhpk8gnF6Ni3X9dPdHjpV1wnnCfg1vdQuK6ap8elI4YZAjlv5BqyGD7yLwqdKgo5wnPNOT0BLGZSNyHnxG2iXoDWtLLSsEP0zKg4Gxf4cg58p44CMCuM9qAIo-Viz1lCucyBQyVFU7_I02kj5sBm-JPqQRvRmdRT6oqTfHzEKgiEcrlCQVATsEIU6GV61BRQCv6KI49YuEjO-dAX5yL1ZVvC5xWWB6lOoHjGD3My85Im-hZdcjNQLCud-bfEr5ZbKfxrhkKwv7js7H6MBcU7ZOJ_c5EQY42geQ_61MNNr5fQCi_QEiMuXpBWac8O2OpzFig0pIKXqmKuz0d2dURTOFOyekkriozQDcpfFErY58Tb5-MUeZtKjFOlJJSqdD5jzzQKoCP8Iu6qXH7nrltWrTUIN1w-f2pRYoTCVBJvZR1gaY4LKmf8n2gVFZgl0EnamsLQ_UD4q9uC7rTnl_ti56lZi4UiY2jlcFPChxwisooFrMmj3Av5KymzSOLfq-Gn-qffU0EIkbMagw5WC28qdiPCo4&sig=Cg0ArKJSzHyaWgcc23_0&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXISxRy5Giq1t577mrs5Ki9_CPBi3VFwgWuLd9uB4dRA8O6JV0cIeu0Z6Ml7yPEZdgbGLx0yp3MwcvYC3xJhg_nA987pmHPwxc2RxGkk6hAQ_EkVUR05j33N1U1JioZ30t5KodQw9j4MC8QQVSKFxxQwdxRrIhbP2mvL2yAZe4b8qszhYmA5ZectBKFTAFC8241mdPjYF-FKYG846tKD0pixyuRZTjy7_pBIlZq-D_Gqv0DZHrGKmYej62U9drWZbWJfzrahq6sKnydW4IkdN51EuO2EX9NaG5nANx_bx-Wgb6dpDwsmwixXRUnNdXkmhlWXdsst5hEQIQ6YPnIYBAFNUl7X-1ab0nYImTk6OSS-ZCcYCJC0a-fB0zA7syA97WmamgsASf_s22sfEWSavFMVQlGWHMw0KMiOBGdGhUiUHpYnTuyorCzfIvrokynjhAjMpblTZBZkmv3DxrNQMtpyiW20RYg8bSxRH7Kt6gsYufeXziFQmv6NEcq5mjyzFsjh01glOcMV7Lwi6qVqDawvASBRyFRISRaty4GGIpzbFW8EtjrY1hn5tqP-6tLkLOU0uWleD4Y3aIZaK8mPqDg6UOp5WjKvbxC-cQL2ZK9vKct16BYd4T9jx4AsWeLWtlwMiwiAlSyLHRcukvtuEIhMVyeo6dlC7zMQ2YkvH8JVR-XyZV9BIjvxRRAWdvWLter_djXLJFatKC6YNs_h_UgJZwLgeUPDVRMm1-O_odR06lUNFz6r01K0lgrxv0MFz1IkuuYujLKW3DQBXiWpKJ5K06M8VcTlBaWdqtUrfnHDJW-DoFOw8o_XnZLc13OlZ256U5u2ZEaUpr4CXPPoxSw4ms41_8-3VBy0B9evqlc4hsQ7HotlJmqd8bCJbvUhw2AZbKJCt0tp1sslaaxlLuy73n-GBiokKpfV8ur-YwqD--m0ys7k8XGQD8Eoi8fZ7C5LcaTr4-RcT-g1uhqMdPxnBYRKlBqIHDVkLo_zcIdOT8LvwO3_WPDTCnhQclIowiUMtn2Iopct_vHAZ-qAILFmiXwkb2wg7TinHudHA7X6un9PBcPgIqMiNEXpPgg9rlvqb3cdEaDu67xSX8ca4d1rUz01jC8w7xyGO0O9W0aBNywKqm2H0LyNmf7FKIclIl39mpaKDCK5cNT7CieiptOMxzOWTEhd_PmQ7eXalOugwzN4pjcR77jTH1572qZJaWbwEhpkHGVMzNRePFiTullPwqG3UBKu15ZhVzJpuwKFNoJv-0S6AH3iIH-55mtUKljaN2Jy_YHMHuHmxHHleylPERDrYEd3C_EWcjxNL_Ojxr_d52y3F979uIjtTKaoErhkmA4ji4gt6xGl4al510uJyuW0iWPgg2SuAr3cycC6DBDwnlN_17FVanFEkvRSxsooJXaxfv3b7O-YwDokBVpJaV4zqzqgdn0Obj4H8_s1MmZ8uYbFP5ZlhEe5XuyeyhuEuMDoDgdHdpEExoQr_Fj2NeqsYaAweXq9-CRK0ki8X69bigdKEO4zqVgOIUBXLfKanZewo8YGE15mEPw1FCY1hAtnn1QAYfhmi1Il5UPdpt9tLF8MouFUfP9apsdNQysm4jwWc0bc5E_sZm-1ljTczznyWOhLiaUiUeYYgIwURMxyLg9IGxuv3xpcHmwwLpM7MBuUXOdXEiW3kfAqBbvanRcJpKn3TkTHGekKN64DeSIAz-Nx0x8vjaFU_QEkSCCeRPr5I-IsTMIezGBu8p8R_n4rZ852jRtkF9WTFdqbmyk2Vvdo1MmyuB5Y1jM7A1kGlgiAONS_80aM8nsd0yecaCUOhZzcy_HI3wcBMTCC6otCLTLlxmo0S2i8pS6Vh1kmx66QzuqMairmaE_PfEbQAh2dzOft91NuPdN5PhcItVFbT_vZHRjV7ACRYUbunPyK5qXsCBmSI7AX-hasCrqsOA4tjnrkcmLyvRyNS6k8OQAnEuykvUERVEnev0OiJ_ZoFgS2eiwHpkaOaZMgWtHGV81mhNTgR-bOGqz3HFBLvuym4KnXBdqam4kbSoQ-1Mhhk5wkpQUVasd5Ap1jlg46iQRj872s0yYNDTpsOvEv11wa0kzrucdF1w47yWu1XZj_ZAuq6PkD56mqRtXIwMEHEx0uUd-vhhl9yeo9CPLF1fVl0WEVpp-aQIylueR0ewzMegHqkQ8qHEjzgO7IzlCGxEyw1auX6dAQVc39Xtur__Qft89iuBpDXv_wFIBf8_fRDfYwzTqcjBsWGg6U5csda-sf0PpLZaydBfbUh1rXW_u5Rcni2_ghUbzF2oZmP6I3VSH8Kjv_c06eiWr3vPdPzk)
+
+**ranlib** generates an index to the contents of an archive and stores it in the archive. The index lists each symbol defined by a member of an archive that is a relocatable object file.
+
+You may use **nm -s** or **nm --print-armap** to list this index.
+
+An archive with such an index speeds up linking to the library and allows routines in the library to call each other without regard to their placement in the archive.
+
+The GNU **ranlib** program is another form of GNU **ar** ; running **ranlib** is completely equivalent to executing **ar -s** .
+
+## Options
+
+**-h**
+
+**-H**
+**--help**
+: Show usage information for **ranlib** .
+
+**-v**
+
+**-V**
+**--version**
+: Show the version number of **ranlib** .
+
+**-D**
+
+Operate in *deterministic* mode. The symbol map archive member's header will show zero for the UID , GID , and timestamp. When this option is used, multiple runs will produce identical output files.
+This is the default unless *binutils* was configured with **--enable-deterministic-archives** .
+**-t**
+
+Update the timestamp of the symbol map of an archive.
+
+**-U**
+
+Do *not* operate in *deterministic* mode. This is the inverse of the **-D** option, above: the archive index will get actual UID , GID , timestamp, and file mode values.
+This is the default unless *binutils* was configured with **--enable-deterministic-archives** .
+**@** *file*
+: 
+  Read command-line options from *file* . The options read are inserted in place of the original @ *file* option. If *file* does not exist, or cannot be read, then the option will be treated literally, and not removed.
+  
+  Options in *file* are separated by whitespace. A whitespace character may be included in an option by surrounding the entire option in either single or double quotes. Any character (including a backslash) may be included by prefixing the character to be included with a backslash. The *file* may itself contain additional @ *file* options; any such options will be processed recursively.
+
+## See Also
+
+**[ar](https://linux.die.net/man/1/ar)** (1), **[nm](https://linux.die.net/man/1/nm)** (1), and the Info entries for *binutils* .
+
+## Copyright
+
+Copyright © 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012 Free Software Foundation, Inc.
+
+Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, with no Front-Cover Texts, and with no Back-Cover Texts. A copy of the license is included in the section entitled " GNU Free Documentation License".
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW9szjPXWGAUYzO_UVskaXzN_zumCq9ssRa6NrDNF1vNYRp4Pj55bCh4YUCtyPjygfG3J00xj1ABsOGzBzQK2hT1u5HICaXWAXbRrXPZpjWOPHQOEnFHaWgVqXfD6a6WGrP5VIB84hUjXCOvGkiPiAUWZsX4bYhyHd1whS8mfKav9pEPov7Q98LBLTkG9BxYmZU5jDKmhSkPcsux5TjbrF_D02P3sR4bv1jj-S7ilY1r7Juf4SAZzsOAI642PQxZK_dB0qBkHUYo69K0WFOK5e3cpRUcqzeZJ4wf3NDVAkUk284dHANlM9KHdwfgm88qlNd_Au4QKhNBfC7gKNrmhl54K6906R365IDyh09jR_tooAtLEVLrjPe15PpQbDiPEjn4gVRQo7F1Xw4PgnRDp-T2YsoDJNHlzUnXHc50JU_LYYZfZhHwoCcuL47KzwvmtdecnN9WqF1l6EYfvtB53fSA18pah-UjSqENNQKufSJmfLoM4MdGJJxZXZFmeNbrlyQMA0q-JYgpjpGU0lP7y09iU0Wa2LXmCVj3RlVXesK1XG3EmNZoP9VysYvZkb6qinFdpY6m1eiOSluxZU6rxwpTeoN1SRHTgf7f24irQhpN93E-_7FGgr5zhl4eVi1mChzmGVDuAws9s5q_-K6xnTOZTF4KXIakbQwpB89bKF21zUhh-0KzgWg1yZoC2fPZ0Z9YmPe0vq6ZLGGwHO43I_qiVFXBu47RMBkp5laCH4tStZIHg8yglXbTTEqPI9zVqDF9PErUer7-Xc4WKLtpYGi70mxWyhT9oFTiJ9u2lB4bXP0iewkWv7Q6vGNvQY2w9FQkvKTmYWKrBSiv1RaW_0qK6bQ5Sp0qK-iXYD5stEllPaF0-1qDkIx5Dqi-UAn7KmQTvGgN2NCX5dDVrf3dBuXlK1noKG8cvq4RbI0FHy6m2uhkkdg5E5Jgv5o3H2fjn42cvyA52RbW9BiDDvFSkonSs1fd1mlkOTwgH779HQpkE6paC9WF_HHoi_80KS99viyOwyAY-JyBuIsFcGzQ-9JmQ42Vm1__47IAeZajrZOwLKxdRXji7Eer6uwOKUmILCAHpcRUFwgWrTR1GU0JKkW4G9HwUbCXolPueoAJCYdxMjskt9kdHFDBDYn8PXGM3J8Rg7UdcpiBgeZKjBu44RUS6B-BWRqJUiG3QHDPSk4c7NfNz5GMwEP23P3MR0oiw2J_9pJS10rWeBLsJZhYmYDl_lJzqO3AwPcLHQXfotaUPbXVgIAvxQSvuhfX9zZbF38MvqGh0x7v5HCu1RPH3MVEV84GQfIOI_iOO6nHxkQKVw7PdknBGr8ACSvRpmsISqOl1zFnb8Ggx2zkQJI41oZMEl-7bUG6cYSY380I-Va47QLJsOJApjrEew-yW_R9IcyUsmS48nKz1gWX6tzYkjy2uatZgg4V0NWL4r-3yNGXvl1qUuyjFpMj1heCyElyMqCcT2xiPzFZTzJ-S2Rp8Tks3Hw6KUm2SS1YpfG1zZ3LYEDlHP8arQqEBwxLs6vYN0TwhNc4yx613_0ajX7PeplGSYpFdbAay6NDz2ZlC3y2GVR8p2dFcjFlf3L2jg7e4KmMrGgmUmuxMyXHGOFd0OqI0HPB76_11ieMRJ1PcssvxAeHfkx6du_UHHnehFXObBLgqAU-99B5tybEntOB-ep6mpdTywhcfKv87_grN98mgrgzOrjKPVYvfk_OB0sEPjg-GuZKLfApncYTm3araNB9IMnVhnP-j2J0svwqSETh7O0aHoSAOq7IEYaxqC38f3RL6RXJLNJIlD4FsbjcY6rx8WSugFsAAuJDVGBtYEZh-0eocODNR3V9tSpMVbJphppRNG2KZmpcRFLUZ2a-MlsdSS1Xila_h-Vwwzvd6SNuWQ2TuiSlWEcuiC123QPQuNXBNZ43_b-cBKVds7msv4D39vyPg2HA_RAQwOU_2w7JkQPwx1sWhkNZk6xgT2B-bss9HfgXA4AjxI8G52_uq7bm9kaY7iMHiraH_ruNW-yXJFZ3uH3kH0FaLqq_YMijYyW0IPwx5XM2WHU7YIEZsE3NFZ4HyWGEXEVnt6WuVs8WsAoKKws3tqSiuIyCPL9qDrCQT9_EouD96jnZjPWVFieDmOZedNGXSr4iPIDZ7AjsBJracYtHmQ7QzlVqQntIwgC1zOs7Y8vlv1OFBXV1eN2R8W3lW2bQDzKZ-pPmEU7nhHhyM7QusoydT6ov2JFOFdfXB95YVFSIUUUuKSEx3K1FV1i2dyIWo8m6UYFix-WL9FGt-vsiNKRRDUPKrW59pXw1mTMAAq1Cfo7PX0YBHPeCWl2jftEkFz5MtitC9kQeIXBXKeFvoPsrWdYSeaiGUcrtm2tp7grY3NZM7b6fuGrxlBAO-WsIkB3cwQLnEp_XLEaGbK11wuRmqq6L_seV7CawG3aIDhT2dWCPBDWXA0teCmqnRSaFb7ys2tFIKZHDiks&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSSN0qcTOF-7aSM0UWE8KoAM6Zb6_mVIl03AELD4nU5xiyaX-bPfOhg3Scf9fbnNMd2hFby3Dl4aogwTjsZELrGdqlxhA)

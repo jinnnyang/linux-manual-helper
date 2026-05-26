@@ -1,0 +1,42 @@
+---
+title: instant-showcache(1) - Linux man page
+source: "https://linux.die.net/man/1/instant-showcache"
+---
+
+# instant-showcache(1) - Linux man page
+
+## Name
+
+instant-showcache - prints modules found in Instant cache
+
+## Synopsis
+
+**instant-showcache**
+: - prints all modules in Instant cache.
+
+**instant-showcache compile.log**
+: - prints all modules in cache as well as the contents of each file compile.log found in module directories
+
+**instant-showcache fe*.cpp**
+: 
+  - prints all modules in cache
+  
+  as well as the contents of each file that matches fe*.cpp found in module
+  
+  directories
+
+## See Also
+
+***[instant-clean](https://linux.die.net/man/1/instant-clean)** (1)*
+
+## Bugs
+
+Send comments, questions, bug reports etc. to [instant-dev@fenics.org](mailto:instant-dev@fenics.org).
+
+## License
+
+instant-showcache is licensed under the GNU GPL Version 3 or any later version.
+
+## Author
+
+instant-showcache is written by Martin Alnes <[martinal@simula.no](mailto:martinal@simula.no)>. This manual page was written by Johannes Ring <[johannr@simula.no](mailto:johannr@simula.no)>. [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXBjpjbAbh7-4BWZa_f16iLtwWw0M3kCZWV8eVWofmSYe1ecGhZGRdlK_dAr7vnbVOzxhN_cuuPdp8K_lTxyOWTFVr1A34X3tnworW1Mtc4CcDYz1xA5yuunveUAg5W8aKBS4yF7FbFe4Hx6jk3HsHyZtmujgztSCY4U2N3xlZBdEZ9rw-KDW4X4418ge3WjCmdhaweRZuoqeCG3WFUnTBafrefAYbi_OwE2zaQlc9r0997QNAxacUadgmYP360oOvO5BmP-F21PMFGTZ-3ljF7uJxV0yE-gYFjpUcv9zFXZ8UMPn_uDhWILpQPdz2n3t6Yx9jyFWUQCdDPavpDOHg3HlY0Deu5rueAon6KuV-ySxM5jbtpIN0wMtVDwWFEZ-RDXNcK-pAlmNSBSm8ZeJAR7GnBvY8_mM_HNstGJoel5LCQpYXsz8Z_4b7XWNhgX2rH8arMVTyXj9xOlD7CG8NDuL_sf03CMtA-NLb_irlNSyL54A22txWwnO3eYC7tFEdmRd58NleTQ8avbsm5nBqztrT-ULvrd0W4J2vvZfbFSl0bxhg00_uSHJLsG59aPp_IXhcDnJgfJ0FikSRQV4oZ7_2lQ_nOpSWvoY0hd4mkk7op9gtmMz6ZzEtmm6RjweaDRNoZTlHs5n2g3EyNcO75Pz7yoQ-HQr41_OjMgGcz7Ml9pLk40OeV1GOG0o3mRjTppguS68UksnRAIDtyeWBnmwiFq8PMQvz0KlsAFZm-Wb0LVIfTJ4-EhBpAX98-2n8QY9Wk68j4Gg_bk6vnNEDwkpM-ShU2G-FFfhlW_WueGnn79XZmfOxgma5G2gKKnBum7l67za7aPVO0O_W2d7YLg9Qpl2loNpUHaAh2jOWC0KCWRwnejYHXfmJ5HzeLbP2yVtLBnv2KdJlS7eZ3PiUuQgZq0NJ0-oQJj3zBtWVPl-ZcKJNEiiblvJZpMit1rIqYF6fF5tgNPl-vnaa2utHYoeQBD17kAK9DqPHUvXP9t9Rq72eXrYRhppOfIa86_0Rm2v0pVsKENAGclSkmA45mA27U9skpzmMH7XEViJQX-wWZUhRvjxbF1ec4ffJJW4hPYwP-VtmUFecvM4L38uW9UyhM9MeB5r_DYKRHWWzknLoe_-OGkxpK9EERW_jjqWAfmyQ6r--JeEJ4BQk00-TiJaxpCX-jWXBeVR9pBSJxOBL0fDAavu62pd9HrYkM5Ipr7kThfOKXK3pgV7Mu4YeiAVnDxQduQIh6MkXKs_mskt-wa2cz28nrCGTbQ7CNMA8Tw85JRg4J--p2W9-bnxN6u2acIzWuUDQoAWlForMZ5As19kIFnPlmAbq0IK7spwQpiV3POdHTNWbqR6xN6N1FT2BG_cS5Fo43k7ZaXesCiKOAfvK68rLl6eMMn2FXUDm8oNgYbIFTQIEET_s9RMllWu9ImlWS01T53F1VYBv4aepx7ObzfHmFuHiDQ2AIpEMzWGMECNOe4zPLmu6kIEEmxsrEejV1t8b-U0vlTj-WfuCqytiqslg-DYNyinJdLhXGpGRKYHnqsFJIpawdyPv1GDgOB-oXKNO53Qajnw7-5lK0w-C7_8oLw02n7DAs1ZAMiImNsgYPHovYP_e2sp2Ssm0pNGX77mdCYBzXX9xNXJhgu7uSWMFn43SOUYt0F0iGBClu-H_v2WOpRahkRKcvAduHT9_ASiN1GVCdaZQAfPFSR2dpN6_fdcGirKJ04mxbePVzAtsRF30dXvOz2rUH5M5E0Tggh13uZXCaBpIR-FoaJijBGoZZdu2stRozh8yGalX5B2lMKMAgmH2WJQOZLXOvxHOvuEXVDCu8wiqLUywyAxhsIIRYtj_OIAt14zxLsvyrqLu0S4REmv-DohawaWX5fSubqW4Y1ZiX1rJW2NzwKBOEOseB6X674BR9iDEGDHDerDj4Qc6_zEkkGm-JxpyN3VOCxeufWO6nFwIoijr4J_v6sc2nYSxb0PLHgv_f_HdBkcbESCJl3DMIl1IrRvneluYs220XFZQUJ7iEqxyTyNxaIHf7LDSA5BANW09lbMip5tWqf8neisTFq4OG4ymMnmrFSEsCVaFOysIO2CzovCVAVs-octRPoTa2_9AVR_dE6IvLaXaM7CN_R5t9EEhxBQeqcII_oG7dW6fybuwGvn3UGf05UuIl0sVQA-rAxoFTDh_HhrKgNaveEDKrdq_qpQzzwZyEyANELONJuQStgx76eNdXqBA5q9jksj4uSPAKX6l1gg_wvEy9CXtrewjC_b1hUQ0915CwiI3m7Wh4-Ob8Oo6TCjc6u_vTWYLgFqQK7OiI6pK7xmO4psHy-v-t5H9VbB-LLhO3UqxHz1muE2YZ8PXF_RvDzoVgPQN25FWmr3Otv_M9ZGfZ2UvpcrSU8aoggtt2zBOUkbLuRnns48WH5jiowLeseY9SpHR-KytlM-gfIaYD5K_687N5rG9U9e0H2Cjecl5J9Nvey8YZFWG6uA93EHJFeMqUdL7j8AU4RXVb1Iv2TdBsO2OI2sGYg7EPA07dvNbIdAigVbchObEax9AbgfKeFWbLP0Zb-GqTfVGeaWTWlk6xEkSlxUw&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTSytXNK8X_hv6Vrk_QKRS0N7JErJEyYQakBcFY4gwRSFOBNgLRhAvcMnhuK1YnY92hnqpKXrZzJNh8LMsCT9OkpmSpZQ)

@@ -1,0 +1,38 @@
+---
+title: allowexc(3) - Linux man page
+source: "https://linux.die.net/man/3/allowexc"
+---
+
+# allowexc(3) - Linux man page
+
+## Name
+
+Tcl_AllowExceptions - allow all exceptions in next script evaluation
+
+## Synopsis
+
+```
+#include <tcl.h>
+
+Tcl_AllowExceptions ( interp )
+```
+
+## Arguments
+
+Tcl_Interp **interp* (in)
+
+Interpreter in which script will be evaluated.
+
+_________________________________________________________________
+
+## Description
+
+If a script is evaluated at top-level (i.e. no other scripts are pending evaluation when the script is invoked), and if the script terminates with a completion code other than TCL_OK, TCL_ERROR or TCL_RETURN, then Tcl normally converts this into a TCL_ERROR return with an appropriate message. The particular script evaluation procedures of Tcl that act in the manner are **Tcl_EvalObjEx** , **Tcl_EvalObjv** , **Tcl_Eval** , **Tcl_EvalEx** , **Tcl_GlobalEval** , **Tcl_GlobalEvalObj** , **Tcl_VarEval** and **Tcl_VarEvalVA** .
+
+However, if **Tcl_AllowExceptions** is invoked immediately before calling one of those a procedures, then arbitrary completion codes are permitted from the script, and they are returned without modification. This is useful in cases where the caller can deal with exceptions such as TCL_BREAK or TCL_CONTINUE in a meaningful way.
+
+## Keywords
+
+continue, break, exception, interpreter
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVgA0h7zGzdgJCdC4v6Om7XNAvnBEVAccy36AllkynB3ouzwUMvJBKnDIZf_vXUxrvPOtFJMdwRnhKFfASCQsii2fbi1J0ppj3ZpzB2adNkrp92bzyzB3sb_fctfLQKrbrRKb8b8D-RwiP3k2UkH-7lByBx7YlSeV0zdrFuuehW6YKqgmwl5n8EMVfbKFQ6ZnnRY83nwX82-VvUTC3NnmkseB5K5h1NRFygIlARaeYHtx2xgAYZWN6y0XnE1qFWgZcwrf1CgtpJjlKEOizZBY8Ig3SuYguqAlsSr5bN7PM3raszM0jPNSHmfVumpbdJmgHjeQiCCPAR2ph5dpUSA1pEEKs7odN505V4H7T3qlJo828c8hgI0xI8pc_Vaf71Xhn5_-gOD-tDxqDP4Tybo5CL91L2WI2BuIaMlufs5Uei_2YH2hEECK2FaLGn4BCfQD21ANKwjLhGj9tH9dmbWxI9qdPHKO6zp1fSmDkINnbCSbHiOX0zH0hYMwYyeNKWkLK03tYpSIjp3CKYwiqlRKBJou-TEavux6YR8l1yCEQPWVhhkoOzCnAoDgW-7Fv2vpWDCprNt_8aP_FX4v7UJtnC4gLF650CFmV0-eJ-KNl0yr3Dan4N2pzc1iuTsQEVYiI3X0Hc30aRJZTSHf96p7i0KOsFstuWpevge1xceEm-YoX9KBbA2hH72CyioRx-JnVgnoqRJeQwCZVZCHqWUf_GKL9DQMOtMdNPpt8ix4VOk3VKBfatHcZBdQe6no6LkJjsZKGC8p7wLJeUOpglpRejrhwnnTIjanymEhHABrqTdQ5ulQozisA3VbgcCnoL1jVOefkD7-_7emDvACcnnd2OXiUU57XqWqu1K7M1RXS6u9xdH5ebQtzW65IA3szwQRvVo-yHJ7aXdcggEc9KVi5FMOvB51gwLKw25Vflmy7tC2Cmk-vZ_JlM2qMnE-Ps7fAK-i95Ifnqd7VqmJYUKJB9HpzPjPuBdjIBbGaioNhnzoYiAAffP1mpcdLOHP_7c6pUBrZrEb3QYFtMwvcIUCjT6UigU6uUdR68ZZbMzoXaGgVhOqGhuQY1iKAgwXkmmyroKzBcx3WjRki6vChwHTdz5RqdXFe3fWUfHAoGrKUbpfs8oPXqETIV77SRaAoKs11V89ETzk0ftfqpiNvSN79LufNePsD7DyF5lCFm2-u5j6br3Idib8rgKX40ai2UfWV0Mqmice6GaJXJjENvIWYMJZ6nhZCGcMIpULQLInnqnMUrPmtUGXmRL1a0YAjKldQTGVIyNSI1rqcDsJhoV01rQzNmT-ChHmIE-iyBfxQYh0qS-fkQdsX4QzeDF2YVH6tJ9n2DcRa51E-TXYBSoHVnVKx0Rf2F8xWh2vJAkw6dLsNAD6AXsiLiLhwdEwkypJ1SJ9fbOLzqed1-qyxAYkCynRGNHObwh1DNgRlbI1xsdTI454O2p6Z6nvljAMcj5JDWSyPZL3IucymUMkMwzOjIDJryz9ejaS0o3J-MVaBUwozMt4ztLEB1qDh1grSNpcB1Dw5hdiHwzu5xysFn3rrFAQtNGNJq95V0d6zxx3Ld8PODe5Uo9_bC0PbTR18FtDmF90CN2kupdOzs_94l43EY2kM2XxqVxiJ0yClkg7d16WkE2Xhi0M9KfU9XG2_rpg_hmSq4HcQeec8DKH53l-EYR4UumAnTjUqNqMmqCnWGHCYYC2QYmqedsuXbyzLn1VwwuvUAVqJTQAMv3wyEbxKQYY95XjVi6cBeleoX6f794kSOlWuUK1xAyrpMQA1rrkhNpnRilUg_bUcGWHFmr68d-1PhiJci03C7_DsFHpjjlxGtwdO9KyRYwIPmWobQ5owa3p4aSFIsMT_gBNriX-VHZMoKlhpyk2sK6xBKB7v70dTm4AvXAjvzyfOetcHK7crDc6plqRl-SkjdsEgy7RrJE7vfxTCUYfwYONAoNrChNVxJWFfzEnRL-JFu89sivGh6aX-OcAcbRz9TmEH2NMCaY2OqvAMtuhB_0JOuVxKTpf7WinMhqoV9zI3YfBVg-iQ92rosTQNdHOkoW0JVw-sgOCjkvzE_x98ncUM-GSf0ZIfIqFKH3iP94nPSC05WWDZuZUH2avrXH4EpJE8oFgkA9m8hUem7WkQYeMLrG9J4GMrq3LE_bAVRmyfA_NSDBhsORd23Yv-iMcyTw6offV9BV3yVNwvKvgHo8jou55ChX6jBGB3-DpdbNdAjCJAMioC04MBZuy_A0McfRq4a7mpSRaTI2LyWHRH9d78_bYT7C1jFvVfxVjZpl7kyzd03JcNmuOo5Y03rN00goipjoP0Bt33RpxupThNHC5QfaEfFdZOxnz5UkFiaA31cPih1OgH83P0u1k6w2o7KHd-QPr0dvV8w-SW4gk_hc49zkbUzN8XLZjXk1zAXGu3D9ENDASUsfQS_irjwG7A0cqhXjFDkqSkr9LXbnaGvVrXK_WywZY7NlqvNXKv-FLqs-pUIEfmmQuu8QuHDkP2OAQmOW_WU4WeMiD9jxguTNPhH8ehCT5Vu1PbSc7q2bNMP7TU7ERfLStlo-odSsvwByQLmT0lWYeqkpRYFp6waWGFvM96vtg&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaT7g4LGqjCzDhe1-dp8WuARlxxTjfeuQsNu1DcbmaTj4u3Xl0fo6TTU1J_6n2ZhYcg7H6v6Ofy9qtuGf3dafB3lZ8x6yw)

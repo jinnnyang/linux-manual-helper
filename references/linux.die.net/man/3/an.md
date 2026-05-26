@@ -1,0 +1,40 @@
+---
+title: "an(3): This is teh, best module evar! - Linux man page"
+source: "https://linux.die.net/man/3/an"
+---
+
+# an(3) - Linux man page
+
+## Name
+
+the - This is teh, best module evar!
+
+## Synopsis
+
+```
+use the Moose;
+
+has teh stuffz => (is => a 'rw');
+
+the my an $a = teh $b + a $c;
+
+no more 'Moose';
+```
+
+## Description
+
+teh module exports the subroutine and the module exports a subroutine. Just use an module, then use more subroutine.
+
+## Author
+
+Ingy doet Net <[ingy@cpan.org](mailto:ingy@cpan.org)>
+
+## Copyright
+
+Copyright © 2008. Ingy doet Net.
+
+This program is free software; you can redistribute it and/or modify it under the same terms as Perl itself.
+
+See [http://www.perl.com/perl/misc/Artistic.html](http://www.perl.com/perl/misc/Artistic.html)
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXOIZQX9JjYTD3EbBjmNbiD0ooiaS6LNVyBGdt869Vvn0OP_VE_nbesSwwqUd4XAh8Xxihd6LYiCWLgfdOvxRpoCRH2Yj1Muk062FaSeOvo767C6PAkfiNX5jNFipKqkjwiOvIRnzHvZ6ziyOHFnHJj-_waz1J3mCYzcqwsWHz7ecBfdHO4oiyc96HpbkTQ_cLCBsTpPybheJUXbnsTgxowaDGlkA8zY-1kURYuNGYdTh5HZY4U2cbYMq_N5cd0QTY2Ig02XnMPxMtCMn51ZS36KbwQxigtSmQOJPArgIqH1m6g6n62vtpH6uOooKIIYYNhFPtoLpEUaVgPQ17ODRqUV_ZOrADdsGqPOcnRqgOCZpIIDWN2Hy4pHfclVyHFRBHUkU3UQVDle4g-3VL7r8XW_MH0b27VNKO-H49ULfBgAL6yROagkAzPs-hKRiq1Dqz5HaejFiEN_K7MVFqLa_sYvPi32JjUTY_lyFObUQ6BEChRtzrqaMiAGCxukmzBjSVEyxsjgs8pTn93d8evQ2_rk0UD2cxw1QvfzoNjkX3gQsJ7HyxAcxKLCM5tPQcRYRtJCKlBaIZ4dU5ijppFlf8c8u13TRcjV5jTdqxE7DCQaTKgZiR8jEu5cVb9g_eAeMaNRyq3u0CHcQU_iK_Tbz_kScJa6Q-4Nv-CeBQCk2ruC2FoJkWVbuI_SeXkqlXOq2_IMhDhvC0IVNu8SgilmVSfRFzu2-pUxYbHyE0iHbbR3FixRtKc_9-7Jd7NbLdyMOJEMNHLJu-NFzKqkHuJHv5cwcbAH99CKfoy6RouyobnX-41p8vBDFDFFLcNwjZd9vI39pZ0dP2WFZlGfu0qURUtgDCWibD-S1e3NHyqGlBuU4UIeRButlgc3nIhmxtx5tJmyNpN_mlGUz0iBJ0wXNsM0bX0IDoEJJBqsddYtJpvgEYvnuteAWoaUsBG0ySUqPfodEDg5j9XLY7j5PKjh1gee-uSap3w8xnuBeHtghWZj6ZwuuQ2BugxR-QGPcDhHo6JBSnl8QBaFaRkyiKNT5akOU3WrV9z0L1IjgPYhkfnrgNk2ocM50h4V49Mn7BLkRFsuXcOhfQ9bvFaY46OY5TdpPgbgp80xxjQUUF6woshdJy0JxjuyJz8yh9UBAkKdBPebMbfS46-elxZAjhqfHHSUpWN2x4fVzy9UuUrnQUpGQ-Q6lpQ_sR51mSKTZtx0QdtfHJEypoj2CJ3ZjSZ_hgAOnrM4Ss4AatHDd87i8YHt0-SeMlVDxF2-hE2KnxociaYBGgI-67IfUd0aqVpFY2ywbHOpth46CF4457NdbcvFCH86IxZpBRK39GxEM-rgeAyG9WVl6cde6A5NjTgYtLrGdBWhNIAtzYxmBKg9OmgQ21TCFcvUhwWlctREPIky0tMiGxs6wHTUickQ0-_aEYn-uiUgWKwG76ugSx0c9VFs081OcDWEPqiosi6NdsQMI_305YWpI1mPSBHov9xaDlbuwtCkqMr8GyVqq6nM1q3F3fh_uQbKS_hdQZz09n-NYd-gKGh51knapxqfcMGWOJiFd07OMImt2kHtxLfODHYvJ_sXdWRpKEoiCNLYu4r-lZtnEs7h10A9Vv57kd66bAP4p643v50XAVlWsti-fimpbyZOef_CF54Yts--9Adw3_xFA3fppcJ26PLux4qgHdIClq-SKATXGfT65ipGEHyojbX8kyKudgNy75F5dRmPjYSKx2J6mNez954o4kobf9ePT6bluV95hV7rXINZAf2EHTN2AIkXML-prATrhWMEYF_v9glwGDvfrS9mkXQchDIz5svDH3yZnJ8fh5oI1FeCmj7-ufRuJivpHuNSq-7nxxv_FFdykBpPPNgJ0J3MPZ5XG2-bgtwBs_EZpj-Zd-ZqxBB1iCkw90oWZfw6UKgnRMyNhZoVdJz3bVoeQxJ7iKYt1heFZJ2RbgG2AmWdkOWIJ0qQYipHjpoy6RFOYwIHIq3l11Ddgz73usB3CRtg0K_9Zb8ySTYIN_gxG4R2mh3OYa5AZZSN78XGj3UofTyESI2zWICy5tjPoZKr3544RtP2oAsvG4ZabO3AQnYcJEKSLXnvZTiKymDcREDhIdGv0Pnqq4KU8TlwSCre_OPNVAFpB9yEFmhGZmm5rOTtgmaLXcHAYAFOHb_ya3vRLBejpqJKbg_evq4qZ5G0iEazXfmmVuGC49dpaYXv7BGJUkbctqkvZ0XTZAAikbc3y4gpt1P0r-Kj4nYLt7SbZtvFRunUIR2qCctN6RBP54JIKb5VQQcGZe5_ggLqTMFLXqjjtylwIjvHNBmoHFzJyLw9w6908corSIkMIaMWJf_dHIqS2XVpH-bTFoYf4EGiqmppcxeWPeEVplfYD5NesiFjNRQMAlJ69J1BahQXnTeo2MvyC9qA2VXiZzI0dltfrhB89DJbwDgPGxJPc_a7P0H3kNV2mbL1vogFuYvxpuW6-oMBdS6B9v3JEMm0EyCu658QEHxjmq8mfdBEOrFFSfk5Sq6wVczRkA1T_YRysPm8XO3PpRZ&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSySk3_wzTHHuaJENF0cIuo755kqAXzD5T_eTUfFs69_7BB8J7u2Up2IOf97b5n38IKcVyYXPd5sm7GagOGjVfrBHms0Q)

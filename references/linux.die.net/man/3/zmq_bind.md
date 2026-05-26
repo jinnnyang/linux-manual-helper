@@ -1,0 +1,132 @@
+---
+title: zmq_bind(3) - Linux man page
+source: "https://linux.die.net/man/3/zmq_bind"
+---
+
+# zmq_bind(3) - Linux man page
+
+## Name
+
+zmq_bind - accept incoming connections on a socket
+
+## Synopsis
+
+**int zmq_bind (void** **socket* **, const char** **endpoint* **);**
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNQUEozc09rdHBRREZVNHdSQWdkU2hvWUlBGAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAESyBEKuRFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanNzclNFU0Y4SEZuUkJoMmpqejFlWnJFQWEycU1WVHB0YnZob3VYX2VtTEhCSVF5UVFIbG84a2lKNDBlOTZLTGFTX1hra1h5emw2SFlYWlpoNHVMcWJENkI5X3hVUmNXOEREUWJDdnVQQ0ZJNVM1OVB0UmFKRmZsZVp2NkE4d2FwbmxZbkx5STBuNEMyVDQ2OE9sRTIzSUZVTmtiQ01ueWJvRG55c2gxV0NzN3JIYTJGM3RGbm5hbVlsYmNGRl85YzNXbEhDSkU2V2tPMm5SdHN6WG0xXzg0MmRsU3VZZ3VQOW9oOW9jUUg5S04wSlJRY3NBSmtTbGY1WHQ0Nl84QnYzSURjdDlQeDJyMW5YSG9PeTAzb2NDUE5QZUZHVEJUak43ZEpDSmtrM2p0UDJqUVBPUXFkLURGdGhhSzFrU1FDYUgyQmJKdE50SW9XeVl4aXdPUG95dmxZLTJNdGJhMHM3bU5RQmRmNlVteGdwUm80dGc3VnBHblFRSGkwbkVpTTN5RlZzN0x1NnAtaHNIWkx4UGx0WWNHMC1wd2xiMF8zbS1CaXdUX2xHa3NVMHdQWVJpQk9peW1EdUpnYVJuQkVFX182ZElrcHZRZDB4ajY1OGpYZGhUTGVXSXFsLWtZNklOYnlNNHpYWFpFS0lMQVR1SWRDRGRsemxnblA3b0daUFFvV3VhSDljSTZKWUhzc1puSm9hVlVNWW0zcW9iZ0tGSEpDRXhpcEdKVzdVeEdxOHVIaTZMQ0pjMnRob2s0QUJBTk5scWk0UGYza0lWd0E4d0dzT3p1Vmp1MjdaaURjTDRrMUkxQlpqWm1BOTJKRVd6RmlvR3dGYTNwV2I3NHlrMzlGdUxFTE5SYmU2ckJ2RDdOU1NvdFo5amcwZ1BsNTBaMmJUSXhqdnQ4NG1ZSzZ4VC1uc2JuOWNvdGlieVRjQ3BjS3FKZ2Z4Q3Z6SHA3T1dral9BbkxNdUYwZEstUmM1V3pIWmZEWnY5QkViamxsbnpuVjNRU2dvNUgyZklXQTZCLTlhWllQa0ZxeFpmcG5kUmZIQnRiUF9QT1lsS2M2ejB5U1lFMWpjeUU3RzZYSTQ1a1N5UjV2cXY4Ul9MUUdXdmpkMzFHVTBhazdjamFhUGhYeXpKb2w0dGZybWg3dzBrd1lHbTFCc0xuR2Z2TDRSNFJpajRxeDJ5M2t1R2c3a0tlVEZfQVE2U2RIWlNSR2NCOElWcVhTZWttck4yQlE3WU5pUENyM0w4aktISWNsMy1kdUxyNzYzZWNYZHBrWGhhSi1Ra05UZjhIOF9pMkR5QVRETUQwcGNzU1RJSDhYNWdISVdxWkRaeEJPS0RuazIwcHg3akhzNnZRM0ZwSHhNLWZhOExYNDBOZDRMTFM3NEVRVUlFeVF0bkZVN1Y5amVXTHJkREN4clhaY2tjQnIyNlBrWWV5NkFkcmprNGtZem9HQzViUlM5bmktVTFJNnF4elluemJGUk1zSmtoVTN6Tm50N1JWbC0wcGI4b3p6T2hWcWhJeXFZcThEa1RSRm5TSmYyamtST3pUVi1CSEdxRFZLYU85MGZyTVNxM3EtN2VMSGJtRWZtQ04yZXc5M1I1NnB0MVo4bEhxYURVR3lFMDhQeG9Ua0RhSTRhX1BiSGlBcHZsMENDektrUFdjYjQ2akNWbDljeEtwNXNLMlU2cXY5RlpJTkpxTlo0Vi1JVUdaaGV4OXRXem54Q29pc0VDSWJoR1hiMTBxVkJpYWdkS0lxVkN3SkdQZHJVb3E4REJKRFRKeEd5WlhhNjNSOHA3Sm1kdUJWb2JCcHJFcERmQWV4amZENnB0d3B0Njk4Zm0wTS1CUTVlQXBzdjFhWEJHTjN0UktqMmMmc2FpPUFNZmwtWVMyajRLVmthWGhJMkROQ1o4UVZoV0hhdk5TWHBTci1HWXdtVlZnMDNfWVVucm9ueTBfLWxXUlZwLVM5U2ZydFhrUmdfM3lCNG9RTDVKc0gxN3A4dThscFViS19HeVowdTFndWcwelFiX3V1bG1xcExiMWVjYldwbi1hRGxlel9pLTh3LUhoVF9wZ2thd01TRFFzbzVFNDF2S19iczZOWWl4QnU2SlJrbUZKajRPdXphbGdQZ2lwbVBWMElERmktRW9KS0NDMGxNZnNPNUJjYUNibTRvLW5UR0ZFR1MtTW1DUnJ4MEg5YzhROGozaTFSM28yV3h5ajFPTzktZW1aZUE2M0ZnWGtXQ190Qkc1SndYckNza05saXBEbmxOaHlxdkRvYkQzVTJSdzJnT2tEamdianJiWkZRTnhLSXQwUl9YbXhSY05aVEYwMk5BRG9iOVZRelFDUmdkX1FhSEVsX0ZHdm4tTUVzSU1KaTF0OExXb0FSeVlvb29qOFUtMHNKMjlOWjdnTyZzaWc9Q2cwQXJLSlN6TEpPTjJHbnEtb29FQUUmY2lkPUNBUVM5QUVBQmF1Z2ZTM2NyV3VOQlRwUmt3VjVDQl9QU1hsSXNGdHlLcV9MU0JFSUEwTTZ5WE1oRHNwWVEyd1owc0doRTJma0RDSzlhTzVsbWJBbzlZbU9IcHZjNzltRkpaYzFqTWpwdG5pbDgtdkVhcmpQeV9WWWVHWmJsUDdWNG5kNEYyQXNWeEFpLVZ4NkdzRDZrVXF2TUtuUzg3Q0Y5XzNJVHRjRFRYVHJwTXNoMjNkUHJrbHMyRjFqaGZ5TTQzOFdaajFPLU1RY1ZqMzh2dnY5amZhQlNEWVZGeVd6RllnVUxkLXRUSnlQN2NXc1pvQjlXekhReXRrcmt0aWFvZFRZWEJjR0VLNnh4Wk1URXNlU3pIX3RyZEpYOUVXbjdxc09peXYyY2NFbzhYOFNNdWVjRWZfLUoyVDF3b2padGNhNnNLNWMxc0w2R0FFEgAaACABKAAwBDgAGh4KGkNQUEozc09rdHBRREZVNHdSQWdkU2hvWUlBEAU" data-ifc="[[["5,5,5,5",null,null,2]]]" id="square-editorial" lang="zh-cn" data-creative-load-listener="">天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[OpenClaw一键  
+部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[上天翼云息壤,快速部署安全隔离版  
+OpenClaw,独立隔离运行环境,守住数据安全  
+底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CHeD9NnEEavPWBc7gkPIPyrTggAKe4crOhgGZyqmZxRXv4Y6PDBABIIeJ9QFgncHegdgFoAGc_JjWQsgBAakCwwboeazDgz6oAwHIA8sEqgTkAU_Q4bZTRYhJwkEUSTO0WkiY4gkDhBYWc593wyNRqrCuDSI-SJBHZqTmYUsiW3iqtkrLLR-97KKimL5sShN_I6rLeq5UlQMHuhUrj52hbHEPu01IoK3zMbMdz2vZHUMCbccajMP6b9s5rshIv3YUw2Hx1qBGhaJidSd5R_OlLbcjTEhkMp5MPKyifrBh1Ql5ROKGRjThkTwiH7w0FteDPmgQt9li-OB3wgfVVuwkkMOs9K8Qk12t4FCus7BqzyahK5PK-lBHLOjmq7k7bMHjUeB_38QgUoNJAe5mu_GmvK8hRpxNNMAE8-OL794FiAXt6_uNWIAHnLTptR2oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WIWv3sOktpQDsQmVx9MsyMnzR4AKAZgLAcgLAaoNAkNOyA0B6g0TCI3Q3sOktpQDFU4wRAgdShoYIPANAogOCdgTA4gUAtAVAcoWAgoA-BYBgBcBshcQGAEqCjE4NjI3Nzk2NDJQBroXAjgBqhgXCQAAAAAA7PNAEgoxODYyNzc5NjQyGAGyGAkSAvBZGAEiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE&num=1&cid=CAQS9AEABaugfS3crWuNBTpRkwV5CB_PSXlIsFtyKq_LSBEIA0M6yXMhDspYQ2wZ0sGhE2fkDCK9aO5lmbAo9YmOHpvc79mFJZc1jMjptnil8-vEarjPy_VYeGZblP7V4nd4F2AsVxAi-Vx6GsD6kUqvMKnS87CF9_3ITtcDTXTrpMsh23dPrkls2F1jhfyM438WZj1O-MQcVj38vvv9jfaBSDYVFyWzFYgULd-tTJyP7cWsZoB9WzHQytkrktiaodTYXBcGEK6xxZMTEseSzH_trdJX9EWn7qsOiyv2ccEo8X8SMuecEf_-J2T1wojZtca6sK5c1sL6GAE&sig=AOD64_2BDEIVEME1wCbyh2ORkqWdRsL4oQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMI88new6S2lAMVTjBECB1KGhggEAEYASAAEgJtG_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWZGeimNbEctfLN2-gYjQXv2e6aJP6rYtoEJFOI9gv3U_FRLDdvLFaw0RyLYEhdxfhCzhFD8_FC30K-GmNqVjp9iL8waYE1OPhiuu1WtKqkibpvgGXOw9LFwZO7arSm-BbN4iQc_1gyLb85VNNJ7WtwUCZNeMh8xtIWQ4li1zkcU7YfevJtElPJOIGSzXztE9ba_pYt1Q5XgyFYyrsAOrFUGHM8_OIc-Zz5d-c19gVxpi4wflc4h7EV6_e_AZU_6wdZtEd2fjsOZw6HsbzAi0vrRla76FciYEHrOkeRVknfXF8kiSZWInvB2M_lsqb33Zr3kEMMqinkr3Q83msRwse_WINS3yY4bDWTDJsbC1F6TIJ9M_50aXmYWcG2398skk11H9R0QH1MKJ1C8duuAKfwDpfGHQMATz0RpBMRlmjtL7imkxNBw6iaZi7g4axoQ0A3AalXuGOHT3qBUJOScT0i3jBksjfI6UOHez2ic1b_AUPwSd-XD4pxHljyeo1v1OfRS-E-g3sK5GjzBQh9Nzs7KZ0kB2vHVzdZF02bgfOpiOZKuZdB3NxsQDu0fVY5nhNKcFcwPvmfetqcfeBPVSQ0gWgBZDBSogA6_OXMRTuS9Ax5KuoTSWKQfQm-L5uWc43ENHCCOg-5y85sRARInrNhagvQ-PfZASsO-DgCE9Yej1vNQ4vSz-VOWJ1swkEhYXifbyDnpJZrkZIk7IKjvD4wLt10_BrMH-vBYN0Batmw3KA5RQz2RFMQhewsO8rXp068ANk3En-gPhAqUrjPOVbdzfEh4i-zdjmUs4GfIPv3_SkwZYdoIiO_UwTUNDMIHQUIyU5PYfEJX8A7DwHjCc3PXtoqA7ijfOZs0NfGa1pwgjEcC51IHSu3TrD-sRkOSGF8oqHGch1EnuhtBYJCe9TDZmAUAhHJMpsC95Te4aDs47pFJcSL0gBlWa8nJ9rI8Vc4sBt0YjtVU6dtbMnRACP5D15bk3F1lakBxtlW-WXFFLIiF-08Ms2xPEEBi46ywE4JA2XRiK9zgvuuFry7TcceyW8SQKQoHMf16Oy0Rpv8LUN3UYA4J8lwEyqw8cZFg5NoxBwwDyHxcyRO36D76z2wO_5jyh4xYul26KjUq-rToHQEvhA-ofD2uXTbtozbkfHaFNzmKBUci9w9gvAmynKYp420rfTSvXVw5NJ8hFFj0Ky6OVS2L3_rDWTrwuJZq-8f6ynR4vC_-2ImoVB9hlHOHk8q83XmieuAm9VuAjKUWUZE0vS5UtfOhUTzqpjNgTob0wICP6Z_Z0stoeMZ18c31qWilIK4C8ODzlCdfDxkkOzY-u-eYTP5IALg5HRyjZTQMlhVy3FzxxhVZuRhNV89QXrYut25yE96x9a2JZqpf89XnjcGJkva6iu-cMjgru87-ntIO3X9ynEu3aGJ6KLZ3_nTUHRbG5SdfBJz2vJ0dnOdhayqufdrT7MM6DpQ4ThS7ajXM0Ub2c7fXeET_dSa-ZzjrH5pwj9LSIjqMt6-slZS-FvPep_2vK0X7eoFDX0yB2LZr-LQq2PfJjyVS5ArrzeOQi0DJ_Wtjj0OgDyleHAhdLVqyBAIMyuZqf_-mUl008DF42Ewl5U6y9loCn9q5lptJualv9T8zFgHZwQ-JgipmIXpY-392oDWoHbdSb0lzgSWl29wVlbEtEbK7fSSwpppEoc7mRzfOlNHzy8NGLbyC81-VXh9lJ65B-FzsRPO9qoOiK4-8vILl5Lmi9cj1u8yKbXu0suuKcCQ5kSDb98kMyf_X5vCjGDmCh1VE7DHSEgMfeSMZ2oEUjYtLXKek5zzE21l4BqU4fFj2npphtYeUdKEvZ_mtImE528XULNrai-hKFBcalWloZ9rXr19TpLR3F1rjthbTfrZ0jZEtfWDny514jFt4u2PLxvI5U_jO7sBNoREylz3UL5D7NzMBcOmmfCkAoKyKtotYHZnuAFPp5B16N3ZGcziJB9_s0vIuqUpAaW7Vib24nQVGGj58TQ2FmRwgHrw8kQJ4ZsX56WnM1cN750UohHWCp-ajK083RsMBSxa7CEFOZt_f33Hdv3isZieXZfFCHY3yxLd1dfBqXyfMKjZY8E80mrSRpLO4Xo1NoFf8yFgjjUgmVs3SJUk06nY9MK3jsPU3_wPjMQAE8JJ_v5poyCGkVMFjNiqTeEc8mA7u3ib-gjOk88wnmWOWVpNrUKPDkomE21mlfybf8R6vip_wRh1_Zo-ZK6S1HzQZ_ljZM2NWbJ_fLj5MCLGzAEso5v66aAc2M-0j_vMKpWqDbGcaNffTJleYmeSsRJLjtpMlWYfj-6uXsYTwYd0vaV5OZm9iCp7UM4nBXfmj4_nxDgo7QNWH7jx1G6cxiRzgJm69bxk30Gm_uJKbdPS7HlNSrh3Jf2cuOA3SsQOQCq2sJyilHT-Gk_fp8SOTk2209i-YOo-Z8XG9FN0edvzZog3eyXptcebLNoWQxEivixEKWjy&opi=122715837)
+
+The *zmq_bind()* function binds the *socket* to a local *endpoint* and then accepts incoming connections on that endpoint.
+
+The *endpoint* is a string consisting of a *transport* :// followed by an *address* . The *transport* specifies the underlying protocol to use. The *address* specifies the transport-specific address to bind to.
+
+0MQ provides the the following transports:
+
+*tcp*
+
+: unicast transport using TCP, see **[zmq_tcp](https://linux.die.net/man/7/zmq_tcp)** (7)
+
+*ipc*
+: local inter-process communication transport, see **[zmq_ipc](https://linux.die.net/man/7/zmq_ipc)** (7)
+
+*inproc*
+: local in-process (inter-thread) communication transport, see **[zmq_inproc](https://linux.die.net/man/7/zmq_inproc)** (7)
+
+*pgm* , *epgm*
+: reliable multicast transport using PGM, see **[zmq_pgm](https://linux.die.net/man/7/zmq_pgm)** (7)
+
+Every 0MQ socket type except *ZMQ_PAIR* supports one-to-many and many-to-one semantics. The precise semantics depend on the socket type and are defined in **[zmq_socket](https://linux.die.net/man/3/zmq_socket)** (3).
+
+The *ipc* and *tcp* transports accept wildcard addresses: see **[zmq_ipc](https://linux.die.net/man/7/zmq_ipc)** (7) and **[zmq_tcp](https://linux.die.net/man/7/zmq_tcp)** (7) for details.
+: 
+  **Note**
+  
+  the address syntax may be different for *zmq_bind()* and *zmq_connect()* especially for the *tcp* , *pgm* and *epgm* transports.
+: 
+  **Note**
+  
+  following a *zmq_bind()* , the socket enters a *mute* state unless or until at least one incoming or outgoing connection is made, at which point the socket enters a *ready* state. In the mute state, the socket blocks or drops messages according to the socket type, as defined in **[zmq_socket](https://linux.die.net/man/3/zmq_socket)** (3). By contrast, following a libzmq:zmq_connect[3], the socket enters the *ready* state.
+
+## Return Value
+
+The *zmq_bind()* function returns zero if successful. Otherwise it returns -1 and sets *errno* to one of the values defined below.
+
+## Errors
+
+**EINVAL**
+
+: The endpoint supplied is invalid.
+
+**EPROTONOSUPPORT**
+: The requested *transport* protocol is not supported.
+
+**ENOCOMPATPROTO**
+: The requested *transport* protocol is not compatible with the socket type.
+
+**EADDRINUSE**
+: The requested *address* is already in use.
+
+**EADDRNOTAVAIL**
+: The requested *address* was not local.
+
+**ENODEV**
+: The requested *address* specifies a nonexistent interface.
+
+**ETERM**
+: The 0MQ *context* associated with the specified *socket* was terminated.
+
+**ENOTSOCK**
+: The provided *socket* was invalid.
+
+**EMTHREAD**
+: No I/O thread is available to accomplish the task.
+
+## Example
+
+**Binding a publisher socket to an in-process and a TCP transport** .
+
+: 
+  ```
+  /* Create a ZMQ_PUB socket */
+  void *socket = zmq_socket (context, ZMQ_PUB);
+  assert (socket);
+  /* Bind it to a in-process transport with the address 'my_publisher' */
+  int rc = zmq_bind (socket, "inproc://my_publisher");
+  assert (rc == 0);
+  /* Bind it to a TCP transport on port 5555 of the 'eth0' interface */
+  rc = zmq_bind (socket, "tcp://eth0:5555");
+  assert (rc == 0);
+  ```
+
+## See Also
+
+**[zmq_connect](https://linux.die.net/man/3/zmq_connect)** (3) **[zmq_socket](https://linux.die.net/man/3/zmq_socket)** (3) **[zmq](https://linux.die.net/man/7/zmq)** (7)
+
+## Authors
+
+This 0MQ manual page was written by Pieter Hintjens < **[ph@imatix.com](mailto:ph@imatix.com)** [1] >, Martin Sustrik < **[sustrik@250bpm.com](mailto:sustrik@250bpm.com)** [2] > and Martin Lucina < **[mato@kotelna.sk](mailto:mato@kotelna.sk)** [3] >.
+
+## Notes
+
+1.
+
+[ph@imatix.com](mailto:ph@imatix.com)
+: [mailto:ph@imatix.com](mailto:ph@imatix.com)
+
+2.
+
+[sustrik@250bpm.com](mailto:sustrik@250bpm.com)
+: [mailto:sustrik@250bpm.com](mailto:sustrik@250bpm.com)
+
+3.
+
+[mato@kotelna.sk](mailto:mato@kotelna.sk)
+: [mailto:mato@kotelna.sk](mailto:mato@kotelna.sk)
+
+## Referenced By
+
+**[zmq_cpp](https://linux.die.net/man/7/zmq_cpp)** (7), **[zmq_device](https://linux.die.net/man/3/zmq_device)** (3), **[zmq_proxy](https://linux.die.net/man/3/zmq_proxy)** (3), **[zmq_unbind](https://linux.die.net/man/3/zmq_unbind)** (3)

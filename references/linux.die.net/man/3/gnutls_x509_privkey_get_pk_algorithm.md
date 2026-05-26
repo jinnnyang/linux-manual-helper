@@ -1,0 +1,48 @@
+---
+title: gnutls_x509_privkey_get_pk_algorithm(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_privkey_get_pk_algorithm"
+---
+
+# gnutls_x509_privkey_get_pk_algorithm(3) - Linux man page
+
+## Name
+
+gnutls_x509_privkey_get_pk_algorithm - returns the key's PublicKey algorithm
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**int gnutls_x509_privkey_get_pk_algorithm(gnutls_x509_privkey_t** *key* **);**
+
+## Arguments
+
+gnutls_x509_privkey_t key
+: should contain a **gnutls_x509_privkey_t** structure
+
+## Description
+
+This function will return the public key algorithm of a private key.
+
+## Returns
+
+a member of the **gnutls_pk_algorithm_t** enumeration on success, or a negative value on error.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskW63ng2nb2k_f2r9uRK6ZZ8ng0MmKLYrL9y2Z8j5uuysRaJ9CMHRhDdk-8CK7quT9tMCP1CaPMJMBtjJt7SBU9VBBBEf32okWWWLOUYZE4Fd-XWsp5ijg9o5VUWFDQgFbrUHhUr65YSvlEu1lhXQZK5lVUQwk84juev_z9QvJoYV7R1JwqqaER6caISS9sUnETEKjxwqTCIj8EgycgrtZh77C509SnYnswfh40ABxTwshkZ1V2rjZzLi7TrYKJcF9hDWBZkLQJQ-6gZv2wrN0cBSptbeplKgyPKlMIAUVRYPtsN4XbVdnQfNrRDAtsXtdONyu7a_kW1XcQ_dA6rPHQBsmu5XNyzq5eaMgYGz4g-E9QokIH9DY42JqcBkRmKAkRy1T4facRLiROU83AHZCXLs3qaRCdYQOXqLUZnNEC0Ep3EehdNeZox8pcDpxWtJvVPtKLwKKZg8UzhRxB4VVwpg9VrpYPT7Bnce-mCcKIvfMokcGcCyBEh3VITfBtAUrAfd9MFZfMn6-LycLlxK6VeYu7633mu6u6kZj6xws3vzh1iYMBFaw4U_RPoMD4Vq93kYF7jPKKRLLBkKvip3Hkp7D0LYaLrp-0b-KSABXJEvtipnf77s2q89q2zPpOizywKlRgAMDSIdIdF4LSlHvAl-_wwAn6_i008NZvmJYxXukYKLp3aQn6CAM1l5AK_yxB0xpqKPRcOWO1hJ1-be6CXxIzgissTMkzluyjt3Cqd3Xud1xT30-bKxjDaCV5CgdLb9yh3Vn-CfTM3WmW_Tok7pivcOqj242P6S4BjdRRjJTmPlsjC_12z-Vf9nic-aXazzuWc-lV_7a1wajyj-JEAGIxtwIZun-VgOFqNxeq0hICi0zUY5RIsKM-GctnkmA9hYEqgMELhFJtBMHQGBaYWjn-sYDSEFRd7UolbVx93zThq4IKwo9TafP94tEYCDJ8SQ8OP5xuhuIHmVXwbpbOBLCDiiwp6zOLvqigWHLvv9jSjLTIU4FhDG7ras8iLoNI94LQMOpFrLTH5Xr_XfRPDYxWSEsawR_0_scWN2yiKN1FkgRRBZxwLc71se6Rtz2KiFvZ7SQ7grX1Lpd3o0YXAp_n9Bcv-j72fUYljanD0TPAiJNikOw0zaQCJS2N80Yng9Am6jsOavBh0d7StNhgTlGHiPhIN-NocznU_5BZ_mzxDBwa20u-VQcduvr8N_issTx63ugcjNUyqE7ZtDQOLCc-iKNu1tpdxi_ALy4jLJ2t69iaTTp293m9wayzN_zCqlVuOo7LQDy8Li2TF_89d-vAO597-WJxInz_KWsWzT4mqfm9PUlB4FhBhFxj7xy9quqZ0WSQ8ZxqkH9VJnwLOzQW8844jIfJ2EbJsErpRnRmUhuhiynba-5oOOz2SRZgm9YQRmBU0njCePOEr0xgASBV0-jiErSRrzHZpAUQ2YB3ekft6G8snnKbCT5Lr8aGoapHNZZIXBnw8D59GIbdj1iU-Ps-CmBkALnvMqJT-vC5C4X3IK4FE51v3rw-ku4UU1rsUgkNNkOT55DvjQ1gkPmCxaKfxXjyJ9XwhrlzJXRanctw7aRIyzPZ1Lh2qp98I431r1Tx1PLjjPw9baKfYc7HNsBXxVPaUiQqBeu9uJoMUfk0Wul18AYjLvCwz8m7EaWW0zvcm9Msu3Iyw6OXJPJODUp5tN0SZnTKnVsUgYzHAMTV-SwcM9hDQ4gbiK_LMIBfPHO5WHZ5mjFockJMRqVQOx88p4Koeule355xqXEBZtHbrvV9Av_CKy-5XlXkmo5IdtemnSe-oV1ShtN81eSnVIbMVkrCVulNygpK4EBzI7Y03tySnqx4IHMgq_VFsGTOziRJIKfEaLUesKCebBi5mK7qyMEmg5uM5KfPbMTAP2QfcRSsJXRu_2-3Vg4DKvJzSQA22-n5YP6ubRTtgjQF7sa9vwyowhOdAFoD6zyp7kVprVziojQyYbE29oG4EQC1r32arwGUov3mZX9BQ8fAHZajGBAQNPuC_bPaSlpE4zVA72a1KXWVApuJorCTBigHptCi3H4jsE6xn7BVWk314Z7r5BsFudYbBdTrbGho6KEc3s_i2rhrRqiQSlrWf2V7F-5f7RDaougSo2Yka2hjTr_jF-d_vUKKu4Ns2xxlTP00ApZPYqIWTbRAuptywLp97pi_bllyzvt80L6cBaiUs2GXaAj333qnmU6wwgR5gHydn3rwHvgTzECU9ERuSr1uteyDad4ENJ-JWaO-hChfg6vJKBDJeX54jGbzKbczOduLm_NjNxJ-1-_p2URvusweU98mtKB-04aDshmMmMmnwuARQlXk4-V4eKmke_3qz8efyn1PjPWdJdRc9lcVzQOZLKVz5rltxGxGl68Sg079N-ZrFYhmrJNuHdHrOtcmsioRSEZD4KUOQta-5yAUuG6waV7-KQJSiA46vumGGB00lNJ0J7GmSRhfLj2jFS7Tpzu0LhAqk90q317SOaVjdWsvPNj_vILSLaqtLtFOLFRDQwEannwVY76C6IMBi&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaT1M2IaMURnxvcaQBYNckP6fi3zySAzq3QPVPjjIzCIvL4a4MHGHtTHduJmz-0n1eL0_C2CsxfQoh-IBUv-8nhx8_gXSw)

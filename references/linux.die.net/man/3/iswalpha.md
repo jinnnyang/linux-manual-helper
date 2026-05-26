@@ -1,0 +1,55 @@
+---
+title: "iswalpha(3): test for alphabetic wide char - Linux man page"
+source: "https://linux.die.net/man/3/iswalpha"
+---
+
+# iswalpha(3) - Linux man page
+
+## Name
+
+iswalpha - test for alphabetic wide character
+
+## Synopsis
+
+```
+#include <wctype.h>
+int iswalpha(wint_t wc);
+```
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-BD6mQ9V-MSuh87ehZ6sz9ssxMGInWL6Qm5Tjb6G9tl14iEw0JwOPL5Xaixg6dI8OICQzDp0vpvqH32iWPBb2owuf9I7Ne3YSCXzl5qJJk2NYl0NYo)[![Advertisement](https://s0.2mdn.net/simgad/3186243243671837807)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsuLGt3nakMPX5bzHcSNwctIYOmrlldHsUjrAfliger8Wg-5j_kiXDBczqQwEsiB8auPsj5tli5m7beraGX8rd211Iw4lmP1Ga7J5isSaAHcEGQJ29Xdko5gjAvQ_vOj15vH-jDZX-AwbrvfZu9PTPLiB1Wm5WJ9gwRRPCmTB7WTiM4oJ2ZN7tv6ThD95IOATqU_5sTTjsgV4oLcnj6vx6LgzueyNWEYvnIqLebBwjHN32j8EphBxynffoVsGdogeC2LlZ_CXP6Rs2oXNyF6lbI3AwZk2BnWMKqUyXKCBvifd6jOXGujOw4XxzmWiqEb5PQIY1bQmCjt761wSCLyuOEhoEdeF8QbDMtPzwexdUQxCpCHyT5Rml4LVpx7ZmhlJ1eDOHZwJ8wLxFGyZFkIxv67M5f9Iy0BFeOacrzrlV9SkXe3fob8wOmMgvCMG6SJ4-8bozWk6UOZ-hfMf2q6LdIZrvdf-7UJxUZuPRZcqmfvaZjjTOz6MDlqWBUQlZwnFoY2lBgq3hejMxMmGBc2eqxDy6ps0VlAVK5B2mBzProLk3kr3VQIDKejttoncZEcYrhp7YS1UcxLewA4AG7nYc1IMHgBxrKbCbAvx5beXEJlFSSLKKx6OHNCsioAjFBuATKzNCiJcS2rPbpkcDVKOUSQ1DErBkm9CvbVFZSpzdW9llhUozbk91B8R56Fsx9KLKic-444xxm26KwUuWsHi8_NXaocixyJ6BghvtJWoZosr41qdTsAleWOV79dDhqh4XrV50nlDO2LQ5zFOwcRsm31f1ZRMZs_pdDBEILFG94ApZ3lkAJME_T9VnW2LqS1gJBH9_ly7diUMeLJBwbx0Y99yE9mnTZPFw_quEPheo1LnJISAbMNJQx0faCXzQXbPTX-7MTWbWjxCtuxXROJLfwWg8A-DvFXcuPuv1RY0DvPXAR1qcqfHPRPCoZbABkoTp8P5sGabw2arlxdrjO88w54fs-A7Q-FGvnoVSfuUYHnlgoa89DY1NPtqkkYtHULnaX9BzFrAEbWDqEEguZEzBb6evn8a82YOfGMhD-l2p17Tq4V8PcmkfvLdVZSUNOBvZh70I8S3HH81vjAw_RhYmN73t4TVilBrvhkAebeXj7yXzso4nrorePCGf7ptS-oR4rIU8KkpTwxUfka-Ln73oCfzQSCNUK9JlfcrbkKdO1rSxhkuqRtlk7e1OD0abGhFJFR471REh8QqVH-_gSrGTLnEvAEzaATSArSnC6PZ_8BktudnzSGlO8xZu0nUJmKTIf5HK_f05L5bvmsPNWCgraO2keMzA7hll3RcWvZ2ojRgCU1wU8qeUWkSecepMD_rqTWZ06TqQfsKADOuZ2PNnZDVnfZBRa8pxhqlRUlBuA9V1R-n8hL2bNDxhkiifeNaBtj-X99H7TUeqYNqaS6pZvb8WswyLzEutYaeXtiw9-XREKmk6zI8STGqZ2t04sa2XUGGLmt3WcCE5yjMUXIJPRz49aQJgLQDa7HIx1dOeoL7nRE50aYysgWG3WobaO6OEV9fnfxV3AVFFiSSLgciQPNtiMqTgqHlqq9lr8WZJ2626y0uP76ugJe_hJYPDYDM4a5tRPl2145baJRGjvBOYg_WEcNYWTRJ7ZmSHQ512Kg9eGdUobASbd6cdw1Gwl_rX_wTfOs5W244_FqZqIZBKYrXqCz0jcp3_fWOMaUnfg&sai=AMfl-YRAAwySdBFohxi_EiEHLDAqegM-i8I2DJ1SbqBj7BjpTMJ56iZIMKMnk6X8AEfKYHkA330XEMKI77Cvppvx0i03MKHTatfmXYCM0TDPXbfBYzJIZEqV0DzUmlk2xv25F1zQZwkMXbEzKPmAHzdUOuHf-9sQUaZPY585JLaik5WWIRrGoV93zCbWfI6cNsRgF9fu_ic2vFZReKGDKROdYbHa85VJ-TphycxLDp6QT78iujwutvxhwB8RRqYGcI4VlrArrGrFjEisHx2XYFUYOEbkGXP0uoS6jm249vGqTw0MVlRZK7bghBQBXQSQAgJFYh34Ml8iPKZSdKNKLNG7kdUmzLGYHjM1M9i3taVtg2IHGSWMOPs4DefxVfzSZPBRAx7Y6yB6KvsGAQLdTO_ZkEkz3PWXZVi1WrnxStdlLgCri50Su-8CcC2KI6fYFHVrgE_SJ-9HLWoYOyG2zQ75oGauAFL1yIlvCGQ5QmnuF8PDM-fVQ-Hfr8yb5ETk-HFc9tcWsjufwmdWdGh1u8O4QunCYJaU4hXhY-4FpthvZe4z50golh4-s9n_aTwKDmdp3zdO_DQTsf_wADatxnFrzxM-LCIxEG0dMLSsT8K1zmsQSVHJqWUJfJ5HbQyJLXlj-1aAhFWXP17RKhyiCAcFd_TkKLvnC42osQcmwqDX6A0GCbbKzJZs5EVzCWIdVWW-fKUsMyBJytqzipS0wW1kUXS8W0hW91CkT_eBt7hQsVNlDk7RzSbmGRVhEfzd0pkPTzTriljT-oephFrPwCqlQSXdP9fZIhEhRVorEdBgb85JVVOWf9cR_M5eHdkubr-htv5r6L65WZKCCtWnILqRB5sAqYQhMzbaT38W4sOZCw&sig=Cg0ArKJSzCEjcvHyACof&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWMRvt7sM7_1yppo5eOSdfS9TNMpHjrw-SfhXQ0N-4EcDPUgYVT2TiLWJoYWVQGP0rbT0ggiD0hZ1PGy3xcGXJ0FXq0gg18INYp1675AuewCyDVSNIkgA2UJcSVQ6jUGIPQ39ioaSuxolBgk0vAI6H2TwLryFjdrCvyGTMY7SJZE1Ght0YthsH4MBQ4rkYGggLqjdiPK1ehISMSdYUiQzsOVD8M1TLCYLgzI7b1ndHDeyqvjLQvVwPE9gGL1uOZuLrEQuqEMbuDqbzrwgcEuIc7CMeLssqRZ7j2dhD4haUyOVMlqp0m8Q4qYdjJB5YYzNfeT8Yq0tFNam9d98fTCdea_UiB4O_nXbfI9bB2XAOq1DR242853A94oUQpC6eXXgNGabxOhoht2YmeLImSRuWtyR_TSlv_4IgoJtnvbdIHM66iWJCnkAlhMrkjBOOrAtnvze83Adbl_CALKDVHx55eMx7lWb8X8eUrRPlhgoSBDpHpG--qYHDLXgMZu0G-TBUZ37LsIKrmiE7PixXpQTFXz-Sdp9W8bMi3AwPesY9tEa3-ejTDMpwtPN2sOW5p0K-gPuu8pAlw2iasUTOs2zRswE70m1N-8WfhQtEe4F5wRSafyWkn6pD3AW9vlQtZk1csFdY_RkBBALSwckpAjtRMKGrxE97A2am8Zj2aWoL7sXvh5q_3YOb5CgACe6kZ1bRjQK2P3fw53q-qSDXAXF5YGlKKR1lKXCUhGe7CEs3ZFRQ40cDud7TIZqjU0xNRiVa5H9Q3w4RLwZtEyrlpgdH4MiXMyJvB3ZWUiTu09w7V9SfmOAjarvxbrpaJDaQoecbn9YAmMfneUo1ghe2L8c1HUqhenX7waO5drcS7R2Y89gP-QhZfxW6cGx2omY5vL5cwXrJyXMrPH6KmMXTc6a3mOyAP-XwQK08x3xyxU-2SPid3as2Sl-V8QCX5Be3-uFA3fInzKM8UxcDBnD2MeWhZI8TsopBNORmXCrvvaR1SWrV65S3CKEiKnIrmb1KtgqyR0QFilCjqjGs3EZZ2z_2UuVRu446UXkcQcKJdbeMBYz_OIdeKvxSDJQuYHFuskiO7b2-JrXjzfOMmSocRSts9nx57x8h6tSUiUj4NBCsrFoJLoprplNekQRmNd2StKTsuo64qzXYMoWKP0iQeLeJ_8VsWTogRAwP2pb7VYI1l2cyYG_tCHmTpmz0izV_fzIj0fumCCfECE4rVWJm8rGFi6ikXZ_lmbg9goHbUea5-KkAyev27ArXD-gjvEJWHcoloo8K5yHJFnmvA6IjjfJbR321ljnaYCgNanVXtn3N4567tjziL18ic1z32XhsCa6p6we66nqlk_NK9U8P4pMVAzjxKiniGqpdeUGmP1x5catXSYAeGiu0r11Y5-B8dMExB2EygZbL7JjYw78mOaygeFVQGqh2lTHmnbd4GP5MSpUN2vFfUFt90TcBSsyuWC-cyZbcXaNoH2_UI_KC3mKoVwCABBvE2iVhClOOPXkrsvGfn_cZAd73XBuAN8w1omE01iu925JpECxMfjGeLTx9AIQjZ6LnCD3L81W8V5vJBWBwYy6iOmZqPGG8_2zu2h9CXAI4moxuFyono6vEdM1S967Yljeqioti0LUib3XS9vR_NSPW-dVT8pnZ0yz61u9bY0KjXcuCEDpC5Ye2fBvlIFJc1DFWfgK9UJn0hgC3emMOZnj61JoHhM98U6Z5w9FsxpuGEWvI6XK-FE1xJkIoeT-6t5qVvqGxFpiFjeAuoQkQs_z3DCmf0anueiqYlua-XNDx1jZHHnOv3o0ueT_TqL9Aa5Y8WffBmWE4Q0uYjTe5JcjgBQBLykYoywrU9Bft03cdCmCVL2_cAh-xqkRcncXTim7_W1kf_ka-wbqseHxAFDMe03effQ6T5dbPreg7FBcZ_wow0St6v5oehMrFS9UuoM1ldIRsX1fio6roQBgsW6Q9Tsy90ixNtEOOIpLqsvsf41MPS57wAiKkC1ZKpu_36icmtvba7f4ZOqaQ3Aj89BjznAvLymEqaiP4JCDbQ3wiArJvJxSQgp3lIsNx0RFWpvxVxYidLXMeODeNjyv_zGVj4HywzCbfNZdDtqN2bH1er0nMWJdykg5PkxSVgPr8ACQGdSsdDfBLgPOGFseKvAlTuNRG1HslbgUjxKuj2_KrOTS-RSdYgaZhiE7_EMxY8k1iYBj3ZTHGh-wg1XqQrlHBdbRQkch2j5DJ6-KJ2pve6mLS8U4R6Knnm3nm6fijIz2fd03h4Tzw3vsfQCG2pv05QupiDX7uPsBPddp3fbozMxMmTtwGt_WIvyM9AyIKFwT3U3CD6J_fJMcdsdkTS5Vq7VQUI0gApFjPx0tcYuA1FCETz7sUzcOOc4MtnvxVg-oAY6iTbvXvBn5cvHUlFXJe-mPIRIlICKWCcaA) The **iswalpha** () function is the wide-character equivalent of the ***[isalpha](https://linux.die.net/man/3/isalpha)** (3)* function. It tests whether *wc* is a wide character belonging to the wide-character class "alpha".
+
+The wide-character class "alpha" is a subclass of the wide-character class "alnum", and therefore also a subclass of the wide-character class "graph" and of the wide-character class "print".
+
+Being a subclass of the wide-character class "print", the wide-character class "alpha" is disjoint from the wide-character class "cntrl".
+
+Being a subclass of the wide-character class "graph", the wide-character class "alpha" is disjoint from the wide-character class "space" and its subclass "blank".
+
+Being a subclass of the wide-character class "alnum", the wide-character class "alpha" is disjoint from the wide-character class "punct".
+
+The wide-character class "alpha" is disjoint from the wide-character class "digit".
+
+The wide-character class "alpha" contains the wide-character classes "upper" and "lower".
+
+The wide-character class "alpha" always contains at least the letters aqAaq to aqZaq and aqaaq to aqzaq.
+
+## Return Value
+
+The **iswalpha** () function returns nonzero if *wc* is a wide character belonging to the wide-character class "alpha". Otherwise it returns zero.
+
+## Conforming to
+
+C99.
+
+## Notes
+
+The behavior of **iswalpha** () depends on the **LC_CTYPE** category of the current locale.
+
+## See Also
+
+***[isalpha](https://linux.die.net/man/3/isalpha)** (3)* , ***[iswctype](https://linux.die.net/man/3/iswctype)** (3)*
+
+## Referenced By
+
+**[isprint](https://linux.die.net/man/3/isprint)** (3)

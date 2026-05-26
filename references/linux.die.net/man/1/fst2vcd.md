@@ -1,0 +1,45 @@
+---
+title: "fst2vcd(1): Coverts FST files to VCD - Linux man page"
+source: "https://linux.die.net/man/1/fst2vcd"
+---
+
+# fst2vcd(1) - Linux man page
+
+## Name
+
+fst2vcd - Coverts FST files to VCD
+
+## Syntax
+
+fst2vcd [ *option* ]... [ *FSTFILE* ]
+
+## Description
+
+Converts FST files to VCD files on stdout.
+
+## Options
+
+**-f,--fstname** < *filename* >
+: Specify FST input filename.
+
+**-h,--help**
+: Display help then exit.
+
+## Examples
+
+To run this program the standard way type:
+
+fst2vcd filename.fst
+: The VCD conversion is emitted to stdout.
+
+## Authors
+
+Anthony Bybell <[bybell@nc.rr.com](mailto:bybell@nc.rr.com)>
+
+## See Also
+
+***[vcd2fst](https://linux.die.net/man/1/vcd2fst)** (1) **[gtkwave](https://linux.die.net/man/1/gtkwave)** (1)*
+
+## Referenced By
+
+**[evcd2vcd](https://linux.die.net/man/1/evcd2vcd)** (1) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUBEfL1tvaUVXyttopmckVrrVNjQolFr5mcD36mcw0K4uad8MNyese1eIhGp0lJq85d_tPstwYxl3dJ9BApSzeJICy8OQkmBzsyO1cMj9NDnYZkXw5BPtuHn5IUIe6Q_h2ci-GFMapcBJpYpBHG0FB0Jkvs6b5vSPWuJKeYMrBh0VOAZLfPn_yg4ZnmgTqL5ORRiKqgZXGLBpC1pTmwGAWDwJSSOfr7wEsbxM-Xc9ybs1dje7PuSs_zLeW7F_B62bnK1ltFLyD7iiB47Paz1eWmIz5YOVuEyj4ZnONmBCjgzzJ9fd-mfwGrZyFrsVdo5jkWuZVxCcx4iC0kfluFe2ZcvDuc2wLHuLaOBCpOxq7SmJOEj2eNpe6KtTL0qpo9Ex1miAGkCicGPbmWOutNtfGY1_TBoqdhmS-FoVIDP2hw-t8Ro90luStHfLUIuZRTcu4VmP9JUaQKnNXBMzzc6bwv0HMnigG5hhGvTuo_z-xLGNWncrgWRvpK8dNkrq_Y_6fCpRFU8pEM7_H5XB60sPc-VdWehBALTB8smZVh3cNw9wdG9yow0GcMWfUJftXXl19z_AEMengzutenFW09C-Rj1ptvnM-S5vs8S6_ZXycKXar4lQwvGuVEmTFqBlHn92u3OmIphyrDSfzjM2hWYphvOXfdRdU_SuuzBUxG4EvVSg3ISeMdJo9PlqL2UI5VnDTw8mlQahMz2zUaRzuF_5yw0N5HPqDiXIgqD0jDQCiZjmOnptQCzYHbVc1XOMrhXiJmgILylDSB7_aa4UuZmoBH3dCHLoT7Fxgzfqt4v6HlRLh9PD8huPGyrjm1-kMfyjh-pqtrVwhj5LW44JEcl_MR5kjjq1-lVxnH9cWZWSlCRl6Q909FTVmtflW7adNB0vOmSvGjFf8I7eB0WYvBrqAWveC8SRSwO0dQGWcGDRayy4f27epPAcm3Mjk5m3IKcZrPvUq8L6vB9O7Bhx3UBW8Ax94ECst5ApAC78_3IM-_YyGQ80Kp3ma6ocMCAa3vm3F_vJxVDmTkx5w0vcFrI9K-WqwZMEsHu_TyP-CHU68znbU0C0MzhJNd-WDbyYkIucJ67qwgXqVdpHvbknjUypRnTlju0wAMNXnZsi-fzOKydFCY1VsE0bQIy51hPNfgOb0EEDdVcMcX3r-D2Kx67HoBHIPrDOoZLYfse4nwZECuFxM1SHjWzAWpm7TjWgn4PUYCuKiueW37Etn8_j4403c37Pg6BSIT9g4---xGQe5hxEsm-yhICJMzCcVEVTUewvllYBtEm3GlT6PXiczWgDYc3Yx2YJ2Psi7QE6zgbtVqs7DY4WQ9jilKtDdvJmlyRX2zvG4Xf1gE2iVVSjMDdcRvykmULdSRdyzAnCRceyVT0ejsyCS8hEBBXpnV3P67Jj_g3qHevxJUQDMTFoWvesppxkNjqLydE5bjdxzH3d0g56BOcwchu7XyYlS4g848xV3O-INBC1i_3a-GG6N1UKnDBXE1A5lCXAI7TRrH1XI_B1CvYfGNNRI6sgT93R7JMf8VBjsyocgdtMpLl08DHyhaIdQUzmqGV92gx1mzcQdTO7vV20XVOrKoNLjnTayIy3Rn7fwCLdQRJbSMe6A8BtonEYJeGHz-1TfG-iWVq1rK8PFDEEIQFQ1cht1AndgiuQg6eLGMrWAJOdYHyK9cmNu-mfr5YEli5wIYqlUg1kO3TOEWv3_46bH0DFEmwYXCWrFPg1CQTN_QzfkP0tOWUehxMoouMP5qLZRI8k92bdISIeXZy4u5fjigrttywJwLbKia3LDS1O9vYcqbBF1f9x9MnBpzR0xWzlUUVx3AGvVgcG1KY1Al3vj_XhnCPtlu107tEIzQW_OLRONEwUtZg48kXCgvuOVpj2WonqWfMAaR3pILTuYOlvO8YW-omSsypILSYunJVrnvHuiyY4rbmAT3voYlzxi3A27Ou6a5u6koeUPuwnRaZcgbsQNNEOueVKoE50B4Z5zdGvhBO7ARNesoO3bm2gpyfR7kDCDV6-XebAzb_NgWCyaI3WOs-Rcev0A2mQ4iPwbDJSCZi79puujOyhjZdGFnCucQyhwfpuyIcBKh4tXPxzdjGMqPUMu_ER50sQGoTW0_GdgySHVDJa8F56lxP2c8ehkv1r4eD_Ocu-d18JLvzR3N_IHQ3QyCWh5PoX19hikN2GpvSo247EAIZ5n70azhyKGXvDXvrVO_8iIS_1MToLyeqOedaKJ-sbzAB8C6gKXjXjkuK6xgG-DCKTqrn_fFGuh73qWReruWJR6MCLJhrQDcZLKiscbcW7eVl1j4XEu9jHYLhBOZl_UWpgFUeHIvwiorwnB-XZ1nbMJJTonhNsvjdrKIS6R8A1epOvO3rfYN20ru9x7jZSHoto8jiMI-LzwVZu5D9h-N2q-4hrGAElFQG6NEWlo2xIr65KN2MAgKjEKzRINJyb58HsjjYWfCysyXzrJp0cQSLTXWCdlnFHVzl2H8OxbE379zMj8fwp-55O1tRwgO4ZENL1fspp9DeQq4urltGSzI&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSWnHbQ_YxFP864Ezej_WCRkVdZw0lRylohUh9lQxfj6z07HZb76OI_aaFosXuf1M2bMAh7nzw_F2ishfudVu4VrLkaqQ)

@@ -1,0 +1,41 @@
+---
+title: "setlogmask(3): set log priority mask - Linux man page"
+source: "https://linux.die.net/man/3/setlogmask"
+---
+
+# setlogmask(3) - Linux man page
+
+## Name
+
+setlogmask - set log priority mask
+
+## Synopsis
+
+```
+#include <syslog.h>
+int setlogmask(int mask);
+```
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-D7_Vr2mo3-AGyVkXjZzXp2jbsd80D_Z9A_FXaMr919m1GaPmOLKhCfCrRPUut_I94DG1jnXo1jsFzhAQEq7Yz7yjrWtbnPkWGSgmIJ6wyPTrQb6Mw)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstShs1mog7CAKUo-Ww-7UdPvYCG793rkUq5HtoeZvLU_3kzlx5KBAUjiTbi5x-t8GmYJyB-CS0GCJ258mPNY36HBREDoKt6p4dU3TDU__feEqgfsvfPuf5Q-SuRF2N3OBt0Ap1gu36BN6jn4T511fH6hQRdZdngH7LkKpxVSt0Vg_BuYPXjLQCPC7EX0jRo2fkdNd7hZfGhl2qMH7n532rlU1EnABMwgWvYsG3ArlkRdfZEubriKhs8x6e1AKkgKRwA47ZSdHHBUlniqhLMuqV74856g7m2tBAd8BXn4H10fyycugnsm56nOzExwvaJEuXzZvfiExFKc_BrqANHDCq-K3UoW2n0qwxLsJbRVGpJLdyxt7CuoaNIN2l3EIT29SCEAh8Ci1xIMFJpzuQHGIy-0Juqw4FGV5f-Us8G8rP8_6Hrl6bWw50DTFN11N0k-AOTXXD3KFWwyWoU2FLWP-zUmmXUAJQWEr9k19WYuhzjTqdk8NKgH2ghSomeOETo9uNRF_Zxybn22gTtV8DJFZGvI-liP-MEttOMvCIqOyVI7BD3WI0TFtqwkI8LEpja9DJYxftkhvbXrP7AK2FYXcYpzhEhhox4XgPWDrL_5Z3KRlx2K7dlWYSjFJiB6FQxUdliUzjh5-nKPQZNChlm3B5NYrXacnK94w2qs4IIhMrulnneUyIWkTGfN6YpmJy8g1xFaUbfc7JvjvOuKFcPtyG-xp4P2uy4CVKUtuaBQ18x8hrGtCFpi49AuejFsZpMKgve1TlnG5CofG2UoocrW31C56y8rcKDGEWOwAD3FLntsq2jWod5y6UXyWllDrWA6Y5oy5EdJWXk5kA_4wiCiliy7PZ8737I-Oo3hIEKrVjPVwfmTaEkY6RHiRYj1mEbvHzqaWPQuPP_YP5C0b1aEXPSYbeAhUWP7RBseDGpsDaSRCMkyvX51CGAt_H_uyVw5a9HOm47C-w7fKLNDWEZQ_Bc1aQ8bWIKhcav6t4yQ_90ETXa7JfAGK3d8i-mSpVi03P1aak3MenPjiMhGhFFNem7FB4GmDkI2QXDLAmIyHeQG-aVf5TWcndO4Uq1g1zak97Nzz6pdBGXaTMjJ-T7ULskETNmUtt5nq9dAmxw7sWZFb2dlgt7d4hOKYcOyu6TSnBPWOuAtZFDkCdNeW9B6nq-3RX2g4ULBhKmoMhtw-zY0pI3vmNcrI2PFIhmQb-T2QPbt1T6TcC0PW2aOqHuTm6x_MdfPonH2JJJLcOTt_1DPx6Y1Ybkud1jfHz1_vgh0h2oNMYCtX5pCOljqoYlIyKqLhTcL2xGari-VEPWcVXuPxJ-jWvyCkE_VQE7qFXgKtA8PPwTz9wY9lkudSJiDwP32B6l7Thf68c-CIp6xzp6dZZ2ejGijzB7mGDxN7QCeY-NbfFxcXpybcDE1Zc7XoytIO7pr7yaWRkv_fGSTu0SJ8bSGbZ_yoWly0zBdZrCK1zEh_hRuq5-KzkCw5NHm5uNJzHPESN3sAv_FTNeMCxnVMMuVal4Yk0-6snPEoA02K6mEq6SfRfxyRa3wzSe4Ue0v88xlztvGy-ihh9HrZO2fmzqvmrH1UJ4qzbIvFKKX2R7EZSOID8LgX5kqFh_aFFcH6Mi13Bn_HbULZRlRTzUBjHBHHJppr1DXaAm6eXTKDOn7DU2K40S0_xAt5H_RrUuyITpQG0ZXNU4Ug&sai=AMfl-YRLrYVxT-Ko1wJ6kqFviFv7YV3YzBcilHif6otiaNsCsd7XGrI_tQTDUYwveRFYTzNsGs2rkLR9ZIOtiEygZHlCyEapxxodbzyBOnTIa0mVylvnC0UT1qSkAvmcIrOK0bLNfHwJ740QYj9cH_RB7UzOzRzp0GgzBCgT-MICuRKsFskM325Rxk_H4DSJuEgAn-U-f30yQZr-70C-h8E0GhylvstbVJhlvd4M4pv_7QbWl8r4dSaETATvFsz3kCPAo5mwNIZmXEsje0yjmHnx1dMoF6tBzpJNhwA7wbB7mT6W4QJBJgchWghOOlPcvXhFyBKN2RomRYij_E2Ku4fCFJHdJzF779dVk9t8hbAEc8xVkuy4u8PZs7qZrm9JLpTLeOsUsEXJZ-O50SJFzrbgFOeQZ3Ue9sLCxNgcDUSxiIc0kVpUbjRnA81T_xnOG-_u1eUJcioAHXrfDLe19MlW5BwaQ4NmNdT1cuFrLsVWc-G3LLbmFpX60WqXHdfBkdZi-EjJG7vmeUUIamYqNGMl5s04eB9eepOPpgBrE9OWMURQV9ugXGp3xhM6Sip4FwJhxRc1EOzQH2FU6WxHq728y1yH7IGOAvDzZn5CQo8zjrhFbDOFRYsc3xsRAJhwBx6hrblVMV2SLtMcjcUePeU02PD-ukJjpSbxHEsRIPrgd5LtR0X4NlDGhrgGz6sfSDCdURTlgtqiZCQhxmvk7iyaNsWyVIcrvSimAwOZCGo5JEdxqEN0AljhWzxros4XYzvdswJOqqlwRRBrY6tybfqRufantU1Oqy5hjCQp1GhMQkEuaijMKKXkdbPAFzJBXNxPIVLl7YwaQMuRusrg_DSA8kDiem6TRbdnBv9U-8ZeoQ&sig=Cg0ArKJSzCbrjYiUUCCX&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXoaDLrqRDMWfdaJedGmPBpzc6XrOgCNtb8urV_FFqmhbuUfK5RWCSvTaZmSnUXJMwBPwF3LTh0Zpo3sco4-yKA9x_LZqD6P_OgLu8UdEOkhHOWTDUTfhZWA3VXnvRsTvKeduy59RPdCqzB3uDtH3KokMOk-QOfX7v2iVSAWDBMsflsG9ZwUpavLRYi1jb03pDG0kQhK_YEX68CD5kGnzbap99r02a4RUzqi7WvjOahHORWNgfQY1C9rZrVj4XOmUOK2WbO6L0-i4fhqSZ97OykVVbLcUbkQPTkcESHO0lEztPTWLn_ArEkUMS4Cpgx2FFSQUFEDqrDAvW9ZrPPNmVDaM3UkcwVAcjvZ69n70AP_j66lex3xEh_07JQlgaE2C81CMmt0z27esEL2pQN1M_mnD1iyhk3thYmIcYDFRYYd14rHlGkeE6ZaoPwsm_OQ84nThxTzQr6QU_xUr-crZX8i7dBoQk3uL3lnuBH39X7IqpF66svoXR3EVE3dstYekdmg6lqblofxD_SALj08V81WfGFRxtcXo5rgTIlRoP276g2q8mDrRHwEbvj7_AAPFBfLFSzkJKkwX74-L8apH9_TPQ1wBdvVdntAvZ_JPawVKXD-uFG2xhwZj7dkGq0v9hRtz3hnpXqiZTubx6otzonPM9Y8lcPZXFevKeAioCIQk5K-2JQOWgQEFfv_88IZTy8wHKEH_UVAOA85LU1gEPVKx7b3xYp48uEXbb7ycp6UCWG7-dHX3aNjjyJ1yLmi7Kc6McGQTH0g93VEFI5fGQ_ix0KITnVB768HHPnUPhplsCSmqsCUS1BPpIL4-2LLIiqWXT1m7L4KRaA89Y5DjfEmvXRpVbcJAwCaTbVzwpQiGa8dynw9ufpU0bfYtjEHFl-3G0x1o0fSBKir8wBVqbXkl48cSfkZc3dwHFbQLMdht6Dz4MeKc582yyiR2RlLIeXBS-gvZF-l1rFBtVAZTVHEPsxDwfWT83miqZ0mFLWht5zOiVmF-6xeNs5VHTkRMSQ08niktG3gtDMAz4NJTV2aQHkRjU5VZSRLVfsjwQt1-bdn0uZVYLTgfzCnZieuIe-BVJ_FYLRQdFtFZv0KgIv_NWgdPs-aOPrxRPQIAVlje_FBkIEI-eZuUKFwb_IB7JaIkd9goIeTqLjo4c9LVGCMjtOMgtnGYjQ6S4SqSWVzmF07B5EeJ60wrtaaznNWEmaT1nMf_sZ0eWYcLDXnEb7flDNIHmdJOFZv30mat1CBkyBledLM2sZr6mq5sPs6kFH7NAiagDymSBwZj4GccyilQp71HGNO2kyt8dTN17_KVKjAVxW_LuffIrwSPsK_rzgx31Mi9DnimnVn06mBcIEqqQFZKTbSGw7N8OOLluVVfdZg1y3179jCH5zrZlU9vU__5P7jlJUJO0Dc4pEScaz-nZl7w60p8mcfFxA803OVtb4zmOQ0iiT0lE5DUG1gDOOtGbNvDo1squoHt0XOkfH8gaC9dKOsL-c6_6JGfjZZAAEzr2-AotuhOkPvIFMCH9fQ6vxAGQpS7lojTX8Oy4Q2MHDr2_RO48g0ep1a2sKWxotpbMQlXx33Cv-nJrO91j-D30JahgZuHqPc5h-5rOQjSqmUnsxWUnX1d7dUDvIEj4-BWVEY-lW2xY6M9thSTnuec1dd2FTcD0U7aO7y8zE81j52aaMZwlwwU2UzpQgKm6L6N-hEAlyDPhIX2OwPBv5lWfYaR4dQBgMSQ9XYJR6yL3MiyfT7eciT1P-Ps0kRor4GFqOl3emk3jH05kcju3wDJCsJpfd89d-FJhcVXF7y6gvCpGOSrPKVHDeduuy5HCghSrp6f_tZf5KBkbsYWttEBUk9y0977x4h84bB6PGzxRAdQ8S1zpdNrrg4tSzySos6hJ6LZ2YYqRGFrXCpmvBMBVLvPCBk1zkjl4IKVZcegfNEWhazRxpj2rgC1dzLun4tA85-t3gZXEDe2Yfi6kBO5r1whdVehDgWmhqcL-Lz1sx3KylaRHRsrBEOD1yMltJ7TyV5O8KtkJfYFmY0A3TRWufqOMC15Lgy7Thbp1_Jm0cYB70Wyj9GuHcs1wtvwmkRHVxfFB7Ygj4zXp2PMRVUd4E4hMTBEATxfiZB_vEf-IJx7lat79oj9wlw064KAAvAHonNIbcsZ6u25xim2kqB71f7X4Ih0mFwNbIuwPYr697AMKGlY7etRC2gWYuJQAxpcT3nURnfHIZl6chSE4wjyF2aZFSlrQNVdWo9R-J6tPVSo98z3FB-U2VjgmQ3quiF4j-CzFk-nZWJ59-CkkwJwaIN2rpNkWaCwMvH8k2YCtGGtBWO1nn5LeJ4Z9PeapTkLw0P4QI04KiQaoZLTBVtCaZxr_3PNAuh52kyhr6dtFHP9MavacE03S6wffawLrsGcWfgcoKdqpF) A process has a log priority mask that determines which calls to ***[syslog](https://linux.die.net/man/3/syslog)** (3)* may be logged. All other calls will be ignored. Logging is enabled for the priorities that have the corresponding bit set in *mask* . The initial mask is such that logging is enabled for all priorities.
+
+The **setlogmask** () function sets this logmask for the calling process, and returns the previous mask. If the mask argument is 0, the current logmask is not modified.
+
+The eight priorities are **LOG_EMERG** , **LOG_ALERT** , **LOG_CRIT** , **LOG_ERR** , **LOG_WARNING** , **LOG_NOTICE** , **LOG_INFO** , and **LOG_DEBUG** . The bit corresponding to a priority *p* is ***LOG_MASK** (* p). Some systems also provide a macro ***LOG_UPTO** (* p) for the mask of all priorities in the above list up to and including *p* .
+
+## Return Value
+
+This function returns the previous log priority mask.
+
+## Errors
+
+None.
+
+## Conforming to
+
+POSIX.1-2001. Note that the description in POSIX.1-2001 is flawed.
+
+## See Also
+
+***[closelog](https://linux.die.net/man/3/closelog)** (3)* , ***[openlog](https://linux.die.net/man/3/openlog)** (3)* , ***[syslog](https://linux.die.net/man/3/syslog)** (3)*

@@ -1,0 +1,34 @@
+---
+title: "hrename(1): rename/move HFS file/directory - Linux man page"
+source: "https://linux.die.net/man/1/hrename"
+---
+
+# hrename(1) - Linux man page
+
+## Name
+
+hrename - rename or move an HFS file or directory
+
+## Synopsis
+
+hrename *hfs-src-path* [...] *hfs-target-path*
+
+## Description
+
+**hrename** changes the name and/or location of one or more files or directories. If only one source path is specified and the target path is in the same directory as the source, only the name is changed. Otherwise the source object is moved as well as possibly being renamed.
+
+If multiple source paths are specified, the target must be a directory, and all of the source objects will be moved into it (keeping the same names.)
+
+If the source path refers to the root directory of a volume, the volume name will be changed. The root directory cannot be moved. Note that volume names can only have 1-27 characters, while all other names may have 1-31 characters.
+
+## See Also
+
+***[hfsutils](https://linux.die.net/man/1/hfsutils)** (1)*
+
+## Files
+
+$HOME/.hcwd
+
+## Author
+
+Robert Leslie <[rob@mars.org](mailto:rob@mars.org)> [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXMrr48PWleWlscUdF0wmnYuGtrModOSaWvRKegXvRdkBbvThg6MNYExXbi3qnj7LKbgfGeHL1QzDMEWdRev9YdKL7JiwENd1ZZqiqGkKJFqDbKXoq6wWWd8PPHksVro3ZfdNVvnaOYjBRtXA2oVcy8JNSBVflvC8mF59eUM9rANWL4owdWH1hfzJnXUPL9cF6w0nJJaEChz4NK55249FfXrnp1Sfce4IoqgrtaU6nNXNvuLaW5cH6xNrZsxvVVCAVfT_ilcD8pOxv52uiTvpBx73zC2FY5KSOR_-rErM1Z9h8UwsHCG6ld4ji20OAlr1BoyXBgF4bqPHqBEHpGZ5yfRkoJ7QIm6EeHeNcfrKs2XpZZlMW-tu8voJLu2r9ha8Gp8BX1SdCiO063uAvVTumr_9_7jAwu2BJKK46Jxwpj4qmveFpB37ATh6DrZ15S1qPqI_jPYwcixEnvyn_rF-T09iwqTVujhj7agECVkkmCbZf8U5hilZxWCrbRhz-VL4-RXrYv_PvHmXCkbgKnrexbJLB3sp1f8QcXr4pcjDHrt-kb93JyGdaP_HleTi5sKb_l0zzaY_zoBmJZUou6zrATUSdyk1uJx_lY6ZJ0X1-hDlzGmm3jLi74GUM1dvPL0QOpR7slA5LtCMc0KrG5IFd__iGqzN4pVJo6bYSmoeXXiiL6hFonxamkXW8OvTBTMOB_-cpqB5CxSDGMQcsr69JeS_ky0s_MrCZUxbP4_BDAnsK-uJEPAc3dc7vXr4PZSyuey-M1gIYyaOIdUs1Q25qMQ1Rfe0Xpz1SizJIoq4jrZehwQkpcsjX4DHL3Jqdi7rhCR8tevdxwbY4uOrDy_6AYPN6-bT9BhM2sqvZW2HAQ8ocRivKLXMQl94IF7e-r9iZXod0C0QR1Ng5q7WDB1lmTPMog_TMf5W7n2b9MOHZOrrqAJWk3GVSuxpL0BgVB8DEWOApIYHnd4wTpKZx2OBS2CFt9KiENpV74yRcLaMVGhOCR7TmO-C9CxQe2hDFgqZmbroiAOjmtBo4xxZfbcvbMeWtoIYBIiZRHqdA4aZDuDfmSgNGsNGsEugLjgq8bChg29074PB-pFV2njJ1qsYxAa_8yFzUUTP5Q7hK2a3aztBXYBaKU4oyu4weVs9qPTkKW3Jqki0VHpdwV5NdwrZg7u-wezzdUdasf1BnBL48GbT10upuP7sp7wLcXxJPHU_Bj1AGXxybDFP9l4_ftMJHPB5DSRLpl-51EzvDPHmtCMUQhpMaKtGb4FROgQUw6HSouuIvRG8LgAAMHBNUBvPZ6fx4BH2imACUkP3PaQE4B_MaayNz0lwlh1GcBttTb5OCP87-Oos-vmpwC0c0lMB5AopzVLYRDISp6iQykz6dGXSIWgqy40vp4VR-mtOVWvtvBznW2d2KhMZdNIRhTfPmCnlPZHTloNFTwbIy5kRFBeJmsc5B7k6qzQX6nhfxpp0HZTaQowcAJCf0J0vYSbIIPxJ1nm5azk13WroMybDitDEeGmylM2PMDVbSKhzsoKbB9lo0zetyziLUt2UnzbluAqb3j62n-_S2CZP3pfav6Tq9jf_DNP53Zx_PXehpi41c-WDNQ9MNSqqRj6hD-Kk8fojSoYfD_ut9VsxzY7hHoUvJeKL0mm7Cy7F8sANQn66YRk5nKWb7kw1DJjx3ojFQZotwBUA3JjipsAM9zNArDnoqJ5fv9VV37F27Zm_9K-RivM3hk1o8svH1IdPS2g8QEmp7VwqR7hK_fdtXXSazRSnbIfjk-qDTo5Nhz8Kni3ohW10I9f_Z4QI25Aw4v4SjDMosoUVQgI6UZmlzFOHSaVqKQjeb5_6Wnk4AEGezVdE3wZK-aL9ijWLuC6qcz2d6ZRIKZCYuAjVzbAYahqdQMSB6Jx3uA583aNWDJ7AJ8jZRSxDYYBRgMF9o4hWd_w3-fQuf1PGtUWSQoCFiJgcUN_A0romsMyz_Mvkk9RT6aNmFlaNJzFb6CeueIFYAHkcaABvfZZoA8tX7QuFQP_zWXIYaclZSfwCblT2p_K64iQhk34S9MV0UzHtBtGunRsxAV3HHBa3Dpi9aDOMJyfofVcaCI33bzXMg9Cjuj-rc3fLwQBsbN2O1FmU-zc21rv1QnVlSoF-N6hR-7AfNnp2769AahQGC0N4pP6b1DedIlNaowhJXW4ggGuV-5HeTa0kfSlVLgiuKexATKx2fUK5_4lsbm1uBcsadg2daXOu6VQs7ULPCXO6e2VZXZ-ZCDIEktuLbmkoI5VViNVNaia4X8ie4jPBIpMGcKtJ2VgutzopE7AxTBr65H7ngf2i2lRIt6GcewKKusBaWbVOVbPOEl3xPXDgq56omoQpja-rgH5V9F9AjzVoPJRAgNbxznkzVnF3_s95fss5bdu3vrwpZcHO1X9ztAI_LsZ8VZw0OeuK70QPLryRKZiK6Liyf-QS2-6SmpjKZ8_fJrOiKS6MCj5ExJJ3Uc4dygGI0aFU-JxxqVtuM2tP1UlF7j7Q&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRdaC813qiDLm8k7nkOqoG0TbrDYC7RO_ztmdn2G0UfNn1qDPZfzUDf-bOKTH0xId8-37hQllBAfLSylaOGfpS65e3NMw)

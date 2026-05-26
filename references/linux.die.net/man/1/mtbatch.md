@@ -1,0 +1,31 @@
+---
+title: "mtbatch(1): Sends SMS in batch mode - Linux man page"
+source: "https://linux.die.net/man/1/mtbatch"
+---
+
+# mtbatch(1) - Linux man page
+
+## Name
+
+mtbatch - Sends SMS in batch mode
+
+## Synopsis
+
+**mtbatch** [options] *content-file* receivers-file *...*
+
+## Description
+
+**mtbatch** -v number set log level for stderr logging  
+-b host defines the host of bearerbox (default: localhost)  
+-p port the smsbox port to connect to (default: 13002)  
+-s inidicatr to use SSL for bearerbox connection (default: no)  
+-i smsbox-id defines the smsbox-id to be used for bearerbox connection (default: none)  
+-f sender which sender address should be used  
+-n service defines which service name should be logged (default: none)  
+-a account defines which account name should be logged (default: none)  
+-d seconds delay between message sending to bearerbox (default: 0)  
+-r smsc-id use a specific route for the MT traffic
+
+## See Also
+
+***[kannel](https://linux.die.net/man/8/kannel)** (8)* [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUi7szdfhN9SPK82Ry1sGKyWqbMBEePyE-yeU2aBHMMHWcZWqXx5BaJt6gkKBCrcGCc5zb8cxe4G7dal1tPTg66srAa35_9LRRrkHo6eWNSQ7d4ySiXXBrKOug5YFkVVqzdv83Fe59N9XIH5HbKEObBM9jL-3Q7cZLNvNypwRUlGiZOwlzQkLvJk905fPBrgUmN_NilU6kjj2_PQCwkrTBvxARW2bhEVMJKl_ZTQ0gw41uB2zfLcv5Qn-cleRDvLCwSV5zrcwEpUJSNQrBvvPEFEwrf47_NWR1ECUBX9mEJaul5YN07-m5U_E6c7-cjTS4R6YB5FHG6rvQwP671W6cTaeZ_0PryHVay9zC-wUXo0CT0bQuc6sJjTDKGWSHaos3SQEsXGRMRcBfyJXhwf7cfI3foAtkWoAVllEk7PEdNVxwXNDFV05n-QXjj_lfnwBu_vtl_vSScbdKbR0JUQQDTBgofy7qIZFF4xgxa-EY2mTIdc-AHQcM-6C8TfZ22DGZKvvyzsnVDkSHNDmBzNF9QfZZjRbKDiYh3yGy7KiAtHxsj_2N4jgV7df2Mah0LId_3vMAOJyWzJ8oaDFPvZfcqYrHIPIDhfJdKDTjGY7WWpBg7eeSFx4rGgVPYuHtDzySWdEig8UCUpkJ6QqmO1hQ6paogW7sC_hnYLucx5Y-2p0HZEL615HZAXF0JJM5PK2d0c6ZNq-8UNrE9GYO5RcqHdzcIaXOU2dfuDh0jeN790faA3Lg9OgLdhzvHMHXVnuKDpQS4em8Xhli0Xzj3_cMqDhPXm-5jKfF6dP2Q-IZbjlW6hGOl7BP7aZAdb_WNucW0PALj6szjA7YywL3BXZhPy4azal3QJizddDzQsaRGrG7L4_OG8LirjuhLOkLTGlZtIu9DfHUcbPQ0p8G84YQyrkt6GXs-F2n8OIGT0qjfHtipyY4mbikppxlOsfWzh4r5MoImosjIFUG3PcAzU5LojLF41kPAjb0FjF0jDRANQgcbh5YAkn7JeXgfrf-iB7d5u3VW9TXPaMED1CyGF0g7cmHB5BVvdZy4qlP--REcAHQ6CaISPJL2-X-75qlvP0gz8HJUvP_y5aqYpsC6hU-jwkDyLnWr8vVR18ak2ZyfkZKKMAHnj7VlmkQb584b-acDMJKVxhQDUqLTLmPrqmAcxHVZF5hiL1AHqQluKB6e0FLNSpFYOrcQlxQLbTu7kJPMfJhCynZy8G2x5TzDww1d2_aDerdII1P7SXNZNXzWNCnd4p2ZO4cMhu-yyEGWTG2_RYq33I0r4lPRxVw7Xg--fSjDeGiCyAkJQaDNNItdaYRN3ytHe1di---ZR9885OMkFKW7Qa44PxqngkKoRWMhJV7VI0rmxoSa4n19Y8DrssSwRjqVD3J-qWwArvvC3n6UP9ovNFKrmkHR4Kyf8LSQXd5eGO5jjrfwfmzNEsOUVN508GaZJGz3fy7I44g-4g2ftIHFZjxnZZoQTPHUHFjSLK9eOs5ks0L5HBE0OnCU1VxVw78rTOGusH3xltKA9x_zi2s_PM5wWNp3b1OCD-4bY_gXbLs-imOtC57bSEs0slA3LeQPry2LB1JdDY0LqLfiJCbbWtvBsncI0nexRKvU7f5Tg9FHxr0t7jNN-f5-xAjXfkCiQFBu45rlrnXE6_GuvLFDkvNNrl6W5rlC6wFIJgmrnQoWstdnlK9KgmU41_D3-jqctWFzIAqCDEskCOqgnqd-7ixHa9uCSXcdTt8b_39HjHopIq9UbeUrCrDmpjvrZjRqKF5X8V7XJ0C0_if5fEVIZdS_TgeYj4KT8wPtfY_1JC6-VMEiHigi73KPAsc1i4NLyi4vssiY0g849VZXdPxQlHVev_4OGHoxa8PzI_RGrVsmSnRrZ2un0RDMzBoPu708a6KtiVL_G5iYQiuY8cuTzbV9IP5uZCbWPBHzsuRbe3PV0KbTBB8EeqXSA_DnCN_v00S0NgmduLvt0aItG7XiQYNgpx3VTrKJUXaMsJUtnfVrUwntZDsuqgR4bRx7DoUb5hNWkS8VIYubQvKeLbILBaX1pe5l22kZE0IDHmlh2NGxorckqKvOltVw6HKewhmZBgRW88y63UAoLPiOAM4OGl93jtPXIMQ5JBt1Z_i0tZvg1v4JGfzBgMrPDg99XC_GMVsjmWj2mBLYb0cnzRF_xrS2aPEYqC9PitS_AXQ6PaguXnYEQ0Z1rGp8tv2ZzFpA6qX0KSMlsiI2L09zkcMHpNvTyBZjSXyuAzmGl-DP2XPgoLVU9Hm1zXaOC0uWwmjtmmKDN2YWOMN9B7SWcmY3ef7MODT0rNktpMaIJvo4IAfdV9mTPCpuhwvyB2qhoYNIR1O3TE9L7dn4XE5QJShiQQdVFkMLNRbvWJM76Yj_z64MQc9GP_K4_HBv4Xr_5EKKBLfOp4hPJwALwgwrWwUgH4DHW1FgLpX1fStcjJUJ7tBtLN31ahS076h5uPdjL4RyjgsYVy98zyTtbsu-m-icnBBnsvESuzJk1CX6SgSL&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTIImE7zqxybB7a3f2zKxv865uc9aT5woQHIni7gKKmmbwpSMo8U_PgsPH5VBcVwiZgj_mrFfJu6E4WAxEsPsZqVN8_Gw)

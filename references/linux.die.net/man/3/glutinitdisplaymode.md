@@ -1,0 +1,105 @@
+---
+title: glutinitdisplaymode(3) - Linux man page
+source: "https://linux.die.net/man/3/glutinitdisplaymode"
+---
+
+# glutinitdisplaymode(3) - Linux man page
+
+## Name
+
+**glutInitDisplayMode** - Set the window creation display mode.
+
+## Library
+
+OpenGLUT - window
+
+## Synopsis
+
+**#include <openglut.h>**
+
+*void*
+
+**glutInitDisplayMode** ( *unsigned int displayMode* );
+
+: 
+  ## Parameters
+
+*displayMode* Requested display mode bitmask.
+
+## Description
+
+glutInitDisplayMode() allows you to control the mode for subsequent OpenGLUT windows.
+
+Allowable **displayMode** is a combination of:
+
+- **GLUT_RGB**  
+Red, green, blue framebuffer.
+
+- **GLUT_RGBA**  
+Red, green, blue, alpha framebuffer.
+
+- **GLUT_INDEX**  
+Indexed color framebuffer.
+
+- **GLUT_SINGLE**  
+Single-buffered mode.
+
+- **GLUT_DOUBLE**  
+Double-buffered mode.
+
+- **GLUT_ACCUM**  
+Accumulation buffer.
+
+- **GLUT_ALPHA**  
+Alpha channel.
+
+- **GLUT_DEPTH**  
+Depth buffering.
+
+- **GLUT_STENCIL**  
+Stencil buffering.
+
+- **GLUT_MULTISAMPLE**  
+Multisampling mode. (not always available)
+
+- **GLUT_STEREO**  
+Left and right framebuffers.
+
+- **GLUT_LUMINANCE**  
+Greyscale color mode.
+
+Additionally, the following experimental features are implemented:
+
+- **GLUT_OFFSCREEN**  
+Offscreen windows are very much like onscreen windows that have been dragged off of the edge of the screen. The biggest issue is that offscreen windows do not support subwindows. Other than that, onscreen windows that are dragged off of the edge may not store graphics that you render (while **GLUT_OFFSCREEN** windows do), and there is no way to drag an offscreen window onscreen for user interaction.
+
+- **GLUT_BORDERLESS**  
+Borderless windows are very experimental, and their precise behavior is not set in stone. See also glutCreateMenuWindow().
+
+The following are defaults :
+
+- **GLUT_RGB** - **GLUT_SINGLE**
+
+## Caveats
+
+Some display mode features were introduced by OpenGLUT.
+
+Not all features or combinations of features are valid for all platforms.
+
+There is no way to change the display mode of an open window.
+
+## Bugs
+
+**GLUT_OFFSCREEN** windows do not work with nVidia cards/drivers. (Both Win32 and X11)
+
+**GLUT_BORDERLESS** seems to vary by the window manager on X11, though twm (for example) performs very similarly to WIN32. But KDE's window manager (for example) does not let you send keystrokes to borderless windows without OpenGLUT hacks.
+
+## See Also
+
+**[glutcreatemenuwindow](https://linux.die.net/man/3/glutcreatemenuwindow)** (3) **[glutinit](https://linux.die.net/man/3/glutinit)** (3) **[glutinitwindowsize](https://linux.die.net/man/3/glutinitwindowsize)** (3) **[glutinitwindowposition](https://linux.die.net/man/3/glutinitwindowposition)** (3) **[glutinitdisplaystring](https://linux.die.net/man/3/glutinitdisplaystring)** (3) **[glutswapbuffers](https://linux.die.net/man/3/glutswapbuffers)** (3)
+
+BSD Epoch BSD
+
+## Referenced By
+
+**[glutsetoption](https://linux.die.net/man/3/glutsetoption)** (3) '9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[香港40核服务器，仅需499元](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgLluIYoCapLiDrfss8IPp-3HyQiepKr8hgGYu4eh8xO1lOalkg4QASCHifUBYJ0BoAHjp8fSA8gBAakCNHg8-Om_gz6oAwHIA8sEqgTnAU_QB3QaVdMprzwJIZO7Lyc_gbmbQLODfPMILewnRiwGVdr-geUea2c37sWNzL8ZOkcY2h98_vmMYSdAPwaoqk9NSYfM0-AFSKMDheqC9WP76NeUG4vOh7ao39MYEh67CYuvyqWUsbFfEAU1JxJC1g8OI7Q9d-1qhKhEyoZyyIY25ziQpjQukGh-kcmv0Joovep1fKks3XmShlh-DGnFGJPTr3MQ9vVT9P6bA81EPR2exNZl0ehAGWxrnS9oHt6FAitBut99WIq6IZ_9ORZ7Y91JKQRArHpWt3dSgGU6ErYrdh7x_FU_r8AEmpiopKUFiAXNxJehVIAHhdi4LagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYh93FgdSylAOxCf5D8Gq4NNoMgAoBmAsByAsBqg0CQ07IDQHqDRMIyvzGgdSylAMVN_ZMAh2n9jGJ8A0CiA4J2BMOiBQL0BUByhYCCgD4FgGAFwGyFxAYASoKOTI0NjQ0NTY0NFAGuhcCOAGqGBcJAAAAAAAnt0ASCjkyNDY0NDU2NDQYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE&num=1&cid=CAQS0gEABaugfTQHEHooi8XGuH1hPF65wtULZr-gaLOZoLcHQc2TJqVGOsAggEfc5mQ9XEbsRsGJbBCqD25OHuCAOGzPvhXIYakP4ITm0HjiTbVhcw90cKBtT-GsxPlS3HeIjTFDKeYFFBU8TT5rSBIcDR5meiXEekC0ouA0_eGe00HJQ-neMqpjsDL-H47HaXlSIwQBVwSAsivcVF-UxtinD-gIhxajVIuBO2sLMaMiZdWbfT2aYpcs5SJ1G5GQMfnSUX_shghYtO0gEETRCxhdzjM9FjQYAQ&sig=AOD64_1ly-G0ES4t7DLLYbJvlv6qw6cJ-g&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE)[香港云服务器，仅需99元/年，40核32G内存裸金属，仅需499/月，还有0元免费试用的虚拟主机。](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgLluIYoCapLiDrfss8IPp-3HyQiepKr8hgGYu4eh8xO1lOalkg4QASCHifUBYJ0BoAHjp8fSA8gBAakCNHg8-Om_gz6oAwHIA8sEqgTnAU_QB3QaVdMprzwJIZO7Lyc_gbmbQLODfPMILewnRiwGVdr-geUea2c37sWNzL8ZOkcY2h98_vmMYSdAPwaoqk9NSYfM0-AFSKMDheqC9WP76NeUG4vOh7ao39MYEh67CYuvyqWUsbFfEAU1JxJC1g8OI7Q9d-1qhKhEyoZyyIY25ziQpjQukGh-kcmv0Joovep1fKks3XmShlh-DGnFGJPTr3MQ9vVT9P6bA81EPR2exNZl0ehAGWxrnS9oHt6FAitBut99WIq6IZ_9ORZ7Y91JKQRArHpWt3dSgGU6ErYrdh7x_FU_r8AEmpiopKUFiAXNxJehVIAHhdi4LagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYh93FgdSylAOxCf5D8Gq4NNoMgAoBmAsByAsBqg0CQ07IDQHqDRMIyvzGgdSylAMVN_ZMAh2n9jGJ8A0CiA4J2BMOiBQL0BUByhYCCgD4FgGAFwGyFxAYASoKOTI0NjQ0NTY0NFAGuhcCOAGqGBcJAAAAAAAnt0ASCjkyNDY0NDU2NDQYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE&num=1&cid=CAQS0gEABaugfTQHEHooi8XGuH1hPF65wtULZr-gaLOZoLcHQc2TJqVGOsAggEfc5mQ9XEbsRsGJbBCqD25OHuCAOGzPvhXIYakP4ITm0HjiTbVhcw90cKBtT-GsxPlS3HeIjTFDKeYFFBU8TT5rSBIcDR5meiXEekC0ouA0_eGe00HJQ-neMqpjsDL-H47HaXlSIwQBVwSAsivcVF-UxtinD-gIhxajVIuBO2sLMaMiZdWbfT2aYpcs5SJ1G5GQMfnSUX_shghYtO0gEETRCxhdzjM9FjQYAQ&sig=AOD64_1ly-G0ES4t7DLLYbJvlv6qw6cJ-g&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgLluIYoCapLiDrfss8IPp-3HyQiepKr8hgGYu4eh8xO1lOalkg4QASCHifUBYJ0BoAHjp8fSA8gBAakCNHg8-Om_gz6oAwHIA8sEqgTnAU_QB3QaVdMprzwJIZO7Lyc_gbmbQLODfPMILewnRiwGVdr-geUea2c37sWNzL8ZOkcY2h98_vmMYSdAPwaoqk9NSYfM0-AFSKMDheqC9WP76NeUG4vOh7ao39MYEh67CYuvyqWUsbFfEAU1JxJC1g8OI7Q9d-1qhKhEyoZyyIY25ziQpjQukGh-kcmv0Joovep1fKks3XmShlh-DGnFGJPTr3MQ9vVT9P6bA81EPR2exNZl0ehAGWxrnS9oHt6FAitBut99WIq6IZ_9ORZ7Y91JKQRArHpWt3dSgGU6ErYrdh7x_FU_r8AEmpiopKUFiAXNxJehVIAHhdi4LagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYh93FgdSylAOxCf5D8Gq4NNoMgAoBmAsByAsBqg0CQ07IDQHqDRMIyvzGgdSylAMVN_ZMAh2n9jGJ8A0CiA4J2BMOiBQL0BUByhYCCgD4FgGAFwGyFxAYASoKOTI0NjQ0NTY0NFAGuhcCOAGqGBcJAAAAAAAnt0ASCjkyNDY0NDU2NDQYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE&num=1&cid=CAQS0gEABaugfTQHEHooi8XGuH1hPF65wtULZr-gaLOZoLcHQc2TJqVGOsAggEfc5mQ9XEbsRsGJbBCqD25OHuCAOGzPvhXIYakP4ITm0HjiTbVhcw90cKBtT-GsxPlS3HeIjTFDKeYFFBU8TT5rSBIcDR5meiXEekC0ouA0_eGe00HJQ-neMqpjsDL-H47HaXlSIwQBVwSAsivcVF-UxtinD-gIhxajVIuBO2sLMaMiZdWbfT2aYpcs5SJ1G5GQMfnSUX_shghYtO0gEETRCxhdzjM9FjQYAQ&sig=AOD64_1ly-G0ES4t7DLLYbJvlv6qw6cJ-g&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE)[奇异互动](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CgLluIYoCapLiDrfss8IPp-3HyQiepKr8hgGYu4eh8xO1lOalkg4QASCHifUBYJ0BoAHjp8fSA8gBAakCNHg8-Om_gz6oAwHIA8sEqgTnAU_QB3QaVdMprzwJIZO7Lyc_gbmbQLODfPMILewnRiwGVdr-geUea2c37sWNzL8ZOkcY2h98_vmMYSdAPwaoqk9NSYfM0-AFSKMDheqC9WP76NeUG4vOh7ao39MYEh67CYuvyqWUsbFfEAU1JxJC1g8OI7Q9d-1qhKhEyoZyyIY25ziQpjQukGh-kcmv0Joovep1fKks3XmShlh-DGnFGJPTr3MQ9vVT9P6bA81EPR2exNZl0ehAGWxrnS9oHt6FAitBut99WIq6IZ_9ORZ7Y91JKQRArHpWt3dSgGU6ErYrdh7x_FU_r8AEmpiopKUFiAXNxJehVIAHhdi4LagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYh93FgdSylAOxCf5D8Gq4NNoMgAoBmAsByAsBqg0CQ07IDQHqDRMIyvzGgdSylAMVN_ZMAh2n9jGJ8A0CiA4J2BMOiBQL0BUByhYCCgD4FgGAFwGyFxAYASoKOTI0NjQ0NTY0NFAGuhcCOAGqGBcJAAAAAAAnt0ASCjkyNDY0NDU2NDQYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE&num=1&cid=CAQS0gEABaugfTQHEHooi8XGuH1hPF65wtULZr-gaLOZoLcHQc2TJqVGOsAggEfc5mQ9XEbsRsGJbBCqD25OHuCAOGzPvhXIYakP4ITm0HjiTbVhcw90cKBtT-GsxPlS3HeIjTFDKeYFFBU8TT5rSBIcDR5meiXEekC0ouA0_eGe00HJQ-neMqpjsDL-H47HaXlSIwQBVwSAsivcVF-UxtinD-gIhxajVIuBO2sLMaMiZdWbfT2aYpcs5SJ1G5GQMfnSUX_shghYtO0gEETRCxhdzjM9FjQYAQ&sig=AOD64_1ly-G0ES4t7DLLYbJvlv6qw6cJ-g&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI0vbGgdSylAMVN_ZMAh2n9jGJEAEYASAAEgIaePD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUtt3Ry2-6knQAyo4TXbrWoQh_0s_t6XogGDCfCidUp23CDm11EfdKRNUYd6SMXT6THeKwxjgh78KDIG2CCqTv8im8LIZW0Q49aUqfgC9-O82XISDHqRsXgrEvKA2CvlMBHd0lLU12nGKNvHreYEyCojnnzZHpx7DOGgfkJ0GWgZGKysw0eym3mVzX_-f6ELWvrFyDRULVIKGf_KODpOpqXnR2TfsiR48rIZlKz1sCMfD-aKjqB4kTIwG3iWdoPlZ_Pfq2z5AYweFxDNoblaVcFRi8ejr0JkcCq-fu609RaGwCwYLgd5g80tnp_RjMoeqRHgeLdVnKmvgpbsa5QNR5VKvwmN5hIiMxVlDlu3HcUfE71JsFM2V-_Efj2yIob-cylhLN-Yy69CNzRhhuAKFGP_HZ4bSVZ9DUZpceXxmArHbtTmOMseof6GeE_XZElxcjL6341F-9bHnn3BLgwtmqqidwcKR4zVGxjGt-251oBRbDIEUfLLaMELrqmraBNyLbaaPjUX8Lj6frJDh1-5n7kx7muOXReIqgk_i2a2KpJjt646rNq2-ERAIlBL4kvJEL6QzLeor2VMHgz-ugnEKiRwKSoNPx7Zn7Qc4S8rnICjDKyeIhpaivUj-zhloH2WFVurWmj1PGmakCwvb5qsTyLkRxlHBihNdLTz6k6adgB_pyq0vuiwvG8bPNrvdXmGs69OHHsisoiRd3Eb6Ck0kwZ8iXOLBlkH9OkNYmc1vWWz7iOrGnRcQnmGIoxhWv-iAj1Uy63fcP_AEZKPjLyMZQp4pVl9qb0SQmlsYQ3tmOGkpkQyx4MG1zCIlwEYPbtWH0VUB-qa38g5zbStkPczpaEOmwVJ2FSky4r45CQX7bFRwuaNM6pIh5wf2Qq-5ZDvORtlkSaZw__92mBmOvns8KE8ZcRLKSLRz9rgz-jSatNSJi6w5DFYPrJ0KUnnMoQp9pYGU6kkK2dRPLVtNTVl8NYNHDXW2wABrzryCjNWlSCGHf44Qgp-bCa206UMJ-p6nmrSuB3x47uD4CZDymGFGxGGqYmOiXeTLrHeo_7UupAcdeGhBXORhT-kXJMoO5J1zOuHQtYeZOQlJ2DkJd0_3e_kunz4xrEbDW8Oj9SXBiA0ival1DEzw_AckcN7ISVcykeBXpegk5fcpcYy4f385YFzN0QEOXsXamQzgfLAuZAeiteet_sujdR4ww2TrADYklRxRakJZb2mxv0fZ38QWd3RNamTAbYBH2MbMzeaNvwoR0Wc4KM1RLPmWMM-0xKQTOV-7G_XnQO4FauQ3d_4V2GP2pduT13gtxgv5QdIyEy6pwocyBT9LaCa1jYuOG-7VWb7zqjZU-s-N_0Pyr5e4EhRRcxuaOHLbm80VOChIJTgz2n0fHo0gHvuZucf5b46Ec4F4pdzv9EJq4QE2SDiPRhqko5ElyfreQ5ooB6-1O470ryPrpUXpyO614Mr0D8VO4IT5uONm-bo_LbKGh4GEorL56YrmI15j63vGKBQAGYB7ey1bruwLk6no8wBufgacE8uIRTwIWveDT0KLH90kpnKc1YpdY_lNLGVTnG_NUJu4dubj5uDwdZbMWl1byX_6Dhu5QEqCWhyG2Fp6UF9a6AW0uWxTiF-tfSRsYdOL_eT8hGGajf_01DtoIhz_1x1GiqK-oHJYQ6-hSAPVy2Vgfe51bL9qHrHTnkhX6VOanSqkno5_z5RLuqFT6wffqPwYRmsgCfzLMrFLy3Wb94SK9n2Q8d6IU8irpUSbL5qFw1Ube2ov2oOEJ7r846F-q_PCheBFGPZao0c0swwIep3styvcgEueNjueD_QsZ_gVSouvIJHVGGFarzL8ajwb6Z8exR1cX-6E-kwbF1P8AwT4qRNTJNthTgUlA2_YoK1IgEIqQfl-l8wgymy10Zdx3mEmFWQImJTRh0jlsWWnp8nrTjFE96ESaShatFyqfP2TOX1qHLOul05fRb1b05JFNNY8wG4r44VrXzm8v4e0Cq2HaG9z4m6l4zUOr_Fjb-b36BoyF9GtmhqmbbyXuAhOnWWSMVJ0NHBrH8_wVxvqv9qvaseyPPK4pWIe7OE3Hkgq-4YO1mcv9Kveny9Bm3WZQ2Xy20aN5lBhLaQm3vt4NNdE8HTL5H5Fa2e1ZKkBPSIXnG1p-gGRgUoPat8ThngMRf45dnolBZa2WTgypc9f-X40dk3-eiK45XQfQ9qbRvRe1X9J5HNPbg_QKbutdFw637HWIGiGnbbnbGlxqNY1H_af8asa51Hcop6N6FPLmcv3vAVtdC7pz05yTfk4xK4ROhJzVX3E6bsBZlM6b6Tk5-h1RM9CCxLYqyS0VqkeSH3tzKL5dGnjIYggVVLfI0wPQzBn_Jo7EXX49bBkqgjAPEBdTP77T6LrSzCVOwKIJhDV7D8BukmFvn8n8-nVn30mQe7A&opi=122715837)

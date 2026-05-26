@@ -1,0 +1,52 @@
+---
+title: "gettime(3): date/time - Linux man page"
+source: "https://linux.die.net/man/3/gettime"
+---
+
+# gettime(3) - Linux man page
+
+## Name
+
+Tcl_GetTime - get date and time
+
+## Synopsis
+
+```
+#include <tcl.h>
+
+Tcl_GetTime (  timePtr  )
+```
+
+## Arguments
+
+Tcl_Time * *timePtr* (out)
+
+Points to memory in which to store the date and time information.
+
+_________________________________________________________________
+
+## Description
+
+The **Tcl_GetTime** function retrieves the current time as a *Tcl_Time* structure in memory the caller provides. This structure has the following definition:
+
+: 
+  ```
+  typedef struct Tcl_Time {
+      long sec;
+      long usec;
+  } Tcl_Time;
+  ```
+
+On return, the *sec* member of the structure is filled in with the number of seconds that have elapsed since the *epoch:* the epoch is the point in time of 00:00 UTC, 1 January 1970. This number does *not* count leap seconds - an interval of one day advances it by 86400 seconds regardless of whether a leap second has been inserted.
+
+The *usec* member of the structure is filled in with the number of microseconds that have elapsed since the start of the second designated by *sec* . The Tcl library makes every effort to keep this number as precise as possible, subject to the limitations of the computer system. On multiprocessor variants of Windows, this number may be limited to the 10- or 20-ms granularity of the system clock. (On single-processor Windows systems, the *usec* field is derived from a performance counter and is highly precise.)
+
+## See Also
+
+clock
+
+## Keywords
+
+date, time
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[](https://www.admaster.cc/privacy "ad")[This 12-Minute “Trick” Relieves Shoulder Pain For Good](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=323016379a2e0fe7eb78a308f9281a35&acid=35131&data=KBy5CIMd0ii2KOKqV3IAeRdcDJ-3FMf6sZ4LjgcoptvYPCOg3M4JOHuOkOec-qEM7tYksrVBdUmj8cBVRhja8AMzdtuM1gFoMaGR5Dmv2oU6vyNLLjl0rN7PKhY5xLEtwBqXYqUBjNE61VumIANTMEwRKFrB18_EBrBMJasjUmKEKO_98z91qqdob5BOqSn8Ilm9WFtfIYgoCP6yl1t1flJhJnKaZiE7ii3PP3UR6j2hBhsURP6VRKBPzfJp544GmvZaUW1-qItCx3Z6Bwf_tstRY7uFH7SIOOVnL291_gr77hBcLPeM5I_gJXrN1a1Q2XlzN_fjc5dH_QonGL3pbTIoecpcZMHDcgtwxPv9yqr0WvE6NwtddfY98llJdvtlhPcv4l5pr1v993CBHLKt8T6Y1Zko2YGNeuHJg-k58lhD6lY8ZCGN-4w0VucUm4XpZ2Al1WW9JvFpO0wX_P8tWYvrTqAMTh3rnT_6f7qxvM7ZBB-EE3l0z-kTxq8XuHQ7HT1hJF9JFC91-oJJ6lA-8ji2zEgJyphtPy5zASTCg3Mpf_DqNpgfTMkdPBya-miKp_jyfnONKUciNw1AkVQX0fmY3KEzt2qju6h98ypr2VH6FyzIrjum-YlOMPQYt7Og-mupbxCINQxNwATWANoWtEicy5IY0stJ_wsZu4Ex0HUEd45yQBGHTMyMyi4r-FY7eHTruhE1siMpg70UpHdCSoUxPaCEs_KTEwW8W6xgWhfXfi2fgSIeS54Z6_u3swnCs7FfwYqf5kaVujY5mK7jYJmQsMxmvCT6Z0PHBn8gSJL_GvzKAdnoqw5Hq6jTAjjkuPluZa-a5FTlRTU6vNsg_vq_wz1EuFKcaKh8RJSunpmCLIP9WDUaskLI8pRV2vvlaILcQob3OGD1iC-rOKDF1LkkRaZ_Ms80Aswf977CUO34wL43Wb0GE5v5VFEav8oji3ALeEjzFRgepGr40e9lZK4VY65-YWvGldo3qqQRQilPWDVYXyM1Rd8Z-8Zwg0xg8BJ6JBER-fbtDO3ZNPmnjT3JebLE6__QwTQjG5f85ikxGtNqOjQQ8RADivtP_BKln9CC4X-fn9DFWOiJHXWMoOKO2v8Bhnv_WapqG3tj_7pc8XeygXg8IC6XqAV004ZmsSB0FW0RAKUeYkAozupX1lrv3SxKmlFcms-rcRetfScBWaMVvGyA47Qfsx6rannBNqle3hoT-xOp860BeUhrzQVeE_tl9BeylfAVyfMOpKtZBsyMpcUWOSJkFCzKrXIChefdHDayZz2BdZhmayB97H5CmQbmcKLoTJZqouxycXilGCpRyOcepqtJ4qBiKtyzB28xiU0y6ljSZFkd5q34cFz7KrAdVB3yYF7H0VxBn6AICgnd5fzVSC-cYwPXCYsqg202r2bOzoObe_rlvbQDJrXPApKXwdNHVXkAVHdwklpuFWQH1bMRicw9EYII5zJCUucx7W0LCoI-v_NrOtR6nlV0O57eLSd4C-op7xf0snta3N-N_pbHrZCMt8gamY9AClTZ_A7S1MDmBd-l9FrjSgopW76rhNHxEa4fVcNGXPghUSMojCJ2XRPGhxp1CGFhAfv0M6WdrCL80ouaUmG6d7_KATDwJA69P1m6JEMBBk55Wxj3aWf6CSDc9GRrdHoCrhWAwUkYmuSiags_oHAA29qCklG_DZZYsbscYPNtGSu25NtETkCbmWyN2n2SSkcEDZaZp5VJZZqDiC0rH02tmYufgIpUtadnEfVtnRUOqf2VZe9C8ZIekO4qMbULxae1TH9D66DWZYCy0wgTRy6o0_ILfE-wVM0h_TAOSCAwBvS9kP7tmDG34iUTkM3sTNh-KoDqj5pr0aF0rikmma5CfRqgo7AaSPSbP1Px4fvcAUK2vNMvp2lYLm3Fb0QHyLlRiNW6EYU6Q2ffaJywUbvX2yiqfr0qQx-UOMqcFDbY0IVVQo3zduLsDBdCBi1ptgXj2V3wruEyfSNR2WOboDR48zbjr7hPOAEvXEAaK1vi-pkcdr3iq2-VkGUhecdrLnBF3dGNOhClq-iAAgZgqh4eyIcmP9ScZ8u61AqtdPSUDyoMMH_DCUciYlKP8gxjh_I_IXQsMaCrRLCRIxNGGBbt1xNkWYWDFhVWIRPb8DCxPJr5G0QrtftpIZsFdmOMON6hYhlenERDJNJvw0PWU3T92fT2Eot1cGcbeuYH7u8BYTGNf6m13cPnGicuOA1ef-QLMY2VF4DGK3yYFX85XTa_EQ&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.018873&tid=102&gprice=djZZLD54Ozb1z6Aq9vwB7iD6QYzbutz7aztwlwMY7Zw&campaignid=4849826&google_click_url=https://adclick.g.doubleclick.net/aclk%3Fsa%3DL%26ai%3DCYVf_i34Cap6RCJS4odAP4PvNoAaltoSEe8z8yrWgE8CNtwEQASCHifUBYMkGyAEJqAMByAMCqgTPAU_QivAE1E3nFQUWzhy2659pF1N6nMm9DsoAgxgew36fUzmr4T_mqbqMHohEcWOZSNHbGYHg70oA-5fUAOT2qfistSjuIul_CPovzuXRdVC4nLLSp4Bp2fssrrRd37PE4tVf7HuU0bd5jcuyG9gIuJcPdpRVyMcja0OIrgOXjwfko3sM7JM1VnbPvKLr8FM6QNUAk66fEjujnA4n7H7Q4HogqWa3ajNDe2gAtvbdn9HuNliX740JTgbvfTpFdo3InU5YQLLOWj8HfnBeIS4EAoAG1OqakpDN7ZndAaAGIagHk9ixAqgHlNixAqgHldixAqgHpr4bqAeW2BuoB6qbsQKoB_-esQKoB9-fsQKoB62-sQKoB7_TsQLYBwDSCC4IgGEQATIIioKAgICAgAg6D4BAgMCAgICAqIACqIOQEEi9_cE6WKfomfvIspQD-gsCCAGADAGqDQJVU-oNEwifiJr7yLKUAxUUXAgEHeB9E2SIDgnQFQGAFwGyFxAYDCoKOTI0NjQ0NTY0NFABqhgXCf_UeOkGIMxAEgo5MjQ2NDQ1NjQ0GAE%26num%3D1%26sig%3DAOD64_1mmSbvdUiTdJvZHJgblkU3hH2E9Q%26client%3Dca-pub-5823754184406795%26adurl%3D "This 12-Minute “Trick” Relieves Shoulder Pain For Good")![](https://tracenep.admaster.cc/ju/ic?tn=2ce2e6e33746b4224011d22068a89c02&trackingid=323016379a2e0fe7eb78a308f9281a35&acid=35131&data=f-8-5cbbFQCzHrBOTZHOQUIPmQk7qODJwZ8vbT-brb2Rsg4vjefAlOPqHVa8SiQrlXU_QmJWO9lKknJGBx4N5YTLGPXDoV1kMasEEYZoXSEmy2MntdKIGgEeocAfjUBn5Fob7WmSla2-FPmJgO3P7trJwJB6vVR-ggsX86-tCYL7WWeBqPu64qBiM5VP73b8eZwrCrgOQUMa2152XIep9D1exS9UCIOnl_NsKURQ-S34Zmv2oFRYNhU6sVAH0dckZQ5K28Fiaqg0_PdGMTD_ZQFRUig4ivS-YTE74mUMLjlJNmIeWdcVCqZeOg_S326UAesAzxtdchsDWODDAigRVfYxmqKYq4vqg6SwNKTbOmkEnQyZrU-xLuGtQx--aGUWMp6bCFvHT8opi5jsW_gGn4f_l1-GCrEAqcyhhCnGmoGJTUa6-OSnuegCGWKBm3T7j8zep-fo5U1LOa0ga3WKa7voWR1fiySp38unN4c0_E4m3xI4Q23uMA2lhx-s2DkryaglACdztfxNHUgtDtq-xwSw8Pvgu6IGLYyKKQ47MV6igMzqWqu4C35gHCBHvGhdPcTnj4m7dwLsWIhHf5HR-fvUWK6O_jsN-pkBP5F1ecZvvVYxyVRpp5clFiugRM6YZ6Pi9XL62qmiB-mAN6asFZmjAf3mtip8jSop1ab3GojXTz8vBpEFHzccm2xS64Ihr3w_E_Av4uy06nVqidX12uz6ssGG5FHnGiWzBtza8gAdfPxUAa1CzCV5B_cS1a3hInp7H0_cCVIxQ2SMLYHSR_zeyt8p0jGv2ePhDW39lTmU80oDBJfIONVa1ZAhkSLI7aS_yaaU6aWfyN7qazBbANS_MZX9Os3yIcKhCdFbpf3OzfjzgyM4ZLey-AeBKvY5A8qkf8B2SfZay0k9QaLftHnhz1MyvYuwPqvn1Gd0S2mzjmluoG7Q8O-cduNr0xpeMwLNoQ3rEFbgVkz9WwT3RPYvyn2O8HVzptTScQ5kd-U2LkC-fpbh-pZ5xKo9NtTJKFvtRj8zBaIUR-caEQVH_QOtcP-r3NfQkeLoiZK9fiVlkWjMzjrJ9Fywis6bHOgM69klTiYKvZikNA3ljEO5LFGY-snSXfxl6iKQuewwPxCVOfjgSSBH79gLlfr6_dKuUKFPsWndbQMUazkkSLOMzN7vF4hBUy4CP8oTx4ZlceW-FvNcBzH06z2TJVYIYTbCaP-F61GQIg9TPqYaZpH3sf3JZ6UpPzrnHhJPfOIsSkh5fIxmHiryBGV1XP0IRaDsiZZgDsnLPVpF4GubXRBofiDOC0GEiGh-gl6jNKC48BBY_kroUprPNycsLLtWuXoxTBmZflc4rx6fEfgfu2Ro0nyrk1RFnLbTcm4nY-v1XbwRDQDNyAecwh4ll7RVXYcqKqDTlWljYGgRgwmmpUJsA-pB3lR-sGG9A_NtbkUqmiIAGcg8HIRqDUEc3FFpbQQPl3hKChTT2PC8ZGZOzuqTIG3lytHGy4urqJzs_kf0QQfYEg8k7S6MydnbDzy4lDFJG9d6MEDzYwOaHKYlzo11n8LGMKpq8eYpnRxpiojMUapAv3A_1i67kb480FuwGkAUECX8FJCtew7XFIcna7X2J9lL4MnBfjmYGOq2tG4GPW4L32nj7MQopypPAx-T6h6WJmI3UVgoDeOqv3qpsMma1F2aDeafzK6vLdLEDjvT51kIq_WtYrynjyiaTD7Wn2e1kmunNZKBxVDB-p-gOVUq9w&uid=mid_8e06cf384139d489573696f2271e8eca&mguid=&ap=0.018873&tid=102&c_sync=1)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTohxoN70N7oPtNWv1RxVrZcYgBsY3thGAIBl43eS0zSRMHJgIR6--6X8Z5ANs3-4-XI6wPUeGwiVwy4CTXi6AZpqqXEg)

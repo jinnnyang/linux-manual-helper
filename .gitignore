@@ -1,0 +1,18 @@
+# Antigravity Agent Workspaces & Evals Temporary Directories
+*-workspace/
+iteration-*/
+skill-snapshot/
+
+# Python caching & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# OS metadata
+.DS_Store
+Thumbs.db

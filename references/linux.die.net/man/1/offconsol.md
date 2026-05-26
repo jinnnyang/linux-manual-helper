@@ -1,0 +1,35 @@
+---
+title: "offconsol(1): polylist consolidator - Linux man page"
+source: "https://linux.die.net/man/1/offconsol"
+---
+
+# offconsol(1) - Linux man page
+
+## Name
+
+offconsol - polylist consolidator.
+
+## Synopsis
+
+offconsol [precision]
+
+## Description
+
+offconsol reads an OFF file from standard input and writes an OFF file in which vertices closer than a given precision have been combined. The default precision is zero. Color and normal information are not taken into account when comparing vertices.
+
+The vertices of the resultant polyline have been sorted, and so there order bears no resemblance to the order of the point in the original polylist.
+
+## See Also
+
+***[plconsol](https://linux.die.net/man/3/plconsol)** (3)* , ***[geomview](https://linux.die.net/man/1/geomview)** (1)*
+
+## Author
+
+```
+Celeste Fowler
+The Geometry Center
+```
+
+## Referenced By
+
+**[bdy](https://linux.die.net/man/1/bdy)** (1), **[geomutil](https://linux.die.net/man/3/geomutil)** (3), **[polymerge](https://linux.die.net/man/1/polymerge)** (1) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUEnmTRYygCV8FRsSYEpWNEiwOZQbjvTikbK32p-EV_QuZ8SuK0o5VCX-ts0w52jsaCrgz6RNIrx_04Oa4iX7hI_9tPIa-RS3bByExgP979zqFGWn9q9RBJzkonml949Nnw5uWr459lckCHSmosB7mR_DPeOhopDjkNGhc5m6l5mR9eDN0kNQTzPkD_XAS6rnrgxDeZN3c3O6cYNAy_8yTLrIYlD86BesTPK3COdiSk_5N4p2a2cwOIG2cZCJBbmirtuEEmVTHDF0dRB0gPTwSxpquAAaMbAgZsADUWUMfN_fSN6st50VdK9G4V-Q2HimMuea5UplUBWhKpjftQ45ELamIqCD3SKAFAU55Ybg7OCULpGVy_FkJbSNw7I1lVl7R99Ive9pU7NZW4Hv7gsRY7-96PmjsProLqA-a9OxvLQycajgmi5-30GmCwzfO170E1T8uTpo-4hQUcX4WIZ7vHKSrL01f-SWF716JWmCj6mgQ14g6eVLbrocKaC0G68Cj67ZkV06yvjKCVPJXK-UFiN203z08rmQfvQGxq93x7NIfJ53skGPVuBsetjfmCNAdLfzyV859jRIe9y0sIzCUiyzAkjkez8mH9qlGo3AmSehzdtfPUNnGkMYpUPVuY-QgjMq0N68uTpH5B2aQNusNOQFV1a-z9hPsQ2rGFHyPPBWc2t9Oo8dUODp6yzixRW4AVlDbAeOM5N6rmLHQwqWDvTzhlBEZxgV9k6i4RMQuZPfyam3_lTBNEXEMSL26K5TebJMp_1gjV4EckyIdNUOo3nyIrJZZaFXAPyHxVFdGBuKfPI5wSvuGJOkv0NhK3FLjQBhcPKoXnN_EZKiTvnZm-T9EtzbGFFXTdu3tmT402nYQo88kTj_H5yMo63abgkxCDszXE3dHsI2ZHqo6i2F0NherIvVdobZE_wA05VNS2Co9pusne6F1R1Q58XiRetto0b22YovyLrZvk5vQDFbYvHm7qh_MMxVY2inyhAyYpoQRBdArAwrmJsnuj3oyw2PA3q0yEvOk5QUpPp6KFR4ytGO84a3FW7EkZlkdVA0lZTP3pgggspyXdYtoMZX7tysZixuxBR9WXR1RUyOeKCTElnzOm4J4AuJq-uMX-2uIGv8lsTaZd6PnPOL_A9Bk8c6YjU28kF4ja5XpJqvsX6YV5-KCJcF1ziR9Xg5IXE_hsTDImJN3jl7cq4ZG1IQKq9TIxS38aWKZc2Pr4HfwzECgZrbjMz8KIPc7FWRVH8FDKG61HxEswrA2YsJYDGS5DEa2g4lppNap6ZDP9yZVpXK_B8XXqZLokWg2Mpie8TiVbgpew5Mc1RiacxcmuyFtw5T33S8QyJXShwnZZrd9itDryB8NCCoLpn22EJ1zQTuQrCHQvugbeHNIjdrT8tI-Qzwl1eN6OuJMr7GKzF6N2ltj8rCciQXWKR1kB9SIeb_BHrrcKkcYm7515I4ASkXisUBz51SyW3a_gQTKIYBQZhA5RN38sFb013jcVYY8rt1BYSsPoSwr0GAG7YCA8fdXnEcq89YQfZAPnygyx9ic2Ih0C4ZIYOpchwcR1L9ONgoHTrAVhdZRkEUZATaqJGfXNvq-mohrzbkNc6vgaL7izMrw26ChWqb1lYwo5RtWCY4CKaSNYRJFjrg0VTy24Yh3GXwjzFzzBlc8XlBp-sNvZ_C-qHdwlxy3elA0KtkyXURL__ubPRKbleEzkvgV-EFHPaa8NaVZ7bzFMWQAzdx5PLYQyGlC1pXzzRPPqBUvec-dC-zDTrHIjzjdSrgXbA7ddsc0CorXh7g0bI1jZOgW3GXQbFEkpKJCV8mMpDx8s7OGfJJx0JK1T5TOrc0truLGqRwQExqC2grM5FUkYrkZp6FfbV5v_EKeepOWOl34ig7HiebLDJ5OV3nrKHrDtk-zweNBlSGKLsSuMKRBpgdg-eSTX_hknziVa3Y6rwJsuuloYTipD1_gHfUXb7hzooy8Ws5t0N2kj2ZpNQcr7QeBSgRrTigs9nosUBpqHhwQpSClANn62ygtBauhD_QFWu20RzqPwkxepISYuibSI3tPRpbmGpCv_5lyuz9NcaUQ6OpHptK_3_eZY5jSsCmTJyp36-d7iLUJlXfM40-1bWFjdbRpBGNyrLtABEzddVIhHa4kTWL35APQbN57mPK2fplALTgOB_4fEM5K_sI4bb22c2pYWLs_H1j533R-yI6m2UEMsz9OByb6tsKJRZldJNmxidMbdgPYpuAy58lsM16TgzeEF6V8KmuEAAsDFUPmbrIvufpIFJpyPkDS9A7FklMqdVbd7VBrtdTeH2Z6gpB7VOQc8hzAukosc8f12-b6oATFRIznsiRBNJt4Wiaii1WXDc8a_Mq6yQaFpUfD2rpc-3KK3WyYsRrt8AAMZ7Lf0b8iTOYX0ZWiAvwATmzsuAEb7wGP5plOmTnM6gKJQyU0BesB0rf8aKGpBVvvbN1kj9vh1VoXaUu9t-WwW8zgmcoUvOr7NvUKEMJObtDKk-qq9m2o9PDiA&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSwznA08qwvLb5LHA4zIlZEKausoLRmkfrjs62nO62U_2Gf30gU3Z1JT4k1U5slal56ijxJSaUd2N9axek_6jUDRrkJfg)

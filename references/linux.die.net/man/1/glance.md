@@ -1,0 +1,122 @@
+---
+title: "glance(1): Glance CLI - Linux man page"
+source: "https://linux.die.net/man/1/glance"
+---
+
+# glance(1) - Linux man page
+
+## Name
+
+glance - Glance CLI
+
+## Glance Command Line Interface
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[Best hosting panel 2024](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CEmgc6KkBaqLvF7q1geAPuLvu6QGi1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEBqQI14cShLMCDPqgDAcgDywSqBNMBT9AJnjWFfZXQoGeBhObjbqmK-i2HnpjfBQg09Q1tQF7w7PwywsKM0W9vi00V-P7q8ZpILZyTxMyU1n8k_rbeI2ZGdPezQrZmJv_w1d6gJYLgIuqnXR1g6J4dmj3ej7FVG4LqcLnoxV7LXUlkeOuPqZwsKuZw0cpqtoqaQxHtMecgjvcOE1OZpgX4DIcFUuE-_rFz_59pfN1Jg-quudB-Sy_NDsMEkfDyEKUtb27JaOZXLtOZoydiSZP-c-BsTR5SRygcyByy19QhEYG6jHbxDTAioMAEzviFpfcCiAWP-Z3qJqAGLoAHl7-NzwGoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB8LIsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNXv2Jb-sJQDsQmduc4msxixyIAKAYoKWGh0dHBzOi8vd3d3LmFhcGFuZWwuY29tL2luZGV4X3R1aWd1YW5nMnZpZXcuaHRtbD9nYWRfc291cmNlPTUmZ2FkX2NhbXBhaWduaWQ9MTA0MjMzMzYwNzmYCwHICwHgCwGiDA8qCgoIjt-xApXisQKQAQGqDQJKUMgNAeoNEwiCh9mW_rCUAxW6WgAGHbidOx3wDQKIDgnYEwqIFA7QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAKj_QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE&num=1&cid=CAQS5AEABaugfQ-eXvNgIP6q15zvuYbEDQ3s3H3GHb9qQGCb-kxGcml3TEuzNZC4erysgWTW5VUWm6AweR00RdE1ISp4bD_sqF4hDXUPB32lUdRuLB0OUyuWr_kog5fdKNMlLAc5sQutfDRoSeaES_y3FsiWgole8zogPfhX1G8EJM-VZ4SEIETG3yZguhifXY1Q-FJ--IsezyMr4h2H9uUiCUGfaemD-EJ-k62M1pYRJ4NqmwgeOI5lDGMZofxYQlVcB4jcA_wBtmFeWyyAW8OtEdJVwMLTb8mj3pPlakiIc6Oa5iZZIiwYAQ&sig=AOD64_05Xz9xytgRJ4ax52eZ-WFpGZGqOg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE)[Best hosting panel 2024](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CEmgc6KkBaqLvF7q1geAPuLvu6QGi1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEBqQI14cShLMCDPqgDAcgDywSqBNMBT9AJnjWFfZXQoGeBhObjbqmK-i2HnpjfBQg09Q1tQF7w7PwywsKM0W9vi00V-P7q8ZpILZyTxMyU1n8k_rbeI2ZGdPezQrZmJv_w1d6gJYLgIuqnXR1g6J4dmj3ej7FVG4LqcLnoxV7LXUlkeOuPqZwsKuZw0cpqtoqaQxHtMecgjvcOE1OZpgX4DIcFUuE-_rFz_59pfN1Jg-quudB-Sy_NDsMEkfDyEKUtb27JaOZXLtOZoydiSZP-c-BsTR5SRygcyByy19QhEYG6jHbxDTAioMAEzviFpfcCiAWP-Z3qJqAGLoAHl7-NzwGoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB8LIsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNXv2Jb-sJQDsQmduc4msxixyIAKAYoKWGh0dHBzOi8vd3d3LmFhcGFuZWwuY29tL2luZGV4X3R1aWd1YW5nMnZpZXcuaHRtbD9nYWRfc291cmNlPTUmZ2FkX2NhbXBhaWduaWQ9MTA0MjMzMzYwNzmYCwHICwHgCwGiDA8qCgoIjt-xApXisQKQAQGqDQJKUMgNAeoNEwiCh9mW_rCUAxW6WgAGHbidOx3wDQKIDgnYEwqIFA7QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAKj_QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE&num=1&cid=CAQS5AEABaugfQ-eXvNgIP6q15zvuYbEDQ3s3H3GHb9qQGCb-kxGcml3TEuzNZC4erysgWTW5VUWm6AweR00RdE1ISp4bD_sqF4hDXUPB32lUdRuLB0OUyuWr_kog5fdKNMlLAc5sQutfDRoSeaES_y3FsiWgole8zogPfhX1G8EJM-VZ4SEIETG3yZguhifXY1Q-FJ--IsezyMr4h2H9uUiCUGfaemD-EJ-k62M1pYRJ4NqmwgeOI5lDGMZofxYQlVcB4jcA_wBtmFeWyyAW8OtEdJVwMLTb8mj3pPlakiIc6Oa5iZZIiwYAQ&sig=AOD64_05Xz9xytgRJ4ax52eZ-WFpGZGqOg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CEmgc6KkBaqLvF7q1geAPuLvu6QGi1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEBqQI14cShLMCDPqgDAcgDywSqBNMBT9AJnjWFfZXQoGeBhObjbqmK-i2HnpjfBQg09Q1tQF7w7PwywsKM0W9vi00V-P7q8ZpILZyTxMyU1n8k_rbeI2ZGdPezQrZmJv_w1d6gJYLgIuqnXR1g6J4dmj3ej7FVG4LqcLnoxV7LXUlkeOuPqZwsKuZw0cpqtoqaQxHtMecgjvcOE1OZpgX4DIcFUuE-_rFz_59pfN1Jg-quudB-Sy_NDsMEkfDyEKUtb27JaOZXLtOZoydiSZP-c-BsTR5SRygcyByy19QhEYG6jHbxDTAioMAEzviFpfcCiAWP-Z3qJqAGLoAHl7-NzwGoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB8LIsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNXv2Jb-sJQDsQmduc4msxixyIAKAYoKWGh0dHBzOi8vd3d3LmFhcGFuZWwuY29tL2luZGV4X3R1aWd1YW5nMnZpZXcuaHRtbD9nYWRfc291cmNlPTUmZ2FkX2NhbXBhaWduaWQ9MTA0MjMzMzYwNzmYCwHICwHgCwGiDA8qCgoIjt-xApXisQKQAQGqDQJKUMgNAeoNEwiCh9mW_rCUAxW6WgAGHbidOx3wDQKIDgnYEwqIFA7QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAKj_QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE&num=1&cid=CAQS5AEABaugfQ-eXvNgIP6q15zvuYbEDQ3s3H3GHb9qQGCb-kxGcml3TEuzNZC4erysgWTW5VUWm6AweR00RdE1ISp4bD_sqF4hDXUPB32lUdRuLB0OUyuWr_kog5fdKNMlLAc5sQutfDRoSeaES_y3FsiWgole8zogPfhX1G8EJM-VZ4SEIETG3yZguhifXY1Q-FJ--IsezyMr4h2H9uUiCUGfaemD-EJ-k62M1pYRJ4NqmwgeOI5lDGMZofxYQlVcB4jcA_wBtmFeWyyAW8OtEdJVwMLTb8mj3pPlakiIc6Oa5iZZIiwYAQ&sig=AOD64_05Xz9xytgRJ4ax52eZ-WFpGZGqOg&client=ca-pub-5823754184406795&rf=1&nb=19&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE)[](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CEmgc6KkBaqLvF7q1geAPuLvu6QGi1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEBqQI14cShLMCDPqgDAcgDywSqBNMBT9AJnjWFfZXQoGeBhObjbqmK-i2HnpjfBQg09Q1tQF7w7PwywsKM0W9vi00V-P7q8ZpILZyTxMyU1n8k_rbeI2ZGdPezQrZmJv_w1d6gJYLgIuqnXR1g6J4dmj3ej7FVG4LqcLnoxV7LXUlkeOuPqZwsKuZw0cpqtoqaQxHtMecgjvcOE1OZpgX4DIcFUuE-_rFz_59pfN1Jg-quudB-Sy_NDsMEkfDyEKUtb27JaOZXLtOZoydiSZP-c-BsTR5SRygcyByy19QhEYG6jHbxDTAioMAEzviFpfcCiAWP-Z3qJqAGLoAHl7-NzwGoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB8LIsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNXv2Jb-sJQDsQmduc4msxixyIAKAYoKWGh0dHBzOi8vd3d3LmFhcGFuZWwuY29tL2luZGV4X3R1aWd1YW5nMnZpZXcuaHRtbD9nYWRfc291cmNlPTUmZ2FkX2NhbXBhaWduaWQ9MTA0MjMzMzYwNzmYCwHICwHgCwGiDA8qCgoIjt-xApXisQKQAQGqDQJKUMgNAeoNEwiCh9mW_rCUAxW6WgAGHbidOx3wDQKIDgnYEwqIFA7QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAKj_QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE&num=1&cid=CAQS5AEABaugfQ-eXvNgIP6q15zvuYbEDQ3s3H3GHb9qQGCb-kxGcml3TEuzNZC4erysgWTW5VUWm6AweR00RdE1ISp4bD_sqF4hDXUPB32lUdRuLB0OUyuWr_kog5fdKNMlLAc5sQutfDRoSeaES_y3FsiWgole8zogPfhX1G8EJM-VZ4SEIETG3yZguhifXY1Q-FJ--IsezyMr4h2H9uUiCUGfaemD-EJ-k62M1pYRJ4NqmwgeOI5lDGMZofxYQlVcB4jcA_wBtmFeWyyAW8OtEdJVwMLTb8mj3pPlakiIc6Oa5iZZIiwYAQ&sig=AOD64_05Xz9xytgRJ4ax52eZ-WFpGZGqOg&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE)[Install](https://googleads.g.doubleclick.net/aclk?sa=l&ai=CEmgc6KkBaqLvF7q1geAPuLvu6QGi1oauhgHbquTe_BDAjbcBEAEgh4n1AWCJi8SE9BOgAdHA8rACyAEBqQI14cShLMCDPqgDAcgDywSqBNMBT9AJnjWFfZXQoGeBhObjbqmK-i2HnpjfBQg09Q1tQF7w7PwywsKM0W9vi00V-P7q8ZpILZyTxMyU1n8k_rbeI2ZGdPezQrZmJv_w1d6gJYLgIuqnXR1g6J4dmj3ej7FVG4LqcLnoxV7LXUlkeOuPqZwsKuZw0cpqtoqaQxHtMecgjvcOE1OZpgX4DIcFUuE-_rFz_59pfN1Jg-quudB-Sy_NDsMEkfDyEKUtb27JaOZXLtOZoydiSZP-c-BsTR5SRygcyByy19QhEYG6jHbxDTAioMAEzviFpfcCiAWP-Z3qJqAGLoAHl7-NzwGoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQKoB8LIsQLYBwHSCDEIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAEEi9_cE6WNXv2Jb-sJQDsQmduc4msxixyIAKAYoKWGh0dHBzOi8vd3d3LmFhcGFuZWwuY29tL2luZGV4X3R1aWd1YW5nMnZpZXcuaHRtbD9nYWRfc291cmNlPTUmZ2FkX2NhbXBhaWduaWQ9MTA0MjMzMzYwNzmYCwHICwHgCwGiDA8qCgoIjt-xApXisQKQAQGqDQJKUMgNAeoNEwiCh9mW_rCUAxW6WgAGHbidOx3wDQKIDgnYEwqIFA7QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAKj_QBIKMTg2Mjc3OTY0MhgBshgJEgLwWRguIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE&num=1&cid=CAQS5AEABaugfQ-eXvNgIP6q15zvuYbEDQ3s3H3GHb9qQGCb-kxGcml3TEuzNZC4erysgWTW5VUWm6AweR00RdE1ISp4bD_sqF4hDXUPB32lUdRuLB0OUyuWr_kog5fdKNMlLAc5sQutfDRoSeaES_y3FsiWgole8zogPfhX1G8EJM-VZ4SEIETG3yZguhifXY1Q-FJ--IsezyMr4h2H9uUiCUGfaemD-EJ-k62M1pYRJ4NqmwgeOI5lDGMZofxYQlVcB4jcA_wBtmFeWyyAW8OtEdJVwMLTb8mj3pPlakiIc6Oa5iZZIiwYAQ&sig=AOD64_05Xz9xytgRJ4ax52eZ-WFpGZGqOg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.aapanel.com/index-sub-view.html%3Fhttps://www.aapanel.com/index_tuiguang2view.html%26gad_source%3D5%26gad_campaignid%3D10423336079%26gclid%3DEAIaIQobChMIooPZlv6wlAMVuloABh24nTsdEAEYASAAEgKpYfD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVKB2ECqhPkxeX3nCVuNPPYLuyDiXrwmXda3WZA9d5WXzvqA_5WlqvHik2hKNcKwFFIo3HMo3e6uojDTB0TMpVxdvK9Be9Sk3RhLJnUozc5Z6uYaXAjb9x2WsyERRiwAUjXs9QmHP58Isu2YmDYsvGvKCwTQVB2LIBhnubXwAy6H3ufiwmrtd7tXE9nRmrNDGQwloO5bYap88FtpDa7zS6zBlds_JLg_A7X6bUy8ngSgYBCSPlkU2GG7H7CAftLCB8vpY8-66SgF9-n3n-o_9dLeTfnV6a_ex2iKJFSa2zrX4d9TI9l_fRBu2256eLTD0ycHBbr2oL67Rfgkmgm3qHZEK0up5C2zkCMzO5RMFcAbcbupQ1hTcg13i7acvWQDKj5LX5r2T9btWkYFeCZZ9qxESihLga-DsPcnylNBU-XesVwtcGGokMNeVLvrB4oxdt-FCP-houCDgS_gEwp2egXaBNHRwrovCYCmLCG3jNcxI3MJY4zVufQRbqwLdG9GkzeZkJlwgePTM9Rb0hFtUCkrs597bbl8EsBJhgpZ4s5f4sDWhPI9PHJGzhCI_iChth4KNnVbo_HLXOW_Ui9glHgPNJvcmkgANgJ-dpcF3t-wxhU8AjbooYNRj1DQGJJq3QGUnQJIIDs8h0Uk5NVqDO4US4B9W25N3cW6rqz1GcjPtK0kY8tetBVgDUTJaSFPOGyvk0OJU0o0BW8Nnn6_RW5zxyT158_3UnmuKDXFv-BnJXi259aX0gif9VKrClQ9TyK7c9DIWmhXEeRqlyBluhAgqlp801tdA_AYJCTmZZ53ybOs6r-2X-K1YkmwxTQHA3111Q4rz5SFRa7kfnGCljxv2THJwoLmXi6M9CZBgrn-tVpkyzjuw5Ax_21x5_cctOKiLCsvukmiOwA2NdMBc-VpLD1ZGtPnnt4ZA45hNeOZ6vT-jbMVz98JzeoGctq2qR03D_RNA2isZTanSf9tyla9KbGH9s4SRveSw7BoqLpssmN3UFNjzcP0e6ywTDRFL23jSBFr-1tIonqFq1GNRxIKClY9__uY47NUaa15YAj2ce73j0dKzru89fYdeXCgwbv40ShhBaESdqlwStQTMEuIPjZok30yS2b0HBWDkEd16ol3wK5--QgsU_CU407G_rXb-IgtZF4zIhOPRWC_-W1MpT3KsrltDpD-vI7HiW-6mG8UQS8Qe9V_WZk34ttF6s7-dd0rd5cXak2OQckWoP4BR6ab5QZXPjsNBxthBB-kpcESGcX8Yv2LbLkbqjHYRm8jiYN420BD_6UL69zcBx2UBW1ifZh--4Yviz9FOF6UzYN6qc3AsdewQBtCr3NPp-R0V5oCv8IPOiMyWpl65IOCZaBeHeCOmLTvbWIHkhKgmppsCyfH1a8PZNIhWo2dfB9F7dWTZqqPcaWTd62lqTA_xROSGpODW2WML1eGYuVZyBcGht96QbODW9DlD8d9_E11OFHFq3JHgQ4VuvY7CVFN1csZfk8yJgfCd2b5Ou8n5aJLiSkCCbllJpDUI3KucgANZcCQV9-gMnb2XAVBtcR_omDR5tO1cGpAmcsplCHwU_aKpoa9r6YhTczWqQBCobt3P7dW-bxs7MOzor3SYTJY-Q_KIk4FtJs13FgQjx9ANqjVIhr74x4pfd9yZ7a2gouWIPPldEYvPV0n5r-rWFebr65YzLI0JNQJ8nxCPTVsdee20ZuY0cLjjDx2RzEqqfE_IUfymSTILTyqB-DYzaW7G1-HxQ2g_0jgvWjlbeY04LXSjLKkFcYCQg8grz2Ys_69gxC9Q_KICGLWvlHa305A3cqi1O9UUgJbpER8GQvctjVCm-pp2Ac1DpMO-ek5MQrT7OAGoPrclZwGiunSVDRXZJpkRzIj6yjkh1CERUbXuL6roRNyVa5WGbyvr0ARExOyn644vFKy9aiM7d7DAwMb8nTFe0sw02NDPtx0eP5-R_z76zZBYMOxAQ4RThDqs_slyT1SQMp0v0XAJ4vsUo59sgq0FEniIxE2JtaPQFDL2B5kYA2AYWBmyYIBCFANVXYSBXwfw3Gee_EajGSsvrvWmXDaH8MRQGsQyLWHSsuzCqkqTcaiO7hy2rtQ8cc9Kf4Mxx5XBKUix7-dOXWQIBIt6G8_BS1mnP7I-M4RIf3ZP60DVzVyhdaG7MZhO3AFxhKR3uBKUJz44GLKKfXyIhuAlwVhaZ7JBY0ya2xs8A-HQdX2hmCcWK8ySY2q0dWbTi2CAePD3A-Sydnf80luivd382k1RX8qsJQf-Zfls2Nh3Lkbnevk3TySuV2PagYjDCG_zjLFFsassFq2J8NgM0KEjuX5n7WHct8Zwed2PJsMdgaWdP9sXuIOgJDaLDSVxg33DrBA12IUzqJjSxeETbtPCm0bot2nPMUlwrulD5a-1ljF_Aq_5x4MCwAPNbuqpcvh8C2KaRlyP_m3WfRtQCAOdQw3EO20NgaLhyHocheLuxRafKRmaWp18_tgiVW5SmavPhHAE6Qawdk_RnuXTzRerMdkudfi91iN2JNhSIIKAwupUn5Yw1F1vRsgE0DmjjoOY0Xr7OW3UgvND430oXs7rGaTQEggLwQ-6MF5LldgPuEJVF34JqMzmMtXm_HfrTIjgwS1eGTISN-_wKC0_9a5qjSttBprdc94VxF6X4BQrJvq9emiNtejwC11K7sw2IVzXu2xZzZIQuJG5DhTrkqwdfQJcZiOjLbS8NKtV69zLrg0cWSHiek3R1AnMLIAOPGy3gIAbMLoJBmej1yc7EPih3Fp5Q1TyXP4twYuzuNncJ9P3Poi2sJ0j8_5ZQN6kwAL3QT-nLvEPsJgxSmwpY4X_7BSmjM7MvX7g2jjgTn6P37NvNV0qYaJqEmUTLNzFy9_j594b31Zu6YAZmrcqqgWUczSHzMi4m9OHWXXbF9t8mTydh2yLq8bFEHG0m1yefJ8uEs_6LTviYIuzDmmkP_82PVR5-NStnSMCpxXk9nRcWW&opi=122715837)
+
+**Author**
+
+*[glance@lists.launchpad.net](mailto:glance@lists.launchpad.net)*
+
+**Date**
+
+2012-01-03
+**Copyright**
+: OpenStack LLC
+
+**Version**
+: 2012.1-dev
+
+**Manual section**
+: 1
+
+**Manual group**
+: cloud computing
+
+**SYNOPSIS**
+
+: glance <command> [options] [args]
+
+**COMMANDS**
+
+: **help <command>**
+: Output help for one of the commands below
+: **add**
+: Adds a new image to Glance
+: **update**
+: Updates an image's metadata in Glance
+: **delete**
+: Deletes an image from Glance
+: **index**
+: Return brief information about images in Glance
+: **details**
+: Return detailed information about images in Glance
+: **show**
+: Show detailed information about an image in Glance
+: **clear**
+: Removes all images and metadata from Glance
+
+**MEMBER COMMANDS**
+
+: **image-members**
+: List members an image is shared with
+: **member-images**
+: List images shared with a member
+: **member-add**
+: Grants a member access to an image
+: **member-delete**
+: Revokes a member's access to an image
+: **members-replace**
+: Replaces all membership for an image
+
+**OPTIONS**
+
+: **--version**
+: show program's version number and exit
+: **-h, --help**
+: show this help message and exit
+: **-v, --verbose**
+: Print more verbose output
+: **-d, --debug**
+: Print more verbose output
+: **-H ADDRESS, --host=ADDRESS**
+: Address of Glance API host. Default: 0.0.0.0
+: **-p PORT, --port=PORT**
+: Port the Glance API host listens on. Default: 9292
+: **-U URL, --url=URL**
+: URL of Glance service. This option can be used to specify the hostname, port and protocol (http/https) of the glance server, for example -U https://localhost:9292/v1 Default: None
+: **-k, --insecure**
+: Explicitly allow glance to perform insecure SSL (https) requests. The server certificate will not be verified against any certificate authorities. This option should be used with caution.
+: **-R REGION, --region=REGION**
+: When using keystone authentication version 2.0 or later this identifies the region name to use when selecting the service endpoint. If no region is specified and only one region is available that region will be used by default. Where more than one region endpoint is available a region must be provided.
+: **-A TOKEN, --auth_token=TOKEN**
+: Authentication token to use to identify the client to the glance server
+: **--limit=LIMIT**
+: Page size to use while requesting image metadata
+: **--marker=MARKER**
+: Image index after which to begin pagination
+: **--sort_key=KEY**
+: Sort results by this image attribute.
+: **--sort_dir=[desc|asc]**
+: Sort results in this direction.
+: **-f, --force**
+: Prevent select actions from requesting user confirmation
+: **--dry-run**
+: Don't actually execute the command, just print output showing what WOULD happen.
+: **--can-share**
+: Allow member to further share image.
+
+**SEE ALSO**
+
+• *OpenStack Glance*
+
+**BUGS**
+
+• Glance is sourced in Launchpad so you can view current bugs at *OpenStack Glance*
+
+## Author
+
+OpenStack
+
+## Copyright
+
+2010-present, OpenStack, LLC.

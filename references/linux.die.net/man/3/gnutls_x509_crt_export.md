@@ -1,0 +1,61 @@
+---
+title: gnutls_x509_crt_export(3) - Linux man page
+source: "https://linux.die.net/man/3/gnutls_x509_crt_export"
+---
+
+# gnutls_x509_crt_export(3) - Linux man page
+
+## Name
+
+gnutls_x509_crt_export - This function will export the certificate
+
+## Synopsis
+
+**#include <gnutls/x509.h>**
+
+**int gnutls_x509_crt_export(gnutls_x509_crt_t** *cert* **, gnutls_x509_crt_fmt_t** *format* **, void *** *output_data* **, size_t *** *output_data_size* **);**
+
+## Arguments
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-CmwQAfum8XvjzmpLdn4kIXenRIFKjfO1j-n59AYt8vKeHqGEMw3TKtm6oDqEb7jOXbsmoWVViTouLQJYwPKapTqaZ9UMNXCSB5YyJPRyxLXN8CCas)[![Advertisement](https://s0.2mdn.net/simgad/11588681080330171169)](https://ad.doubleclick.net/pcs/click?xai=AKAOjsu_z5Od2IGCwDnxZJPq4hQaQNQg-LCC8xoaiiJ-AY5wiUr1NbJu5tn_St8zaquy7dsxt-7Ujm8kfOK73EBeCz9VV6mZ4KvYbJ7h00SF-BDkVl-O5ndetGPbP7zFAXobMMyUTVpl8AwT2kI8w18miP6uMq8znhtcrO9iJVjsEFa-v_5RIuMEF-rO3vBOsnAa-DzLep6YPAfIaXBNu9mOY8OpvgfRWeZ7XUYPMG3gr2KnF2CK8j9E52xXOZpkuBf5nZnQdV1SsZyP8bB5-CfTm8w6-eF0OjzY-CcVi1zVpAJ-54QfNvfhC8S4DUm93lFbpKINI3916dkoI2aUe5at2GfYQKhhpGZN4pcKL5FoPrb56xNE0qNycqvLtrb7E7MiHXRHLGkGLIMqjJwrtQ7iviEWoUu7e5AHNckk5yW2rq9oTiZxNdTsXC3AOPUxEls6rQtdbwNLH5Dvp9LmfJpZ_BwJ2tF3esKxZVqXiEK1wEtN-d4HxbJPq67uNJ93TuPIo9sMliwDV_LDXAqMKNKoVYffiHSDHRqxLmVRwMcAej0sI0OY6SbDHSDB26IeR6-yiQ7-IHQ7KGsywOD_8dTNZU8CxUmROAUrkmYPbNdwRFUsEEENprP2M16M_kcURR-hGr-U-SVkopvTXiNDKW8B38OMsw-0WVpSaAWn4hqNY4qT4DkMz9vVWJa2cbQ2oXhqAooACm3lTObGpPlxXD89j9XDAJ6J_YFb3dbSZ96qR14PQxLE1LEi3zbePhdW5nx9VRiceK40NFyslsdWpJmWBTiNvJydKc7J9vbDxDQgnCeLVGMSmQ5GmXmcks4E7YMCsEZ9hbagrP5Ok9IiAUM6z_Ksl5fxv5Gf_dWC08Zqs4drDGdfjruHo3gdML3ibVZJPitIGP-AEjsKQExLC9Tj7VW4Ubmzx7EbSyr_v5aqvkM5rMIBB9XJmZFDBNeiXPE_QsjM-iFbVz0pNbM39lkfPPvOriQIN6lFkLXizop9eNs4x7tt77hyU2qlo0LeJ49VJzr7cLdGYHyZG-0HzOSyb2Vz71zFCRP3FeWr4tZZNyquIcR-Oaeizn7o4f4DLpPuC9xksWyUl8LR9OvlEnqOSLQEPSEQ8lPFziJ9x2SnOT0Evy8Tc684m4-xEMadjzHfKP1LRRSVKe5ewIBd6yALsn71Pn1VNFnchSKeb8nysUb0Zy___r9abg8WeztZmgQtsD9_aWq6doCV2cK7qAnJYRSHPGwzRS_a9DajMX9X869-KS322KIj75Kuk5ncgBttpc6XTTpV25QYtSMhf42caEAAYmCNXTpR97g2rbeznFi8kIQAqR_yPdwuhAGp0cn2O6212Gb733gNzpAIqETT6XTLOsuCzMaJiwd_dgP8YxMyICY5GAA2kmQn4eIU_Teq7UMqZkaHoXIKeT29xtM-zsHAOMVii0u084JBM4dL0biP8XCwjCnzrtiMHT0MZoMq11x2jnLTAxFih-PRlpO8GGivnFZQax-SMPj0x5zjWQZA2A-u4r_FR1LGB5GYHwQnh72RPpyyCj3Ug93MtIAoolscGmjY32WMtpMc7_msjLZ11PgNI23d10BZnhJBMOs26QrvDuZAZM3JWHMJ0xAop-ShpRVaryH0qsBZchyeSuCL5jFEpVnKh6gxEGitmm9-MzdJbpSyKpZU-kI2nygw33S8kT0HMb78QIRI4LUdM3cqpo-vrakRBsX4&sai=AMfl-YTeLAnNvV9kTIHGp5Y9S-0l-34qyky-jrUpmvGhEfK4uZk0O2EtHzbpcVpQXgtfBkURrCQRocgvXFleWiN6EAT0rAiF5L2GEB3gMG6g3m2QbwBNhIdDM2r9kAX7d6P2jMvq1nGCI898xdTpSGIj85p0ytEo9_E3D-my_KuQ0Ew_g56sMMwWyY5YAKxwbqXCNzglSUxSYTsxHMtcbr_fH1FNSSyHI68mjL5-eFnwyJO2-woS5E9lo55W5knDUvZWqkQ-dLBv5loh4vREdBRZFeJx-7OhITvwXNXXID_REuzm5dnSscawiPLSWqfJbeCtvBVnNud1BxJjw2aGLHG0pKqgsTUPArK4u6ngRMWSuPlKuTck3ngViZjJUVEkQLR_azG2f1Xhmkfsf8mN-sK4gclqfpeDZhMqlm098oliXxwC0bGL0fJGneXTwYVHRVuKmUqQ2v0EXkde2Rrh_Qa3K_2IFjX-Key0v5-6kcqK2CPat-SwIOD816oBpekOrArygOtJAmrHiZnajtRaCbEXelbRWF0IlLZpwIwSTWOAvsvy3nD2UxormD1TPLaEKQcL8IrkXx1YF7UzTqNV6yK-JawQwCJNzn8W5n40J-gx2ynNvTV-d-5pnnAlXkuuFEhbKbitnnJPK4ZjS72vaXp1Nd-YUdNNZrpQx3Qb4l_HBNbVWxocsIa7QyOGxm8SGPtYEPhUTQban7jQOixMPqpZ6bPYrzWDqp3ZW7UU3ZjxhjLFmjh5CRwVr_OfCNJFZcQ38cs&sig=Cg0ArKJSzEcxK-4ARjsK&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9oZW5yLm5s&urlfix=1&adurl=https://henr.nl/van-ai-idee-naar-implementatie/%3Fdclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23817214457)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWNZeZ2nXSLw6iazyk_9pwoh08UKcfLjeItNjulnt-xYvGyor-IjVl1S2L5qJhjFjcqdrCY5BjdwhR8asUB8GP3ojKOlZnbK4Niqsb9fWLIgNR5CkQiubIwcGMCOzXvL8vvB5lSNCNndH99ise2bAOP3iTY5wcszvdbNhYJL_TblZHZWIZc2tflRBnh9cQayg8RJZuyID5h2p-H34ezopkiy-rq0pmdwteIG1QTDApoYcoaQfzShCT7HzBNBc2SsEpv6WLnxV7RuUHG-CvDhQWS94AqvZUZbw3QHeyE_kZ_j62u4ZohjZPP4JUsswld2EXORLo8pGFLBx-uSIPJQciDupqgr-Dmh-7nC11hd9tCGX1RLtrGqRls8fTVDEKNDrAjlpD3-zG0UBO2QFqOnLWXQ3EFFcF6k4x8iW9uUFLyQ4mHfrfXuX2Zhg51ULC1JAhWDQXGr0LeNSrRmYH11VA1ewa9fumnsrlKe3fz5SJkJ_dxFVaI69MH3D9tscfA8QKxm4GGjhMpm_TZ2UQyFaW84V6j71npzfW9frdv3XCAqIrs7LTcvCRNirysAWELZyWIEa0twMWnNrVEoe45TQ5P_ju-g_mxsODO-yyKKeLimcI8YVOW4DPbFe_8P9M3dyPR76mROOvbaeHqFKAn6tL00pCdgkh2UQTLkhBmCxtuNNb0lhOgAIKPa9gm9CQ8a-68wL3iz3gKi9CLBIH_XdnTDp77NJaZOsR4WxvmbRJ6BN1TvT8Tl__XRxYnNi47j17JjRP9mu9wfTlzIjkT37Ez1ODtAjs_Fu3W165LlQoAMusgoEI0u4ZpQ6-3P4eJK0xRhizj-rHkfPmlYoWazGLxVdZ0_Xr0mJXFv8l0iA2Oa470IJ-4Ne8xkxPe45h4ZoKjPI6jq9GxtzfnVPb6XS2NZz6sKMCBTH0fZI8pa7JyUXUP0LvRLNMb8St-BJHKTIze5yjFeNFv4ADiuNV91ny3D7m9_QhxqIyJS0g2CYWh62dBL4fvLq2T3f_FYl4mgowSE7LuRNjC3GJZizNOi_o4eyZVo5rzt_O4c9xmhi1YXgzx_88pTLLb6CAZNOtZGYq2-drcfVTgDE9gUJO4GPOKVfy7DjuWrl0phq4wkwEyw3dh38vX7XBDuLduIjWDU-t3L89TZGekWNn2WjBJ2ZzmcSbYO84PYN0tiURpulijUIh_tTFnnl47K3BPZTAunea-qE1q8LBV5CkT3-FWod-9YosBTeOc16FQIi_x23g-3jw2tfz5T_l02z8qZYAD1NBN2KnSZjSfyIWIpQyCdix_L8Ba2lzavGDwj4IfWiWvDBx_SBorCLnEQ7Q9Ok9EuzINptHGccTItnUkzrpzf0eTpFVG0MtTnXIM8G98p2mw__e57zCKqk_HunuyVhDZXTNcA_kcfHoTkSm1yfIiWRgnLbKL-MpKaPU5tcUtr1MjhEEe8iRm-51TyWWv1wSZIpfdlXlXrNL5_wUEf6HaQxQktesBeUzF6zDPqAFqdTHpvB7R_6ch9AMhpyRiJkP2oDm1t0WS4aYH1ogixKGXwVkd5a42aJyKKgV1Pug1CLkkrzphM5tKTxxuaiOwj4VQ4foicj64NwEjaZ0vA-g0O1ZIu6CuWsH0kictdk5X75zZru5pXF9DL09SJ7HQ26myF5AhcFkku9HJNJ8xNvtNaNvSDmSz-xCOTB80tOgokAhZ5Ibs8WjOxojgXtHjkl5kvLDG6In1BQIGX2l2jK9c18wKYI352uacGdB3Ma276C0a8AAV7HP_q0iX2ng2ogOiUGHQTTqX3ywhkwLMHGMhiDICqNDPtH4F_wT1Y-Ow5lhrdVwC4zDpic2BWVEYGiXhrQMCYhz8VNxO0S2RVxY338PaPfvzJuUfYg8dIXMugRZp9HQzAUQZU4FxQ6Vl4hMmKnTPAVmHarkJMhHSaoDl18FrrcOLCr5XG30TkHxq7jhg_G2I1_73S7G6Ppg3w-dyXsS7B_92QNyyKF0hSs7zGGnrlztbawCcYLh5gG65B7rOSu7DkY--xaA7VFF3Su2uYcnfYmvqz6ft9hWCOWozOGg1FxsAxGZ6ZU742AMPsfEjRHIXu98dh63_x4aYVtTwpV1sqeTg793DkAibUOdSgwRzPiiaYivIaQxXaoRG0c8EAdR8g9lRCZY8bHWReF5eSbPRb1m6Z-lKrdaislOHBUjM_TVqsQ6-kkb1ZSGWD-htcvh16h0OJZN96Ul30fF6J6SRJOutikPqempMQvjg4WRunb77nksaxXr9qPaaX1EhF5OuWW2oZ3ukmTGOCh8qCCwREqr63F6J2AoZIvPnk_JrXkj-nU1-L3rQYq4Stz5j2pIHtnD2Thuy9yPZrOkVxqKkHso3wfMbmMPud39H)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ12UGhR0ylxG1GTunFz9b7DrFOAGwwKPbIQFnqbyJzP_-zfHrJTaqk3zTYf_1P5oxJobbEXd7yKZSLJHw_BVwcBKQuUQ)
+
+gnutls_x509_crt_t cert
+: Holds the certificate
+
+gnutls_x509_crt_fmt_t format
+: the format of output params. One of PEM or DER.
+
+void * output_data
+: will contain a certificate PEM or DER encoded
+
+size_t * output_data_size
+: holds the size of output_data (and will be replaced by the actual size of parameters)
+
+## Description
+
+This function will export the certificate to DER or PEM format.
+
+If the buffer provided is not long enough to hold the output, then *output_data_size is updated and GNUTLS_E_SHORT_MEMORY_BUFFER will be returned.
+
+If the structure is PEM encoded, it will have a header of "BEGIN CERTIFICATE".
+
+## Return Value
+
+In case of failure a negative value will be returned, and 0 on success.
+
+## Reporting Bugs
+
+Report bugs to <[bug-gnutls@gnu.org](mailto:bug-gnutls@gnu.org)>. GnuTLS home page: [http://www.gnu.org/software/gnutls/](http://www.gnu.org/software/gnutls/) General help using GNU software: [http://www.gnu.org/gethelp/](http://www.gnu.org/gethelp/)
+
+## Copyright
+
+Copyright © 2008 Free Software Foundation.  
+Copying and distribution of this file, with or without modification, are permitted in any medium without royalty provided the copyright notice and this notice are preserved.
+
+## See Also
+
+The full documentation for **gnutls** is maintained as a Texinfo manual. If the **info** and **gnutls** programs are properly installed at your site, the command
+
+**info gnutls**
+
+should give you access to the complete manual.

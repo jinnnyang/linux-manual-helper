@@ -1,0 +1,110 @@
+---
+title: "swift-init(1): Openstack-swift swift-init tool - Linux man page"
+source: "https://linux.die.net/man/1/swift-init"
+---
+
+# swift-init(1) - Linux man page
+
+## Name
+
+**swift-init** - Openstack-swift swift-init tool
+
+## Synopsis
+
+**swift-init** <server> [<server> ...] <command> [options]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-DshWS9PHCey1O8yfBn_zJgBX6AuutH45ss8pOiUZpZik8jpyM2NiZMFBUDdMY1sDah61rSKcGFGX8fgybxTcI26oaI8uKOV5Q96jh5uIHvXUjCisU)[![Advertisement](https://s0.2mdn.net/simgad/9040399094382204368)](https://ad.doubleclick.net/pcs/click?xai=AKAOjstCFbbWe4ze0HQxpV69CaN2_S4ZpR2ywXbESZRY1C_8XA-132FDupSJJu1bLQfWUWw1CldGyodp4XdYs-74gT91d8q0-BnAJu5VGAZuvHsOiUK_9dkL7-XyDKchrpXU9LbeWL0Hy_EwvvbdVRBgKWcV3QV4gsbqVhlmDhtgp-X7p6OceCEuTonFj4YH-uRM1Nkq2EEUKUN7rjcMwF4WDDzkgPtRzENyjSYEbiGiaQxFi9SA_QNkW-H39N49FLYNIETL7WnFYiy6e1TkauPbite_koyhWxVCdcG7U8Boows8wV05dl9DRfZbbfBF5fmMyhDF8UwQ_PT6n2PTJCUpb258uIlfshp9rRfav0juP_ifp5Pyjol7nPXWjlOsJfdpTE9KmQyS5dV98HKKpdE8bHu0sZsovSaV_BRTh7lMq4PtMTyGG0J-1FHtN6b6AyQkmpgRBKaH-BSy4bdrAiylGVlXJZdOHEwYE6BhMlxIGOU0hZV0ttV3n3HHNMUYdbJH8J1dBjIue8nCTNJvCTHVgO9WKpZ-E346JEUUGSN3SC_ICTPDzOeMMU9Y18mjRwlcTeQCoQ00XmJOIfNXE12mj_2-CTmcj3oLL8i6qmzf0ufY2OwJf338-rFL4NeME9W7xWQcrUZZGpULoklv0Ff15lkwSYSMyhEEWjQHh7Plze5oxbzito6SIWPEygNzMPFiB-trocwMHxPPQ6HxVimiDmmEhzx1qC8k3eLy8X04KVoZdQh2AMe8kgNZfBIRMjspP7zLTHFImkX9OIGUe9TakYjrre_cf-fi25-I1thrxZ913pxsrEFjgsyHRt4-iLplmrYm62qbRxFusFLr9mfeS_Ppuw5TYhQO1SC1BKqf2vjrSE-dcJz5pGxKqmsUVmjS0YAVwoxf5NS0xfuXb-VNgW8hnPA0wrJnn-n6I_69LMug7xQHCn35Z_g8Abe3Dw3N2JnAU15NGC2SjzDq1qKU9uKQsK0n4y8BPGSxT9srhsDS3VPXIR4TG02oh1EUrCyI87DtyqFsoGKu7PfI5DVcr9_guJ09JVg7PO0v4Yva7NG1mVDmgzjyCqTCWG8URVN6OfavklchwpXZxL1yK43wnkDktnaIejXy5GVwaU70HwvDp7YMDVd3svUtS1N6A93geUJkF6d2cCTG9OW6mqTh14ktP-jJ283ewH5TDBC3l7dAiLUyv0hmSCSma-4giEefdFCKZRcr02Hm4R4w__PtylFTDYBKF5G7tRIEpSgxrpRpOHtMV992WttQm__1ownG-pS-cKJGg986rEOHIvYcD9o0WENuPc-r0AHE7ZfPUgFM-8GHSM7x1eUOah43GU2vg4QvpBEM5zXeDhdJnLLOzmA0IyWLcOXl-ITlNWt57P_drmAhwPXC3hWBQY_-nI4KW2mvmOinoIMVYa3HAqP3CeK64TJvq2uqr073djZ-mc-Meda2T_PRwt87UUw4H2UdgyUS1M-46VGVrqTFHFHeSjrMl7WE9fWy18jOhykDDXKAnqF8GyUA4BcJCRHupotArCV9fBRjdlCDjV8Y7WsViZiiHYwIzn2D5IKBTkjYVSH-3hOyaQz1mOXc-P80LKO7VQ12QSi_VTctJzuXIU5pLRVz-vqEX5Ld7iIJqsW-Ih7f8Q_GglcgutS5Z-DJls_8BzAEI-jx8-BY0hZMM9MlqFNcetK_qywp4Ukg1kK2R7T0BSdrKnJXE8mZgD6vc-L3cdpeBFNDkYVfn5lQl7Hq3Q9UWALK-ZOBt2uuAfmHU0JhMNqV2gdSkj0loAajw63FRDz3iBKbP-yJcaQ1NodkElrtIvacxC52nMULy87OcHSCf3FvLcxkcfwxLHXGjsIQxO2NBrGQHDTF1sMNrNpZKuiZPlwnGZ2LtBYRie6qJmd6lEaRzO4WAaZXMaQ&sai=AMfl-YRrPnjXLTGLkmHRukRc4OPc7jXMOxBgXqvG0Tx8Bn8IxO8moNOXDoL6xfMsMErS7LBCcxtslN48LUGQf4EewHxKjjZpbNyIcH4MzrlenomPIZNLXmstNMvTmZWktrss2bTnFF2aOIE7ysHIbnrrjKCexq1ciJfWkz36PpkB0HGurTr-u77LNp0vd21m86yeCL2UPtK4-ZSmj5U99FRzw0CWZq0-tbYhM-ksp-q3BzRSETT-sUPLq2zOMpm-IffI6O-jVs9JSS2BAWPyY1IQK-4iEQPQSd4Q-5ERDd1qrqa5FIDNW_Dx-M6W_azzWyDsadxzj1AYnGRmW5e3UU4LmT6-Rytu_OinrHAH00oTli9ufbODUOFgI3yR3S3ZvyKbQl8VeaBN9V6VxdbHsmTEx2J_N0i0yrNSuuUIii9oExihZvBPsEm4PdhAU9yJt1uft_Hn441mywo9OVCzPIptIx0p_ibric3qRwygBTVUdHciA2mFBfwLr1K92eY_U5UxqaKP9xiKTcKaCbuItWd56BH0adbM0KVh9KheMfbwgnlsg6rzOTAfjL2qgqN5NXsWXWr9_-Z-dbvHI1cv0vcPjGK9AI5P_NDO_1uSB-n3SYsb1WZPlKAna4aaYAsfRusSicLipnu6ji3p2uLai020RX3LssoGYqniMFlRUnroLLT-opqf0ISpu2CdjTZ-L68werH_TYPzsG9Hupa11ckZLar4YzPoy37Dz6Lj9_Ho4UBDze_gubHMItPauI1jrof6WfAfhHlhY2LAONmrxc_IOg73agvb1UWG3ey2DkjalbfWZwqEL_8Ewlw5Jqi2M9Pnn6q-U7HoBHrWbdmJhXl2n_xyDFRBVnYxWCg1aK3XanRFHDs&sig=Cg0ArKJSzOyUtGYMCaN9&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9rb250YWt0LmF6&urlfix=1&adurl=https://kontakt.az/ru/quruducu-masin-hisense-dh5i804ub2d-ru%3Futm_source%3Dgoogle%26utm_medium%3Ddv360%26utm_campaign%3Ddaily%2Boffer%26utm_term%3D336x280%26utm_content%3Dpd%252C%2BQuruducu%2Bma%25C5%259F%25C4%25B1n%2BHisense%2BDH5I804UB2D%252C%2Bphoto%252C%2Bpm-18%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23835607810)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUpbeQJWlFrWSVNjmB15gdzPf-sdnvzloa01R0m02zGK1ZAY2ZDPcHU1DTSHyedp2cI0Q2f0XXu-YijgcrfJaZvvJrNabE_1hYIrMvkylNGyGKGxIKEvInGWZzd3Ej5ANUOx5hxYxaCtSOL3VVxxtRjBnXGuWkmjTAk0K8PFGWeK9kLtEf9Uepe0OXfMywuLvG5jHwmk1Q8FptSiw-mrNTXbFivOOSknCXAQSImaF0NtwdRcgxXrLeaQ3dh-UD2dUUjg6881om_jFaeiC6VWPw7M0nwwrAL03JyXHcCFtBP1EEu6KWPqro8YPPQuyU2rhPo8C59o7_eX3xRg1dLHTwmILTI-HRGbxjNd8cHoawFDONB3fy0PQpkSKcBumFAeFd1cbWv-jbbu1rQM5-ELBK0N4GaA0sNTO4XLOCjROtLPoSfQN447-fljIxgscU6XeKPrHS84kkKEtDnaIHdOhAMjtHLWEI4ldip_Y1SNXD3_wSQeApJpArzOG7OkFqTessURYf3LfToJ9N82TS99uQ7krPI87t-UmdDjTVjmcQq2oAMxD0XvobjNx8yxS46QLGxmXZAaNQrvrDUQpe9Dkfa3rCJSoIMKPrccSJIHCNQ17mtN9jMq6G0gHxdbe6-kNQt3u460EgO5W1wVnKN-VVNnRdkpMJp948JrEtR29AsIAEpSpO_mFD53UaK2DbG0QeZfgPB0WMj-_ROn197VugGM7PgLn-7eRuM8SZeguLTUI50JtX9PmfwjfHmcCun_n7VnY3LqNuje-_tCALWytdNrY--l3UZInetQboLtG6OCF7_Mbq1GgALf1PL-4loy5dyvPvERr9hFwhpxnL_SIvXdSZcjLlRzdhXgS-yfbJAJu-bMNQEIQvlTF6q32fR9vQGrLhobTN8hciB9X_BWz0F2oZQDNuYMHfZwv0JrkYKL_b9J3mvKjbdZemFa6ioupMR-2YGS4zcYubwDqP0Ki-rDz58jck4CQDwc4MqQu8Gmh0EKDwuqm9b89a7hiIZUdW0y-IbrzrkrLDkBDWun_rXdhU7Nj_aiKAanWo0ZaamCQD1NC75n0S74B8LzsbD163ST8Rnz8AqZDktIOc26ine3-p4sXCZ82lKCNRV97AgVN_-ZAUxITpsIStdwt_f5WwxMAkdggN68K_iv6cDiBl8j0sJbcXNAJwR7VLhSP3GBq63VFp8SwgoZN5_jP6GXiCAiUD4WVS3aHB6_nlcMxnbeV8RHWtdsHtPsFxfq3m-1T9n7anEBokBHT1oaockCABOgbLcHAotpb_yhRUwAplmszw1WItayI2I4Isa3R7djo5_0msIz9rr2aNzxosIcNM7LUAcomSdD767M0U3TWJ-_BXzuLt6inT9UGP-LqXlE9t_CUYT40vp3TBphPHuXeVX3Isutou7qlqGwSq1Y83VAoFzDBRioFlQtHCCiv9oFgle45_QZ_IQsTQ8Mh--Il73-jJXjkmdzlGF1vRM2L8PMsCPA-x8mLINjG3y9-OoVR0DzvuIFIGE8qnOCPsxAo_FTKdnhWBb4SqXJHjAZu3zV5TvTGgzBvZgpnTik56OYyGHjGsenWB2hieFqXJXMjxAxMG-E2lzrgw4ye1gaeoEd00vmf5_UwyWP8ZZStpXQQmJj7Tvr3ZE6VS69cYVtNAu-2uDf6ugIjxqDkiL8In8nP4V51wlh2p3xrQn_dEUcyQ-hbxfHNMf2doldAj9Pn-QeRY--gXgOFQ6VZeRyFFqD51nRYfayC8ASMMBOVJD3ZBOQQCmHuNKj7CUIqyTHH2wVmN3f_AOfr0fAjRAUg6KRnKp5Kzay2FxCFNuxIGPVjXad_sfAkp40JTYjXDP_VQU9-aVGMGMD-5cgr7klA15lVIlXaTpTV9feCWcoUGQvADv1bQxtJa9h-GGF_R3O3kKgFbhOZdEFEffCN2QRI9hjb2-U9GcGjVxGxir7SIegAXYn4FRJ5sXEXbovrN_62L-ZQ9wFtN2ZmNrPPjwhQGmZetiIXOsEFbg6pcnaBjaaqjNRYgWkW6SoxHPzCisjARh57Anza6zNsyg2topCrbJ62V9yYLQju8_jjVrUgX_s6csTSPlnkuiN0iQvdO4kwpg3Pptx8mofXT-jY1SoZIDwzgbPJ7B3mtbbvf5LGWR65rMc4I0qGTuTKxrJFykfHwze55iPgjK6DnMZ-bA0X3dfLrZg2ZXcuoXvAqFA8buYy6FDNqWr85NqsKzH_p5YO4I3SHHi1oaekYAUnGlrWl6RPomI3K4TXvOsYrUt995uTN5YFjZuHKtItMtHuqrha1eNpW25ACSTm6OtSW0cC1jrDCgRLOP3OEWJq9b5HP42lUdfJ9ufOL7qyWLC4nx)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaQ7QZQ0-uknBXGOIQHpQCmrVetJA2cY1N2F56iT-tUQQTpdfKXu3prRXB5DN8049bMZ9GqCCrr1n4AAUUyQcWjrTvJXdg)
+
+The swift-init tool can be used to initialize all swift daemons available as part of openstack-swift. Instead of calling individual init scripts for each swift daemon, one can just use swift-init. With swift-init you can initialize just one swift service, such as the "proxy", or a combination of them. The tool also allows one to use the keywords such as "all", "main" and "rest" for the <server> argument.
+
+**Servers:**
+
+: *proxy*
+: - Initializes the swift proxy daemon
+: *object* , *object-replicator* , *object-auditor* , *object-updater*
+: - Initialize the swift object daemons above
+: *container* , *container-update* , *container-replicator* , *container-auditor*
+: - Initialize the swift container daemons above
+: *account* , *account-auditor* , *account-reaper* , *account-replicator*
+: - Initializes the swift account daemons above
+: *all*
+: - Initializes **all** the swift daemons
+: *main*
+: - Initializes all the **main** swift daemons
+: (proxy, container, account and object servers)
+: *rest*
+: - Initializes all the other **swift background daemons** such as
+: (updater, replicator, auditor, reaper)
+
+**Commands:**
+
+*force-reload* :
+
+: 
+  alias for reload
+  
+  *no-daemon* :
+
+start a server interactively
+
+: 
+  *no-wait* :
+: spawn server and return immediately
+: 
+  *once* :
+: start server and run one pass on supporting daemons
+: 
+  *reload* :
+: graceful shutdown then restart on supporting servers
+: 
+  *restart* :
+: stops then restarts server
+: *shutdown* : allow current requests to finish on supporting servers
+: 
+  *start* :
+: starts a server
+: 
+  *status* :
+: display status of tracked pids for server
+
+*stop* :
+
+: stops a server
+
+**Options:**
+: 
+  -h, --help
+
+show this help message and exit
+
+: -v, --verbose
+
+display verbose output
+
+: -w, --no-wait
+
+won't wait for server to start before returning
+
+: -o, --once
+
+only run one pass of daemon
+
+: -n, --no-daemon
+
+start server interactively
+
+: -g, --graceful
+
+send SIGHUP to supporting servers
+
+: -c N, --config-num=N
+
+send command to the Nth server only
+
+## Documentation
+
+More documentation about Openstack-Swift can be found at **[http://swift.openstack.org/index.html](http://swift.openstack.org/index.html)**
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUI5wSxbcPqS3pq0qmz_cDeJvQy3Soga91AZTErqYU4bJjbY0VPvuYySApWM8yyjq4PoTNC_HcSsyr5SoVaaqjOQpWvgA5dFfelm5dKktNv5plL1uRa0ZvDhXKQ4Q4cxkRCb4gHIbmEzV8l2zJkJmB9jpbdd-EN63ofIEqumI92DvBVBVq34Lqk-3tMbQpvrPWBYLSXBC5QEZDD_4mAzxZJmAXLgkF5T6NDyuikkVY-_VuINpcWGq4bNUfsPc8dZ0QUhrtEq7D4JL0TEkLoBdNdHxE73KspuufaKyFXw1OLX2Toad2LnF7lytE1vFkX6sm9CQjaYbw_3d6aAljSTU4UAIywD8DegPlW8oS1VLGS5VFYiqTYpgZXFw_PxEf37HxaO00IixJjIlFVAzZjwp3Ku37XBmQt6rV4DeihKrK9IZ0KGuZRB4Qu-3CZulzoDHbbqSgrmNIognF_VenoJEgVcgokcuM2y0Mbi_aaQTkVeg44sAUhUowbFeX1tYh-Y-5_b9IIZTx7oXJk3l6nVCr3V_GgQvGmjA5TnqFjSjPclN-VzdGr19KKIgN0clWQiqWu3FI8xwVtzcBJlVkM5P-TTA0UKzFenpdmtNRx7FmzCDXbMFToQb20eI05QW0E8H92IS0wieCDuNAwLc6NJkzsfHSTQruaa7wmIWompsfyNF0EsZh-aRGCfDBg1Fm8Hygw8D78SJeFEi0Wlm4cotAxAUCw_1pccBfoYJd2rW1UdvpI_OUTg64vJk21_Rfg3Fd9rxitWwVjluPpycBHfXc3ebxC4gIHheqnme_SNvxQOUFnBWWiGfUQxeeGl5W5UPIHVcDNLgYOuZKwmw1tHWicimIsSdMLV9Xol-KbAdS-THbBf-xZjUf4mlevOFz8IkRoqfB2pK2VrKMsnHZnH_fTBiAdA1-QNKhrQUBSVxYzAqgWfcNGSEgWlolJ0b8PvvstD1V_o6PJVgsI8sx16iIKVCGGaQobGIupm8ARRavcKj0G48d33cJDc7_JnQLCcpj6VrWYdtgrUR4XKULKMsPN8BgHC6aHJ7mMYF_MiYs5_Gqav1QXAw7oEKLIYXpuPQbQGFDVi7dQu-6oR600OscJcLH9RUo5-M7dftTOnAC7wAM2s68htV_71vBGrkgif3ZFAntBfz-aO5lPsHAJFVgqPgmNDoOqjjfb_rT2Gr1hjNATFyn1t5Y4KUueEsUcuk_hBOZ8-A4OIcb0rJGXLWsEb9kMcvnzUrdtsloc8gDr3ViDujUUmTUuXwXFn6VkPI_XIpJzLY7kkOWDT1p9-pm_tEBmb1c5c9c24MOmsb1m1nzath9lDd5Mu8l6gle0Ripkq-TOm47FD_OWzw6vlww3kaMeu2fG9X5lG_vvg5NalY_yX4TdVDD8BVZCqSfvCjbxJefOayg-tZlLmhl1tmAnknoig9nlLJN_VBv4u8qSCroNuIb0G8RDlrZTHrJpaevG6tO3Y6VRncVIOsaFZPTjr2-cb22jD8YW1TWxk3HGkv01M-fjIjgcxc-ILzTK13iW7nYEDQmtQ4b741cbWWZONFlE1DFEzW46AdKChz_IQZqafslaZ1_tT7_1JR2oOFdR-g0mJmM-1SOAT-ODxIyo-DKZWzoRRkGyNIJf3JxcNiSQDY9sOXJI-fT4FUx_ynB-FnmhUw8XawBN7_ac2P3YlLkifwZ4RXsiJZim9E3iL-fQ4o5DuZYJ_j_ZQurFJHyq5pH9txOEPHKIsS-AzZ4-845xhxbF8a7uIYCjVGfTvqLqUs4Li97BjQIAI53BKqrc1dV-LJLbcE69Grcq5Nk6JINvziaT52qcZHK0UD3dqbJbwPioNbHO0rvfeLKrZVkxkFFAsKehydTiGXWfXdK5kdDpSGBOmSCdi3B9EVTk6dLRLWlt8bACVSffMBxTEgov4xSEQ8OpXSa4fpqY7jQooD0GIR91mMvRbFqRh0GknE5Rx_Z8UWwVGlCh3GA-hkzxKxhgUYCTqwfEA3H8tlb4VrFYh7oT6-A-zW3iWxUPu8taG2RMiOWVI94763AFFH-YLsyxNc7bp97oMulNiHKDJ_7iuauXYaYB85-5KjjAUq6j1nsG-HB8ysQdxRy9minumJy4GsxiBkfIxIpfWv-WrU5Qcr3YhfCPV371eRSnveqtdikJet_3DfWLZ8JPwG1bqzztZGWKenRJdVgNi74SmVSvjb3f3CJqvlZyY0qQeWGpYJcIkfP9usEHeeKd7WkACgZ68ZOdf3lQHFA1d-XskMWFBoHX3gAATlvbK-a0l7_tL1UXZeaCDYtM6BIPY4SeeH48Ri4u6vEJGAJvq3Mzfq6YVPAR1atLYm483KpNjH_jdS9dLMlTYhwzVbHR9p_-UFMKhcCkDlE-E6FIb5qvyqNuoOo3egcmmdL6ibwrwkEuq_Xv_34Uhbv1cCdtsPChmQix0T1jpvo5JxIbv6eBQTtja9EB9OnEfctcz5Pn9ZMDn8PmimQzdtKZp5AKy80n&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaRarG7OZRLCByEZ2g5D8EAIH8c3DNPHkIuhyI0yizGMJ3fjmd02hU0anE4ITWG0yebgcV3pLNbNX0mD44HqyntmKpR7ag)

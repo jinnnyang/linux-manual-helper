@@ -1,0 +1,203 @@
+---
+title: readahead_selinux(8) - Linux man page
+source: "https://linux.die.net/man/8/readahead_selinux"
+---
+
+# readahead_selinux(8) - Linux man page
+
+## Name
+
+readahead_selinux - Security Enhanced Linux Policy for the readahead processes
+
+## Description
+
+Security-Enhanced Linux secures the readahead processes via flexible mandatory access control.
+
+The readahead processes execute with the readahead_t SELinux type. You can check if you have these processes running by executing the **ps** command with the **-Z** qualifier.
+
+For example:
+
+**ps -eZ | grep readahead_t**
+
+## Entrypoints
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNPV00xODJLdHBRREZWNzVfUVVkMUNFRmd3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCii38vH1-_____8BMLfy8fUDOAFAAUgAUAES0REKwhFodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanNzMFlxTHJFNzRhT2hXZG5GZmpMYnVNcG9iTFlLTTZtQ3pqdm1mODhLWFhwcVFxUF9qRGVxZmsyc3VhZm9TcDAtaWNvWkxiY1VtX0NENXZtVlE2T0RnREt6MnRHc0R6cHBkUV9Mb2wwbk1DR1pYMnFYNElJMEpMYk9icHgzQlEtVmpXSkxMai1IR002TnZrU1dKd19UX19RTzVrUHRqc0Q3RE53MDFockFmVXRXVXF2VzRrSVhoSmJ1M19WUzhQaV82T2FHd1phTmt0UnlZcUJUQW5MRTdvSFNqblRVRHg0Nkl3WEZCYk5hcmZfd1BOOC14SWszR0lpWFExQnI5Q2FuZWxxd00zWHByMVBndWVVc2ZZNW9Pdm1TV2xWNzdJRDZ4cENpaUR0dHYycm8yaW5LSWRneWh0VHZQX0RWQTUwXzNHNjhia1ZfUlhSSHpic3Nld2twRlIzYVdqdjNya1J6UU1URFNBcjFGbmsyOHZRSkxWdXNaZWFTMUhjSkJPSXlwWjZFSFhTQ2ZjZTNKa3RZc3FldzZweC1DQTJwdXhtMmp2Xy04V3JhTFhqTjFYWGVVSU1sTnJmM1VreTZhc3lXNTJoZ2hFbDZraGsyYTFUSFQwRU81MlcwamZMcDF2ZC02NVFOVFp1MzI4S0dZc1c4VUwzSk11ZlExTEQ4dHdTME9nQkljNHU2MXpZa25zV0lvek14c3NsTWx2ZFZqQ3VBa21UUnNGempldXlZcWV1ZGlvMDdReXhydFp2QmZiVzFicVNLcWVNdHhidC1qMTlBMmQ0TlBlYTE2R2YxZE5uS0xDQmt0T1BhbzRlSGhvdF9ZUHFKYk4xQXFpV1dzeVZCakFyUXQzLXlGZXlCaWlieURzc2o0Rl9lTDViaElhQmdfN2lqb3pydmN3amY1Ty1vMHBtTjd2Qi1NYzJ3RWp0NHQ5aXQwNk1MN1RHYWFOenhQWVp4ejltOGMzYmc1ZTNDWm1ka0pXZlU3RkJQRVlEZlNlcWJGV3Y3aGd5VlNsV2dXTmRITDBwbTgwWXRkOWhJbUlxd1pNOHVWUVVVMFo5ZnJPSC1sT2ppdXBYNF9feWxPQ1RDOGZwRzdDV085R0RsZk5RelNTTUtCQldrMkwwUENpbmVuaG11dXI1T1lZUHJNYzVvUnhNRUszS0lrdUtnaDRpNUhsVkYyenA0WlR0RGpaOGhleFFNNXRncTdhNVNOM2xseWh4Yk5QSjBMZElKMzd3ZGtnQjdCWUNQSFlLalg5UWZ0UW9UNGlsR2ppVlBDNlFNdWFZb1pSM2RzUExGVE9TeHRtRU1BLVc4UmhaY2VOYWFONGNGVm5maFRaaVVTNEN0VEpGOHV1eXJTQnpqRHhDallOaWhqbGwtS1AtYWhicU1SSlJDOE1kM21ERGNsUHViOXBmcWU3eElzOG5RaUZSd05xQ3JVQzJTWkhxb2VRNzRodUUySkFqeUtlUU12aFZWZEJXejZHTWF3ZnFhZlAxbHEyVG92cnN5c1hVMTJJNmdWV1lnbEtKb0Vqb1c1QkpZZUlJQS1YTEZrbmc5MHZEUW5KWnRYUS1yaXR0c0pPdEhQV0RMY3I3bjlGdDNTWk1kRnZUM1dGZm9peWhESHlDamlUdmVnOEk0NUd6bF8zZERGRS04aGFGZzNDcnVhSzdHdko3b3RDQmtTOHBfcE44eXdqRFNmQXo5QW1mQ1c1MjBKcTFLRWZOYWpnRnJnUnRoOFNKcW5XRHk4bGVWU3dNTVh5TjlxWm50endNNFlBOUFTamhEY09YNkJ4VWZOT3NmcjdpakVhWjNyVVJ6bGh5VDNqeXRPN3B1aUNZZEYtbHFWM1VzYUJNMENzUnRpZHZLc0s0RGRHMVpaOG8zRjgmc2FpPUFNZmwtWVQ5TEZ5aV9acHpYU18zUE5Rd0I2RmlpSEJlSGR3RHZrNHdtNC1GY3lVY1QxUl8wR3RnRUcySWgzRGpsY05ZLS00WUN1UW8xTG4zbGhYTzlDd2Z5TGQ4dFBNUVFaWmxQSFhya2hOVmdTZG1pTnRYM3oyRkk0NndkR3k0SGpXOW0yUGxaQlJsbUU0NnFmcHlDRm80cE9TLVYtMjRPaG1xbGJhSDJnQmoyYldNWC1wR2ZCOVFweEFBZ3UtUVRnamdfMzFBTEVYSUVWSmstRzlTSk01b1YyeVBkZjhPNWlzMEJtOGkzeVpLaHF1TzJBWmlqTHdsXzdKYnhIWnBWTGNWbjJ3dkg5Rl9mSDBhUmxPUGhLX0pDUWZQTlM0QW9rRHpIcFJKWS1NQ05uNHQ1NUZtdUNVUkpmZEt6dzZCUUxPVExRNXhlcjJxSDQ0bHJjOWpsb0RxdDl6UjRPTjJ4MTZfMFhOcnhSVi1WcTBnRng5aElqMHJXbFRydEJzSThaYzFKc1ZMLXllRyZzaWc9Q2cwQXJLSlN6SWhXWlFsLU8zaFZFQUUmY2lkPUNBUVM5QUVBQmF1Z2ZZdjBvRUlUSUMyRWRzVl9JNlBlSDlTODNBMUFjd1p1a2tjTUlPZDdmTkF4bFFIa2VmdU1EVjZrZk9GQUl4VE5VQ2dKem5PZ3o3UEFQdHRPWjNIUURTeEpEcXE3Sjd6bG1zUlhHV19NM0RpMFd1VVdEQlZWS1JoamsxcHY3c3U5aXY0YXFBREZzTGtUdVBqVk1CVXRuazBYZUwzZWJxWE1MaGdLM2hGQURIRS1KaW9CS05MWlFXSG5uYjB2UWh6aUo3b24wUkd1UDN2b0NhZ1FmSk1FMFNYc0lvc0VNR0Mtd2RaNU1rUlVXT09ndTNmQjBpZTRsSmNab0wwejZyRTY0Yno1MmRyQXBsV3I1WVNuRFVDSDc0YzZkdFVFVWtBU1hOM21JZkVhX2FvaGE2bFBObGtlbXc3aUZXQjhxa1U1R0FFEgAaACABKAAwBDgAGh4KGkNPV00xODJLdHBRREZWNzVfUVVkMUNFRmd3EAU" data-ifc="[[["5,5,5,5",null,null,2]]]" id="square-editorial" lang="zh-cn" data-creative-load-listener="">天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDDpXB1YEaqXtJd7y998P1MOUmAif5qD-hgHUhZby7xXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAlVuRRm-woM-qAMByAPLBKoE7gFP0JitJvBlVVb-uzY5YLFyKS3Ao_X0F6mI90qh-HHuJYSrlH1gs9tez77trK-QEqAhDy-1p4l2zIlQfXaT1GhVL3_W2iprNdcNNQ29sE1CenPJ-qA-NudJJAbSdXjcR9GTm8NOFZMVDtB9A2vMhREeQy33eu90UEpoYKa9S8ySw5P-XxsBX5Ny9Io0smfpKInNiEmuNEqWiwBnxYdtrt--EjTRyidPLKkXTdA4H4xEsN5nloP5v42peWg5sNqydtuWheVFhxpSukuOFqK_sk8kG5YndGgl4zTlGUY6yDNmnURU9KNZS-27aeiHMiMywATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYge7WzYq2lAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIyJPXzYq2lAMVXvn9BR3UIQWD8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE&num=1&cid=CAQS9AEABaugfYv0oEITIC2EdsV_I6PeH9S83A1AcwZukkcMIOd7fNAxlQHkefuMDV6kfOFAIxTNUCgJznOgz7PAPttOZ3HQDSxJDqq7J7zlmsRXGW_M3Di0WuUWDBVVKRhjk1pv7su9iv4aqADFsLkTuPjVMBUtnk0XeL3ebqXMLhgK3hFADHE-JioBKNLZQWHnnb0vQhziJ7on0RGuP3voCagQfJME0SXsIosEMGC-wdZ5MkRUWOOgu3fB0ie4lJcZoL0z6rE64bz52drAplWr5YSnDUCH74c6dtUEUkASXN3mIfEa_aoha6lPNlkemw7iFWB8qkU5GAE&sig=AOD64_1U-95yLWTEQYeh68VAV0-jJCUXlQ&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE)[天翼云Token  
+Plan低至9.9元](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDDpXB1YEaqXtJd7y998P1MOUmAif5qD-hgHUhZby7xXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAlVuRRm-woM-qAMByAPLBKoE7gFP0JitJvBlVVb-uzY5YLFyKS3Ao_X0F6mI90qh-HHuJYSrlH1gs9tez77trK-QEqAhDy-1p4l2zIlQfXaT1GhVL3_W2iprNdcNNQ29sE1CenPJ-qA-NudJJAbSdXjcR9GTm8NOFZMVDtB9A2vMhREeQy33eu90UEpoYKa9S8ySw5P-XxsBX5Ny9Io0smfpKInNiEmuNEqWiwBnxYdtrt--EjTRyidPLKkXTdA4H4xEsN5nloP5v42peWg5sNqydtuWheVFhxpSukuOFqK_sk8kG5YndGgl4zTlGUY6yDNmnURU9KNZS-27aeiHMiMywATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYge7WzYq2lAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIyJPXzYq2lAMVXvn9BR3UIQWD8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE&num=1&cid=CAQS9AEABaugfYv0oEITIC2EdsV_I6PeH9S83A1AcwZukkcMIOd7fNAxlQHkefuMDV6kfOFAIxTNUCgJznOgz7PAPttOZ3HQDSxJDqq7J7zlmsRXGW_M3Di0WuUWDBVVKRhjk1pv7su9iv4aqADFsLkTuPjVMBUtnk0XeL3ebqXMLhgK3hFADHE-JioBKNLZQWHnnb0vQhziJ7on0RGuP3voCagQfJME0SXsIosEMGC-wdZ5MkRUWOOgu3fB0ie4lJcZoL0z6rE64bz52drAplWr5YSnDUCH74c6dtUEUkASXN3mIfEa_aoha6lPNlkemw7iFWB8qkU5GAE&sig=AOD64_1U-95yLWTEQYeh68VAV0-jJCUXlQ&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE)[打开](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDDpXB1YEaqXtJd7y998P1MOUmAif5qD-hgHUhZby7xXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAlVuRRm-woM-qAMByAPLBKoE7gFP0JitJvBlVVb-uzY5YLFyKS3Ao_X0F6mI90qh-HHuJYSrlH1gs9tez77trK-QEqAhDy-1p4l2zIlQfXaT1GhVL3_W2iprNdcNNQ29sE1CenPJ-qA-NudJJAbSdXjcR9GTm8NOFZMVDtB9A2vMhREeQy33eu90UEpoYKa9S8ySw5P-XxsBX5Ny9Io0smfpKInNiEmuNEqWiwBnxYdtrt--EjTRyidPLKkXTdA4H4xEsN5nloP5v42peWg5sNqydtuWheVFhxpSukuOFqK_sk8kG5YndGgl4zTlGUY6yDNmnURU9KNZS-27aeiHMiMywATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYge7WzYq2lAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIyJPXzYq2lAMVXvn9BR3UIQWD8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE&num=1&cid=CAQS9AEABaugfYv0oEITIC2EdsV_I6PeH9S83A1AcwZukkcMIOd7fNAxlQHkefuMDV6kfOFAIxTNUCgJznOgz7PAPttOZ3HQDSxJDqq7J7zlmsRXGW_M3Di0WuUWDBVVKRhjk1pv7su9iv4aqADFsLkTuPjVMBUtnk0XeL3ebqXMLhgK3hFADHE-JioBKNLZQWHnnb0vQhziJ7on0RGuP3voCagQfJME0SXsIosEMGC-wdZ5MkRUWOOgu3fB0ie4lJcZoL0z6rE64bz52drAplWr5YSnDUCH74c6dtUEUkASXN3mIfEa_aoha6lPNlkemw7iFWB8qkU5GAE&sig=AOD64_1U-95yLWTEQYeh68VAV0-jJCUXlQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDDpXB1YEaqXtJd7y998P1MOUmAif5qD-hgHUhZby7xXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAlVuRRm-woM-qAMByAPLBKoE7gFP0JitJvBlVVb-uzY5YLFyKS3Ao_X0F6mI90qh-HHuJYSrlH1gs9tez77trK-QEqAhDy-1p4l2zIlQfXaT1GhVL3_W2iprNdcNNQ29sE1CenPJ-qA-NudJJAbSdXjcR9GTm8NOFZMVDtB9A2vMhREeQy33eu90UEpoYKa9S8ySw5P-XxsBX5Ny9Io0smfpKInNiEmuNEqWiwBnxYdtrt--EjTRyidPLKkXTdA4H4xEsN5nloP5v42peWg5sNqydtuWheVFhxpSukuOFqK_sk8kG5YndGgl4zTlGUY6yDNmnURU9KNZS-27aeiHMiMywATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYge7WzYq2lAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIyJPXzYq2lAMVXvn9BR3UIQWD8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE&num=1&cid=CAQS9AEABaugfYv0oEITIC2EdsV_I6PeH9S83A1AcwZukkcMIOd7fNAxlQHkefuMDV6kfOFAIxTNUCgJznOgz7PAPttOZ3HQDSxJDqq7J7zlmsRXGW_M3Di0WuUWDBVVKRhjk1pv7su9iv4aqADFsLkTuPjVMBUtnk0XeL3ebqXMLhgK3hFADHE-JioBKNLZQWHnnb0vQhziJ7on0RGuP3voCagQfJME0SXsIosEMGC-wdZ5MkRUWOOgu3fB0ie4lJcZoL0z6rE64bz52drAplWr5YSnDUCH74c6dtUEUkASXN3mIfEa_aoha6lPNlkemw7iFWB8qkU5GAE&sig=AOD64_1U-95yLWTEQYeh68VAV0-jJCUXlQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CDDpXB1YEaqXtJd7y998P1MOUmAif5qD-hgHUhZby7xXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQGpAlVuRRm-woM-qAMByAPLBKoE7gFP0JitJvBlVVb-uzY5YLFyKS3Ao_X0F6mI90qh-HHuJYSrlH1gs9tez77trK-QEqAhDy-1p4l2zIlQfXaT1GhVL3_W2iprNdcNNQ29sE1CenPJ-qA-NudJJAbSdXjcR9GTm8NOFZMVDtB9A2vMhREeQy33eu90UEpoYKa9S8ySw5P-XxsBX5Ny9Io0smfpKInNiEmuNEqWiwBnxYdtrt--EjTRyidPLKkXTdA4H4xEsN5nloP5v42peWg5sNqydtuWheVFhxpSukuOFqK_sk8kG5YndGgl4zTlGUY6yDNmnURU9KNZS-27aeiHMiMywATB9KXH5QWIBbrMy-FYgAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHAdIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpYge7WzYq2lAOxCQsFICQVc6P_gAoBmAsByAsBqg0CQ07IDQHqDRMIyJPXzYq2lAMVXvn9BR3UIQWD8A0CiA4J2BMD0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYASIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE&num=1&cid=CAQS9AEABaugfYv0oEITIC2EdsV_I6PeH9S83A1AcwZukkcMIOd7fNAxlQHkefuMDV6kfOFAIxTNUCgJznOgz7PAPttOZ3HQDSxJDqq7J7zlmsRXGW_M3Di0WuUWDBVVKRhjk1pv7su9iv4aqADFsLkTuPjVMBUtnk0XeL3ebqXMLhgK3hFADHE-JioBKNLZQWHnnb0vQhziJ7on0RGuP3voCagQfJME0SXsIosEMGC-wdZ5MkRUWOOgu3fB0ie4lJcZoL0z6rE64bz52drAplWr5YSnDUCH74c6dtUEUkASXN3mIfEa_aoha6lPNlkemw7iFWB8qkU5GAE&sig=AOD64_1U-95yLWTEQYeh68VAV0-jJCUXlQ&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/AI/zhuanxiang%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1601467%26gad_source%3D5%26gad_campaignid%3D23826982458%26gclid%3DEAIaIQobChMI5YzXzYq2lAMVXvn9BR3UIQWDEAEYASAAEgI8A_D_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUSz23-IVZ8Q6j0m08ZGNFR9tcHauPOFyyF4hbk23EL76dM2kAR9pRTlRoBR_bdp1DXkUGFVxVzQbpWZi3NKA-IcInWcIoQd0x7kgmQJi7gpZUiQnQWgQmRVAcwtz3TE7-gRmPCA1mPjMghE23g-9bY9ISFBLY9vPf_hmZFOtRrPCr2GLH9BN9saQrDE1Hr_pmO0QnvOYu-CuWVranl0__37QT-iGnxFmuW0AUDjh0BvITKfGJwlZd2RBp-qM6nxHrPJY_idrRdUTo-mPomQ701XOhT4gWbUS-qmG7BKhY21Va0DI6oBWAhQnozwJ2um_pzpHNzsjcYesBq4Afl68hcedvzIiy3jYcQCZEDQ_wZoZSDeWMfus13soOibm8_ezrYQv6AlYP6pZQTxX9Xx7n7BdoH3C6ZvaZF-drb0Tbs75LM2KVKi3weStcq_WTKvKs-VqeYUFqoydg9Z0qO9_4T34A7zHS-T2wovL5Z1eVuoXNlubSqEQCPIl-IGNwOqdTYnUwJx7evYf-oGtK2zaD2iJkKQlKSALPaxaNm4vhiETFSJbCgVUp1Ll_WCG6PFGgsJm2YyTuyVuiKC4TYQ5WwcLbOVxL2HOWrtG56LYx3rrPBWfx9AgvN36pic5Z0Vd8-hiaHSC0e_i4MMRSzp3Dt3ib-d_me-MTaBu5tB60yv1wGe-W1rJlTPKsEcwh-tAOHKU7uFVbWrCob4z9LB4JOCD_d608CiE3jFCB0sZc09vCuvUQkOcgbgbTCov4df-hNAPZxs1dIEf3v2FNWukeeHnWMr1ZB8Z36VADqVzu4u1dXdDJBeQAh9hM5gVk9eFq19PEjQ9MoDgew1Jxnv5EJbjznUHXvv5r-cspBiYDk1_GyWfmBzbiI6KWy4YCK5I9ZdxQR4ppsE4xyNZj6C8CElQxRKZAMXO7yoBTJ2-pyYTk3dKvMuJpk9xopDxI1ZZ9TBBxdJVuEvDfAthlQwuVq8s01b52DEb9NsU3WwMULM7ysu0YbMCwKP3CBGexlguZZSOnvxeRfzscqV37QPUja0H47X0ukKPfnsPxRzADNG8EH62aJyw-Q2CbnkzxM0fdKYs2VJtobZLtikG1Vv5si2dCjGy1bT-7ml_-mRD-fMwwWACkNH3O0_9yK1viOLaXiVNeWcUWSUxTDHMmE3N5IyrIIn-D2KmbLW77DLcRjEHMnAK9HVp7Y7ZDH1pWZeEJhtfw5DbbV8R-5A_IPObQqYNCwj-cOSLWnRp_2kIFt8ld4lvz9ASF3ufYx-GuI_-mixzbQKe7ica4aRl_Qr5D4GpPZD-HkKexTKSZe6qrcbgT4qh82J3dlzBrXkNfWz3j0Kw6OGVDMxN-XT9rbey8tu4WKO5FrX55Jbi7Mj01hYN24oqiPuGYiW4MOjhdxWsjO3UYV_qlW1rOsKDG0vvJ58UXL7lda5g7D39iX6q4N44NPIijRe1a7FvB33xNN_AhtwPz8_LllQaDP3EFft72YDxVzGRcLcPmFoottpJxthxktRd4NCgOH37Edc3jxwPyIdmOkXKy39myjOlzpQ27UK0e4CrChTcfo7535HQD1Ks3qhqUWlfPlGIOTAfHFfbA4fB3c-zMGpo4eXMKpu7yYimsfrt4svKc_jRd-g8oMv_FfEjBXSxDftWdAZhJGSeIwcFrVuyq_SBeTDkKY0qVkPXg3mjUykA-mNDZOvyC3X6QUZrKLJIHYf-PKcUbYFAcjWXrU1X4T9JY0ypcnLAs4dwIqYv9fo5wM5Nw2VUjswoDn95MQmb2Nwgj6wJr-018l5kz_EnkWlcV9oyjWi7u7W4QONP9ptJ5DYS3wH25J_1rw5WZBDPHt2BuSDiKWBej_MKR1OEwehxqOp9aHbXBdoKhkVO5jB64G7gImrLHOGhlevy4e2ta-wv2ClX2c2G_D2TuQIFW_blPLGhRlcnUBTibAWB5rANeY8dxypSWtT-QqPpk3mcinxf9E7Z8gd-GT6LMO1sQPUhsLaSuIqIhxKm71DuEmWefDJtzoQ5BUAwNYFqCBR3sdSro-7-AziLBWvcuP_-aSGnalarL1dYAtiUBkQrtLgOckneRfRziniffwVzSGaP-XwBJJgto-uX_fakA3pK4rJEf9DRdtYiLKmxyWrnqjwZDdiV2s3-6rf1pckh13xPHS3PLN8BFJwUR7Cgzn0n9VqsCMRgI1hNB5ld3oqsgxVR5T6ib7EyhhipcdEKUkn9s-HUHr04ti8Z7GSFMVqSBIU9HRLUq4sGnJ96o5siFw4syWdGg6W8f0UJgSY5tAb5_86FJKBjQdf0746pSPKWUjILY00eis66oakOyqLjxk7JjhckeO-bZUiJk3t31Gr2zigKzhT_PqB542QoLbFNZcaK1i4j8JUtjxwU8dvPP2pmG9-wpkqYqXAYGuleGa1Sl_7oQ1MXrb9UxrCIbEXJklzeoMFLlSFe7GRPXE3-fMKGhA6tiO2eWfy6itT5DoPLonQEStqz1I&opi=122715837)
+
+The readahead_t SELinux type can be entered via the "readahead_exec_t" file type. The default entrypoint paths for the readahead_t domain are the following:"
+
+/sbin/readahead.*, /usr/sbin/readahead.*
+
+## Process Types
+
+SELinux defines process types (domains) for each process running on the system
+
+You can see the context of a process using the **-Z** option to **ps**
+
+Policy governs the access confined processes have to files. SELinux readahead policy is very flexible allowing users to setup their readahead processes in as secure a method as possible.
+
+The following process types are defined for readahead:
+
+**readahead_t**
+
+Note: **semanage permissive -a readahead_t**
+
+can be used to make the process type readahead_t permissive. Permissive process types are not denied access by SELinux. AVC messages will still be generated.
+
+## File Contexts
+
+SELinux requires files to have an extended attribute to define the file type.
+
+You can see the context of a file using the **-Z** option to **ls**
+
+Policy governs the access confined processes have to these files. SELinux readahead policy is very flexible allowing users to setup their readahead processes in as secure a method as possible.
+
+The following file types are defined for readahead:
+
+**readahead_exec_t**
+
+- Set files with the readahead_exec_t type, if you want to transition an executable to the readahead_t domain.
+
+**readahead_var_lib_t**
+
+- Set files with the readahead_var_lib_t type, if you want to store the readahead files under the /var/lib directory.
+
+**readahead_var_run_t**
+
+- Set files with the readahead_var_run_t type, if you want to store the readahead files under the /run directory.
+
+Note: File context can be temporarily modified with the chcon command. If you want to permanently change the file context you need to use the **semanage fcontext** command. This will modify the SELinux labeling database. You will need to use **restorecon** to apply the labels.
+
+## Managed Files
+
+The SELinux process type readahead_t can manage files labeled with the following file types. The paths listed are the default paths for these file types. Note the processes UID still need to have DAC permissions.
+
+**etc_runtime_t**
+
+/[^/]+
+
+/etc/mtab.*
+
+/etc/blkid(/.*)?
+
+/etc/nologin.*
+
+/etc/smartd.conf.*
+
+/etc/.fstab.hal..+
+
+/etc/sysconfig/ip6?tables.save
+
+/halt
+
+/etc/motd
+
+/fastboot
+
+/poweroff
+
+/etc/issue
+
+/etc/cmtab
+
+/forcefsck
+
+/.autofsck
+
+/.suspended
+
+/fsckoptions
+
+/etc/HOSTNAME
+
+/.autorelabel
+
+/etc/securetty
+
+/etc/nohotplug
+
+/etc/issue.net
+
+/etc/killpower
+
+/etc/ioctl.save
+
+/etc/reader.conf
+
+/etc/fstab.REVOKE
+
+/etc/mtab.fuselock
+
+/etc/network/ifstate
+
+/etc/sysconfig/hwconf
+
+/etc/ptal/ptal-printd-like
+
+/etc/xorg.conf.d/00-system-setup-keyboard.conf
+
+**initrc_tmp_t**
+
+**mnt_t**
+
+/mnt(/[^/]*)
+
+/mnt(/[^/]*)?
+
+/rhev(/[^/]*)?
+
+/media(/[^/]*)
+
+/media(/[^/]*)?
+
+/etc/rhgb(/.*)?
+
+/media/.hal-.*
+
+/net
+
+/afs
+
+/misc
+
+/rhev
+
+**readahead_var_lib_t**
+
+/var/lib/readahead(/.*)?
+
+**readahead_var_run_t**
+
+**root_t**
+
+/
+
+/initrd
+
+**tmp_t**
+
+/tmp
+
+/usr/tmp
+
+/var/tmp
+
+/var/tmp/vi.recover
+
+## Commands
+
+**semanage fcontext** can also be used to manipulate default file context mappings.
+
+**semanage permissive** can also be used to manipulate whether or not a process type is permissive.
+
+**semanage module** can also be used to enable/disable/install/remove policy modules.
+
+**system-config-selinux** is a GUI tool available to customize SELinux policy settings.
+
+## Author
+
+This manual page was auto-generated using **sepolicy manpage** by mgrepl.
+
+## See Also
+
+**[selinux](https://linux.die.net/man/8/selinux)** (8), **readahead** (8), **[semanage](https://linux.die.net/man/8/semanage)** (8), **[restorecon](https://linux.die.net/man/8/restorecon)** (8), **[chcon](https://linux.die.net/man/1/chcon)** (1), **sepolicy** (8)

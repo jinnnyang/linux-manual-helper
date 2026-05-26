@@ -1,0 +1,153 @@
+---
+title: cimserver(8) - Linux man page
+source: "https://linux.die.net/man/8/cimserver"
+---
+
+# cimserver(8) - Linux man page
+
+## Name
+
+cimserver - start or stop the CIM Server; display the version number or running status of the CIM Server
+
+## Synopsis
+
+**cimserver** [ *configProperty=value* ] *...*
+
+**cimserver -s** [ **shutdownTimeout** = value ]
+
+**cimserver -v**
+
+**cimserver -h**
+
+**cimserver --help**
+
+**cimserver --version**
+
+**cimserver --status**
+
+**Remarks**
+
+This command can only be executed by a privileged user.
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-google-av-itpl="22" data-google-av-metadata="la=0&xdi=0&" data-google-av-naid="1" data-google-av-override="-1" data-google-av-rs="2" data-google-av-slift="" data-google-av-ufs-integrator-metadata="CpgBCjltb2RlbF9wZXJzb25fY291bnRyeV9jb2RlX0NOX3BlcnNvbl9yZWdpb25fY29kZV80MzRlLmpzb24SGkNMdUEzSldmdHBRREZVcE9DQVFkYU5BaEp3GAEiJAjsEBDVnQEYp6A9IPaHqQQoAjACOAFdzcxMPeoBBghkGB4gCiiWtP71-_____8BMJa0_vUDOAFAAUgAUAES5xAK2BBodHRwczovL3BhZ2VhZDIuZ29vZ2xlc3luZGljYXRpb24uY29tL3Bjcy9hY3RpdmV2aWV3P3hhaT1BS0FPanN2eGQ3b2RGVkZwOU9vZ3RLS3lSaFpEOHBPWkZHbXBaNDN1UVU3RDNETzMtZmhfLUpaaTdiS3VONXlUYktLZm9NOEJ3NGxwdlZsTTZKOS1Oanh4N1M0RjU5QmNzbGVrMG02Rm1iRmU3NXd3N1FBZ0h4Z2JrWUpzUTQtcS1nVVpDR1VFam9PdkhDUTBMSFF2YzJuNWNJVkFTMmhYQ09NNjF6ZTBGdU5BOTlJa1NCZm5vTGNmN2s2azlBQmZIakZlN1M5eTcyQVNQaVBtYVVNUXoxVFRaLW1lWm5lM3BfSF9tX1pFcWlHOHROZFpGcUNfOEpicG12NFJpZDJydHg2NkhDdkNuUzJ6ay1yOXNqX0NGMkhrWUxZN05FYzVqSTNGS1VTRkl3VzRkaTgwYzhEZElVY0FyQnpySlk5b0JHUXVGNE9rWVYwSVE0Wmpjc2xjRmhSLUR4U2J4VE1vNVdBeEFCbUE1OXVPU2xCUGN5empaUTVhT1FzVG4tWlNsbEdidmRYbFkzRkE4emdUb0dxbXhVdVBja25UaXNuVnFsMl8zOUZRSGJfX2VLRVdKT0sxVjdMeHJ1ZXR2MW9DYnNLOVpVWDlFVEZBZ01XenUtU2VZcmNUcWRQaEpuSUhqeFZXeGt4SEtDZkg1VHoyNkt1YlNVWDh4SjIta0hxWnFRbjFDbXVIdDg2eUdwd1I4dUhPYVBVaEVreS1uOFc0bUpReUxHWkpSNzZqZ3lZQWRzNURIU2dUZEZVSS1VaFpXVnRmZG9aU1llTzhvVUppb2JJOC1pRmNqYklnbmwtTWFFNC1hLWsxbEc5WUxrcnVBLW9PN2VGYVl0aDY0VnRDd000YmgxdS1XS284ZFdENlpqN0NKYVZvT2RvVGVFZ0Z4YVZjc1ZqR1NKSWlqcndSdXVuR3FEalhrRDRTc2x5ZVR0YlJ6Z014bzJKMDRMS1ZZeUhDakcycDZRYUJGVGlCR3hiWTRCdjVjYy1mYUJYNFktYzdvc254NmlweWhfVXgxdTJ2SldDY2IzbnZhV3hSSkMwdHNyVDJCM3VPZm5wclpSSFUzYmFfTGplN3duQ0Qyb1lxT2VwU1VPQ25fVHJ1SFNiY1FYUndDY0RfUUlqUmZJaDdSd05NZldZckE3cC1haDRmR0RDeER4MHlGd2JQaG9HWVgtekx2eVA4WFF0QUpvX3ZCOUJCSDJPQU5WZ3p5QUdTSERPb2hxUHpjQk02a3JrYkwwN0pCNWtJWEJlS2tDRDNiTGdJQktIU0tmMF9YdV9saGUyUHpoa2hmemMwTTFqYjRZZ0l1b1JWaVU5cUZYRFo4ckZuYWtHbVgtNllaaUI1V1ZpYWdoMmdvQWZySkpVc25pRVlSekpZUjE2ckdGNTB5dl95NzhQMml6eFhwbW1MbnhEVmFLZUk5aTZVN2lpUC1ac2N3ZE9lSGhFcncwcDB3dkpITUU3MEhiWGRFWDZPRzk1TW9aSXFMMGQyQ3VLRTFhZkw5clk5SXEyXzRBdGJkaTZpWkdXZGdVWTM2UXR4eGRXelBzZEVuX093aUVIMk1taF8teU94SWloNERRYU5vMGpKeGxVM1dMaldIVS1NOENDV3htN0hPOTBZUzNfTlhHamNsSGZpR3RWQTlYVnFXSVZ6UlhWbHNjSXNWaTNTTXZyblBJUmxiUHl6RlhEbUZQaFlidGhzaFhWQUUxV2piNWg2VG1wWDlSOFRPRWxnVGRMenAwM1psZVVRQlVHczk5U0F3THVmR3ZDTWxhOHgyTjVuOWEzZ0VTUWdBcnJkQ05wc3NQN29fYm9JWjJzMjZTYjdJMURuR1lwLVY5RzRxaFBwUVJsWXBCU0RVUW1sSG9CNSZzYWk9QU1mbC1ZVDBVb1NjcXpob2d0aFdUOUxPRTFxSXlhaWlFMEcwMzZsZzFoZWxvRldYYmZwV2g1TWdnWFRhX0p6cXBYQ1NtSE9WRVlZd3htSGV0aHlzdnBJSklOTVVfZXR3M1V1NXhPTXZuX0NZNE9IMG94MEhra3lMTjNLd2RubFZuWXhFYjR5QW5aRW1DSmdYYWE4c1ZMM0EtMXR6UXB5bFY0UGVHVHlCSm5XazRQTmZNOHZOdl9LMnhwRy1MZlVTMFFYaGc1eE5jd0ZYTENFMEpOalhaYkxUWG1CWUxqVVJ0TjljNml4NGt5SDBfSU5oSW16Rm9JMTR2QXVDT3pJMkNfaGVEODgwX1JaQ21sOUJoY0o2eW5fVnBFRTRWYVZJSVFYOXRwREtlcnNsYkFLT28tSUgxNEtOWjBQbGZHSXNBNnpjVVgyU253YWF1RWhDRjVlTzJQV2pIckpNV1ZVJnNpZz1DZzBBcktKU3pIa3dQQTVZTGpCMUVBRSZjaWQ9Q0FRUzBnRUFCYXVnZlNOSUd5dVZ6clBGWUhNY1g0N2liMk5aNklJNk5jT0hUazhockJmVktDUlFRSWZFY2JYVnJZc19qbVNKdXZpb2VhZDdnVG5GQjQ0ZzJMWmI4UklrVUE1Vlo5Nk5sc1VzcTZZMTF6emk4b2psRlpxdk1jLWxIQW1MeDU5N3h3SUp2RlVBTE1oc0g5SUctS1ZGUmpxaEM5WVBVQ1ZoeWZkN3BFYlNWVXF1SFRFbU5WQVNNZ1dVOXhRTGVOSlktUWlNdXdOLWx6ZDdYR0lpSnJPcnIzeEEzekpra0tOakhSZFkyWjEyN2dZVkdaekJyQ1RaMnZFZ2QwTkRiTldGQTVHelIzMXpNVlViLWlwb1laTlNLYU1ZQVESABoAIAEoADAEOAAaHgoaQ0x1QTNKV2Z0cFFERlVwT0NBUWRhTkFoSncQBQ" data-ifc="[[["10, 10, 10, 10",null,null,2]]]" id="square" lang="zh-cn" data-creative-load-listener="">[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=9&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[OpenClaw一键部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[上天翼云息壤,快速部署安全隔离版OpenClaw,独立  
+隔离运行环境,守住数据安全底线.](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CxcNRl2sEavvYGMqcodAP6KCHuQKe4crOhgGZyqmZxRXa2R4QASCHifUBYJ3B3oHYBaABnPyY1kLIAQmpAjowtDvkwoM-qAMByAPLBKoE3wFP0KgKtlCW6Zh2IOrgwBOO3UQy9e-sRWBaGMvI1bSMtWBBz004WiWoUJxhM0y37LdHM1gp2sUBs6ZM7ecZZ4YV17bjWNO1FqfctYWhqm3XjaM8SWw7eoewGWcM0BC1yex4mWwdkqT4Mf3DZNr05XOjn23faNNBTp9XlHEBsigTZ4uCJca-z62deCHB_g6Kdp2XQIBQVpgSzFTHO5__anijwrnHKvZE0dKVDq0GrLrqML5Dh3fR7tA7yf73jWeXXJFCwCII4tcccIzkD1S814Wyhlam_9BiHfLLUrA7h-cjwATz44vv3gWIBe3r-41YoAYugAectOm1HagHp8yxAqgHpr4bqAfMzrECqAfz0RuoB5bYG6gHqpuxAqgHjs4bqAeT2BuoB_DgG6gH7paxAqgH_p6xAqgHr76xAqgH1ckbqAfZtrECqAeaBqgH_56xAqgH35-xAqgH-MKxAqgH-8KxAtgHANIIMQiAYRABGJ8DMgiKgoCAgICACDoPgECAwICAgICogAKog4AQSL39wTpY_eHblZ-2lAOxCZXH0yzIyfNHgAoBmAsByAsBgAwBqg0CQ07IDQHqDRMI7obclZ-2lAMVSk4IBB1o0CEn8A0CiA4J2BMDiBQC0BUByhYCCgD4FgGAFwGyFxAYASoKMTg2Mjc3OTY0MlAGuhcCOAGqGBcJAAAAAADs80ASCjE4NjI3Nzk2NDIYAbIYCRIC8FkYLiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE&num=1&cid=CAQS0gEABaugfSNIGyuVzrPFYHMcX47ib2NZ6II6NcOHTk8hrBfVKCRQQIfEcbXVrYs_jmSJuvioead7gTnFB44g2LZb8RIkUA5VZ96NlsUsq6Y11zzi8ojlFZqvMc-lHAmLx597xwIJvFUALMhsH9IG-KVFRjqhC9YPUCVhyfd7pEbSVUquHTEmNVASMgWU9xQLeNJY-QiMuwN-lzd7XGIiJrOrr3xA3zJkkKNjHRdY2Z127gYVGZzBrCTZ2vEgd0NDbNWFA5GzR31zMVUb-ipoYZNSKaMYAQ&sig=AOD64_2XOkJEaJl0oM1HG_tLVLwTIFP8Rg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIu4DclZ-2lAMVSk4IBB1o0CEnEAEYASAAEgKI0vD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXMddiC8BLF5W7TFgQPzMQ668OPpprEG8ptleeTUmji5eIuXIHO-dnniINidrjrRymhsGmtjTRAlL-Xo_kV6DHBf5zdyAj4raoioSbBAZupyMi2s6HHiprgLnd_Lv3fisXp-y7CSC16nL7MFYDEW3vxmIugnE2tVkPk39x14QgKzqGC3PqblJ17_pwJri3VmklX5SYygEZeLsqdJLTngI-9jkgioUYym91nbEI9yiFYYH6lFjHoRbAWenu7nk44WUhTlvmM6Z_iJINcukpFYIS2FXy7QTSulHv1fZOj5-8HM-yhsFSXVPb44pmLNY26B_lQ_bTAn7oE03fIKRkBCntlZmgZ2yKPEqVgJ7k2ouG9QmCMb0jJo9mr52688itO1IiCn2YdG0gSO2MQXk5NbogHdTb4NXS9MfX91qw3_MILwLEgxmtaT8r6wCPFffZNX3dJ6_llntnHW3uJddCMmCO7osFlU9lfacyiI-XVTNQX1OZbxYemaKgAkYFpIIdN0NV2kretibPh2spJzE1RLa2iuYxKRbv7xms53Lbs0sI7aVxC4NHcQyr6UFwDZmQ7hY2Hu0Ca90QrBCWoV_zyIGjgvmdsz15sOpsm7YQ5NH_cgYn1bDwFfJj12zawzpBqI_XpKdCf3bcW-XdPDif4ktXinExZy4Cyem8_fYPab1SZwvTfwIXS7Ef5oWlLwBA6q_FpP2j8A7V7Ks6en3zcWTvZtwIkC3Abvx6hxnAWqLIpVbe1IefyTAQs7WjO0kgxWm2XSGlDvwYlw7AZRG-uWEVJSqTa3huQXAdyw_GSoI1g4L7C_LvyFN7vW869uAs3UqmVZz7K-3PCbC-bIvDoILKXB-YKwuWLBmkmfBBcNkg3WXAq2hQuAr_LRf7EXFUZOC5WSq9tI-w9iiw1r8ygdhvGfhEt-9j_jBQl15TaV0h50_fp4pfIb8w-8aNKd8rqiRxEPWbaMa1AkBmuyvOg5yEFC-FoP1Xjpi1Jqv0cpluRXXtvr5ofGcKnXY_zL81C1_roAHUW4PZHVfItpf9b4yRrqZSwWMy_3ET7c2Dad_zEfEJ5_hx1glwdHDqigr3LinF7vICvRtnmn-pkpQ6Px44E6VnC89-OSn9NC518iONJm25H3eUsc8_Zwwl8wVW4YbyVHPz8_HTBJI9YzR7fbauYqCclsgO7Irchr3ai9b96eKKVDsAlFIXHaZJ2JQh3oS34TaneTPfKU0HAFHzWY-qIz1e1Ll_Jgbdc34fiDtpOZ8iR7478w-LbvBr3g_vhxM1yWoo2DuOH5SKe1PxnJUDGsJebRyUTeEMr5Pm2r8_fuN5LUycvt_sqBpWQHHh38KL47SeZr0WvIZYvLiaqVxEmNPrEImT1cWEeKitTj3spG49dRPRju3-ZeP--Gm9Oyqigp8MZOg8IEYuih4w-GwsdKvlu4ZZrqpEK-5qKtUxAP8l1jkSzeFqADkxRCv-7UgGJytB6ZYLgfS0NU8URah50pamOBUD4s8gG_C_qxy7wUyQzMRY-UsjMjZnDC3gfM4q4FGFBcA6HV705rC5By-FBhGW3IDr8iaSFAMwkvihazBes5K0CAq8wK7YtSwU2RYa6zy0Zdf65XCv-OhPsXXm_QFr-vJN0HMOvEdv0q6RAZ2MogNfyF_eHqrqI_LU7s93OSmHo762znq-JNKnhblypohFG1nWNMo_678OlNrblzwRh7iEWyauwS5L07Kopu2v120B2fdOhc7JQT1Do72A18_9M2qXqcjxfkXUdMlUF3lCcuEGBLMr8L5j68bHEAm1lDEcXRUMtkmeAV7TRoxvpYAShneNdPmFIXFWWkeioQqMnOx_OOeFRxYj0Jj7uiK0obMUoesz_FSyUmYFipFC7SjkzAGom39ehJDwW1F2oN7xurWSQNAnqNhVAI81GSEybYhmnYoRkxDGnEl7tzarXFB4AGPQN2CiMTJsgjbZAuUlQdNvmtkbjTnewY8WXprLbzRJyzHnAgbaCsvQE8I0ry4yYWZw1MgBmeBay2mJwuprGPffrJPbZMZXfMCEz2sUhfkBdzauS81EUEOeLoL7_TSjSejDT6vZem5eBtUnzuh9HxsBmCuhVdNKfV_VH7I7PxiBF-NlpvJqXxXMHkhnYL0Lmafp6jY5DJ51tCSiIbePl053v_hdAQcEkcyQ1c1JRYnawr8P5tV29cuwJQ96qFmfYXlMcI_mKthiEp5kb2ON_OX0YPDrOGzLxnrNvCsaqusvgAGR8uv5AkBq55Ce-7zfAtcoNlxO7BwYqOUHf2-ud9UVsd8Z8NbO6OQ8UjwR8d3Iyui7wfJUs0WI4H4V3yUOwOXSZT6ouuOp2MxnQbw6naC20_4Hwwp5kqXsQA7rsMmgzx9HkAXkHtO8cRSumJc00bAu8iPJAQ07cyinM4bbiYo4dKgWDjw&opi=122715837)
+
+The **cimserver** command provides a command line interface to stop and start the CIM Server, as well as to display the version number or running status of the CIM Server.
+
+After installation, the CIM Server must be started using the **cimserver** command. If the system is rebooted, the CIM Server will automatically restart, with the exception of the case where the CIM Server was shutdown prior to the reboot. Generally, once the CIM Server is started, it is expected to be always running and ready to serve CIM requests. However, if the CIM Server must be stopped and restarted, the **cimserver** command can be used to shutdown the CIM Server gracefully and restart it at a later time.
+
+**Starting the CIM Server**
+
+Issuing the **cimserver** command without any options starts the CIM Server process.
+
+When starting the CIM Server using the **cimserver** command, the < *configProperty=value* > syntax can be used to set the configuration properties to be used by the CIM Server. It is important to know that the values specified in the **cimserver** command apply only to the current CIM Server process that gets started. The default values for the configuration properties do not change. For a list of the CIM Server configuration properties, see the man page for the **cimconfig** command.
+
+**Shutting down the CIM Server**
+
+Issuing the **cimserver** command with the **-s** option stops the CIM Server. Optionally, a timeout value can be specified by setting the **shutdownTimeout** configuration property.
+
+Under normal operation, CIM Server should be able to be shutdown fairly quickly without problem. There are, however, situations that may prevent CIM Server from shutting down within a reasonable amount of time. For example, a provider that is not responding to requests, or a provider that is servicing a long-running CIM request. To handle such situations and to ensure that the CIM Server can be shutdown without having the user wait a long period of time (or indefinitely), a shutdown timeout value is used.
+
+The shutdown timeout value is the maximum amount of time (in seconds) the user is willing to wait for the CIM Server to complete all the outstanding CIM operation requests before shutting down the CIM Server. If the specified shutdown timeout period expires, the CIM Server will be shutdown even if there are CIM operations in progress. The shutdown timeout value is a CIM Server configuration property ( **shutdownTimeout )** that can be changed using the command. The default shutdown timeout value is 10 seconds.
+
+A timeout value (in seconds) can be specified in the **cimserver** command to shutdown the CIM Server using the = *value* > syntax. This overrides the default shutdown timeout value. The minimum timeout value is 2 seconds.
+
+While CIM Server is shutting down, a client connection request will result in a connection error (the same as if the CIM Server were not running). For clients who have already established a connection to the CIM Server, new CIM requests will be rejected with a CIM error indicating that the CIM Server is shutting down.
+
+When a client receives a response containing a CIM error indicating that the CIM Server is shutting down, it should close the connection and reconnect to CIM Server at a later time.
+
+**Options**
+
+The **cimserver** command recognizes the following options:
+: 
+  **-v, --version**
+  
+  Display the version number or running status of the CIM Server.
+  
+  **-h, --help**
+  
+  Display the command usage.
+  
+  **--status**
+  
+  Display the running status of the CIM Server.
+  
+  **-s**
+  
+  Stop the CIM Server.
+: Specify the timeout value for shutting down the CIM Server.
+
+This can only be used in conjunction with the **-s** option. The minimum timeout value is 2 seconds. If this is not specified, the default configurable timeout value will be used.
+
+: *configProperty=value*
+
+Set the value for the specified configuration property to be used in starting the CIM Server.
+
+## Exit Status
+
+The **cimserver** command returns one of the following values:
+
+: 
+  **0**
+  
+  Success
+  
+  **1**
+  
+  Error
+
+The **cimserver --status** command returns one of the following values:
+: 
+  **0**
+  
+  The CIM Server is running
+  
+  **1**
+  
+  Error
+  
+  **2**
+  
+  The CIM Server is not running
+
+When an error occurs, an error message is written to stderr and an error value of 1 is returned.
+
+## Diagnostics
+
+**unable to connect to CIM Server. CIM Server may not be running.**
+
+: The **cimserver** command was issued to stop the CIM Server when CIM Server was not running. An exit status value of 1 is returned.
+
+**Error: Bind failed: Failed to bind socket.**
+: The **cimserver** command was issued to start the CIM Server and the CIM Server was already running. An exit status value of 1 is returned.
+
+## Examples
+
+Stop the CIM Server with the default timeout value of 10 seconds.
+
+: **cimserver -s**
+
+Stop the CIM Server with a timeout value of 5 seconds.
+: **cimserver -s shutdownTimeout=5**
+
+Start the CIM Server.
+: **cimserver**
+
+Start the CIM Server with the configuration property **enableNamespaceAuthorization** set to true.
+: **cimserver enableNamespaceAuthorization=true**
+
+Display the version number of the CIM Server. This version number is used to identify the release version of the CIM Server in the OpenPegasus release.
+: **cimserver -v**
+
+Display the command usage.
+: **cimserver -h**
+
+## See Also
+
+**[cimconfig](https://linux.die.net/man/8/cimconfig)** (8).
+
+## Referenced By
+
+**[cimauth](https://linux.die.net/man/8/cimauth)** (8), **[cimcrl](https://linux.die.net/man/8/cimcrl)** (8), **[cimreparchive](https://linux.die.net/man/8/cimreparchive)** (8), **[cimtrust](https://linux.die.net/man/8/cimtrust)** (8), **[cimuser](https://linux.die.net/man/8/cimuser)** (8)

@@ -1,0 +1,45 @@
+---
+title: "mp4gettracktimescale(3): time scale of track - Linux man page"
+source: "https://linux.die.net/man/3/mp4gettracktimescale"
+---
+
+# mp4gettracktimescale(3) - Linux man page
+
+## Name
+
+**MP4GetTrackTimeScale** - Get the time scale of a track
+
+## Syntax
+
+#include <mp4.h>
+
+u_int32_t **MP4GetTrackTimeScale** (  
+MP4FileHandle *hFile* ,
+
+MP4TrackId *trackId*
+
+)
+
+## Arguments
+
+*hFile*
+: Specifies the mp4 file to which the operation applies.
+
+*trackId*
+: Specifies the track for which time scale is desired.
+
+## Return Values
+
+The time scale (ticks per second) of the track in the mp4 file.
+
+## Description
+
+**MP4GetTrackTimeScale** returns the time scale of the specified track in the mp4 file. The time scale determines the number of clock ticks per second for this track.
+
+## See Also
+
+***[mp4](https://linux.die.net/man/3/mp4)** (3)*
+
+## Referenced By
+
+**[mp4gettimescale](https://linux.die.net/man/3/mp4gettimescale)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUpChRTPgN4A_-yXjfnZAAt2Y1CEg8mrY7S30B3sc3guQucGvi7u1OozS8EML2P3FYBjOi0CbP8nPUhAlgh5fF6rji09W0AdlCGAnKTvW0hrAGE1AbDGFclZxn9BhrZHoq3zLfAbOFxdt_FWzRL1vqcX1HC4ORqHn8xQbmJwIq1oQsFZDF2Lc69oXUIh0Qs7AXdprk5Ou51pw1r1S4gLzzXAInu0croQ3GSvoW6EkBTiRYeTIvGZhk_PkLs4XgFqd9ZGNwb3CGk5NdK333d_kWha9qk2yg-Nb1Vnlqg2YNj5bOWP0JPfU0nbNu8QgOW-ePD2-4xFNZxSg130fXg_hdNHJUa7HS-DhpYibtxv9zlMlRqRWNOuprOFnhqaOkvGj763J9tZ-I1Ek2WiPWfM20-QN566zEE0xTJ8ukx6uVVll587X-AdUM6EUttd44CvyWnSQVeOKY0kAaGynuLgLXJlO4Yv8s5plJZvpLbcYY0E0WJslU3sobHBHELnRRDdZ7I4h-gkLNX8fXXoklOWantiZRR_SCoWb8z1w80o9sF4m4U4lPj_odrDYLMLTRujFQxNAAhR9stbDF_QYGYx9RMehchCgFkrbe3lFLitDOVS0ltrx0sIU1HqKAdddiGZNVVaA_eZwlcVCN2XEaWX3agOCPdplU_-QudareuY9N7iNxuAU-O6BywmxMQ0Cm0sHsY2eepN1HDMME2b6ebuSoX5B1yr8MtJk0WXdw5K5Ey1d3bwLgS3sM1kgSNXj373FofcQjECnXuRMSqQt6tQmFvscKrGZi1St1hk2BKb7qHMFebp-scHCsOh3j-9G9xzyUG9O7iRrzfNNOPApHV7GyRA02V8y95imEcDIXfNeEYNEMFEfw1b_58JAnVOvNyAJu2A-Uzbx9mI5XUgq1B9kfc4M5dulKNLYyyNpExRGYGwdNjiWJzLtH6otaEKnqsxJqezSwoumjQ9nGVy2KzXHdGkbK-44mOVD0U3_ae0iTMmyE2L2bqApqXb4Tj-dIufN20se6yomnRLvfn6ZLp0MT5mkVSUOiegy1FY1hZpAWT6YaoXVCSyhlTx2NJ2hJIo5hinLn3OHizL31Uvkrsv10PoaNWgi3Nc9TB-LraJla1_LaEnYecU7cn2VHTL03FeqSEb5HfP922Qh2lVmprP2Gng0nRICvnQ97Lhchysv_8hhry0StIftWFMJWV-Hy8-Le07DUnikMFdBbr5N6uDNL63QbMG5X9dU-39tUSq2ob34n9W2N70I3uNunfc1VZPNpS3gm2RCW9BaOwoLcbLyo0WwTFibkhvSGLxuX0t8-_Dy4__vPCEzff099RdmkxGVl9sF6EZXs_bMs0n-ZqZWAPEMEg9xEdqRw-mmTzzd3nvJJ-QK_Mo6-E8f-NJGAKWjAHbNhoVmhMNznnf5DGjv6aG82bg9CbpuOYFVkyoOFWK5bzW4u0kEt1gnEmP99IMItTvlNH_JRs1v3rH8IC9KqlTT2jodV_6EvfSDhiYMvfHHVrGgKcaGs2HZXXMfji-Fr_fvzl7G19i-jc0zZR3rDMSxaMQQawsdZiWoIdQulRY36935gnYQLWFrExMpgicNrc2jPDgQDRFTGua3nUvy_ljMZ1BuSWMFfTWMrGJ1vGswbm_RswsyYZCvlRtzZdXjVk87c13kMf2tmkUyRaWu8ENuITcYVw4pZ_8QiRLyadagu67BbsZv_nPS_3lOCccuKwncHlYbMs2BI1-FAeiAX1tunUugCxF3Ih391DVDMRqpgp_uwcT8b5y2O8AVPchs8mngI74Yl2rAQuiqgIx0nmeVC6G2Q_RHkq4B-SUA8H-PDCVVpYtNSmdEWwEIr7Bys4ipwtS9E2-l6yKNE_sTA7_aht2aEH14KPTHtB6lg51qZGIbRXACdPqT6dIDXWAFtd6pCR3ZOF2f2MI3ccStLgT5_m8KU5LGLfu-xSTpa-e7ktJQUh1uk0oSmDA7SNYOSuwHsHKw-HfUwdkWD8Er3rb7lzIXXIZ2WD6zwKZqsqRXqwjg8Z2IQt2IoIlcQ7kbWJdbHA8nVazRZWedjDl81hiSLpf0q2t0oSSHs7MSPXU5TnuBbsZqA_Aq-wL5WSEgL3LrIQV0KUtrNknDBTucT3MTXL8ipA5iE3e8qtOidmEWHXJ-xAAmfRyf4sKZfBnizFOUyY-nP0WRkcH0u0vlwg1sLMYn-pCV116SmyaVoo0XAKy6_PNhZGhkpp3G0XjCjKpzzSVwQKE8pePC8XKqyyrRBFltelK4TZaaFGVjuIS72Z0B8IuZf0lwKPOwOBjvf4vhRGqISy3qFxcpgVrYHS0KEn1fkLjUl-pn-cnk99OPo8qthpO0N0Jnxt_CFPi2ySB4TB3j2h_bzXj4kTEXVOs1G8cjBknbkayOWc6dQszdtbYeMkANVazNV4DSShPWoZ_uOks7vgFnEMgJkp0QgM5CykWWkCJVrp3VYUwELMXFy0sKLjRoW-eEptl-bzBgzrRQgKMyc88GFUauQkXiUyk7qAoexABnXX4AWXVr1ZpWnq41LfOlP8fbpHL_PLcN5pqyNs&opi=122715837)Learn moreReplayLearn more

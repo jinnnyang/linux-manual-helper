@@ -1,0 +1,41 @@
+---
+title: xmsetmenucursor(3) - Linux man page
+source: "https://linux.die.net/man/3/xmsetmenucursor"
+---
+
+# xmsetmenucursor(3) - Linux man page
+
+## Name
+
+**XmSetMenuCursor** - A function that modifies the menu cursor for a client
+
+## Synopsis
+
+```
+#include <Xm/Xm.h>
+ void XmSetMenuCursor (
+ Display * display ,
+ Cursor cursorId );
+```
+
+## Description
+
+**XmSetMenuCursor** programmatically modifies the menu cursor for a client; after the cursor has been created by the client, this function registers the cursor with the menu system. After calling this function, the specified cursor is displayed whenever this client displays a Motif menu on the indicated display. The client can then specify different cursors on different displays.
+
+This function sets the menu cursor for all screens on the display. **XmSetMenuCursor** is obsolete and exists for compatibility with previous releases. Instead of using this function, provide initial values or call **XtSetValues** for the XmScreen resource **XmNmenuCursor** .
+
+*display*
+
+Specifies the display to which the cursor is to be associated
+
+*cursorId*
+
+Specifies the **X** cursor ID
+
+## Related
+
+**[xmscreen](https://linux.die.net/man/3/xmscreen)** (3).
+
+## Referenced By
+
+**[xmrowcolumn](https://linux.die.net/man/3/xmrowcolumn)** (3) [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUGBNEMiLJL4fOOpa2jQB8mJkW1XVxxb_yyUFYwpWcuTERPq4zq023NmOl9_AhsOBrbqrK2FUn_eJucnyyR536a1SZq_6t-qnpvn-iaX84QsN8TOJTXLnOQ3lCKWCULdEzQW0Os_-4APrFzX-0pMVAFdsrrzhJhG91FV45hBFvAbjn5kFdSLOEqBWVygHYhUGJxMkBPqE9bYLs4Sevq8dpvN21BwGV_vdZX6WyPxBlx0vYmu8a8lsoS3l_lVE3KoADhLhEGSWvQFT14Y-a2zZBEJUKsR-Maa6PHkwnP3asIs5Ir2D7YZ6C7qhfo91RJfFOkJTf16RPT_NQk0OcEGWX1y3MonYI_jdSP0pdXNy7yerXbSVsubGHLlkX7kx6MVnr_uomLaHm58b08i_XDfbM0XnAAQkyq0I8nvRGhcqR4S7d_dxnHHEHvdSdz70etpIllvhsJ1LnL9xHfJQe3THlfgAUeFkjcmpB0YGzp0zxrDoxKICEwl0kN6VqTd4ZOxYh-UYaWqzQb8K7f-aboNwakwDSRojzVgpTDcWQlyAIt8PeiR1s9ml64PgFAvfdq1XSfTyWC6PVgl9Wq53En638fxZHMiGXJoemy-90Y2kwBGipM4DtCNWYuVcNdAbtKRQVssVwhVNDdhwtnnmhbH7OQz22OK7dzeAKzf46CT18W_g1u5vT29NzrewVjANlT3GDKiwYKlIxt2SUv6lk3Dp_-FKLksUynZuf38AW4ZmmlpRFK_L70LKjw4dYhKbmyaP1uzyuKtjXcuObHkjIRyOEeOZiWxgeIwLt93ZJBFF9OoNetiHlVGKmMotOO-i_sh_qy0lI7hXgZyM6RVQhX9ZamCvDZFXHLuZLQ3jth5lP1FHjhRcpsW5J5cSPcw2RTCihy5PZXecwkqrhzFF9vOv_pCyImeT15qRQlOote2EKBTAFij-FJ8UvWnf3ad0paM4xrO9UpcSBrRwODuiW72Oc8uphbjRda-KCB6KQ5wYX-ofk4PQySkjZ0ZupAPCMbr6jwUR0qMmfqvqbCv5ai5vKqY0WtpH4i2lBPdXhMEel4Tj36E2ZamBur99PNTEAkMJkTiXDove2EyMqrWtf-h3ztHeFJs0ncHcAlA-RKgifgXYyBQPIX3_CL2AnrKmDPOJbWtTZjcdsSMI8NcXpz4i6NpaYOvwIFYFo6JSZyMJj_VTb5zT2UjZLDIeyNUZdlbEn80xxYQmEX25rPyWMdWFyxQtSv86UBYQIarJIe_S5VUS2XpNpHtZpBjg-baaTN5FMBZZIGPpV2gB6-15KCLqCrEKZA69JTjVul3AMv-JASuH9eMLP1aX0yoQO51hvn84KDJMr6ijsdPDKrVg73HPfabdbga8oAPKo-lgu7K05JhctYbQc_UoLR567mSxtJfNsO5Xe3ACCjrePa1wpR3LjGTUAFNfkph-XGNAfl-RWNdnBaLuhwbKnxjN_5jvMJtzHFcDnh3YivOk2ztdbIM4OELMru5vdtmFH1rrBgiszTvePfk3Ii9M2duJ-JTYRjUudNb_97VKFevc6MULg89496d_9l0HSr8oOeOIsmYL01naG8Qix8u0yJXcgt0dBtZq_ZUvjOt9WZtvW9UDOIcun-UcwuJxiQAq5OgQlyCalF8jBffrcOymgQVlBwVbEXYHdNtiTNInuxRaS-BX1AIUedSAyfF_vcrODQ4PV9eaQ614-DWlh6EVDYnm9OrpmhV3ugLzMtnPEi4Yk6pqcId_V6-6_v8b6h8wiKld0N2uC6a4FtDuXhRAVuTKTz59ssEhtIEAqYm66JviW_kmcoxh8VMlu9wTzJA-xLiKBsOdJcUSyw-UrN2l4ZWgZqsubNJN0t5vgLaWnUz_1RJscfqOUGJ6IVwlUIExAKlnx4QU2NE8MRdA8ufkAB3LhmBy7UL-Gx3dcyFmah5OhfZanDn5er4dbRN4MpP3KRvbJaXHQWMNqJL_NdYjY5vkOlghgukVKNhU1UMYlVEkvIqhFyXg4iFtDYm7OM6iHrxI0h3BJQHBGyVDNblVVGmYZi9kna9g22NJuhr3UMz66vdT5AV8mrwU7XsNUUcXiKvP-SSM6H-9GEJ6T5SjjTUv_kQCaG6RcCag0CLPGfTSvioygRSZtNM8thzBlzYVXaM-XUEr8id6p9Ge7pySZ8CfvpoFvZ23IzvmxD2m252aOzcgz6pCaxR4RkZbIIp-riR4hNExPOJgpuUhU_wQP4S1wC0_beIR4UvX_8Np_2kn5YYQKMVCgyS1DiL40Nxi-bVncOXWdWCTFDDsfF5ox_n9WA_BTcjB1gt9bChGDmyrokubGGYp0BP461lfmmIbCT_IhFVB9ESMDXcUl_lMzztduMHG-5S2OgfA6aRIh3Dhjhr_nxjcpF6u5PivgN5dLni2UKJPmoMcXuHaEfv0lMHHoYPAxgZYzRAKqodEWaA5ot64M16KL1i9L_sNMxALwGPAstK6oxfx0eZ9LiKg_5vyhLVnGLK3KHwSsSIPKcFdyVuR_QvQ4&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaTjzg8NgAJZv7lxYiHswPStn37PfAbtqb5H4usEKx630MaXeslCSqXx5g2kz6oD8yoLq6KgAO30laiAUSbbqt-_Fuk8rg)

@@ -1,0 +1,40 @@
+---
+title: "weave(1): translate WEB to TeX - Linux man page"
+source: "https://linux.die.net/man/1/weave"
+---
+
+# weave(1) - Linux man page
+
+## Name
+
+weave - translate WEB to TeX
+
+## Synopsis
+
+**weave** [ **-x** ] *webfile[.web]* [ *changefile[.ch]* ]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-A114W5TGn05VObtToxgiLkS6MEXEIYQfu3x5kxDcytfiRlQ9HzZmWxNNej1bPEp32ZCaGYFnCADGXq14qIDE4wxwGLVGF8bJHpG9-izjAfRSrLaeI)[![Advertisement](https://s0.2mdn.net/simgad/1610342236209154600)](https://ad.doubleclick.net/pcs/click?xai=AKAOjst2XLMjJC-fr09sRSkPTSuqDUTD2rdFYnMb9mqQ__wiTuLK3qeEMtWZfUMUTcJM8FHl_zJA-Ws6JT_70RI_n4SJr7hENsN1LQzUed0W_ySir8yP0W3qj033gCdXY5hRa2ddzF5HEabzn_TjRvcrVzG4Jfix73DS8iwhXJmzQuTYeRAjMMrY4woO4Uu39hiZa4TKGB4bXWxnW4mbMIhxDOXU38UDY2hno1STdvZEI-rx_9UToGK9L5YrLuoE1iVLSy6UAN_OtCp7BZmhI1ealaZTMgoURkozCIbVaYo0Kf9rVRfOV0NErUub-5pTulBXGq9oMBskJWbN51WGYpp05QcZlvVuT1FGco2NDP58VSWp-95-cy_KThQ5UxNU7_0-Q85wzA1uBpFv8M2Psv-TL1iXfNsJDd0dZXR5NFTreUQAzUyusbymfMcT_Ymmkpyc4nM_Ne4q9JIf3BcDYHBg3PTlAwrDrDtz5f8pZt3qEubGTA1HTAqf-XRz0_wHZCcxK1-Veu7xETWGQuZy6wYI707g-0dRBNUQOLDmprpcoivBorkZtP5wnN2RijdxJ65GrBw7H9yWPBPJg-UoLx1_hoULufMpRlULR_StnXyqn81803YKnZA75MSDVBtkckWU3HbEuhYBCORKtwyh7Wv7jM2L5Z8bB6DQ9c5seWlnHGFpOeASYzecHf8jXmoKLYiHmLI3OT6XxIytl1yDEJ-uYkW9tkmGAYaf75cOa3l1XDH7M4VCHOtJa3-u1EGYo6hLCLbJ9CpGyPNsLiH0rwn75HkV9dc3wfsoQEHeTWN62546Y43a1LEoPdFSpAWunEl-iIe5HIHcmH0hK1f4Hi1O40ieovniEYQkRN6BV51veZKJgImSj7x02vyGj07EJhupBRSdNC0QoVKS_nVI-c65ZBgWxSE4bxjJ6H1-kc_2qcF6IqelaFDsXBvvpBu7HKee_Im2svd--IDrPXOYoFPTKXJV5tjbKF-S9hBf43yodsQvYQ16rYFKzCuqHmLPvTvlT5v-RaorYEIqZxPPMJNbHEZmkQCB8NVJPPW-cYwZwO6ZfqCz3o6NJlQcfV0gRyXUt4GHQoFLjfk2wPvg2SXVBlxQBt1fLm8UOxNjr3GnvGJj9QELvVHwLu2GhENXLBzSSZSaD4RPRfUSHiUSPDiwNMhfOEmr5fgIv-q-nKRSVkfDG31THMH4y1YYuUoDNZvJm0hVTyqBN3ZmG3V-zM16a4y4ulq5tsobZWvJl7zDh51atyUijx-xT_VeMQiub3V_zSVgGcJtF4vv-IC12N1ZQfZ9FhUkyE8SuD1I0jUmK83pFM27YmnyvvIfyuGJOQDAKl9IOJSZVxxZ7-SfHzBYPJQT9kYYkMjYSDurJeV786zyCooJwPENp4d02DXPZFgYgfsSu2CRfHGysyZBVjHDrpPG7Ov4JQ6V2DShUJyva6J5koveHvLiN6HDKx4LbPQCPcNXWpfX27uMU0L4QxNUnwlj7PwP3TFsQPiTjjDKa--hhS66q37qGtvTAg4gLIKyviL5zjRXp5gyKlSdHpQAOavVYDAbcQLwJtO5KWIMcq360LFCIKVkr0KPqpHPmluPgAI8c-Jg_6-2ANAhE4w5MtzlUxWJ9StkFRqmzKdQLCpid1IE7tCBsqL8Te1iyooGaOKpFWWY1luDHXBrwZifpPa2yXcRt-zB_GgHTEYw4SQFbam1rykMuJzniw8RUh17xIahZu7yAnE&sai=AMfl-YSkm3ZKtijF1ENO5S94CkOuPEYUgwjUlBxTUcKIIgofxCj3oztkA89Iehgtn_Yu5zzTbFK29eWW44XyYK1ODepycp5flzLhzacphTWC0BPlq8I043-Ozfw3P5zGKAQRIH58h7uY9TZ4IaBPyTGIPRaijqwGiaXQ2MTGHUV5HJS-8SHJU-xQvsWhjOwDXISvmMiFx0ChZUuaA4rUJhe89BqNKwNT2W38sDKMT1hDu_d4xGTVkI8PmUnAVJ_QUhzmYKNOiJlCeDWgFJrrMHHGP7pg8n4CTDJ8GshVdI9v8pklxG75ORzrQWbu1kQw2pXjpLqYCHD4HIc4MufztLvtqoXngPtRxFgiFPptyQQq05IUe-Rz6xizyCOlDn5s0Qh-ZnVf4W5KZuRU6aBKisHbqMcuDZOZ8J2hck_f_oMFLwX4wXiq_5tHo9EOXUS4rJYj7W2yxvY0f-y5l-i5xFMwleilfR1V_NUxOI7YXP0U4cjb_LBU5onuMXX9lbnN6IbsCJIPPuNRE7XuZrV9fgO1Ku-HK3TmZQuBHDAxFS1_P7L_HSQD9llwJkYEHaf4PSuEd43Hy04h0gKKklXy2AAYwVLo1t7SLbvQMGwG_0pJJ-FFydZ3dA526TdCKwH_NYWy_qq9pryKM6_PtkBYdL7cBNHR0Ju6M_0ibFEA9oVh2C0sUUzzVLhnz0l1eZQfQehGlGXSFX5YRe4qCZUbEUZF4_HQf0haCF0qRm6-vwZ16ZfxMuqzWj9TeX5_lo-A&sig=Cg0ArKJSzBBjcMGDIa12&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9zaXRuc2xlZXAuY29t&urlfix=1&adurl=https://www.sitnsleep.com/search%3Fq%3Dbeautyrest%2520black%26rows%3D1200%26start%3D0%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23822624595)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX0TFnM3URYcfZxdOrKGlwpCUYqLKgrBCGosTCU_RLvCUtUnaWCimQlh-g-w2XExnIJspn13xTkBYLqwU7ZlbQPYC5-jgsaNpVXXxRWCYkXILNiGooL4MNspxrAsyXvGYtEgEYgSmZldXOnvamBkrtBY7OvJf_DS7INMDC0tqOhJE2NOCAHcfkynbZiix02opwJWafdnPdJfjSpPuA2G_sjL1Lemhv6D2__SX4QAw4pUDLBOP13XochRUItXIWayxAFUkUrlt64LWx_VZ-tXngNacHZ7iREod-Pu8YVFUmOXO6C22lhgSY0EU-tr9SOVw31tHJzGBbUSjOK3xP-mQ63tbN9lsQ38hc8HDgYS1whk21uN0j59u37Z542zTHQWc1gdiKDRHWFFqzUO_6_K_bU9k-k-7rxZ0nQ3nFPyMPA3Yq8Vde4fEibruhP8mKrB5WCemw3lDg4X51-lhlIRyf28RXg7BOKuwm6iIo5B4VyWdEfnwok301scgSL6yBKG9jt4LwyJxKiyzHtZ5LlOLJlOoWCAr4C9rig9t0H1Zl9kJLap29WB5CrShQdXXibEjgB-2oDGpVSv6gn34i8l0m5B0swhQE-o97A2lZGEOdwWKGjkvI5Vp19CM75O0w8sz1EdDEJP5GtdK5UxzKahBXrlfj5OGFoc4xcg8Xq2sggjDoTw6A5TLpVbTokw_51EsjwwPpkK8FtA6jUeS9Um9deFIkF3Eq7tc0-pz5Lz9Us838zmfI6W306ujv6tev72MwgYMkuhDnHrVuplAdack5ZiBE5BWqziElsGV7NLPmE6bDcb5RJVd09GJEn9BbunJ0JteIrfixyLxyD80Sa3NPoKw6ZTI4khwunV1Vu6M5POUKD_5liGmb6g5Nzzz7e6Tgz095fpJlrKxwddSdrcNLE3PctWT8tecoxE-VB7VkOvUbV8_bjkJLZhHm-EQmU88tW-mAAJxK0yqU1qvBkMbd6EoEofyupfKkwjc-Fpe3xJfEnQVcMcDvgfGTSlLLhoZyUJ8e-3a68JFjf_s4y0_pJObW6Ifi2AylZPnUBhEn9Z1PEgG-SG7hdU5yONLBjUBJFo8wXrU8daUM7QhssKUsjdS5fGBMXvKPQzYtYK0OnoNPCy_GeCBKXeFlpgvj8qb5G8z5ZvlM6G3M86KJxc5u-FTEib6rclP7U9IndFv6c3Y8VMg9ggEozqh_JWt4brTM_pHn2Rl4-dSsFK93z8Xr3GnrLxOR4KlxJkVw-6UthfqnGEH7fNQRyYUp2hjVqU_jcXqWH055s7a6dBICcBbQylWepQ2sMjlzY_qOK4iMyho7cguNCuroF4qGtsqPzUdUGrn-HbzgTEHaERyE9X3aYa0VJUHStBpwp_a82r3CH7WWr24oTsgZ9zpkjNTo49-5FB0PMvA8v69-vVvR9u86qqqZXgD0S19_DaFGPvHx5RsBL82CdUlG9HPSiKO1YrBGSaTeaIUk4bB0XDIWYuKEk3UqJS3GXVz4CkeIm1xl9LepRq4U9tWZg2haqzW0WgKRfNIDgry1q00li4ZhcdDeO1aiIHKnVS5UCyGWONdCoR2ldu0DBcDpsnCVV1jCxV_1rHjgJSDDDQTIU5x0ecSY4jCnZuTVgf5_8EbGkKpcJmFyihgLdtX0uSPUYnOFihudrWH-qmG9Cyl_Cuc3iXV7EqD7jcm_AV-XdsrNNdAZrk1jo1WYE2VkVWr06ZJWENlykMldM9ZLI6OBWKbtflx22oeyIW22aHY_yPXzZuCp6xGC84MwLaZEjxbYQ9DdvzZBQ6CbGQGaBDYi56aMhCL_aCKmlku1RARz0JDQ6sWBWJsvHnczGEnvB_bnLuzxm110qxjLzFl7ZBXqPnKHkqwo4GTUxlUKFcZN39xm4lYlLnsnGuBoQiYHT6a_UqgBeyrd305ZDYUPdOMbqGvBPzzC2Jo1Te7OzYwlwiDEqE30JE5aVwJP_h9b_mMhjJhzRDfGfNNhO0OuBtxknHyRdIoxEwuQvnAgUyZDDk7we1TtigTkUYzoAiItTSbQd5nqpdb7YNTWSQqaDB2xGeQc9y6nwSQwFlTm9SS6MzmLZykD3yrRrWHTedWzi2KwStehtpgiWthvYI5l65UnnFB-_EuS75-7tBe_wVLbIh-CK0KQ3LfeohDmrodfe3EypbhuL0zpixPONOlXDNZY6T7a7iYfGlHsf458UjWQeDhylPWXP8edMiAIRyW6tiqCnNsQHBbLvcZ-PjTvny8wupqEN0Fj7SNY6xgqeSxMzc4Iw3KWiEmquLZ4RWskzE1Z9CRx17itABDBo6aQYAzzCHUKOfCBF8LUbnCbM8XoTNbyrshOJM3nI6hXZqj3ENLu0GBUWHTkXELtBb6vpGTBifRI)
+
+This manual page is not meant to be exhaustive. The complete documentation for this version of TeX can be found in the info file or manual *Web2C: A TeX implementation* .
+
+The **weave** program is used to create a TeX file for viewing a Web program. It takes appropriate care of typographic details like page layout and the use of indentation, italics, boldface, etc., and it supplies extensive cross-index information that it gathers automatically. The command line arguments are the same as for **tangle** except for the option: **-x** says to omit the index, module name list, and table of contents pages. (A *CONTENTS.tex* file will still be written when the TeX file is processed, however, unless some macros in *webmac.tex* are redefined.)
+
+The output TeX file name is formed by adding *.tex* to the root of the Web file name.
+
+There are several macros that probably should be redefined by the programmer at the beginning of the Web file. It is a good idea to set \title to the name of the program. And, to cause output of only changed modules, one can say \let\maybe=\iffalse (usually as the first change in the change file).
+
+## Files
+
+*$TEXMFMAIN/tex/plain/base/webmac.tex*
+
+: TeX macros used by **weave** output.
+
+## See Also
+
+**[tangle](https://linux.die.net/man/1/tangle)** (1) for references, authors, and other information.
+
+## Referenced By
+
+**[mft](https://linux.die.net/man/1/mft)** (1)

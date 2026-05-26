@@ -1,0 +1,36 @@
+---
+title: "pam_syslog(3): send messages to system logger - Linux man page"
+source: "https://linux.die.net/man/3/pam_syslog"
+---
+
+# pam_syslog(3) - Linux man page
+
+## Name
+
+pam_syslog, pam_vsyslog - send messages to the system logger
+
+## Synopsis
+
+```
+#include <syslog.h>
+ 
+
+ #include <security/pam_ext.h>
+```
+
+**void pam_syslog(pam_handle_t *** *pamh* **, int** *priority* **, const char *** *fmt* **,** *...* **);**
+**void pam_vsyslog(pam_handle_t *** *pamh* **, int** *priority* **, const char *** *fmt* **, va_list** *args* **);**
+
+## Description
+
+The **pam_syslog** function logs messages using **[syslog](https://linux.die.net/man/3/syslog)** (3) and is intended for internal use by Linux-PAM and PAM service modules. The *priority* argument is formed by ORing the facility and the level values as documented in the **[syslog](https://linux.die.net/man/3/syslog)** (3) manual page.
+
+The **pam_vsyslog** function performs the same task as **pam_syslog()** with the difference that it takes a set of arguments which have been obtained using the **[stdarg](https://linux.die.net/man/3/stdarg)** (3) variable argument list macros.
+
+## See Also
+
+**[pam](https://linux.die.net/man/8/pam)** (8)
+
+## Standards
+
+The **pam_syslog** and **pam_vsyslog** functions are Linux-PAM extensions.

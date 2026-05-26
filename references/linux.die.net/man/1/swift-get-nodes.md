@@ -1,0 +1,46 @@
+---
+title: swift-get-nodes(1) - Linux man page
+source: "https://linux.die.net/man/1/swift-get-nodes"
+---
+
+# swift-get-nodes(1) - Linux man page
+
+## Name
+
+**swift-get-nodes** - Openstack-swift get-nodes tool
+
+## Synopsis
+
+**swift-get-nodes** <ring.gz> <account> [<container>] [<object>]
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&![](https://pagead2.googlesyndication.com/pagead/gen_204?id=xbid&dbm_b=AKAmf-Dw2S0MbUI2VR0o7rT3GFkP_pf5emm0ndlgXjEsqSlXV3qUWlisBnagtvawVH3ZCKUz_lUEsSYPFzhs51gaSgTmNW1O6w5PgtuE2SaU-RQv6q10buc)[![Advertisement](https://s0.2mdn.net/simgad/9040399094382204368)](https://ad.doubleclick.net/pcs/click?xai=AKAOjssYVNijQAKFpSjNbbOU3Qbp2CZAvDphQpTI8v102dwLeq9yRksPOqfzoiu4k6wM-A-VWqNopy8rFqBWBLIWxwqw3DUgavKD_WUh0LiGLeuqe0fsbwsqti3GVpb62uVdpV-wHUR9gEHRXGgP77dtnbK5oxBIQg7G4_krIJAX434D5HoNbCIfRZpVRGqDnrYtcZf-rgBO0VyhJU21nk5uhOR7RlHwJmm53yf2HTbn25rjblGBpbNk78T_2_Dz5Ok0DI5HtVKhJtkSEp5Fe6iuKM5FtfbmeAbF2nCsLlYeEzzhGpMojbSVVvwkJpvVLFghNpuSlHqWJsf_P8oUGNk2lRlBB0xnZ5hzuYRGsj_J5fe5iGfW1x2V50nzyERT760SUIKxagwCA0XqZwuSzBsGoN7a4iYZ5EIx0HNtnuPvtlE_BgKDBfNTBiaO4Rp2x0Ta5S1Xeb0RsU48gBSC559ISj5uIuZOebuC2HfXOb_8WWvSMm_cTY65z40YDA0HHwarbgSBbEBmx-6P-xj9PEKr5m4v34SHy6i7lPV7YpqVCtLGfLy2jWUnKcQdLk6ckXVZFX6F5GKLeXgKdaYZskXPbzkezz2LutapKgcaQKDtRn3pQKMBDdoeNq39enRWTekdAreJye9oe6tMpdEhWGEI-VBJ5c6FW0V02d6xA-zGwkmZLH2EbpIloWbnqsvk0_w80awSz8CVmz5e6XKhslKc_IuXd_HXX7JK_JtoznMv_I8rpJWd0zATMiDHlLTW5WSGc9OuybByhy8Qkr7SnX2mUx9tKjJQ7PRDh1nj7nVZdaqqumZITTJTjgCNU-LuncMWkQW9qi_aHm6fmqdNEd-jsDqyWahDFMdvX88M26GqZFYtS9q8_3MYE4eQ0dSiXI8DyUzFOhQSXYsRC7s-MH19o5XgJlsgxHhTUrOsg925yi_1dK0RyZvQHrfjBnmjyPFWoFhJLjjTeJqtgf0uJm4Arp3LAUUy24BlBNtQ0yFLvHq78cydngT6FOKWqM8G7rbDh0Hrhy7mSK22FMi5woD0WTb0g1cRQR1e9kO7lwmfxkFROmI_s4hpZQ-7-YDsoDh79mE-_YUM8V7SQ2oVSY9tgLbjbbLIHuOm-JqkLBWRb2adfxLNtYCMsB0uuAs9Pm24Qg8jvnTpJb9pveBQpM3d-PnuyrsqMyJ1ZxRHtau0Lnz-cCnW7hNgD02vtk-O73pZWz8TKUUEgC37BqKIm6MN0nRY4Z_Y0Lz0drTXFbsqQJQJrvCN5UVpuTT17yrt0tumi6Op-gV81wMsG2iivZj-cIdYefYh8p3fs8FzZxG3cNWoGtvHGXQK7m6GtIgfWEtKzQpcdg2W4NNPAbMYKepP__5ewIGml-JKAzUJjx8Y_wczkxo7qICusIgKh19Nxy5yVCaUqjNjewNYpaK6TD0WHkiY1gJ-Jsv6KE8b1UAK9CoCQBziLXciMnvxXtPOGYGVS9Ia0hJejvt-BMcUtO06AQeFARPGgiqj6ob6bbAnETiXZ-y9CmIc0ywI0bgu02XvB0eFREIg233fYHxiJv4tfM7wcAfd0nIDhaUS2OQ7NSKQIOXKU0gErttVJrpoKvMb20ekCM54jVWrpEyQBfbZbIv6jmXmHBCkM52yQ_yg477pQdZhIE-2MPZJCckgYBhP4GJbPafgVNCZO1fBYGmggu2q8dLpy2cfJ2vpL40qrsKf30GpkmqhkU4lmIVzl85wW7YB9FK9qYvmuoo2GzWqblKAV1iOSs_V05GMVpvPqfBmMaNHOfLP-UBNBzNf5NNYO4i7a0t2LSQjWGpshi8jU_1Jg5NILPvDrYapD-bwanabL0hbmVXfWxNX0JfP-kCOJ6XDdGjJuvOlZpfTlBpFkd7oqNZgsNqII1-Vsp1BoTc23wo4J7El_D4fc88v4d8p4pJpq_x2O01KV2ywIFk&sai=AMfl-YSYNGT2l-MK88aavTtp1tx2vEfhPRunWs2eLWTKLLFCtOekNbFV0EH7VJGkYWuhcg3PcHNyXuaFKTss6r2CcLKNgAoxlHjvQ8arg_z1sxTMymOeAkXr7bYzTJDco5vhVF-IfBwOrDNFaKNcOMjeww8hwbTbuaa3UbApyI_T9pmN_dCptSU-5MDMa6GTj7cjcgt366_CZn3RYE3WyY0Omp-Afkl90leFbwH3JoIssfo5eycvfSJTfspeb79jzy3UJ9CKWQogWxL5xRPZPqC62G5t2Nc7a_IcfusbFyje184nGlPkdZZ5dLOVJmmjhFj0FgevnmFIMxcIjoOqYjqSndptcz7MOjHv4TA3PWSLITovPTA-7C7EOyRuuA1I7oKUgiwwzjanNWwoVfThisS3Vhc64lYqedCH_a6GzZMLg4T2gRrTl7_8cJgLqmAXhEO_ybsSt_bKIRF4nhSdlyqaLGzm-fjm0wCNchkhn1PCyABDnITA3NfYCcHCOJ9WmkUDm0KnDo-jXUZnDo5xOet0-KVXDXWBn1boTmqfaCUrtGHPlbnEG5XYMOir-ke_dqiaCpzqowlWFjMie49L-O67wjOJR7P-e9u6o5VaYRRY9cdSNeL_sBZAUkV8wZs4JCZ4HOeAU-dTmmXMvDsz5Bjec_7q5XYTVLudOsQC5JweKn-Z6FktCj71JC5RDV6TQygIqOztwPhUF_W5rmfmQadhhsVQD2qPKCQUNvpyw5OQ0uZkmR8z0M_bFnAZg7C3EkJJTnI&sig=Cg0ArKJSzEUoWtKggiN-&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9rb250YWt0LmF6&urlfix=1&adurl=https://kontakt.az/ru/quruducu-masin-hisense-dh5i804ub2d-ru%3Futm_source%3Dgoogle%26utm_medium%3Ddv360%26utm_campaign%3Ddaily%2Boffer%26utm_term%3D336x280%26utm_content%3Dpd%252C%2BQuruducu%2Bma%25C5%259F%25C4%25B1n%2BHisense%2BDH5I804UB2D%252C%2Bphoto%252C%2Bpm-18%26dclid%3D%25edclid!%26gad_source%3D7%26gad_campaignid%3D23835607810)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWP3mAwG9XgbD2fpAWOXQjMoZ4CePv96efW4ra5HQx5xudrNHpUBo1WZEzFU4w18zq1cYjhs1SGE0udxsBCLDTRW892iuILLBbj7mwQwByOS31JhYhZehQn8_rusQTroJBdQ3NIdceN9OwBhjdO2PKbx-7xvahnaPRyV5Kv4bPYHg-OMsyI8bfXxBqBGZy-_gGZhKaqN_GVd8685WxKypfCeHK-YkfajkIlYf9IF4ztNE9nA_H77wrdnqQvLinBi6bRhHDa0YAFkCnIinznHSfxYYaMzKYxhhG57THRZpnicVSvs_MA202veALuqnUwvjZn7_sANktTP3iIbDNS6AQzJ8PVvOdARL1EB9CHnoSXwtLfUUiOSshntDcFxbbTZf70Z-jYmikynm9HzjeYv3sEkdZieN4OKHa_ufXtdXUfJh7samye3aDFmfuAhMq-kRVFuByweUIyDlqXqaWNhNUXGFWQ_tyvVLxnoe-8OhQve61N5Zf2YWg7LthNSGZP8LPKjY2SJdptOMIubgs5-CqRXvn1WTtvz2iA1nkS5Q8yOiZFFyx8vAwwVWbAOJJpaw0llN4xvWbPN-jFKsjega5fwv6QFAY9o181ucoTFla5f4upZY1iDuy4Pu7ac8-Wk-ybudEHO-asPqO5Ryc05GZBO1b-_SfuDRyd9bWrzqNvJBnlmpj-LsCdBLBzjlfPyOEmikP_jNiujzq8BIaOw-soddAKOhFBodcT6PE74wcjt3uHtiWxbjMNi-MJ9L54tknQTPcMSv7arcyBDnUt_6xiccTSzgANpMiLXFxKVu72oQnLA7rf2it3c7siYCP4N89P4_KTUB-ZRwDMfOYO35rpIW9LEnD46SNs8BwoVklmgAQz4bW_A_yY7Ip9W2IER9ydcUbAnN4DZCwdHb3oLhZkE8DT1LVvVeOEE37Kc_lOxlmP65ebPvy3Y30WpVu1w9o023aX4V8MGrHfuLZrszgk6edh1pO1sTFyAGKWyEOk9KiXNx5R9wtTJpLNCWuliE5p3rzwfu0jFtLtYV6Veayy5A0DyLxyHQiC4q2ZvdApSkDXaIFT1rkjc6XTWvfZmaVkaB88F6nz7Zf2LYhzFRA9Cje26SOOM5UfjaXWobj8IOhK1q5116UJHgmJ9uHfANr-oDumRaCvWgWK-xcTcgktLNvGLkqojoEt82LMGG8hEg9t-DyOCL6kTu943Pmn7__a8sEyrrsgZgjuHcXEN5kVrO_TkqUvSIOS0lR8MiPuA7tMQFBt4HUAb8h98kT3vNlXVIwi9cZdYKZPMR2RcifoBlsPlwLQrzV5fjz1yd8jY0m6ZTvXdIVyOeUZ-Lw_Szyy425XX8TFjdkVC3Z_vO85R4x80uBrT5B4OmYXgtWkLqPdw29qWdpss2uh1X_SdsRdGnDG-6cv3iv7w0Wt6NLGo6LzI5qjaRxQQMAOs3OUSvNmmoyS7_fdHzKgCdW9Gq9LYs1W3L4kBVinR55_75d0U2BBBMX88zW4jrrsEo4kuvT2zM2coWk-iGU011xmp8uiiUsbZxmp_-d_1udTxFlk1tidn7Fn2xB7DpVT5LRPhRmHn3d3T2sjEvLdsIH6MBBRrJtQG-luaMgVDSpcF-IKiCTVvr7kzhrurYF6xy6KDLFluOlKHxiQK9lg3VTk1uUv2peBjby0RmHSAyjz2C9NWw852ylpmpIzwcdnrvwDFBjluMH9bnlFpOFumAFMfDHN3Ss6M04FXjRM-t_W-rEYT13VY8Qx8jSsYX15etYFvFCulhs50cDvOMMMSn46uLeAMxdKsLThaolNcQsXlaTxzkr35a9UF4OQBczvzPYuxeN0xzE8U4-_Qq_f20WaIlU0e8TpR893hy8x2w61vRN3Ze12d3F0AmZ_ax6fQXiE6gmGQNQS8J8FWLxo9DDMQxgewqTCcFMAsfB-0BoTmfBcyMdG7q90wZXBD4IVXiJOCYMvcSAyoT8pFOq5YcFdaWeczbZuRqMngf6-fBus7jEnKt389l3I_iBzmgvJZO_MDnt4wZZHO5T5nhPYEWqyTKiP2cD5x2O6fcdwJWwAmRUW9S1_5FpxOdiO2_oYnAT9E2B1NSIFrtJtqIf067UnGGi0tKYGeCKOzdV2JxUHT_8BM10ZtAoNPPo8mVwmZTvggujq174YjF2nsnC3okBaPXigAzN7CzgqnyUpLWDGOKy1CtO1BWQ0Uu6UWLBPuP1fHhhCajgch9SIP32Ba5RCc_6FaIYOu-U6-BE9u5e4jiGeK0NtiRdzFWbUi8iut3yet-pl54p4UvuOwJxza0GUIYnxQsxfrPHQVFJnMxpyZ3Pv8M8)![](//www.google.com/ads/measurement/l?ebcid=ALh7CaSJb4SFzBFdC4_dZeCPHo-l5kJUaRAzHkpiQxfuVpIfMoIk6QVQKtD2erxwnpNIvfxI7dhQCMyHf2bLvcwmwUeO8FvhhQ)
+
+The swift-get-nodes tool can be used to find out the location where a particular account, container or object item is located within the swift cluster nodes. For example, if you have the account hash and a container name that belongs to that account, you can use swift-get-nodes to lookup where the container resides by using the container ring.
+
+*Example:*
+: $ swift-get-nodes /etc/swift/account.ring.gz MyAccount-12ac01446be2
+: Account MyAccount-12ac01446be2
+: Container None
+: Object None
+: Partition 221082
+: Hash d7e6ba68cfdce0f0e4ca7890e46cacce
+: Server:Port Device 172.24.24.29:6002 sdd
+: Server:Port Device 172.24.24.27:6002 sdr
+: Server:Port Device 172.24.24.32:6002 sde
+: Server:Port Device 172.24.24.26:6002 sdv [Handoff]
+: curl -I -XHEAD http://172.24.24.29:6002/sdd/221082/MyAccount-12ac01446be2
+: curl -I -XHEAD http://172.24.24.27:6002/sdr/221082/MyAccount-12ac01446be2
+: curl -I -XHEAD http://172.24.24.32:6002/sde/221082/MyAccount-12ac01446be2
+: curl -I -XHEAD http://172.24.24.26:6002/sdv/221082/MyAccount-12ac01446be2 # [Handoff]
+: ssh 172.24.24.29 ls -lah /srv/node/sdd/accounts/221082/cce/d7e6ba68cfdce0f0e4ca7890e46cacce/
+: ssh 172.24.24.27 ls -lah /srv/node/sdr/accounts/221082/cce/d7e6ba68cfdce0f0e4ca7890e46cacce/
+
+## Documentation
+
+More documentation about Openstack-Swift can be found at **[http://swift.openstack.org/index.html](http://swift.openstack.org/index.html)**
+
+## See Also
+
+****[swift-object-info](https://linux.die.net/man/1/swift-object-info)** (1), **[swift-ring-builder](https://linux.die.net/man/1/swift-ring-builder)** (1)**

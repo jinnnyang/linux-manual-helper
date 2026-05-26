@@ -1,0 +1,72 @@
+---
+title: avahi-resolve(1) - Linux man page
+source: "https://linux.die.net/man/1/avahi-resolve"
+---
+
+# avahi-resolve(1) - Linux man page
+
+## Name
+
+avahi-resolve - Resolve one or more mDNS/DNS host **name** (s) to IP address(es) (and vice versa) using the Avahi daemon
+
+## Synopsis
+
+**avahi-resolve --name *host-name ...***
+
+avahi-resolve-host-name *host-name ...*
+
+avahi-resolve --address *address ...*
+
+avahi-resolve-address *address ...*
+
+## Description
+
+Resolve one or more mDNS/DNS host **name** (s) to IP address(es) (and vice versa) using the Avahi daemon.
+
+## Options
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&[日本独享5M  
+带宽，仅需25元](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CE2OSgn4BaveeNueO_tMPmLaWoQOepKr8hgGYu4eh8xOm--GOjA4QASCHifUBYJ0BoAHjp8fSA8gBAakCn3gl_A6_gz6oAwHIA8sEqgTgAU_QSir65uXqGMa-BlmqdTOrgnCGrX937Dk9bFvok5KH8fsCeMZK9eiDLbdS5A2DYoPqQG3YOaZfNRpD1Md2jFAdon8bDdNORwlsLs9ivle9NhV65M-tvn3eNG6DM-KdqFJWVOcC9Lnvu0dnM_BAMP4R_eJsGu4omcQRMKDdCPFfb6R5UpdxuYKtddZLczvlCNqxluhA8fCoA0apjMbtfmX01Yr6-GJbswzaSmznn2ijygQYBDGws_tDulUpiH-LIbd5hqtCM6w2WiJVTqPvS1DrFqY04Qvut_ud0ODeUMKjwASamKikpQWIBc3El6FUgAeF2LgtqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju7Z7l1LCUA7EJ_kPwarg02gyACgGYCwHICwGqDQJDTsgNAeoNEwjO8KLl1LCUAxVnh38EHRibJTTwDQKIDgnYEw6IFAvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAgMvBQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE&num=1&cid=CAQS0gEABaugfW8rZIgFbeTwIF4yr2jdlECLxNPxdoYw3zXEyg27jcItQniuOak6mboBBHWK6WE1FZqulGTs-Ep1bbD4UzNyVJhNOi8V6A2RCoiF7DeYNkHo1mecOuD-CTXF4YPUjZI3inmLmkRBa4uILIIkI_Cpa7ZTN-idF6Yxrft6hN0BDXAyCj-EjL7wLxgJ_Tb0zI6ZUxD0bGubKDN0UtSdjuVbZG76ynISzLYDzs5f9xeXaCMQNFCHdq6vXirT6fdLVKTZaR1q1TwWPZfyUV3gJiYYAQ&sig=AOD64_0GYdTbHc7lVu-CM3-tVc0g1wzMnA&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE)[香港云服务器，仅需19元起，同时还  
+有国内，日本多地可选，丰富您的  
+业务，拓展您的渠道。](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CE2OSgn4BaveeNueO_tMPmLaWoQOepKr8hgGYu4eh8xOm--GOjA4QASCHifUBYJ0BoAHjp8fSA8gBAakCn3gl_A6_gz6oAwHIA8sEqgTgAU_QSir65uXqGMa-BlmqdTOrgnCGrX937Dk9bFvok5KH8fsCeMZK9eiDLbdS5A2DYoPqQG3YOaZfNRpD1Md2jFAdon8bDdNORwlsLs9ivle9NhV65M-tvn3eNG6DM-KdqFJWVOcC9Lnvu0dnM_BAMP4R_eJsGu4omcQRMKDdCPFfb6R5UpdxuYKtddZLczvlCNqxluhA8fCoA0apjMbtfmX01Yr6-GJbswzaSmznn2ijygQYBDGws_tDulUpiH-LIbd5hqtCM6w2WiJVTqPvS1DrFqY04Qvut_ud0ODeUMKjwASamKikpQWIBc3El6FUgAeF2LgtqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju7Z7l1LCUA7EJ_kPwarg02gyACgGYCwHICwGqDQJDTsgNAeoNEwjO8KLl1LCUAxVnh38EHRibJTTwDQKIDgnYEw6IFAvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAgMvBQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE&num=1&cid=CAQS0gEABaugfW8rZIgFbeTwIF4yr2jdlECLxNPxdoYw3zXEyg27jcItQniuOak6mboBBHWK6WE1FZqulGTs-Ep1bbD4UzNyVJhNOi8V6A2RCoiF7DeYNkHo1mecOuD-CTXF4YPUjZI3inmLmkRBa4uILIIkI_Cpa7ZTN-idF6Yxrft6hN0BDXAyCj-EjL7wLxgJ_Tb0zI6ZUxD0bGubKDN0UtSdjuVbZG76ynISzLYDzs5f9xeXaCMQNFCHdq6vXirT6fdLVKTZaR1q1TwWPZfyUV3gJiYYAQ&sig=AOD64_0GYdTbHc7lVu-CM3-tVc0g1wzMnA&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CE2OSgn4BaveeNueO_tMPmLaWoQOepKr8hgGYu4eh8xOm--GOjA4QASCHifUBYJ0BoAHjp8fSA8gBAakCn3gl_A6_gz6oAwHIA8sEqgTgAU_QSir65uXqGMa-BlmqdTOrgnCGrX937Dk9bFvok5KH8fsCeMZK9eiDLbdS5A2DYoPqQG3YOaZfNRpD1Md2jFAdon8bDdNORwlsLs9ivle9NhV65M-tvn3eNG6DM-KdqFJWVOcC9Lnvu0dnM_BAMP4R_eJsGu4omcQRMKDdCPFfb6R5UpdxuYKtddZLczvlCNqxluhA8fCoA0apjMbtfmX01Yr6-GJbswzaSmznn2ijygQYBDGws_tDulUpiH-LIbd5hqtCM6w2WiJVTqPvS1DrFqY04Qvut_ud0ODeUMKjwASamKikpQWIBc3El6FUgAeF2LgtqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju7Z7l1LCUA7EJ_kPwarg02gyACgGYCwHICwGqDQJDTsgNAeoNEwjO8KLl1LCUAxVnh38EHRibJTTwDQKIDgnYEw6IFAvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAgMvBQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE&num=1&cid=CAQS0gEABaugfW8rZIgFbeTwIF4yr2jdlECLxNPxdoYw3zXEyg27jcItQniuOak6mboBBHWK6WE1FZqulGTs-Ep1bbD4UzNyVJhNOi8V6A2RCoiF7DeYNkHo1mecOuD-CTXF4YPUjZI3inmLmkRBa4uILIIkI_Cpa7ZTN-idF6Yxrft6hN0BDXAyCj-EjL7wLxgJ_Tb0zI6ZUxD0bGubKDN0UtSdjuVbZG76ynISzLYDzs5f9xeXaCMQNFCHdq6vXirT6fdLVKTZaR1q1TwWPZfyUV3gJiYYAQ&sig=AOD64_0GYdTbHc7lVu-CM3-tVc0g1wzMnA&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE)[奇异互动](https://www.googleadservices.com/pagead/aclk?sa=L&ai=CE2OSgn4BaveeNueO_tMPmLaWoQOepKr8hgGYu4eh8xOm--GOjA4QASCHifUBYJ0BoAHjp8fSA8gBAakCn3gl_A6_gz6oAwHIA8sEqgTgAU_QSir65uXqGMa-BlmqdTOrgnCGrX937Dk9bFvok5KH8fsCeMZK9eiDLbdS5A2DYoPqQG3YOaZfNRpD1Md2jFAdon8bDdNORwlsLs9ivle9NhV65M-tvn3eNG6DM-KdqFJWVOcC9Lnvu0dnM_BAMP4R_eJsGu4omcQRMKDdCPFfb6R5UpdxuYKtddZLczvlCNqxluhA8fCoA0apjMbtfmX01Yr6-GJbswzaSmznn2ijygQYBDGws_tDulUpiH-LIbd5hqtCM6w2WiJVTqPvS1DrFqY04Qvut_ud0ODeUMKjwASamKikpQWIBc3El6FUgAeF2LgtqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOlju7Z7l1LCUA7EJ_kPwarg02gyACgGYCwHICwGqDQJDTsgNAeoNEwjO8KLl1LCUAxVnh38EHRibJTTwDQKIDgnYEw6IFAvQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAgMvBQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE&num=1&cid=CAQS0gEABaugfW8rZIgFbeTwIF4yr2jdlECLxNPxdoYw3zXEyg27jcItQniuOak6mboBBHWK6WE1FZqulGTs-Ep1bbD4UzNyVJhNOi8V6A2RCoiF7DeYNkHo1mecOuD-CTXF4YPUjZI3inmLmkRBa4uILIIkI_Cpa7ZTN-idF6Yxrft6hN0BDXAyCj-EjL7wLxgJ_Tb0zI6ZUxD0bGubKDN0UtSdjuVbZG76ynISzLYDzs5f9xeXaCMQNFCHdq6vXirT6fdLVKTZaR1q1TwWPZfyUV3gJiYYAQ&sig=AOD64_0GYdTbHc7lVu-CM3-tVc0g1wzMnA&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.7e.hk/sale/%3Fgad_source%3D5%26gad_campaignid%3D22618169933%26gclid%3DEAIaIQobChMI9-ei5dSwlAMVZ4d_BB0YmyU0EAEYASAAEgJ6nPD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskXxD47v7_HBAMNRj_45FDKLgrOCgisujSItg-O9EGhrEHIJWJpb5SpxOzFEciwJkGe19IVCxn44d2Pv6CbZcxQMWb4MO2IEWkkuL9hBSqC2UUDlTXs55Q4zy-f8nN9PqGNW9O2BLjDh2UIB_7CxALyS2BhO0pyOMvvY14DQYz5bW0BgghHXcZWDxWJ0Eg0yPH703ZvOr30LEtf_CR6pQrJj-lSHbF8MRli5NBolMRVJFRp1GLh-Dm-U5nyDLdE52bR5lJBmG6wU-i9SEyzwUb6RiVIuqhNAdQYfjVdRIxNkld-l7d14hfkjWyaaIRNxHXjPIG0lqV-V3sjQKkTFXsvf-euDo-uJ2pzhv2yAvNEu0-mAV_8dPvz7wfKnvJ-Pu8utMSQQWCdMrfKSI7rXSNfxNsgLAO5ZsMWUKurQRaKUxb3-jhA7uynPSU3xp5JJrVCKJbyamUKwRqFSgnZXAgcBTjhrh3wFWPUnO642wHux8xd3y8-gvt3hn66JB3TO48JhfjTxMiNsSJkJDiUKNV3bANCUO_-FBnfi_O2xTIi8v05_35w-FVb1HzfDNnjbQrIOa9gCIiwzzbVPfHDhuaQTLKqvDL59QYkXzkTX6YunNKCBgsOwcIVzQ5YURyPK8Md7e3F9zO3UFs2EHYWP4ETASXNGHqJjD6mmeyZsQcTIi5viub4P9iGs_QTu-uEtRiFO2MxjUMAHk3X2Il8ozkWiQQuyRwEhtsPqMQSELWJrVJHBKyOh_KF8UGHjgodnxrGYxoQQbCl2UJUDoUoSzdnAAbRFQdz40B4nIAcBuVuTiSAlS0MATYsBQE_zh0bb-HhhM4xgKPU7v1s7nffSd6YzBcdk7NVQvxAeIBAc-GDjPjIcf2a7YcRAQ58Eaog16HhabWbCBgNa9vxVPPMkWrltrdicjAgczRjk-if9KsxjoL_9NdZufIUo6GiUXxp_Jaeiudurhqz4RMEK0Ybfew-JPCR3JZFOrD5Dfjtg-PFDu20dnX5jzghCqimmrHgSbfUeiwiZ7qtZUZisEaZ_mVbHQCPXE5gTihirc5uJMEawzRaWiZfyHNlit-vLSNYZGLY9qVAGfGUc73lEl9f8nlvZ_gzE69JFX9J_uli94M6H3Jdp2dSbgQdalw5GryzYlmvi5EnNdHJ_Z53stISdeNurg6sYyfuZpdqQfbCOWBHRu6lm3tNV7I45Ws4kUut8LcOnpRnvyG6ftMd_aD7S2-aLPZWmRHYnchwdjpVS66pcPupja0ReWPZ1yufKK3xSKSnqkv_bs7WdWH8xneo_EkaWMoSFLzrmFbW_fHsvnZmYzASEHbhikoFUEo9f4FcB5_PQ4fyz_RsyNG9eYxxUERYGDVXRDnP3VAWi-9o73PBRhgJw2E4IT973JOVWcHOVbfzKLnklXRhY4pu96fwP6-wcSVmym5OUBk5uJL2uo2066VGpgZPMGj7gLsJixBS9GzkRdnzdHP6H0iLtUdh2qdq9OEtpwACLcALCt1idqsR5WgrdLo6-UwDPwg1GG_iKYyJDO4T-o8eY5hjnTDkjKIWjc0UfOOk6cPjnMMkfVanmITKMsfjLuNXY93az6RdKvIhPsE45cuN_d7FIMF5-1lcP_g6Tk3dwj0RQzKK4dnulqN9KN9G8N5CeyyjIDVJE29-PauAnZinwoCS-AuvT8oxA9tnqu8lfoXlxLHvnk1MJ4tKMtSGjwUf8SIDpuOX9QggL8wSvbvdHZ59EbH5SF-xP4k9wMpUIjN_KOsdf1uahjFBel5_3wwJwRjKcicAv7vGDvkc-shk828GN8uJJw6tuBguZhul6cWMZMAgvfnZuS9rk6I43nyvDvxhchDgjMKZ07eRiZMmwyL6Y5fwB2XpXhpnxvxTqgerKAGDGqeLEZcRlGMAPTHv_n69C_7y7Z2GzxCSaWV1Q8i4tmmma7HTYFlcZ4Z3B9bdmaLawIODhGGDGYH9tMC0D_rr0TWTOXkyRugOlYYdnlYRLGTruetpYKNovXdxgH_0mvK1-VXbAla8p146J_Pzl15bQ56H3x1kyQjd3uC3FzvYBjSbczJzwjtld6hDsql-BjaPgIAMFq5YzL9SQSr91hfmtzSMe_lpqmPbsH_nqeDJow5KlNQozF06vSvgKVyJN1-xET3ZcCYoo7tv_EY2jELYC0wPUMblB9MEK731HALR5E92vkj6k1x7hNOaQb9_fsPRK19m5SNwiXAcSdnZoxfsi4fqvNvPF2BZTHs2edK5Ejw6Nz7CtQEuV8-_4psa9OqsS5xs8D9TVhvBaB3XKjBb15JXsP3MMzh_IVK9UtB2jt06JscfhBFHEWlLmMLTJrYO-FmuRhwk6UyXEqlMOsHYKJwLpA2IzKrtitheCnK4QAL-Z0AhTtt8RTkm_Yv0AAPaPEDt3uswVrDsPummh&opi=122715837) When passing -n, specify one or more fully qualified mDNS/DNS host **name** (s) (e.g. "foo.local") to resolve into IP addresses on the command line. When passing -a, specify one or more IP address to resolve into host names.
+
+avahi-resolve-host-name is equivalent to avahi-resolve --name.
+
+avahi-resolve-address is equivalent to avahi-resolve --address.
+
+**-n | --name**
+: Translate one or more fully qualified host names into addresses.
+
+**-a | --address**
+: Translate one or more addresses into fully qualified host names.
+
+**-v | --verbose**
+: Enable verbose mode.
+
+**-6**
+: When resolving a host name, look for IPv6 addresses exclusively.
+
+**-4**
+: When resolving a host name, look for IPv4 addresses exclusively.
+
+**-h | --help**
+: Show help.
+
+**-V | --version**
+: Show version information.
+
+## Authors
+
+The Avahi Developers <avahi (at) lists (dot) freedesktop (dot) org>; Avahi is available from ***[http://avahi.org/](http://avahi.org/)***
+
+## See Also
+
+*****[avahi-publish-address](https://linux.die.net/man/1/avahi-publish-address)** (1)*** , *****[avahi-daemon](https://linux.die.net/man/8/avahi-daemon)** (8)***
+
+## Comments
+
+This man page was written using *****xml2man** (1)*** by Oliver Kurth.
+
+## Referenced By
+
+**[avahi-browse](https://linux.die.net/man/1/avahi-browse)** (1), **[avahi-publish](https://linux.die.net/man/1/avahi-publish)** (1)

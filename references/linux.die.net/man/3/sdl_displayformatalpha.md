@@ -1,0 +1,34 @@
+---
+title: sdl_displayformatalpha(3) - Linux man pageTemu
+source: "https://linux.die.net/man/3/sdl_displayformatalpha"
+---
+
+# sdl_displayformatalpha(3) - Linux man page
+
+## Name
+
+SDL_DisplayFormatAlpha - Convert a surface to the display format
+
+## Synopsis
+
+**#include "SDL.h"**
+
+**SDL_Surface *** SDL_DisplayFormatAlpha( **SDL_Surface *surface** );
+
+## Description
+
+This function takes a surface and copies it to a new surface of the pixel format and colors of the video framebuffer plus an alpha channel, suitable for fast blitting onto the display surface. It calls *SDL_ConvertSurface*
+
+If you want to take advantage of hardware colorkey or alpha blit acceleration, you should set the colorkey and alpha value before calling this function.
+
+This function can be used to convert a colourkey to an alpha channel, if the **SDL_SRCCOLORKEY** flag is set on the surface. The generated surface will then be transparent (alpha=0) where the pixels match the colourkey, and opaque (alpha=255) elsewhere.
+
+## Return Value
+
+If the conversion fails or runs out of memory, it returns **NULL**
+
+## See Also
+
+*SDL_ConvertSurface* , *SDL_SetAlpha* , *SDL_SetColorKey* , *SDL_DisplayFormat* , *SDL_Surface*
+
+'9wuvb$&56533>!=|vqc)!273794&4*'76455ptpf/%72;27?45!=wu}a($160016>7&bgipf+!3=04170:%9aihwc)!7277?606'9wuvb$&03134576*>bgipf+!3=062650%9szqa*'7631??13$?ebkpb$&031031;5*>bgipf+!3=25>14;%9aihwc)!7253:043'9efotm(&2056474=&>`dopb/%!=nehu`/!361>5109&>rwvf+!3=37>00:%95u"]" data-creative-load-listener="">  Temu ![](https://www.temu.com/api/adx/cm/pixel-google?google_gid=CAESEDmbmFFO9dLi3i2s6Uq0l7s&pixel=true) [](https://www.temu.com/ul/kuiper/un1.html?subj=feed-un&_bg_fs=1&_p_mat1_type=1&_p_jump_id=725&_x_vst_scene=adg&goods_id=601100676705681&adg_ctx=a-35498198~t-ikie&_x_ns_adx_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&conn_type=CONNECTION_UNKNOWN&_x_ads_creative_id=4117774496005190&_x_ads_sub_channel=other&_x_ns_goods_id=601100676705681&_p_rfs=1&rank_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&viewability=0.81&_x_ads_csite=banner_image&_x_ns_rpg_type=1&_x_ads_account=1534098184&_x_ads_set=2117687052000005&_x_ns_adx_auction_id=pbZ-NkzxVTXWo3OGN46Awg&ads_w=870&_x_ads_id=3117687052000005&plcmt_c1=Computers_Electronics_and_Technology_Programming_and_Developer_Software&_x_ns_gid=601100676705681&locale_override=100~en~JPY&_x_ads_channel=adx_google&_x_ns_adx_p_type=1&placement=die.net&_x_cid=mat_-1&_x_ns_plat=web&ads_h=280) [![https://img.kwcdn.com/product/fancy/90aca99a-2ed6-4ca9-abfa-c9c3f714eb76.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/fancy/90aca99a-2ed6-4ca9-abfa-c9c3f714eb76.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1)](https://www.temu.com/ul/kuiper/un1.html?subj=feed-un&_bg_fs=1&_p_mat1_type=1&_p_jump_id=725&_x_vst_scene=adg&goods_id=601100676705681&adg_ctx=a-35498198~t-ikie&_x_ns_adx_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&conn_type=CONNECTION_UNKNOWN&_x_ads_creative_id=4117774496005190&_x_ads_sub_channel=other&_x_ns_goods_id=601100676705681&_p_rfs=1&rank_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&viewability=0.81&_x_ads_csite=banner_image&_x_ns_rpg_type=1&_x_ads_account=1534098184&_x_ads_set=2117687052000005&_x_ns_adx_auction_id=pbZ-NkzxVTXWo3OGN46Awg&ads_w=870&_x_ads_id=3117687052000005&plcmt_c1=Computers_Electronics_and_Technology_Programming_and_Developer_Software&_x_ns_gid=601100676705681&locale_override=100~en~JPY&_x_ads_channel=adx_google&_x_ns_adx_p_type=1&placement=die.net&_x_cid=mat_-1&_x_ns_plat=web&ads_h=280) [![https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/fb913d9b26fa571c527fce416c2e72fc.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/Fancyalgo/VirtualModelMatting/fb913d9b26fa571c527fce416c2e72fc.jpg?imageMogr2/strip/size-limit/200k!/ignore-error/1)](https://www.temu.com/ul/kuiper/un1.html?subj=feed-un&_bg_fs=1&_p_mat1_type=1&_p_jump_id=725&_x_vst_scene=adg&goods_id=601099520001728&adg_ctx=a-feb261f1~t-ikie&_x_ns_adx_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&conn_type=CONNECTION_UNKNOWN&_x_ads_creative_id=4117774496005190&_x_ads_sub_channel=other&_x_ns_goods_id=601099520001728&_p_rfs=1&rank_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&viewability=0.81&_x_ads_csite=banner_image&_x_ns_rpg_type=1&_x_ads_account=1534098184&_x_ads_set=2117687052000005&_x_ns_adx_auction_id=pbZ-NkzxVTXWo3OGN46Awg&ads_w=870&_x_ads_id=3117687052000005&plcmt_c1=Computers_Electronics_and_Technology_Programming_and_Developer_Software&_x_ns_gid=601099520001728&locale_override=100~en~JPY&_x_ads_channel=adx_google&_x_ns_adx_p_type=1&placement=die.net&_x_cid=mat_-1&_x_ns_plat=web&ads_h=280) [![https://img.kwcdn.com/product/74f9a13e/ad5fcac9-28da-4673-8e52-8cb9ac499de9/3a9e167a67a3bd61ddeec03ff4fdf63a.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/74f9a13e/ad5fcac9-28da-4673-8e52-8cb9ac499de9/3a9e167a67a3bd61ddeec03ff4fdf63a.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1)](https://www.temu.com/ul/kuiper/un1.html?subj=feed-un&_bg_fs=1&_p_mat1_type=1&_p_jump_id=725&_x_vst_scene=adg&goods_id=601105616171726&adg_ctx=a-6d0d371c~t-ikie&_x_ns_adx_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&conn_type=CONNECTION_UNKNOWN&_x_ads_creative_id=4117774496005190&_x_ads_sub_channel=other&_x_ns_goods_id=601105616171726&_p_rfs=1&rank_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&viewability=0.81&_x_ads_csite=banner_image&_x_ns_rpg_type=1&_x_ads_account=1534098184&_x_ads_set=2117687052000005&_x_ns_adx_auction_id=pbZ-NkzxVTXWo3OGN46Awg&ads_w=870&_x_ads_id=3117687052000005&plcmt_c1=Computers_Electronics_and_Technology_Programming_and_Developer_Software&_x_ns_gid=601105616171726&locale_override=100~en~JPY&_x_ads_channel=adx_google&_x_ns_adx_p_type=1&placement=die.net&_x_cid=mat_-1&_x_ns_plat=web&ads_h=280) [![https://img.kwcdn.com/product/open/111188459d2e40a2bfd7a4551b595d11-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1](https://img.kwcdn.com/product/open/111188459d2e40a2bfd7a4551b595d11-goods.jpeg?imageMogr2/strip/size-limit/200k!/ignore-error/1)](https://www.temu.com/ul/kuiper/un1.html?subj=feed-un&_bg_fs=1&_p_mat1_type=1&_p_jump_id=725&_x_vst_scene=adg&goods_id=601105460310867&adg_ctx=a-c6c0aa8c~t-ikie&_x_ns_adx_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&conn_type=CONNECTION_UNKNOWN&_x_ads_creative_id=4117774496005190&_x_ads_sub_channel=other&_x_ns_goods_id=601105460310867&_p_rfs=1&rank_req_id=052953e5-e881-442f-afce-8bb875cc9d8e&viewability=0.81&_x_ads_csite=banner_image&_x_ns_rpg_type=1&_x_ads_account=1534098184&_x_ads_set=2117687052000005&_x_ns_adx_auction_id=pbZ-NkzxVTXWo3OGN46Awg&ads_w=870&_x_ads_id=3117687052000005&plcmt_c1=Computers_Electronics_and_Technology_Programming_and_Developer_Software&_x_ns_gid=601105460310867&locale_override=100~en~JPY&_x_ads_channel=adx_google&_x_ns_adx_p_type=1&placement=die.net&_x_cid=mat_-1&_x_ns_plat=web&ads_h=280)

@@ -1,0 +1,39 @@
+---
+title: "htdig-pdfparser(1): parse PDF document - Linux man page"
+source: "https://linux.die.net/man/1/htdig-pdfparser"
+---
+
+# htdig-pdfparser(1) - Linux man page
+
+## Name
+
+htdig-pdfparser - parse a PDF document (wrapper script for htdig)
+
+## Synopsis
+
+**htdig-pdfparser**
+
+## Description
+
+This script acts as a wrapper script for the htdig program. The exact program that htdig uses to search in pdf documents for index words, can be set in the htdig config file. Set the program by using the *debian_pdf_parser* directive.
+
+## Options
+
+**acrobat**
+: Use the acroread utility to parse PDF documents
+
+**xpdf**
+: Use the pstotext utility, part of the xpdf package, to parse PDF documents
+
+## Files
+
+**/etc/htdig/htdig.conf**
+: The default configuration file.
+
+## See Also
+
+Please refer to the HTML pages (in the htdig-doc package) **/usr/share/doc/htdig-doc/html/index.html** and the manual pages ***[htdig](https://linux.die.net/man/1/htdig)** (1)* for a detailed description of ht://Dig and its commands.
+
+## Author
+
+Stijn de Bekker <[stijn@debian.org](mailto:stijn@debian.org)> [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskUWpvtnRacreVUGmhcsBl66hZ-9SRzkWyzC8_5WGGZTi_xyatDaOPgrrk9ysbGFUP7En8KqrtMGCxK2YkRy1Z4V4srKznh0yBgUOLaqV5qCauoh3io8pWteOceK1z7Czfd03BCTji3xR1F4sfxtV7vtoZpDrANpk_58dlZlZljRmeFUDo70Bu0rhUoTabkxk8tJPrrg3g8kGFTUsEl4E1WDPiyMtHon8SM-aCA425mw1UpMHiynLgHWoh-T_bdcIlUwhOKIA7FF7lPmZHRlvbnYubRM1aLVypCv_4P3AGjFvpMa-RInXTZeZ04G7jNS7ulJLeZY-Xw8SX2GynD6KhIs6bvHf2JufrqmW88419nkDksbB1a5pQjgkbmVIHcN4wa73_fFBoo_DA4-LJOzvx68AJAyL6H60nzm_wmw9V29UZeui2KOHBeTrd83R_qF1ucIwwGKG8-lu2vn0Izn0tDSNWTn-UK2qc6nJNbtQ6Ae1l1f5UzCw0tJXUGgKAmOEOjp7Il1b8SZsH4u1HP1JGxpJrZ-TsxuEqzI04Fji-m5-4XY1smPWvrMSa6AjaUzcX22diokOYUj0OB5E_ggNWQ7QQ3mKV65w296OBOPgfVE-sH3AYXUAv0szBaiUR8moDCraJpbKF9U1oyHyVT9xtyYCpacRh4DFs6m4u3glf14Uc55e71UkkbGNi1wnYV6FvL3NjS1HWS7Y0i3AvrPEu1dgZHuskPxtubJbhhDE_QV6tof_qMPUDwPvAhVIokXA35VcXRfc6U8YDEKJgytpTTHtbiKIhp__SIPPpkZcbGn26hhw8ZcazYgLCeRljjcm-s6a--b4ZHN7NevAkJAPxD0zrAc1To_JdpBXn0GgWu8AJEJxeLneX9LEKPMdLU6t6F1pXfrLEumD-FdBVBR9Nh8C4_LG995OFY4okvBaqnc8WTXDDNv0Y8wgqqMqgJ6gkZ6myL5sKJwEv-2noSZW97V0NwuD9VUS1DiC18Q1f9XzM-i-RZAcUXhSJLUR1eNQM2A-k5l1vn4HXvBq8PYgmFtpiNWTMlAEGWglnngtCg8aGyL2jP6Wfkot_8EIR3nKTz0fvxbA9oztQTn9IRYT_rSUfE_ocQboHE9w8QwkoJjGgkfsvye2HbinBgHUL1lk-h2tuF-vY51ezWR7y7Pr7eTZK926cIzDa9jVT2gL_H-R4zMbdXnUvtlAGqhZZEchcpNn9MYqO7PfRU4jdXGtHoc_FdOD7rEhtqDI4ti0ZHQekq6hyydR4ETSg2MqG4tNdbPNaDbvTzFMESpJKiURsdcfp0fDo84vAbPUPrTNWK9mN8mcKHBZ-HVZzgUuTzeO6-OWef-tbIcZOlVVaOhVzjw3bjT4k0uMrK9FZKN1iPmcQr2SiWpA2kNOLN_fNWMEqSCUgR36JijheroW1shom0UmzhxRTx4-D55PJnofbiduuDJgf5NAe6hL_gXEzIDQO9NIgY9WAacWBPCz52ZJiJNUZSaJtMF68FE6trstT34N8kn3RAQCrJGv60zpyUduhImpR_Y5oHwt68HqS-h57BAYzmz1FDc-oR5Gf35wxGrSYzi6ruv_iA8BWzcfAtxJFVuJZ2kHE_lOXUZNHJtJ0Pa8lPIaXuCojsCr6_vq2BL0hylkJuQx1QLzdvk62j_OLb1xJKvVhIn4MkN5okU3WvsnG5oG8018Q_tM_wnV-5ZNavwjdFfO3hmEeRIdN3zm19noKmmJgsYWAv2hGce--4Cpdoj_X12jp0FdmEs7qnfpZV_8Osg00S_MXn9eFUFzGfmaVBgI0EvFkQgs8Wj0ZzhGxpZ9ERRRaiwa-A0TmqW7QvSvthfpMhpf2l3B4UQ36hAUzVn37xODHkQdCV9tOHXOqZsmErVexfv_jAIDvOh47avt2a14Hf_UCE9QRnGT7okvIawrM43XKl2tug-Q1M-N7j4X1J864zc2IBOZdyBlLlaA0zRHKH1Qb7AE2ZondxeukuUIphY2KtpRoyvGlsn8v3OpOcsbGC-v_QPfWkflMMEm74e7j7bijPwHjUaJERnglWZYbVyY_J4B5a3JO3g7AFgSMximX2rBM2IM8_dKA-TkEVnxzqCbnFBxSqhPiDOg3DxMXhF-EPCuFMM7CF6CMjNxFqCKtVT3gBwqwTjTkAUCI_lzQAuwf03gF-uNXpC66P3VXxBWd0MjyJ25SgW_0aMchrZKIdaLSK4-Hu_5YaJflucRbbS2O73yaIQ3qWU5G8UkWorYxe9PAY_Q8ruaq6yHmGGlgIsLz2mskTmZFHWgI_z8UhTSOwcRywzWWFGfKgwv2PLFDxQZEfS5vzkBZX_R9c69kFm7mjqUP_0ZOK0htbIEqkiqE4Hchi9LeQE_wTD0VycuIiZnPahq_425KZBMaJjjN5s42tNZr0fyrwvGAjAbvHrzCjY3fBpo_RC-8zherl-kKSNuXvUYiFdG6Ind34uHq1dCIDVPNvZFetRLZZjEEchOMMg8uWD6UTXRqud-oc&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaStAj-jAY2kS2M8Xbr2S9NSsUy1sU5xbsOMe2c9MDzAas8th3AQHMItRk4XmlZdvWOqPWDmmlC57uopUSwsiC7YR7p__Q)

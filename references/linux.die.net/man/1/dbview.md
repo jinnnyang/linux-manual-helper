@@ -1,0 +1,81 @@
+---
+title: "dbview(1): View dBase III files - Linux man page"
+source: "https://linux.die.net/man/1/dbview"
+---
+
+# dbview(1) - Linux man page
+
+## Name
+
+dbview - View dBase III files
+
+## Synopsis
+
+**dbview** [ **-b** | **--browse** ] [ **-d** *delim* | **--delimiter** *delim* ] [ **-e** | **--description** ] [ **-h** | **--help** ] [ **-i** | **--info** ] [ **-o** | **--omit** ] [ **-v** | **--version** ] [ **-r** | **--reserve** ] [ **-t** | **--trim** ] *dbfile*
+
+## Description
+
+'9wuvb$&56533>!=|vqc)!273794&15$?ebkpb$&03665?07*>bgipf+!3=724404%97$&03651310*>bgipf+!3=72522;%9szqa*'76454152$?wqrf+*01521210%2bejvf/%72;33266!=efdwa*'7644?>27$?ebkpb$&036;234>*>bgipf+!3=7rwvf+!3=041772%9aihwc)!7275bgipf+!3=0763;1%9aihwc)!7256003>'9efotm(&2057577=&>`dopb/%=&天翼云天翼云[天翼云](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=1&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[OpenClaw一键  
+部署，开箱即用](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=0&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[天翼云-安全隔离版OpenClaw部署服务,低  
+至8.8元/月](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=7&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[查看详情](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[](https://www.googleadservices.com/pagead/aclk?sa=L&ai=Cpe0I448BauvMAavy0PEPkuH8yAye4crOhgGZyqmZxRXa2R4QASCHifUBYJ2h34HYBaABnPyY1kLIAQGpAp0qKCVbv4M-qAMByAPLBKoE2AFP0DjUQEmP7iEm8Ps1ZEiY2YaWSs3mFgOsPltUqwisw3MjA7wNe2cuXockH50IG5e351egMQZj9NuqWcg7wxGrzbSP3RKSShNuPS_IEF7gOHqBjBm1oL1p8AGYK0fjUDFLCj49osQe_JlPsyJ3CP7IvxmH5cddd9v2oV00JZmVkI29oN8GIMj29He_kY_hc1Sj_RnWo7iqxebuj6xnaYG971DAeiK332pQCZtGtzluYgd3HsAt7_WdOuNnpb5xLQ0wojpk6Y5SZ0pBUz8e5T4_7jvC7smRC77ABPPji-_eBYgF7ev7jViAB5y06bUdqAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggxCIBhEAEYnwMyCIqCgICAgIAIOg-AQIDAgICAgKiAAqiDgBBIvf3BOljXy6Su5bCUA7EJlcfTLMjJ80eACgGYCwHICwGqDQJDTsgNAeoNEwiG0Keu5bCUAxUrOTQIHZIwH8nwDQKIDgnYEwOIFALQFQHKFgIKAPgWAYAXAbIXEBgBKgoxODYyNzc5NjQyUAa6FwI4AaoYFwkAAAAAAOzzQBIKMTg2Mjc3OTY0MhgBshgJEgLwWRgBIgEA0BgBwhkCCAE&ae=1&gclid=EAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE&num=1&cid=CAQS0gEABaugfSRfIq-ufmNaxx-C-jKBxc5nymWDREtys96086Swb4CdkdfNvHIgK2Y2WzGXGXjcZCHg-daoxI2P2gnVtsxfTD6_vcBMRIY6oj5t4P9_UiDJC5x6cyEPwwl0vQf7pf_XZbYO1L67VMFg3EKN18QxU3yUMtpj1EoYCSty9v6U0rWvGne-GHjAzDaseQK_HUUM_Pss-ExUvtXq5PS3lwsaEVbm5aZnOwQvhzbIHgA2ur9fEsMh6y3Oo2efLxCed4Kc_lF5CRYEOg8k7CODtL0YAQ&sig=AOD64_2k1ZHwrO7OPcyMWCa5gNXTtoxSsg&client=ca-pub-5823754184406795&rf=1&nb=8&adurl=https://www.ctyun.cn/act/OpenClaw%3F%26track%3Dsource_googleGDN-medium_cpm-content_se1557149%26gad_source%3D5%26gad_campaignid%3D23651612141%26gclid%3DEAIaIQobChMIq8qnruWwlAMVKzk0CB2SMB_JEAEYASAAEgJlpfD_BwE)[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskVjtj5sZlkcI4fo9mQ-IVwTdH3CGy2uuNNen3l9dToFkiD3BIc2P0JVAkPwik8WcWEkKiHvYfYhKy1EB7zxm9IO3jaHwS1hpH_xWHxackbGG4J_PZ06ESfMJC8ORB8f6eonI9VFffpJnd6MInLjysfGSQhcD4wGfAJ-hg9zXMpySUIqjdwQTIj349Gfr11FIsiU2vrHPc7w5vmUHN5CYaIKV4ZrWh_0PKJnWi12976xt18eTBG445JOTUV8GECwIRSOJTK6ttG5ocQ7sFFl5-OpLGEEwgPGEs3yrpul09AioqLalWzwME5GH9vkQ_u-FKw3xQXypdofdvvHRQZR8dzM6IN2bsbWeYbvLS8nhTWyMefnkI-JPWRxDF5fBttLO7XqdmefW-588kiAMADFlxV7awG_lbIbmiP6tVIdBi5DNa_g36A-GoAmTY4sJaXh0SKU_JzXQWJk2XCYSr_tATamY9WbU2IXJyWTCB7GFxa2S4Sx7p0wyyGTDHgREXw3AwmmSmttvEttUm5HiHoI2VCHy7rpAhjntF0fDG0lB2WZV7-rKFU9ji7cVnQiqW-iWBRcS6UQCS_H7wlq7E6Nu6NZ7apPYjLKHxrLbFeXsieUc4YT2xaarrNlvoPIxc5Orkfv4VCz0MnjPJxXVk10CgLAt5k-0yjtQRo5JUqwByaZV4sLDHC7eIqFPAfZlbgW20MdNAWUZ9nnWEbsTzkPCEq13kAmF18dwlMsPzTIhmKuVLGrbc6una_j_HcImOHYDnxRYwlV1NyCuK488nhSnRA6q-GdNWgu0apTEDbItY1fiYvoulU8s1I1QGle1VTHsuyWIIr_mUtrHMrmTZrn7cESLFOoIc0UeZ8lejcynTPOTRZt2D99LpMMluQ4vrVzE0o_Pj5gc_vDlMQjjj6BIgnI7A10bKjQVchnpdDiFI2s2Pb61IMCzL1NqpfQBoAdVRybQ67eeRPC0YKUixLtLtxRNRsHmwjzev-kSfSOOKH443q8zphvm5urPMdMqVcL74GYwlL_fv5NT1_MzFB1Nfnj-5u6uqKf3FX3fhv5wcTtUQNuFkbKBPz2VTYcM20J6H-fWr0dTUZtN6y7hXMnBebDDsUYb67hcs8V6iqTY4m1U_9bZxa5nyoNjkB_jWs8yNIK5y_7_3iGv98E1sSMrKIyqKuTfey-umVWOjMB45jXUQWW7RwNwyFszdwx8cnE8iWMU4O7bX4UXXRaMwCABAEngjk9K-9ZmSABoT3KnwOgmVdfi2SV420j2eJ8hDDIhgLlTFB8syb85RuDTA_TT9C6zMAQLKeCKROvKRG6pjZQFiARdkl2b7kV4WpMgqSAP0UjTOGOi_ZZp5c2vH1Qj0VwkgXyLxKEMSqKq4tHtEuWISa8kE-lhtL5gaRyhT6JbTV7arkkARVm3MauqenWPdOViCbw6ybDx6fTxt-8YyrUJSAEfw-AUL-0XcJoNye79hFTmUczRl8I88hTHG7fLl-d8e0wxvE93wUmH86f_5LtP0Qfp7w0KBTQhRVwwlPL_912hWjCK0457vtO-jbDwNGXgcwvKbO4hr_d4Kninwu1BZsqLe1PVLQvmBles5xh1qNzbg9M7rqGGw7x8xV72SM0wB3CiQ2Ch71weoX9Q2UdLkVL6wrTVTzqu5QQwZ_ggY8kam_LuZI_GusvuzMu-Qu5rk2oi_XXEQbkvWbiD3L8OT3pp6MOmStHtqA58shEcYHPS1H3BAPu1sNHm-Ms0dOt4GPFkBeLMQOREO6lbXbTgVjSpMhwSFLATxcfKKIP4rwKuSfZ8nbSLJ8DMpOxUk43YSJx4ozD93YCZtTY2spn7qid5YhwoCZbNxAydlHfZ1NEYed86PGH9223hnCVyO0W4P1-N3X0zz2w4GpyfU2HzX6CuWm_OPPHqhso2BLcFO3ESeJk74m1FP730OH5dIsRgnb7w-kDs1eQ8i2NHVqIlKVRTNMeKXCrEWXrZeTkuf91F7FJ07gTfWAmMDrl7gLn6USZNzXAYkaCzcyX-vXdnPUy2d2i4w8JGagw0dGRfEff-ewv4mgiQZszTW50zWCzMfkjHR0eQC2vecYaH5ESFsdlvvgsTLsY1viIFSgaF_dAhHTT_6dEbSP4d8HFhS1TspUBd9vXUKaCU9ghoRBlqDpRDtCA3hV-q6WBc5ff84_RSr4gEK_E-wnOX9csoOaeoeTJ_kadOWXIM-DVz-F_-ZtTvGfwHl7k_aztbo-sfwcxivYGRwq8vMENS8JUzGYcMVm6edoqCzF-0btNfJhImWaocEv73fc9vW9z5Lx5jU3fsuk5I-TtYpgLYlI7Hz1MHWfdePi7Cp5cZ8vR1bBshsy9gD4mEyhQNEvaI5z5tHoaShvmSb7mduOWS9LrsERYiBpfboM4U_w&opi=122715837) **Dbview** is a little tool that will display dBase III files. You can also use it to convert your old .dbf files for further use with Unix. It should also work with dBase IV files, but this is mostly untested.
+
+By default **dbview** displays the contents of a dBase III or IV database file. This is be done by displaying both the name of the field itself and its value. At the end of every record a newline is appended.
+
+## Options
+
+If no option given **dbview** only displays the database in its most friendly way.
+
+**--browse, -b**
+: switches into browse mode. Using this mode no fieldnames will be displayed, instead every record will displayed in one line using a delimiter to separate fields.
+
+**--delimiter, -d** *delimiter*
+: The default delimiter in browse mode is the colon sign '':''. This parameter overrides it. This can be useful especially if you plan to examine the output with scripts.
+
+**--description, -e**
+: displays the field description of the database.
+
+**--help, -h**
+: displays a complete (or short) help screen.
+
+**--info, -i**
+: displays some (partially technical) information about the database like number of records and length of each record.
+
+**--omit, -o**
+: omits displaying the whole database. Using this parameter can be useful if you're only interested in the structure.
+
+**--reserve, -r**
+: Normally fieldnames are converted into a more friendly format. They are stored in capital letters, but that looks like shouting. This parameter supresses the conversion.
+
+**--trim, -t**
+: When this option is specified, leading and trailing spaces are omitted. This might be useful when in browse mode.
+
+**--version, -v**
+: displays version and exits.
+
+## Notes
+
+As dBase is DOS, umlauts are stored using a different code table (namely ASCII) than most modern unices (namely ANSI). If you encounter such a file, I would recommend piping the output through ***[recode](https://linux.die.net/man/1/recode)** (1)* with **ibmpc:latin1** as it's argument.
+
+If you want to examine the output generated by the browse mode, just take ***[cut](https://linux.die.net/man/1/cut)** (1)* and set its delimiter to the used delimiter or take ***[awk](https://linux.die.net/man/1/awk)** (1)* and continue.
+
+## Copyright
+
+**Dbview** is free software. It is based on routines from unknown source that I found on nic.funet.fi in /pub/msdos/languages/c as dbase.c. The file contained the following notice:
+
+These functions are provided by Valour Software as a gift.
+
+I have modified and included this file and wrote a skeleton around it. All together provides a powerful tool for dBase III and IV database manipulation under Unix.
+
+I mainly have written this program, because I've got several dbase files containing important information for me. As I won't go running DOS everytime I need some of the stored information, I had to find a viewer that runs unter Unix, resp. Linux, but unfortunately didn't find one. So it was my turn.
+
+This package as a whole is published under the GNU Public License, which is a great invention.
+
+It wasn't the intention to write a freaking viewer and reinvent the wheel again. Instead **dbview** is intend to be used in conjunction with your favourite unix text utilities like **cut** , **recode** and **more** .
+
+Martin Schulze  
+Infodrom Oldenburg  
+[joey@infodrom.north.de](mailto:joey@infodrom.north.de)
+
+## See Also
+
+***[recode](https://linux.die.net/man/1/recode)** (1)* , ***[more](https://linux.die.net/man/1/more)** (1)* , ***[awk](https://linux.die.net/man/1/awk)** (1)* , ***[cut](https://linux.die.net/man/1/cut)** (1)* .

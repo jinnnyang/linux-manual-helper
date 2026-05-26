@@ -1,0 +1,51 @@
+---
+title: lis_esolver_get_status(3) - Linux man page
+source: "https://linux.die.net/man/3/lis_esolver_get_status"
+---
+
+# lis_esolver_get_status(3) - Linux man page
+
+## Name
+
+lis_esolver_get_status - get the status from the eigensolver
+
+## Synopsis
+
+#include "lis.h"
+
+**LIS_INT lis_esolver_get_status** ( **LIS_ESOLVER esolver** , **LIS_INT *status** );
+
+## Description
+
+Get the status from the eigensolver.
+
+## Input
+
+**esolver**
+: 
+  The
+  
+  eigensolver
+
+## Output
+
+**status**
+: The status
+
+## Exit Status
+
+The following exit values are returned:
+
+0
+: The process is normally terminated
+
+unspecified
+: An error occurred
+
+## See Also
+
+***[lis](https://linux.die.net/man/3/lis)** (3)*
+
+[http://www.ssisc.org/lis/](http://www.ssisc.org/lis/)
+
+[](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskWOVTmK3uI_V0Fb9FR8BTvUPtUgAlk7MgZQTubW_jJrhfZG33AZPdUNqfgU7yyIS8Or8M2O0jrwKxnBvHD1PjhTzO3uLXb9unBdQmSLhBmVi16PzQ9HYCIx2HgZRkv3YxT8FPQLIflDMId6SOtYhKj12SFaMB_AewSK1PYGdQaz4GdnoqF5qhTs3ymfvFbJCOvjnkH52GgSDuR7SkktZ3Z-PRvhdIMGB25y8O0B2D3P92-e936986pet_o9HJTuPGCYlPSeHmVU0QbtwyS8xIYmZb_XMAxtJJnsfs5OLatnpQFgt427dqlpqhVvnUpBtMt9LyGtDVG5r33p0nvVFkecU7SrkRNwRmjCFMp7bt6aINPFJ6c8ETRLvPZJ6KOOlmSiJRICquvGBiXJJEbUwCzKFDNJPik38TRgUP2CecEtpXTe_WuTSUyHDJ-wVpXzFltFvHgsZjSrp05TgIGJwLwqGqlng8YXNeteEv07RGn8-yQJdNN1eCUPImg8m4SL5VOCFOhQ5MH7ZzzMVB9VJmvjdaXYh2xIcFE9pHZMIa_WN6dPxRiw_48xY2R-d9xLWfrHD4rgxZBBcMxyhnvSAF-OuOaWdSv4Z2zuF4fqZz7TMSxBAn53IwPyk6TRpYOt3rJTwiH6xkuweSkGtbuwuFXoNeEhsp4EB5iSIbFQOo2M3dZ6vy2p0w6b2mpaaIZSgyW3ZIZtiWXlZ95toWJQyNgsJuTIE-FeWoJKVcSb0NwqYC820tfbviz6jBnPDRiITlhD0xVR9S8jKq5Y_Stxcl7YVOtVy_XR4hpvGerwACQ8eSWQJyQJhFdLXdj1aNYSrTxOmUDO_Mk8A2XCFnRfoCAjAwci3eqb8XT5Rl-5L2TW-TNMZ0-scJbJ7Gs35_veh-eQhmJbjl1Fe2iADJuJ0CNIbzK7JIzE-dFwu8ZynwTsrpu4R6O5PAB-41Lz3KzYGVKvQ_FgC0Mr60qtk0G1RSdh-76EznjWkt6SEAtJWEWtlA-aS_RN5UyceS62LtJYET9TPGLU1n_qxgmsrY4XzR1HR2K0fh43jvKh_x7fMjr6c5hZ0i-f4LiPdYZCKC-xdKqmV8LFv-YMGpXUJbZuOUcWJ4KOZUl4Pd3ydIZBCXjzmsoTQ8Dw6S-tEYImSAOUpG9IRP2qCWrBXFgSMOkSeozxO-7382xMRqomxgucP-33-OCo8TLd5p0Iv8qUjRwJC1WMGXhNMAsCXxHwiidmzBir9BFv4b3fjzB5qJIQLF3xW7CttvfoF84gv71hbde9VDQ-OY-W0OtrRP7Hjz_8KmHaq3iouyqkd_4RaKBN2bUeiymC1C191qlLOO5W8zyjP-qV29hIMgK00_dZxyW0_V6wBiyEUCY9AJibVjOSmlEh4e7j-TBH1RH8jy6uu0lWSLE7ed5lUuKOGPy7VPf5fLbQ5j5OdiBsOI2AF_fM6R8OvbOJHzOuYAQolAQ7sDk8QFmxI7Z_SilCbpLx01IQV6gYOYuilzmUhAXPEcMEEzbnn-4oAphgFMcfNQqN-5qBYIsKQBBmf87_d6z0Brb4cwL2vXfhfBGtrVohXUUZ8NceaMf011ltw8IvypKpXLntpk0i6jBmcajqjx-lhfhGH3Ot-rVYnX4yrkJBhbWBMcTm0RtAT8UBlU-Pjg0jLyKTcrA8WyPT0fdRX8j5sdssmJz9fD8SJrBJy1wziwrc6ZEm_2EG7sT6MC8KUi17UFOZza0GY6OEw1AVIFyN2Y6OweNZcgNefCuruP3suGFFHPf1jrxTzvwEIW5qwBpB2au22AxgYGT3pthEOh02g_tHHMArsPacYY75hmiscBnqf1owGw2nZEzqCqtvv2iC0WF4OZQz7-eIXx9alVkduzgzogOhf4V9o4AgGEqX85-sE7fVnZkWLpPYeBEC07wueZ1_WU67teRLbTKczDjEDBFmgiolM3f_1BgHs3avegPZ9KwUOpt-7z9TNAfUuqLCaPGoWnKOJ096no3kGYsS7BprnOW9sew14uFTGavK33uQZQ4UzFZn90WECW3ay7PmXtw2QWNubU8Fo-8gEjwAJhycHV-I9NRWkwX1MJ7RTfxvtrulbID_QGQl_hDkKsaKfLClE0gIY5-UrlWDpnQKAsMZ8rjZlKcDqDScQG7JepvYVCbLPAFe74I0ezj0rQxS0e69nm75wZueClfEALDCQbO98-V2a3bHEsr_72TKluQv28mvDI4zBTH2lnqvpGIFQcC4pPqzx07W-4j5ct5DJ8vssNs10-kY7DjeETfZyofsML74JTWcAFBL9_Na1aQhwBALitC90upw7sFt2Vr1bWrSaxkGB2mzP9f4dpr7cjps8NE8MpZ4C1KyoCdmHQ2mKbgEYmyjeBFumTOuPpil1SneOiLHYflVmbiT9c3sy2dWNziSeK22HKUzjal1987kaj8lxBnOaMF8OWFmK69X_K0rA-kDt2LFLKC-EwogKqcZBvNJpvyDAJ-0zrHXP9-Lc5HfvscpBIyo&opi=122715837)Learn moreReplayLearn more![](//www.google.com/ads/measurement/l?ebcid=ALh7CaT4oYib5PdFa7hUxgM0IwnuFoxrkFAQSptRw0HRlXyOQBlLtFfhfO7Pf0n-SARWE9jRIWNjRCchJCuQcrX_a6rCOk68Mg)

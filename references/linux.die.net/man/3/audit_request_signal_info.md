@@ -1,0 +1,42 @@
+---
+title: audit_request_signal_info(3) - Linux man page
+source: "https://linux.die.net/man/3/audit_request_signal_info"
+---
+
+# audit_request_signal_info(3) - Linux man page
+
+## Name
+
+audit_request_signal_info - Request signal info for the audit system
+
+## Synopsis
+
+**#include <libaudit.h>**
+
+int audit_request_signal_info(int fd);
+
+## Description
+
+audit_request_signal_info requests that the kernel send information about the sender of a signal to the audit daemon. The sinal info structure is as follows:
+
+```
+struct audit_sig_info {
+        uid_t           uid;
+        pid_t           pid;
+        char            ctx[0];
+};
+```
+
+This function is likely to be used only by audit daemons and shouldn't be called by any other kind of program.
+
+## Return Value
+
+The return value is <= 0 on error, otherwise it is the netlink sequence id number. This function can have any error that sendto would encounter.
+
+## See Also
+
+***[audit_open](https://linux.die.net/man/3/audit_open)** (3)* , ***[audit_get_reply](https://linux.die.net/man/3/audit_get_reply)** (3)* .
+
+## Author
+
+Steve Grubb [](https://adssettings.google.com/whythisad?source=display&reasons=AZwrskX2-PBIk9pzW8hINDzDV0VzrZImWbT8O-Ik855RBbzHAi0C13uwrM2_CPgmedD8AlowTxRCyu_MnoVaOnokA_QJWuhZZjrw4Fs52kXm-4Or-onVFjkU2BNw2sWGUDlaUggovK7GF6YchfYfbvv7ve2qDWmNYpc59Q9Wl-PDzs5I72soV5NkosjoHZJ16MJvU7gLX9wsbrP-xqKxmgkIfkgZ6cX1stct5CK48y-bpNz3s89JA0b3sqwNG-QAdIwFlRK1-C6ZqQVQqQzcZuUEj0D9hm8K4AZHEGXPIi8G8jdLSoVIWyDefoAKMVADIYCvKuJ8MELEi45ZahscBfuUWi5h2dFX23SD-tspoKpfpbRcmU4CLGgyOb6kcDUzmp6jEmM_QdB9aIXPWaetPBPdMNOdnOK7kxQAZ0MM-0EIAveK0xoRGVhz5bZ8VP33lly6pHOy_CLBChY3pFs1yIBhf29DjrHObtoQhoxxhrplWCLMjF0-X1fx-qQOcfaxGBzpVIj4hWz5mNSD8__adARodb9MbdjCtiUN7eXY7HXwQHhA5tulqMBgmjMnv5KkqRysfrXM85iAD1FNe2NfPWXAliwU9-p6GO9bMCjenUkunwcuFRli3m1cEwKndC8ud2gfjk7cHQ12GccppwjOA0N8YR2406ln-k3q8Ck4OPNvlFqy-kW3tg9l2H65IiYPPCq07uvw0Gcjt4IDbFf6SHWGpVY69__LPyt1DQ40DUbwXhHeLg3yMngzkvVM-1eo4Dz6SUEUuETuDYCq-2P2OMlLOOKGOK2rvu0oX_sNOu19n12IWlyMEcjZw6PY3EzSF4cvffgsuwrrC1l-JLiz9uBmTiwpA2FdVAVVECY6MyxbtFBLt2JbVBcv0F0Iwwx71gABjXEtBlUz43XcZNOO79GZ28-R-86LbJ90qpoxJG5S8dP1L80N3YyybIPqEQs_F-hJYdOn3QARz2OwlPN73b3hV9aWTNBy5I4W0FkqiPRyglsARRREfQ8l5HpVbeOgz5gCMrUL5VfOBz_qJZvhblf8hLrGzKDt7fnKIluS272mkivCw7flkHWs7JQjBho9a0vVZCS9E9POxiTypRk5FUMjUbgBX-5VzHIkwD6AaEdqkv8SDTsWEt2NfZb3glezSVxARBFcOKU1MWc5_t21J0Gn0a0xt4JHovB61IOTkc0xWK3tx6Zin9oLuPiAvHIrMhDLF8H4-m1MkBoWXALbFWH73w5ux18NImWMa8ejXM9VBo6YttDTFHsAQ2eV5jZcjq5fz5flUWPVoCI0b5V7uxYzM6rqZi7oFVtKAZvIoF0dI8AZbHtIY3Y0mkp8Y3zjha622qaAztHIwBXUZ4wRo4axg7QQpqiZIDJMxTWI6E8LSYmCMoGlOoK4AbQ0xdJb2o-ZPmRKyUm7d2b589NwJvfS_V_GJkQC7JUk086oIrOyK2gta4_pz81IsnMUjPDZ4PUTg5u7tiUb19Ur8R86aeqkqOqhjN0sb1OrvVNXhC0Vmw7ppXpolAUr5tiGjK1-kbmz_Zo7A9k_a65MmLZrpl1nzgIZ-Z6CKSDt0-5hxX8TgS70N4txH4acUNb0j7v2XGn9VkQFOiaATmWLHXdLSswQJIHwP6GwqEZZxZwu1iVBZHf0KvWXZKUH602YJZUuNtDPomsselArjefLA01fcBIp-uZyBW8uDvaAhIVXFrim6cWL4S8HAg_7-JJ8UUc_3Ltl5pcMN6zeZ15smorVZBbWaRAwOVtJPzdpMnMxCwIu15wgLKdczT_azgLpVWYx0QkQ1LzSZ5wNJUgTVRafjQp6D4JGbzYVKGmVZ49kqnSkwCcHlx02PgCqHQY4VSOA3QvCB13Rot2qK9JGca-s7On8-joLy4_W9KL8MAfZiphG6MfBD_-1B2XJJroWGQi9p_zxOhAS44KgOLh7_lRQ4FzPZVtqI3n6C-4AdaTcWm6jPcXHkzsY2iycvSSpNWj64xpRDUaYyLhm3H8kYSRovmP0ZcBRzOxCeexKxrkvYMA7rSCOdcxZyy_ptZKqu6aSOht--sO180GVjaW-TF4Pa8DYYdKbTtYcogmfSadA4eZMgxgQ_BVm-EApeMmu7HzkaTU_EH2Usqta8NDZsrUk_h0NtS7GrvtowKqzGyzhmkEFyA8tlNGn3qYL4fU6jM0Lt-N5kT3uKy1GV0kunfuKbdy4315BlZdnbXYzzWxxLMOu8jOW_uGYmxx1sO6JTomYZ8pyasu8dGkaKSZ0ROm68jEhRnaDmezsBukobra22VFYC3JJUz5JAe8mYyHcowBpyqgNqxbgxp1DmBsoxr6zWSIddZeUiuI2uRz9Jotyuob4GJc3gUao8QfOR4PmR1yolNTtYzDCSUG7XkWNSQIrG3qZvJtoA2BL2PRfyzljEJSZ0OuB5bssCyYzAUzRR1lR_EQ_05OQJx4F-kJw-6fZEJ_ZOpB54L_GHx9Cv1gFg-_K9R6ev04RwnlhtNKFrz3hHptZ2FMIgEF-6MRw0LKQQ1--WilHVZTvX8AGmVuNnCqzrQvQQwgMGOPF4-5krHNFvH0s1HUunyK9FAnoHX8ZIia3PELYb81xT2pAC8tANeXCdj8dUaLlh3UBOFdW-HpJxyXGjMIPsmieQsAnQeIEhliw0G-uU6Tw-BsgtlvDnsIl3gJ7Z56aIxYPzAymYCP_ZBNFmW0QD0kPNxGfPI86iJ55dBGQxq07YUpJXW-a4tDuyQs1GErnmha2ujj9ouNpDe8OAU0wh3jFbZw38wTi8mLkglduVlJL_O3e-wERyUgJ6nyhjl7Y1B4h5PtPCFhiTalX6TMAoEPYEfDdThAAm2zIBI4aM18VNzf_buX14cXXS9gjkPC7MgA-wmLDJbTHGPw&opi=122715837)Learn moreReplayLearn more
